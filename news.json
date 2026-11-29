@@ -1,25 +1,158 @@
 {
- "updated": "2026-11-28T13:44:00Z",
+ "updated": "2026-11-29T01:44:00Z",
  "items": [
   {
    "section": "world",
+   "lead": true,
    "developing": true,
-   "published": "2026-11-28T08:00:00Z",
-   "title": "Russia says it downed 1,246 Ukrainian drones; Ukraine reports first laser kill",
-   "why": "Russia's defence ministry said it intercepted 1,246 Ukrainian drones overnight into Saturday, with more than 460 heading for the Moscow region, where airports were restricted. Ukraine's Brave1 defence group says a laser weapon shot down a Russian jet-powered drone for the first time.",
-   "matters": "Cheap laser defences could change the drone war, though Brave1 says the technology is not yet ready for wide use.",
+   "published": "2026-11-29T01:40:00Z",
+   "title": "Spain votes in snap election that could bring far right into government",
+   "why": "About 38.6 million people can vote in Spain on Sunday, with polls open 9am to 8pm local time. Most surveys put the conservative People's Party ahead of Prime Minister Pedro Sánchez's Socialists, but short of the 176 seats needed for a majority without the far-right Vox party.",
+   "matters": "A PP-Vox coalition would be the first of its kind since Spain returned to democracy after Franco.",
    "sources": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261127-sanchez-makes-last-bid-to-beat-the-right-ahead-of-spanish-vote"
+    },
+    {
+     "name": "ANI (via The Tribune)",
+     "url": "https://tribuneindia.com/news/alberto-nunez-feijoo/spain-heads-into-decisive-election-on-nov-29-as-sanchez-faces-possible-conservative-shift"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-11-28T22:45:00Z",
+   "title": "Alavés beat Real Madrid 2-1 as Bellingham is sent off for diving",
+   "why": "Alavés won 2-1 at Real Madrid's Santiago Bernabéu stadium in La Liga on Saturday, with goals from Toni Martínez and Ángel Pérez. Jude Bellingham was shown a second yellow card after a video review found he had dived for a penalty. Madrid stay third.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261128-alaves-shock-real-madrid-as-bellingham-sent-off-for-diving"
+    },
+    {
+     "name": "BBC Sport (via AOL)",
+     "url": "https://www.aol.com/articles/la-liga-real-madrid-trail-202636000.html"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/video/13617850/jude-bellingham-sent-off-for-diving-during-real-madrid-defeat"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-11-28T22:00:00Z",
+   "title": "Palmeiras beat Estudiantes 1-0 to win fourth Copa Libertadores",
+   "why": "Paraguayan forward Ramón Sosa scored early in the second half as Brazil's Palmeiras beat Argentina's Estudiantes 1-0 in South America's top club final at the Estadio Centenario in Montevideo, Uruguay, on Saturday. Brazilian clubs have now won the trophy eight times in a row.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261128-palmeiras-beat-estudiantes-to-win-copa-libertadores"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/"
+    },
+    {
+     "name": "CONMEBOL",
+     "url": "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-11-28T17:30:00Z",
+   "title": "Magnitude 5.0 earthquake off Los Angeles breaks airport windows",
+   "why": "A magnitude 5.0 earthquake struck about 10km (6 miles) off Manhattan Beach, near Los Angeles, at 9:30am local time on Saturday, the US Geological Survey says. It shattered some windows at Los Angeles airport, but officials reported no serious injuries or major damage. Dozens of aftershocks followed.",
+   "matters": "Seismologists say more earthquakes are possible in the coming days, possibly including larger ones.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261128-earthquake-multiple-aftershocks-rattle-los-angeles"
+    },
+    {
+     "name": "CBS Los Angeles",
+     "url": "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/"
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "url": "https://abc7.com/live-updates/live-50-magnitude-earthquake-rattles-manhattan-beach-area-least-40-aftershocks-recorded-seismologists-say/20096437/entry/20096544/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-11-28T17:00:00Z",
+   "title": "UN sea tribunal rejects Argentina's bid to halt Falklands oil project",
+   "why": "The International Tribunal for the Law of the Sea in Hamburg voted 18 to 3 on Saturday against Argentina's request to suspend the UK-authorised Sea Lion oil project north of the Falkland Islands, which Argentina calls the Malvinas. President Javier Milei said the decision 'is not the final word'.",
+   "matters": "Britain says drilling will not start before March 2027; the wider dispute continues in arbitration.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+    },
+    {
+     "name": "Reuters (via CP24)",
+     "url": "https://www.cp24.com/news/world/2026/11/28/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
+    },
+    {
+     "name": "IBTimes (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-11-28T12:30:00Z",
+   "title": "Police and protesters clash in Albania's capital as thousands demand PM's resignation",
+   "why": "Police used tear gas and water cannon in Tirana on Saturday, Albania's Independence Day, as some protesters threw stones and petrol bombs at ministries. The health ministry says at least 30 people were injured, including police and journalists. Protesters want Prime Minister Edi Rama to resign.",
+   "matters": "Protests began in May against a luxury coastal resort plan and have widened to prices and alleged corruption.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://www.theglobeandmail.com/world/article-albania-anti-government-protests-tirana/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: Russian attacks killed at least 10; both sides hit energy sites",
+   "published": "2026-11-28T08:00:00Z",
+   "title": "Russian attacks kill 10 in Ukraine as both sides hit energy sites",
+   "why": "Ukrainian officials say Russian attacks killed at least 10 people across Ukraine over a day, including seven at a business in Nizhyn, in the Chernihiv region. Russia says it hit power sites around Kyiv; Ukraine says it struck Russian oil facilities. Russia said it downed 1,246 Ukrainian drones overnight.",
+   "matters": "President Zelensky has restricted media reporting on Russian strikes on critical infrastructure, citing security.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
     },
     {
      "name": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
+     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/"
     },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
     }
    ]
   },
@@ -112,12 +245,10 @@
   },
   {
    "section": "world",
-   "lead": true,
-   "developing": true,
-   "changed": "Updated: unofficial results are in and the nuclear referendum passed",
+   "changed": "Updated: near-complete counts give the DPP 10 of 22 local governments",
    "published": "2026-11-28T00:00:00Z",
-   "title": "Taiwan votes to drop its nuclear-free policy as opposition holds Taipei",
-   "why": "In Saturday's referendum about 7.1 million voted to scrap Taiwan's 'nuclear-free homeland' policy and 4.4 million against, passing the threshold, unofficial counts show. In local elections the opposition KMT kept Taipei, New Taipei and Taoyuan; the governing DPP won Taichung, Tainan and Kaohsiung. Official results are pending.",
+   "title": "Taiwan votes to drop nuclear-free policy as governing DPP gains ground locally",
+   "why": "With over 99% counted, about 7.4 million voted on Saturday to scrap Taiwan's 'nuclear-free homeland' policy and 4.6 million against, passing the threshold, unofficial counts show. The opposition KMT won 11 of 22 local governments, including Taipei; the governing DPP won 10, up from five.",
    "matters": "Chip and AI factories need more power; the vote also tests the parties before the 2028 national elections.",
    "sources": [
     {
@@ -131,6 +262,31 @@
     {
      "name": "France 24 (AP)",
      "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
+    },
+    {
+     "name": "DPA (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/taiwans-ruling-dpp-makes-local-140336824.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-11-28T00:00:00Z",
+   "title": "US regulators close United Fidelity Bank in biggest failure since 2024",
+   "why": "US regulators closed United Fidelity Bank of Evansville, Indiana, on Friday, the largest US bank failure since April 2024. It had about $5.9 billion in assets. First Citizens is taking over its 22 branches and most deposits; the FDIC estimates the failure will cost its insurance fund $1.83 billion.",
+   "matters": "The FDIC says customers keep their insured deposits, and cards and account numbers keep working for now.",
+   "sources": [
+    {
+     "name": "FDIC",
+     "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+    },
+    {
+     "name": "CNN (via ABC7 Chicago)",
+     "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/"
     }
    ]
   },
@@ -416,131 +572,24 @@
   },
   {
    "section": "world",
-   "published": "2026-11-27T01:18:00Z",
-   "title": "New Zealand's governing coalition falls one seat short in final count",
-   "why": "Final results released on Friday give Prime Minister Christopher Luxon's three-party coalition 65 of 130 seats, one short of a majority, after special votes moved two seats. The centrist Opportunity party, with seven seats, now holds the balance of power.",
-   "matters": "If no deal is reached, New Zealand could face a second election.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326"
-    },
-    {
-     "name": "Newsroom",
-     "url": "https://newsroom.co.nz/2026/11/27/election-2026-final-results-live/"
-    },
-    {
-     "name": "The Spinoff",
-     "url": "https://thespinoff.co.nz/politics/27-11-2026/live-updates-as-the-final-nz-election-results-are-revealed"
-    },
-    {
-     "name": "1News",
-     "url": "https://www.1news.co.nz/2026/11/27/final-election-results-revealed-today-what-you-need-to-know/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-11-26T23:30:00Z",
-   "title": "EU leaders end summit without a deal on budget or Ukraine loan",
-   "why": "After more than 12 hours of talks in Brussels on Thursday, EU leaders failed to agree the bloc's 2028-2034 budget or a €45bn loan for Ukraine next year, and cancelled the second day. They will try again on 17-18 December.",
-   "matters": "Ukraine relies on EU money to keep its government running and its army supplied.",
-   "sources": [
-    {
-     "name": "AP (via Arab News)",
-     "url": "https://www.arabnews.com/world/eu-leaders-split-over-budget-spending-and-a-49-billion-loan-to-ukraine-3014203"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-11-26T22:00:00Z",
-   "title": "Venezuela to repeal law used to ban opponents from office",
-   "why": "National Assembly leader Jorge Rodríguez said on Thursday that lawmakers will begin repealing the 2024 'Simón Bolívar' law on 1 December. It sets prison terms of up to 30 years and long bans from office for anyone backing foreign sanctions on Venezuela. Rights groups call it a tool against dissent.",
-   "matters": "The move is part of talks between the government and part of the opposition.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/venezuela/2026/11/27/chavismo-resuelve-derogar-norma-que-imponia-30-anos-de-carcel-a-quien-apoyara-las-sanciones-internacionales/"
-    },
-    {
-     "name": "EFE (via Telemundo 51)",
-     "url": "https://www.telemundo51.com/noticias/local/asamblea-nacional-venezolana-busca-derogar-ley-que-castiga-a-quienes-pidan-sanciones-contra-el-pais/2854771/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-11-26T19:00:00Z",
-   "title": "Argentina bans its central bank from printing money for the government",
-   "why": "Argentina's Congress gave final approval on Thursday to a law that makes protecting the peso's value the central bank's main job and bars it from financing the Treasury. The lower house passed it 141 to 0, with 99 abstentions.",
-   "matters": "Printing money to pay government bills helped push Argentina's inflation above 200%; it has since fallen to about 33%.",
-   "sources": [
-    {
-     "name": "AP (via WTOP)",
-     "url": "https://wtop.com/world/2026/11/argentina-bans-its-central-bank-from-printing-money-for-the-government/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/11/26/milei-celebro-la-reforma-de-la-carta-organica-del-banco-central-se-termino-con-mas-de-90-anos-de-estafa/"
-    }
-   ]
-  },
-  {
-   "section": "world",
+   "developing": true,
+   "changed": "Updated: Netanyahu offered Eisenkot a rotating premiership",
    "published": "2026-11-26T14:21:00Z",
-   "title": "Israel's Eisenkot agrees coalition deal with left-wing Democrats",
-   "why": "Gadi Eisenkot's Yashar party and Yair Golan's Democrats announced on Thursday that they had agreed coalition terms, giving the Democrats four ministries. Together with Avigdor Lieberman's Israel Beiteinu they hold 36 of the Knesset's 120 seats; 61 are needed. Eisenkot has until 6 December to form a government.",
-   "matters": "It is the latest step in the attempt to replace caretaker Prime Minister Benjamin Netanyahu after October's inconclusive election.",
+   "title": "Netanyahu offers Eisenkot the first turn as Israel's prime minister",
+   "why": "Caretaker prime minister Benjamin Netanyahu on Saturday proposed a unity government in which Gadi Eisenkot, tasked with forming a government after October's inconclusive election, would serve first as prime minister. Eisenkot invited him to immediate talks but accused Likud of stalling. His deadline is 6 December.",
+   "matters": "Opposition leader Yair Lapid called the offer a 'transparent con'; a deal could decide whether Netanyahu stays in government.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+    },
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats"
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
     },
     {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-golan-announce-coalition-deal-handing-democrats-4-ministerial-posts/"
-    },
-    {
-     "name": "Ynetnews",
-     "url": "https://www.ynetnews.com/article/bkkxw6hjml"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-11-26T14:00:00Z",
-   "title": "Spain's Pablo Hernández de Cos chosen to lead the European Central Bank",
-   "why": "EU leaders meeting in Brussels on Thursday picked Pablo Hernández de Cos, 55, a former Bank of Spain governor, to succeed Christine Lagarde as ECB president. He is due to take over in February and would be the first Spaniard in the job.",
-   "matters": "The ECB sets interest rates for the 20 countries that use the euro, where inflation is about 4%.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261126-spanish-economist-de-cos-succeed-lagarde-head-ecb"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief"
-    },
-    {
-     "name": "AP (via Gulf News)",
-     "url": "https://gulfnews.com/business/economy/european-leaders-choose-pablo-hern%C3%A1ndez-de-cos-to-succeed-christine-lagarde-as-ecb-president-1.500762345"
+     "name": "Ynet",
+     "url": "https://www.ynetnews.com/article/hkohjtd1me"
     }
    ]
   },
@@ -650,33 +699,6 @@
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/americas/20261126-unacceptable-major-economies-push-back-against-new-us-tariffs"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the death toll has risen to at least 13",
-   "published": "2026-11-25T03:00:00Z",
-   "title": "At least 13 dead as rescuers search flooded Indonesian gold mine",
-   "why": "At least 13 miners have died after an unlicensed gold mine in the Pongkor area of Bogor, West Java, flooded late on Monday, Indonesia's local search and rescue chief says. Thirteen others are still missing, and 11 escaped. About 325 rescuers are working in shafts around 100 metres deep.",
-   "sources": [
-    {
-     "name": "AP (via WTOP)",
-     "url": "https://wtop.com/world/2026/11/9-dead-17-believed-trapped-after-flood-hits-an-unauthorized-gold-mine-in-indonesia"
-    },
-    {
-     "name": "Antara",
-     "url": "https://www.antaranews.com/video/5879099/13-jenazah-ditemukan-6-korban-tambang-ilegal-pongkor-teridentifikasi"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-11-25/miners-trapped-underground-in-west-java-indonesia/107426126"
     }
    ]
   }
