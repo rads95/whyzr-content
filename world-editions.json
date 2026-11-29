@@ -8044,5 +8044,163 @@
         ]
       }
     ]
+  },
+  {
+    "id": "070",
+    "published": "2026-12-01",
+    "title": "A dog that sniffs out orca poop, Palmeiras’ fourth crown and a ruling on Falklands oil",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Scientists checking the health of an endangered group of killer whales (orcas) near Seattle use a dog that sniffs out the whales’ poop from a boat, and a drone that flies through the spray the whales breathe out.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. In a report published on 26 November, the news agency AP joined the team on a research boat in the Salish Sea, the inland waters between Washington State in the US and British Columbia in Canada. Eba, an 11-year-old rescue dog, stands at the front of the boat and whines and paces when she smells orca poop floating on the water, so the scientists can scoop it up. A drone from the San Diego Zoo Wildlife Alliance hovers just above a whale as it surfaces and catches droplets from its breath on small dishes. Lab tests on the samples reveal hormones, bacteria, parasites and DNA, so the team can check each whale’s health without touching it. The whales are the Southern Resident killer whales, a group of only about 76.",
+        "sources": [
+          [
+            "AP (via Phys.org) · Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas",
+            "https://phys.org/news/2026-11-drone-poop-sniffing-dog-scientists.html"
+          ],
+          [
+            "Euronews · Meet the poop-sniffing dog helping to protect endangered orcas",
+            "https://www.euronews.com/2026/11/27/meet-eba-the-11-year-old-poop-sniffing-dog-helping-to-protect-endangered-orcas"
+          ],
+          [
+            "American Kennel Club · Meet Eba, a dog whose job is to sniff out whale poop",
+            "https://www.akc.org/expert-advice/news/meet-eba-a-dog-whose-job-is-to-sniffs-out-whale-poop/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the Copa Libertadores final, South America’s biggest club football match, played on Saturday 28 November. Find their partners.",
+        "pairs": [
+          [
+            "Palmeiras",
+            "The Brazilian club that won the trophy for the fourth time"
+          ],
+          [
+            "Estudiantes",
+            "The Argentine club from La Plata that lost the final 1–0"
+          ],
+          [
+            "Montevideo",
+            "The capital of Uruguay, where the final was played"
+          ]
+        ],
+        "why": "The pairs are: Palmeiras – the Brazilian winners; Estudiantes – the Argentine runners-up from La Plata; Montevideo – the Uruguayan capital that hosted the final. The Copa Libertadores is South America’s version of Europe’s Champions League. Palmeiras won 1–0 at the Estadio Centenario in front of more than 60,000 fans, with Paraguayan forward Ramón Sosa scoring early in the second half. It is their fourth title, after 1999, 2020 and 2021, and the eighth Brazilian win in a row, which gives Brazilian clubs 26 titles in total, one more than Argentina’s 25.",
+        "sources": [
+          [
+            "AFP (via France 24) · Palmeiras beat Estudiantes to win Copa Libertadores",
+            "https://www.france24.com/en/live-news/20261128-palmeiras-beat-estudiantes-to-win-copa-libertadores"
+          ],
+          [
+            "AP (via WRAL) · Palmeiras beats Estudiantes 1-0 to extend Brazil’s reign in the Copa Libertadores final",
+            "https://www.wral.com/news/ap/48a17-palmeiras-beats-estudiantes-1-0-to-extend-brazils-reign-in-the-copa-libertadores-final/"
+          ],
+          [
+            "Latin Times · Ramón Sosa’s goal gives Palmeiras a fourth Copa Libertadores title as Brazil moves ahead of Argentina",
+            "https://www.latintimes.com/palmeiras-win-fourth-copa-libertadores-title-601970"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A very cheap online shopping marketplace with roots in China",
+          "It will remove messages like “almost sold out” and stop making shoppers spin a prize wheel to get in",
+          "Promises made to consumer protection authorities across the European Union, announced on Thursday 26 November"
+        ],
+        "options": [
+          "Temu promises to change how it sells to shoppers in Europe",
+          "Amazon is banned from selling in the European Union",
+          "Shein opens its first shops in Paris",
+          "Netflix raises its prices across Europe"
+        ],
+        "correct": 0,
+        "why": "It was: Temu promising to change how it sells to shoppers in Europe. On 26 November the European Commission said EU consumer authorities had accepted a list of commitments from the shopping platform after an investigation that began in 2024. Temu will remove pressure messages such as “almost sold out”, drop forced games like a spin-the-wheel, show taxes and fees before checkout, tell real discounts apart from simple price comparisons, check reviews for fakes before they appear, and make refunds and customer help easier in every EU language. If it breaks these promises, national authorities can fine it up to 4% of its yearly sales in the countries concerned. The other options did not happen.",
+        "sources": [
+          [
+            "European Commission · Market places and digital services: Temu commitments (26 November 2026)",
+            "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/market-places-and-digital-services_en"
+          ],
+          [
+            "Euronews · Temu agrees to change commercial practices in EU, says Commission",
+            "https://www.euronews.com/2026/11/26/temu-agrees-to-change-commercial-practices-in-eu-says-commission"
+          ],
+          [
+            "Il Sole 24 Ore · Temu brings its business practices into line with EU rules",
+            "https://en.ilsole24ore.com/art/temu-brings-its-business-practices-into-line-with-eu-rules-to-put-a-stop-to-misleading-discounts-and-fake-reviews-AJvGuQTC"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Brad Pitt and Angelina Jolie have settled their long fight over Château Miraval, the French winery they once owned together. Put these in order, earliest first.",
+        "items": [
+          "Pitt and Jolie settle their winery dispute out of court",
+          "The couple buy a controlling stake in Château Miraval",
+          "Jolie sells her share of the winery business",
+          "Pitt and Jolie get married at Château Miraval"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: they buy a controlling stake in the estate (2008), then they marry there (2014), then Jolie sells her share (2021), then they settle (announced on Wednesday 25 November 2026). Château Miraval is a wine estate in the Var region of southern France. In 2022 Pitt took Jolie to court, saying they had agreed that neither would sell their share without the other’s approval; Jolie had sold to a company linked to the Stoli drinks group. In a joint statement they said they had “settled out of court in the best interests of our family” and would not comment further.",
+        "sources": [
+          [
+            "Euronews · Brad Pitt and Angelina Jolie end bitter war over French winery",
+            "https://www.euronews.com/2026/11/26/grapes-of-wrath-how-brad-pitt-and-angelina-jolie-ended-their-fight-over-french-vineyard"
+          ],
+          [
+            "ABC News · Brad Pitt and Angelina Jolie settle legal battle over French winery",
+            "https://abcnews.com/GMA/Culture/brad-pitt-angelina-jolie-settle-legal-battle-french/story?id=138454052"
+          ],
+          [
+            "Fox News · Brad Pitt, Angelina Jolie settle Château Miraval winery lawsuit out of court",
+            "https://www.foxnews.com/entertainment/brad-pitt-angelina-jolie-settle-4-year-french-winery-lawsuit-sparked-plane-abuse-claims"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Saturday 28 November a UN-backed court in Hamburg, Germany, ruled on Argentina’s request to stop a British-approved oil project near the Falkland Islands. What did it decide?",
+        "options": [
+          "It turned down Argentina’s request to halt the project for now",
+          "It ordered the oil project to stop immediately",
+          "It ruled that the islands belong to Argentina",
+          "It ruled that the islands belong to the United Kingdom"
+        ],
+        "correct": 0,
+        "why": "It turned down Argentina’s request to halt the project for now. The Falklands are islands in the South Atlantic run by the UK and claimed by Argentina, which calls them the Malvinas. Argentina asked the International Tribunal for the Law of the Sea for emergency measures to stop the Sea Lion oil field, about 220 km from the islands, while a wider legal case continues; the judges said no by 18 votes to 3. The court did not decide who owns the islands, which is why the last two options are wrong: it said it cannot rule on that question. Britain welcomed the decision, and Argentina’s president Javier Milei said it “is not the final word”.",
+        "sources": [
+          [
+            "AFP (via France 24) · UN-backed court rejects Argentine bid to halt Falklands oil project",
+            "https://www.france24.com/en/live-news/20261128-un-backed-court-rejects-argentine-bid-to-halt-falklands-oil-project"
+          ],
+          [
+            "Reuters (via CP24) · Argentina’s bid to stop U.K. oil activity near Falklands rejected by international court",
+            "https://www.cp24.com/news/world/2026/11/28/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
+          ],
+          [
+            "Al Jazeera · Court rejects Argentina’s request to stop UK oil activity near Falklands",
+            "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+          ]
+        ]
+      }
+    ]
   }
 ]
