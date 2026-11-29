@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T01:44:00Z",
+ "updated": "2026-11-29T07:41:00Z",
  "items": [
+  {
+   "section": "culture",
+   "published": "2026-11-29T05:00:00Z",
+   "title": "Beach Boys co-founder and singer Mike Love dies at 85",
+   "why": "Mike Love, who co-founded the Beach Boys with his cousins the Wilson brothers in the early 1960s, died on Saturday aged 85, his publicist said. He co-wrote and sang on hits including 'Surfin' USA', 'California Girls' and 'Good Vibrations'. No cause was given.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740"
+    },
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://au.lifestyle.yahoo.com/beach-boys-co-founder-mike-052754157.html"
+    },
+    {
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-916416"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
@@ -65,6 +89,26 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-11-28T18:00:00Z",
+   "title": "Tens of thousands rally in Georgia demanding a return to EU path",
+   "why": "Tens of thousands of opposition supporters filled Freedom Square in Tbilisi, Georgia, on Saturday, two years after the government paused EU membership talks. They want new elections and jailed protesters freed. Prime Minister Irakli Kobakhidze says the government remains committed to joining the EU.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
+    },
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/tens-of-thousands-rally-in-georgia-for-eu-3014421"
+    },
+    {
+     "name": "Georgia Today",
+     "url": "https://georgiatoday.ge/protest-rally-marking-two-years-of-continuous-demonstrations-concludes-at-freedom-square/"
+    }
+   ]
+  },
+  {
    "section": "science",
    "published": "2026-11-28T17:30:00Z",
    "title": "Magnitude 5.0 earthquake off Los Angeles breaks airport windows",
@@ -107,6 +151,26 @@
    ]
   },
   {
+   "section": "sport",
+   "published": "2026-11-28T17:00:00Z",
+   "title": "Brentford beat Manchester United 4-0 in Pochettino's first home game",
+   "why": "Callum Wilson scored twice as Brentford won 4-0 at Old Trafford in the Premier League on Saturday, with Kristoffer Ajer and Kevin Schade also scoring. It was new United coach Mauricio Pochettino's first home game, after a 4-0 loss at Liverpool. United are in the relegation zone.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing"
+    },
+    {
+     "name": "Bernama",
+     "url": "https://www.bernama.com/en/world/news.php?id=2641009"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "published": "2026-11-28T12:30:00Z",
@@ -125,6 +189,27 @@
     {
      "name": "The Globe and Mail",
      "url": "https://www.theglobeandmail.com/world/article-albania-anti-government-protests-tirana/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-11-28T10:00:00Z",
+   "title": "Conservative coalition wins Australian state of Victoria, ending 12 years of Labor",
+   "why": "The Liberal-National coalition won Saturday's election in Victoria, Australia, ending 12 years of Labor government, ABC projections show. Premier Ben Carroll lost his own seat and conceded. Liberal leader Jess Wilson, 36, will be the state's first woman elected premier.",
+   "matters": "Victoria, home to Melbourne, is Australia's second most populous state.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
+    },
+    {
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/politics/ex-premier-ben-carroll-loses-safe-labor-seat-in-historic-victorian-election-defeat-c-23225990"
     }
    ]
   },
@@ -203,22 +288,23 @@
   {
    "section": "sport",
    "published": "2026-11-28T05:00:00Z",
-   "title": "New Zealand take 240-run lead over India in Christchurch Test",
-   "why": "New Zealand made 356 on day two of the second Test at Hagley Oval, Christchurch, with Tom Blundell scoring 89 in his 50th Test and India's Akash Deep taking five wickets. India closed on 116 for 6. The first Test in Wellington was drawn.",
+   "title": "New Zealand lead India by 243 runs in Christchurch Test",
+   "why": "India were bowled out for 246 on day three of the second Test at Hagley Oval, Christchurch, with Dhruv Jurel making 88. New Zealand closed on 133 for 3 in their second innings, a lead of 243. India's Akash Deep was ruled out with concussion.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch"
-    },
-    {
-     "name": "1News",
-     "url": "https://www.1news.co.nz/2026/11/28/india-116-6-at-stumps-on-day-two-trailing-black-caps-by-240-runs/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261129-new-zealand-133-3-at-stumps-lead-by-243-as-deep-suffers-concussion"
     },
     {
      "name": "RNZ",
-     "url": "https://rnz.co.nz/news/sport/2851579/live-black-caps-v-india-second-test-day-two"
+     "url": "https://www.rnz.co.nz/news/sport/2867755/live-black-caps-v-india-second-test-day-three"
+    },
+    {
+     "name": "NZ Herald",
+     "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-live-updates-second-test-day-three-from-christchurchs-hagley-oval/NOIP5RNBPVERBG666J3SNHOHTM/"
     }
-   ]
+   ],
+   "changed": "Updated: New Zealand lead by 243 after day three"
   },
   {
    "section": "climate",
@@ -527,46 +613,6 @@
     {
      "name": "ActuNiger",
      "url": "https://www.actuniger.com/societe/niger-13-soldats-tues-dans-une-nouvelle-attaque-terroriste-a-sanam-tillaberi.html"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-11-27T07:14:00Z",
-   "title": "Thanksgiving storm cuts power to 900,000 and delays Macy's parade",
-   "why": "A storm along the US East Coast cut power to more than 900,000 homes and businesses at its peak on Thursday, the Thanksgiving holiday, tracking site poweroutage.us says. New York's Macy's Thanksgiving Day Parade was postponed to Saturday, the first weather postponement in its history.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261127-almost-a-million-americans-left-without-power-on-thanksgiving-as-storm-sweeps-east-coast"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast"
-    },
-    {
-     "name": "AP (via Arab News)",
-     "url": "https://www.arabnews.com/world/parts-of-the-us-clean-up-power-being-restored-after-thanksgiving-storm-soaks-east-coast-3014327"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-11-27T06:00:00Z",
-   "title": "India's Rishabh Pant plays New Zealand park cricket as 'Stan Stan'",
-   "why": "India wicketkeeper Rishabh Pant joined a social eight-a-side match in Christchurch, New Zealand, on Wednesday as 'Stan Stan', after a local player spotted him on an electric bike and asked him to fill in. He hit a rapid half-century with a borrowed bat; opponents did not recognise him.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/11/27/indias-pant-plays-for-new-zealand-side-under-false-name-stan-stan"
-    },
-    {
-     "name": "Reuters (via The Tribune)",
-     "url": "https://www.tribuneindia.com/news/cricket/stan-stan-was-rishabh-pant-all-along-india-star-smashes-72-off-26-balls-in-secret-christchurch-outing"
-    },
-    {
-     "name": "NZ Herald",
-     "url": "https://www.nzherald.co.nz/nz/indian-cricket-star-rishabh-pant-fills-in-for-christchurch-social-team/S6LM6DP3ZJH23OONQ2FTPAGA64/"
     }
    ]
   },
