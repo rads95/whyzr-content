@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1778,6 +1778,32 @@
         {
           "name": "Scientific American",
           "url": "https://www.scientificamerican.com/article/strange-but-true-cats-cannot-taste-sweets/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "fact",
+      "category": "Records",
+      "emoji": "🎹",
+      "title": "The 639-year organ concert",
+      "text": "In a church in Halberstadt, Germany, an organ is playing John Cage’s piece “As Slow As Possible”. The performance began in 2001 and is scheduled to end in 2640, 639 years later. Chords change only every few years, and crowds turn up to hear each new one.",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/crowds-watch-an-organ-playing-a-639-year-long-song-change-chords-180983750/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/culture/2024/02/06/the-longest-musical-composition-ever-changes-chords-for-the-first-time-in-two-years"
+        },
+        {
+          "name": "Classic FM",
+          "url": "https://www.classicfm.com/composers/cage/as-slow-a-possible-aslsp-germany-organ-chord-change/"
+        },
+        {
+          "name": "CTV News (Associated Press)",
+          "url": "https://www.ctvnews.ca/entertainment/article/this-organ-will-play-one-composition-until-2640-its-redefining-how-slowly-music-can-be-played/"
         }
       ]
     }
