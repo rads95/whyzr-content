@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1804,6 +1804,36 @@
         {
           "name": "CTV News (Associated Press)",
           "url": "https://www.ctvnews.ca/entertainment/article/this-organ-will-play-one-composition-until-2640-its-redefining-how-slowly-music-can-be-played/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🍿",
+      "title": "Popcorn flips like a gymnast",
+      "text": "Each kernel hides a drop of water sealed inside a hard hull. At about 180°C the steam bursts it open, and the kernel kicks off the pan with a little \"leg\" of starch, somersaulting like a gymnast. And the pop? It isn’t the shell cracking: it’s the steam escaping.",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/science/weird-science/scientists-reveal-secret-acrobatic-pop-behind-popcorn-n304576"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/the-secret-acrobatics-of-popcorn-revealed"
+        },
+        {
+          "name": "The Royal Society",
+          "url": "https://royalsociety.org/blog/2015/02/the-science-of-popcorn"
+        },
+        {
+          "name": "Physics Today (AIP)",
+          "url": "https://physicstoday.aip.org/news/high-speed-cameras-reveal-secrets-of-popcorns-pop"
+        },
+        {
+          "name": "USDA National Agricultural Library",
+          "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-?"
         }
       ]
     }
