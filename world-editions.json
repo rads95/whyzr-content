@@ -8202,5 +8202,171 @@
         ]
       }
     ]
+  },
+  {
+    "id": "071",
+    "published": "2026-12-02",
+    "title": "France’s first rugby crown, India’s bigger parliament plan and Argentina’s betting-ad ban",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Under a big shake-up of what children learn in England’s schools, announced on Sunday 29 November, citizenship lessons will be compulsory from primary school and pupils will be assessed on their speaking and listening skills at the end of primary school.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. On 29 November England’s Department for Education announced a major overhaul of the national curriculum (the official list of what state schools must teach), with full details set out in Parliament the next day by Education Secretary Lucy Powell. Citizenship lessons, about how society, democracy and the law work, become compulsory from primary school, and there will be a new teacher assessment of “oracy”, which means speaking and listening skills, at the end of primary school. Primary schools must also set aside time every day for reading for pleasure, and pupils will learn about money and how to spot misleading content online. The changes apply only to England, because Scotland, Wales and Northern Ireland run their own schools.",
+        "sources": [
+          [
+            "GOV.UK (Department for Education) · Major national curriculum overhaul to equip young people for their fast-changing future",
+            "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap"
+          ],
+          [
+            "PA (via The Irish News) · Pupils will learn how to ‘disagree agreeably’ in curriculum overhaul",
+            "https://www.irishnews.com/news/uk/pupils-will-learn-how-to-disagree-agreeably-in-curriculum-overhaul-EOZHJPXFMNLGHK3INCK3M6GSVI/"
+          ],
+          [
+            "Tes · All primary schools to assess Year 6 pupils on oracy",
+            "https://www.tes.com/magazine/news/general/all-primaries-assess-year-6-pupils-oracy"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the final of rugby’s brand-new Nations Championship, played on Sunday 29 November. Find their partners.",
+        "pairs": [
+          [
+            "France",
+            "Won the first ever Nations Championship"
+          ],
+          [
+            "South Africa",
+            "Lost the final 40–34"
+          ],
+          [
+            "Twickenham",
+            "The London stadium where the final was played"
+          ]
+        ],
+        "why": "The pairs are: France – the first winners; South Africa – the beaten finalists; Twickenham – the London stadium that hosted the final. The Nations Championship is a new men’s rugby union competition for 12 national teams from the northern and southern halves of the world, which ended with a finals weekend in London. France beat South Africa 40–34 in a thrilling final, with winger Théo Attissogbe scoring the last try right at the end. In the match for third place, New Zealand beat England 26–8.",
+        "sources": [
+          [
+            "BBC Sport (via Yahoo Sports) · France beat Springboks to win Nations Championship in all-time classic",
+            "https://sports.yahoo.com/general/articles/france-beat-springboks-win-nations-192057667.html"
+          ],
+          [
+            "All Blacks (New Zealand Rugby) · France crowned inaugural Nations Championship winners as All Blacks finish third",
+            "https://www.allblacks.com/news/all-blacks/france-crowned-inaugural-nations-champions-as-all-blacks-finish-third"
+          ],
+          [
+            "Sky Sports · Nations Championship results: France beat South Africa in final",
+            "https://www.skysports.com/rugby-union/news/13615041/nations-championship-fixtures-france-to-play-south-africa-in-final-as-england-face-new-zealand-rematch-plus-ireland-vs-australia"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A country’s Senate voted 72 to 0 for it on Thursday 26 November",
+          "Famous football clubs such as Boca Juniors and River Plate will have to rethink their shirt sponsors",
+          "Some lawmakers said a recent visit by Pope Leo XIV helped push it through"
+        ],
+        "options": [
+          "Argentina bans advertising for online betting",
+          "Argentina makes all football matches free to watch on TV",
+          "Brazil bans football matches on Sundays",
+          "Argentina hosts the next Football World Cup"
+        ],
+        "correct": 0,
+        "why": "It was: Argentina banning advertising for online betting. On 26 November Argentina’s Senate unanimously approved a law, first passed by the lower house in 2024, that bans adverts and sponsorship by online betting companies on TV, radio, the internet, social media, billboards and in stadiums, and stops influencers and athletes promoting betting. That is why clubs like Boca Juniors and River Plate, which have betting firms as sponsors, must change their deals. The law also bans under-18s from betting online and makes betting sites check users’ age and identity. The Catholic Church had called for the law after Pope Leo XIV visited Argentina in early November, and welcomed its approval.",
+        "sources": [
+          [
+            "Al Jazeera · Why Argentina’s Congress passed gambling restrictions after years of delay",
+            "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay"
+          ],
+          [
+            "MercoPress · Argentina bans online betting advertising, including in football and on social media",
+            "https://en.mercopress.com/2026/11/27/argentina-bans-online-betting-advertising-including-in-football-and-on-social-media"
+          ],
+          [
+            "Buenos Aires Times · Argentina bans online betting by minors, gambling sponsorship on sports kits",
+            "https://batimes.com.ar/news/argentina/argentina-bans-online-betting-by-minors-gambling-sponsorship-on-sports-kits.phtml"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "India’s long road to reserving a third of the seats in parliament for women: put these in order, earliest first.",
+        "items": [
+          "The government brings new bills to make the lower house about half as big again",
+          "The idea of reserving a third of seats for women is first put forward in parliament",
+          "Parliament passes a law reserving a third of lower-house seats for women",
+          "An earlier bill to enlarge the lower house falls short of the votes it needs"
+        ],
+        "correctOrder": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "The right order is: the idea is first put forward (1996), then the women’s seats law is passed (September 2023), then an earlier bill to enlarge the house fails (April 2026), then the new bills arrive (Monday 30 November 2026). The 2023 law said a third of seats in the Lok Sabha, the lower house of India’s parliament, would be kept for women, but only after a new census and new constituency boundaries. The new plan would raise the number of seats, now 543, by half and reserve a third of them for women, in time for the 2029 general election. Changing India’s constitution needs a two-thirds majority, which the April bill did not get. The government says passing it now lets the women’s seats start at the 2029 election, while opposition parties led by Congress oppose it and some southern states fear losing influence; a vote was expected on Tuesday 1 December.",
+        "sources": [
+          [
+            "AFP (via Yahoo News) · India parliament overhaul bill sparks opposition alarm",
+            "https://sg.news.yahoo.com/india-parliament-overhaul-bill-sparks-060031675.html"
+          ],
+          [
+            "The Tribune (India) · Parliament special session: delimitation Bill introduced",
+            "https://www.tribuneindia.com/liveblog/india/parliament-special-session-live-ready-for-long-debate-hope-proceedings-remain-peaceful-says-rijiju/"
+          ],
+          [
+            "Gulf News · India’s delimitation bill showdown: why the Centre needs a two-thirds majority",
+            "https://gulfnews.com/world/asia/india/indias-delimitation-bill-showdown-why-the-centre-needs-two-thirds-majority-and-what-is-at-stake-1.500765668"
+          ],
+          [
+            "Al Jazeera · India’s lower house votes to reserve a third of seats for women (2023)",
+            "https://www.aljazeera.com/news/2023/9/20/indias-lower-house-votes-to-reserve-a-third-of-seats-for-women"
+          ],
+          [
+            "NBC News · Indian Parliament will reserve 33% of seats for women (2023)",
+            "https://www.nbcnews.com/news/world/india-parliament-33-percent-women-rcna116556"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Earlier this year Apple took OpenAI, the maker of ChatGPT, to court, saying two former Apple employees took its secrets to help OpenAI build its own gadgets. On Friday 27 November OpenAI hit back. What did it do?",
+        "options": [
+          "It filed its own claims accusing Apple of unfair tactics, including taking secrets and pressuring suppliers",
+          "It agreed to pay Apple to end the case",
+          "It removed ChatGPT from iPhones",
+          "It agreed to merge with Apple"
+        ],
+        "correct": 0,
+        "why": "It filed its own claims (a “countersuit”) accusing Apple of unfair tactics. In a California federal court, OpenAI accused Apple of stealing its trade secrets (valuable private business information), pressuring the factories and suppliers that work with OpenAI on its planned devices, and using its employment rules to “trap” staff so they cannot work for rivals. OpenAI denies Apple’s original claims. Apple said its case is about OpenAI employees deliberately taking its confidential information and called the countersuit “a transparent attempt to distract”. Nothing has been settled and the two companies have not merged, so the other options are wrong; the case continues in court.",
+        "sources": [
+          [
+            "Reuters (via Al Jazeera) · OpenAI countersues Apple over trade secrets as AI race heats up",
+            "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+          ],
+          [
+            "CBS News · OpenAI countersues Apple in trade secrets lawsuit",
+            "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
+          ],
+          [
+            "Engadget · OpenAI countersues Apple and accuses it of stealing trade secrets",
+            "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/"
+          ]
+        ]
+      }
+    ]
   }
 ]
