@@ -1,6 +1,226 @@
 {
- "updated": "2026-11-29T13:47:00Z",
+ "updated": "2026-11-30T01:54:00Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-11-29T22:30:00Z",
+   "title": "Italy beat Spain to win fourth Davis Cup title in a row",
+   "why": "Hosts Italy beat Spain 2-1 in the Davis Cup final in Bologna on Sunday. Carlos Alcaraz levelled the tie, but Lorenzo Musetti and Andrea Vavassori won the deciding doubles 6-2, 7-5 against Alcaraz and Marcel Granollers.",
+   "matters": "No nation had won four straight Davis Cups since the United States won five from 1968 to 1972.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261129-musetti-guides-italy-past-alcaraz-s-spain-to-davis-cup-glory"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/tennis/news/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters"
+    },
+    {
+     "name": "Davis Cup",
+     "url": "https://www.daviscup.com/en/news/italy-v-spain-finals-recap"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "serious": false,
+   "published": "2026-11-29T21:57:00Z",
+   "title": "Dos Santos and Russell named World Athletes of the Year",
+   "why": "Brazil's Alison dos Santos and American Masai Russell won World Athletics' top awards in Monaco on Sunday. Both went unbeaten in 2026 and set hurdles world records in Zurich: 45.80 seconds over 400m for dos Santos and 12.09 over 100m for Russell. Dos Santos is the first Brazilian winner.",
+   "matters": "Kenya's Sabastian Sawe was also honoured for the first official marathon under two hours.",
+   "sources": [
+    {
+     "name": "World Athletics",
+     "url": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261129-dos-santos-and-russell-named-world-athletes-of-the-year"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/masai-russell-alison-dos-santos-world-athletics-athlete-of-the-year-2026"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "serious": false,
+   "published": "2026-11-29T21:21:00Z",
+   "title": "Pakistan's first astronaut returns from China's space station",
+   "why": "Pakistan Air Force pilot Muhammad Zeeshan Ali landed in Inner Mongolia, northern China, early on 30 November Beijing time with two Chinese crewmates, after five days aboard the Tiangong station. He is the first foreign astronaut to visit China's station.",
+   "matters": "China is opening its space station to astronauts from other countries as it works towards a crewed Moon landing by 2030.",
+   "sources": [
+    {
+     "name": "France 24 (AP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048019/zeeshan-comes-back-after-conquering-final-frontier"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261130/67f520b96af043c5a6bfabcdc44a99b9/c.html"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "serious": false,
+   "published": "2026-11-29T21:21:00Z",
+   "title": "Venezuela sets world record for largest marching band",
+   "why": "Thousands of musicians and dancers from 336 bands paraded through Caracas, Venezuela's capital, on Sunday 29 November. A Guinness World Records judge confirmed they beat Japan's 2025 record of 12,269 people; officials put the total at 13,919.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261130-venezuela-forms-world-s-largest-marching-band-with-13-000-members"
+    },
+    {
+     "name": "El Universal",
+     "url": "https://www.eluniversal.com/venezuela/246388/venezuela-culmino-intento-de-record-guinness-a-la-banda-de-marcha-mas-grande-del-mundo-y-espera"
+    },
+    {
+     "name": "RNV",
+     "url": "https://rnv.gob.ve/venezuela-record-guinness-banda-de-marcha-mas-grande/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": false,
+   "published": "2026-11-29T20:43:00Z",
+   "title": "Israel approves first pilot of foreign stabilisation force in Gaza",
+   "why": "Israel's caretaker government approved an initial pilot of the US-backed International Stabilisation Force in Gaza on 29 November. The government says the force's one mission is disarming Hamas, and that no rebuilding will start until that happens.",
+   "matters": "The foreign force is a central part of the US-brokered October 2025 ceasefire plan for Gaza.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-11-29T19:30:00Z",
+   "title": "France beat South Africa 40-34 to win first rugby Nations Championship",
+   "why": "Wing Théo Attissogbe scored his second try in the final play as France beat world champions South Africa 40-34 in the first Nations Championship final, at Twickenham in London, on Sunday. France had led 20-3 before the Springboks fought back to lead late on.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller-1"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham"
+    },
+    {
+     "name": "NZ Herald",
+     "url": "https://www.nzherald.co.nz/sport/rugby/france-v-south-africa-nations-championship-final-live-updates/WLXSOSMXLVABTGLC2OTW6AGMB4/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "serious": true,
+   "published": "2026-11-29T18:43:00Z",
+   "title": "SpaceX denies report that Iran used Starlink against US forces",
+   "why": "The Washington Post reported on 28 November, citing unnamed sources, that Iranian forces used SpaceX's Starlink satellite internet against US forces. SpaceX called the report \"patently false\" and demanded a retraction; the Pentagon said it had no record of a related report.",
+   "matters": "Satellite internet services have become a contested tool in modern conflicts.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/30/spacex-denies-report-of-iran-using-starlink-against-us"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-11-29T18:11:00Z",
+   "title": "Gunmen kill 11 coal miners in south-western Pakistan",
+   "why": "Gunmen stopped two vehicles carrying workers from the Chamalang coal mines in Kohlu district, Balochistan province, on 29 November and killed 11 miners, police say. No group has said it carried out the attack.",
+   "matters": "Workers in Balochistan, a province rich in coal and minerals, have faced repeated attacks by armed groups.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police"
+    },
+    {
+     "name": "Geo News",
+     "url": "https://www.geo.tv/latest/693128-11-coal-miners-killed-by-militants-in-balochistans-kohlu"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "serious": false,
+   "published": "2026-11-29T17:30:00Z",
+   "title": "Antonelli wins Qatar Grand Prix as Mercedes take one-two",
+   "why": "Italy's Kimi Antonelli, already this year's world champion, won the Qatar Grand Prix at Lusail on Sunday, 31.5 seconds ahead of Mercedes team-mate George Russell, whose car was slowed by debris lodged in its floor. McLaren's Oscar Piastri was third. It was Antonelli's tenth win of the season.",
+   "matters": "Max Verstappen is now sure of second in the drivers' standings, with only Abu Dhabi on 6 December left.",
+   "sources": [
+    {
+     "name": "Formula 1",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261129-antonelli-wins-qatar-grand-prix-ahead-of-unfortunate-russell"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "serious": false,
+   "published": "2026-11-29T16:17:00Z",
+   "title": "'Hunger Games' prequel stays top of US box office over Thanksgiving",
+   "why": "'The Hunger Games: Sunrise on the Reaping' took an estimated $83.5 million in North America over the five-day US Thanksgiving holiday, its second weekend. The comedy 'Focker-In-Law' was second with about $39.5 million and Disney's 'Hexed' third with $32 million.",
+   "matters": "Overall holiday cinema takings were well below last year's, according to industry estimates.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261129-hunger-games-fends-off-fockers-sequel-to-keep-top-box-office-spot"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/movies/hunger-games-hexed-thanksgiving-box-office/"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-11-29T11:45:00Z",
@@ -24,21 +244,78 @@
   {
    "section": "world",
    "published": "2026-11-29T11:30:00Z",
-   "title": "Swiss voters back easing limits on arms exports, projections show",
-   "why": "About 54% of Swiss voters backed letting arms be sold to 36 partner countries even when they are at war, polling institute gfs.bern projects. Early official counts show a fireworks restriction ahead and a VAT rise for pensions behind. Ukraine is excluded from the arms change.",
-   "matters": "Supporters say Switzerland's arms industry needs foreign buyers; about 20 charities warn weapons could reach conflicts.",
+   "title": "Swiss voters approve easing limits on arms exports",
+   "why": "Swiss voters backed letting arms be sold to 36 partner countries even when they are at war, by 54.3% on Sunday, official results show; turnout was about 48%. Voters also approved restricting fireworks, with about 60% in favour, and rejected a VAT rise to fund pensions.",
+   "matters": "Supporters say Switzerland's arms industry needs foreign buyers; opponents warn Swiss weapons could reach conflicts. Ukraine stays excluded.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+     "name": "swissinfo.ch",
+     "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+    },
+    {
+     "name": "The New Arab (agencies)",
+     "url": "https://www.newarab.com/news/neutral-switzerland-narrowly-backs-easing-arms-export-rules"
     },
     {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/europe/swiss-voters-back-easing-arms-export-restrictions-1st-referendum-results-show/4142048"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+    }
+   ],
+   "changed": "Updated: final results confirm the arms change passed"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-11-29T10:27:00Z",
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "why": "Pakistan's military said on Sunday it had sent troops to Saudi Arabia to strengthen its defences after Houthi attacks; Al Jazeera reported about 100 soldiers. Houthi-run Al Masirah TV said Saudi forces attacked Yemen's Ras Isa port, and the Saudi-led coalition said it hit five targets there.",
+   "matters": "Pakistan says its troops are for defence only and will operate within Saudi territory.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-24-houthi-targets-in-yemen/4142353"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "serious": false,
+   "published": "2026-11-29T10:20:00Z",
+   "title": "Iran's rial falls past 3 million to the US dollar",
+   "why": "On 29 November the rial traded at more than 3 million to the dollar on Tehran's open market for the first time, currency trackers cited by Iran International say. A year earlier it was about 1.15 million, Al Jazeera reports.",
+   "matters": "A weaker rial pushes up prices; official figures put Iran's annual inflation at 88.7% in October.",
+   "sources": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202611292625"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916465"
     }
    ]
   },
@@ -69,8 +346,8 @@
   {
    "section": "world",
    "published": "2026-11-29T03:20:00Z",
-   "title": "Duterte's trial over drug-war killings opens Monday at The Hague",
-   "why": "Former Philippine president Rodrigo Duterte, 81, goes on trial at the International Criminal Court on Monday, charged with crimes against humanity over killings in his anti-drug campaign from 2011 to 2019. Prosecutors cite 85 murders and two attempted murders. He denies the charges.",
+   "title": "Duterte's trial over drug-war killings opens today at The Hague",
+   "why": "Former Philippine president Rodrigo Duterte, 81, goes on trial at the International Criminal Court on Monday 30 November, charged with crimes against humanity over killings in his anti-drug campaign from 2011 to 2019. Prosecutors cite 85 murders and two attempted murders. He denies the charges.",
    "matters": "Police counted about 6,200 deaths in drug operations; rights groups estimate 20,000 to 30,000 people were killed.",
    "sources": [
     {
@@ -92,23 +369,32 @@
    "lead": true,
    "developing": true,
    "published": "2026-11-29T01:40:00Z",
-   "title": "Spain votes in snap election that could bring far right into government",
-   "why": "About 38.6 million people can vote in Spain on Sunday, with polls open 9am to 8pm local time. Most surveys put the conservative People's Party ahead of Prime Minister Pedro Sánchez's Socialists, but short of the 176 seats needed for a majority without the far-right Vox party.",
-   "matters": "A PP-Vox coalition would be the first of its kind since Spain returned to democracy after Franco.",
+   "title": "Spain's conservatives win election and can govern with far-right Vox",
+   "why": "Alberto Núñez Feijóo's People's Party won about 135 of 350 seats in Sunday's snap election, with about 98% counted. Prime Minister Pedro Sánchez's Socialists came second with about 115 and he conceded. Vox rose to 52 seats, giving the PP and Vox together well over the 176 needed.",
+   "matters": "A PP-Vox deal would bring the far right into Spain's national government for the first time since the return to democracy.",
    "sources": [
     {
+     "name": "ABC Australia (AP/Reuters)",
+     "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261127-sanchez-makes-last-bid-to-beat-the-right-ahead-of-spanish-vote"
-    },
-    {
-     "name": "ANI (via The Tribune)",
-     "url": "https://tribuneindia.com/news/alberto-nunez-feijoo/spain-heads-into-decisive-election-on-nov-29-as-sanchez-faces-possible-conservative-shift"
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
     }
-   ]
+   ],
+   "changed": "Updated: results are in; the PP won and Sánchez conceded"
   },
   {
    "section": "world",
@@ -255,6 +541,28 @@
    ]
   },
   {
+   "section": "tech",
+   "serious": false,
+   "published": "2026-11-28T13:19:00Z",
+   "title": "Indian police use water cannon on opposition protest at Meta office",
+   "why": "Police in Gurugram, near New Delhi, used water cannon on Saturday to disperse more than 100 members of the opposition Congress party's youth wing protesting at Meta's office. They accuse Meta of restricting opposition posts on Facebook and Instagram; Meta says it follows Indian law and favours no party.",
+   "matters": "India is Meta's biggest market by number of users.",
+   "sources": [
+    {
+     "name": "PTI via ThePrint",
+     "url": "https://theprint.in/india/iyc-workers-protest-outside-meta-office-in-gurugram-police-use-water-cannons/3111929/"
+    },
+    {
+     "name": "Reuters via Arab News",
+     "url": "https://www.arabnews.com/world/indian-police-disperse-protest-outside-meta-offices-with-water-cannon-3014394"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "published": "2026-11-28T12:30:00Z",
@@ -301,27 +609,27 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Russian attacks killed at least 10; both sides hit energy sites",
+   "changed": "Updated: new strikes kill at least three; Russia claims capture of Kolomiytsi.",
    "published": "2026-11-28T08:00:00Z",
-   "title": "Russian attacks kill 10 in Ukraine as both sides hit energy sites",
-   "why": "Ukrainian officials say Russian attacks killed at least 10 people across Ukraine over a day, including seven at a business in Nizhyn, in the Chernihiv region. Russia says it hit power sites around Kyiv; Ukraine says it struck Russian oil facilities. Russia said it downed 1,246 Ukrainian drones overnight.",
-   "matters": "President Zelensky has restricted media reporting on Russian strikes on critical infrastructure, citing security.",
+   "title": "Russian strikes kill at least three in Ukraine; Moscow claims village",
+   "why": "Ukrainian officials said Russian drone and bomb attacks killed at least three people overnight into Sunday, in the Odesa region, the city of Zaporizhzhia and Kremenchuk in central Ukraine. Russia's defence ministry said its forces captured the village of Kolomiytsi in Dnipropetrovsk region; this has not been independently verified.",
+   "matters": "Both sides have stepped up air attacks while US-mediated peace talks continue, Al Jazeera reports.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+     "name": "Al Jazeera (AP)",
+     "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
     },
     {
-     "name": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/91512"
     }
    ]
   },
@@ -371,24 +679,31 @@
   },
   {
    "section": "sport",
+   "serious": false,
+   "developing": true,
+   "changed": "Updated: New Zealand declared at 307-5, setting India 418 to win.",
    "published": "2026-11-28T05:00:00Z",
-   "title": "New Zealand lead India by 243 runs in Christchurch Test",
-   "why": "India were bowled out for 246 on day three of the second Test at Hagley Oval, Christchurch, with Dhruv Jurel making 88. New Zealand closed on 133 for 3 in their second innings, a lead of 243. India's Akash Deep was ruled out with concussion.",
+   "title": "New Zealand set India 418 to win in Christchurch Test",
+   "why": "New Zealand declared at 307-5 on day four of the second Test at Christchurch's Hagley Oval, setting India 418 to win. Rachin Ravindra made 120 and Daryl Mitchell 76 not out. India began their chase without loss; rain is forecast for the final day.",
+   "matters": "The two-match series is level after a draw in Wellington, so this match decides it.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261129-new-zealand-133-3-at-stumps-lead-by-243-as-deep-suffers-concussion"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261130-ravindra-120-new-zealand-257-4-at-lunch-on-day-4-against-india"
     },
     {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/sport/2867755/live-black-caps-v-india-second-test-day-three"
+     "name": "IANS",
+     "url": "https://ianslive.in/2nd-test-nz-declare-second-innings-at-3075-set-india-418-run-target--20261130064514"
     },
     {
-     "name": "NZ Herald",
-     "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-live-updates-second-test-day-three-from-christchurchs-hagley-oval/NOIP5RNBPVERBG666J3SNHOHTM/"
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/418-target/2nd-test-new-zealand-set-418-run-target-for-india-after-ravindra-mitchell-batting-masterclass"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-4-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights"
     }
-   ],
-   "changed": "Updated: New Zealand lead by 243 after day three"
+   ]
   },
   {
    "section": "climate",
@@ -410,95 +725,6 @@
     {
      "name": "El Tiempo",
      "url": "https://eltiempo.com/mundo/latinoamerica/inundaciones-por-el-fenomeno-del-nino-ya-dejan-34-muertos-y-cerca-de-47-000-damnificados-en-ecuador-3604999"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: near-complete counts give the DPP 10 of 22 local governments",
-   "published": "2026-11-28T00:00:00Z",
-   "title": "Taiwan votes to drop nuclear-free policy as governing DPP gains ground locally",
-   "why": "With over 99% counted, about 7.4 million voted on Saturday to scrap Taiwan's 'nuclear-free homeland' policy and 4.6 million against, passing the threshold, unofficial counts show. The opposition KMT won 11 of 22 local governments, including Taipei; the governing DPP won 10, up from five.",
-   "matters": "Chip and AI factories need more power; the vote also tests the parties before the 2028 national elections.",
-   "sources": [
-    {
-     "name": "Focus Taiwan (CNA)",
-     "url": "https://focustaiwan.tw/politics/202611285002"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
-    },
-    {
-     "name": "France 24 (AP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze"
-    },
-    {
-     "name": "DPA (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/politics/articles/taiwans-ruling-dpp-makes-local-140336824.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-11-28T00:00:00Z",
-   "title": "US regulators close United Fidelity Bank in biggest failure since 2024",
-   "why": "US regulators closed United Fidelity Bank of Evansville, Indiana, on Friday, the largest US bank failure since April 2024. It had about $5.9 billion in assets. First Citizens is taking over its 22 branches and most deposits; the FDIC estimates the failure will cost its insurance fund $1.83 billion.",
-   "matters": "The FDIC says customers keep their insured deposits, and cards and account numbers keep working for now.",
-   "sources": [
-    {
-     "name": "FDIC",
-     "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
-    },
-    {
-     "name": "CNN (via ABC7 Chicago)",
-     "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-11-27T23:00:00Z",
-   "title": "OpenAI countersues Apple, accusing it of taking trade secrets",
-   "why": "OpenAI filed counterclaims against Apple in a California federal court on Friday, saying Apple took OpenAI secrets through a former employee and pressured shared suppliers to slow its move into devices. Apple, which sued OpenAI earlier this year over alleged theft of its own secrets, calls the countersuit a distraction.",
-   "matters": "The two firms are partners on ChatGPT in iPhones but are becoming rivals in AI-powered gadgets.",
-   "sources": [
-    {
-     "name": "Reuters (via Al Jazeera)",
-     "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
-    },
-    {
-     "name": "AFP (via Arab News)",
-     "url": "https://www.arabnews.com/world/openai-countersues-apple-in-row-over-trade-secrets-suppliers-3014328"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/science-technology/openai-files-countersuit-against-apple-in-dispute-over-alleged-trade-secret-theft/4141145"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-11-27T22:34:00Z",
-   "title": "France falls into recession as S&P warns of possible credit downgrade",
-   "why": "France's statistics office said on Friday that the economy shrank 0.2% in the third quarter, a technical recession. Hours later S&P kept France's A+ credit rating but changed its outlook to negative, citing rising debt and political deadlock. Economy minister Roland Lescure called it 'a warning'.",
-   "matters": "A lower rating could raise what France pays to borrow, putting more pressure on its budget.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative"
-    },
-    {
-     "name": "Reuters (via Boursorama)",
-     "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
     }
    ]
   },
@@ -527,49 +753,6 @@
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261126-israel-threatens-to-displace-one-million-palestinians-in-gaza-unless-hamas-disarms"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-11-27T17:02:00Z",
-   "title": "Uganda starts Africa's first mRNA vaccine trial against Ebola strain",
-   "why": "The Uganda Virus Research Institute and Moderna began Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola on Friday. About 224 volunteers aged one to 65 will take part. No vaccine is approved for this strain, which is behind Congo's outbreak.",
-   "matters": "A working vaccine could help stop an outbreak that has killed more than 5,000 people in neighbouring Congo.",
-   "sources": [
-    {
-     "name": "Reuters (via CP24)",
-     "url": "https://www.cp24.com/news/world/2026/11/27/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/"
-    },
-    {
-     "name": "AFP (via Euronews)",
-     "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
-    },
-    {
-     "name": "Bernama (Xinhua)",
-     "url": "https://www.bernama.com/en/world/news.php?id=2640639"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-11-27T14:45:00Z",
-   "title": "Canada's Supreme Court largely upholds Quebec's religious symbols ban",
-   "why": "Canada's top court on Friday largely upheld Quebec's 2019 secularism law, which bars teachers, police officers and some other public workers from wearing religious symbols at work. Six of seven judges said Quebec lawfully used the Charter's 'notwithstanding clause'; three judges said the law breaches religious freedom.",
-   "matters": "Quebec's premier called it a victory; Muslim and civil liberties groups criticised the ruling and vow to keep challenging it.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban"
-    },
-    {
-     "name": "The Globe and Mail",
-     "url": "https://www.theglobeandmail.com/canada/article-supreme-court-upholds-quebec-bill-21-charter-of-rights/"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/montreal/article/supreme-court-of-canada-upholds-quebecs-secularism-law/"
     }
    ]
   },
@@ -648,28 +831,33 @@
   },
   {
    "section": "world",
+   "serious": true,
    "developing": true,
-   "changed": "Updated: Iran's Revolutionary Guards claim two more tankers hit mines",
+   "changed": "Updated: Guards now claim a third tanker hit a mine; Iran says no progress in US talks.",
    "published": "2026-11-26T10:20:00Z",
-   "title": "Iran's Guards claim two more tankers hit mines near Hormuz",
-   "why": "Iran's Revolutionary Guards say two more oil tankers hit mines near the Strait of Hormuz this weekend, one north of Oman's Khasab port, after using routes Iran does not allow. They named no ships or casualties; the claims have not been verified. The US disabled a cargo ship on Thursday.",
-   "matters": "Attacks on ships in the Strait of Hormuz, a key oil route, can push up fuel prices worldwide.",
+   "title": "Iran's Guards claim third tanker hit mine; Tehran says talks unchanged",
+   "why": "Iran's Revolutionary Guards said a third oil tanker hit a mine near Oman's Umm al-Ghanam island in the Strait of Hormuz on Sunday, following two earlier that day. None has been independently verified. Foreign Minister Abbas Araghchi said there was 'no new development' in indirect talks with the US.",
+   "matters": "The Strait of Hormuz is a key route for the world's oil and gas shipments.",
    "sources": [
     {
-     "name": "Rudaw",
-     "url": "https://www.rudaw.net/english/categories/middleeast/1080354"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261129/0cdbfde9a3ab4bfeb3b4f3acb9fa109b/c.html"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202611214578"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-s-foreign-minister-says-no-new-developments-in-us-talks-iranian-proposal-still-on-table/4142281"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/irans-foreign-minister-says-no-notable-progress-in-talks-with-us-3233488"
     }
    ]
   },
@@ -677,22 +865,23 @@
    "section": "health",
    "serious": true,
    "developing": true,
+   "changed": "Updated: deaths passed 6,000",
    "published": "2026-11-26T07:46:00Z",
-   "title": "Ebola outbreak in Congo passes 12,000 confirmed cases",
-   "why": "Congo's government says 12,021 people have been confirmed with Ebola and 5,904 have died since the outbreak was declared in Ituri province in May. The Bundibugyo strain has no approved vaccine or treatment. Fighting near Bunia has forced some health workers to evacuate, the WHO says.",
-   "matters": "Reuters calls it the second-largest Ebola outbreak on record; officials say many infections are going undetected.",
+   "title": "Ebola outbreak in Congo passes 6,000 deaths",
+   "why": "Congo's government says at least 6,025 people have died and 12,254 cases have been confirmed across eight provinces, Reuters and Al Jazeera report. On 27 November the WHO called for better security for health workers and faster trials of vaccines and treatments.",
+   "matters": "It is Congo's deadliest Ebola outbreak, and there is no approved vaccine for this strain.",
    "sources": [
     {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/congos-ebola-cases-exceed-12-052856563.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
     },
     {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/Health/wireStory/ebola-outbreak-congo-reaches-12000-cases-violence-forces-138463911"
+     "name": "Reuters (via Daily Maverick)",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/"
     },
     {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/11/26/congo-Ebola-cases-pass-12000-deaths-rise-5900/4401795716147"
+     "name": "WHO",
+     "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
     }
    ]
   }
