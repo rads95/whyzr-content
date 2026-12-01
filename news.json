@@ -1,27 +1,53 @@
 {
- "updated": "2026-12-01T01:44:00Z",
+ "updated": "2026-12-01T07:44:00Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-01T00:30:00Z",
+   "title": "Canada says hackers using AI tools got into government networks",
+   "why": "Canada's government said on Monday it had detected unauthorised activity in its networks over several weeks, apparently by attackers using AI-enabled tools. Some public websites may go offline while security fixes are made. Foreign Minister Anita Anand said an export-permit system was breached and has been restored.",
+   "matters": "Officials have not named the attackers; Britain's prime minister blamed AI tools for a government cyberattack there last week.",
+   "sources": [
+    {
+     "name": "AP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-canada-says-it-was-targeted-by-ai-enabled-cyberattack"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+    }
+   ]
+  },
   {
    "section": "climate",
    "developing": true,
    "published": "2026-11-30T21:00:00Z",
-   "title": "Los Angeles braces for possibly life-threatening floods as storm arrives",
-   "why": "The US National Weather Service warned of possible life-threatening flooding in Southern California, with the storm peaking on Tuesday. Los Angeles issued evacuation warnings for wildfire burn scars, including Pacific Palisades, where mudslides are a risk, and Mayor Karen Bass urged people to work from home.",
+   "title": "Los Angeles orders evacuations as storm brings rare top flood warning",
+   "why": "US forecasters put parts of Southern California, including Los Angeles, under a rare level 4 of 4 flash-flood risk for Tuesday, with 2 to 4 inches of rain expected. County officials ordered more than 215 homes near wildfire burn scars, including Pacific Palisades, to evacuate.",
    "matters": "Hillsides stripped by recent wildfires can turn heavy rain into fast-moving mudslides.",
    "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"
+    },
+    {
+     "name": "Fox Weather",
+     "url": "https://www.foxweather.com/weather-news/millions-brace-powerful-storm-rare-flood-threat-los-angeles"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews"
     },
     {
-     "name": "Al Jazeera (AP)",
-     "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm"
-    },
-    {
      "name": "ABC7 Los Angeles",
      "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20101237/"
     }
-   ]
+   ],
+   "changed": "Updated: evacuation orders issued and the highest flood-risk level declared"
   },
   {
    "section": "world",
@@ -134,6 +160,26 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-11-30T12:00:00Z",
+   "title": "Nigeria's Dangote refinery lists shares after Africa's biggest share sale",
+   "why": "Nigeria's Dangote oil refinery raised 2.798 trillion naira (about $2.05 billion) by selling 5.33 billion shares at 525 naira each, Reuters reports, Africa's largest initial public offering. Trading on the Nigerian Exchange was due to start on Tuesday 1 December.",
+   "sources": [
+    {
+     "name": "CNBC Africa (Reuters)",
+     "url": "https://www.cnbcafrica.com/2026/nigerias-dangote-oil-refinery-to-list-shares-after-africas-largest-ever-ipo"
+    },
+    {
+     "name": "GBC Ghana",
+     "url": "https://www.gbcghanaonline.com/news/business/dangote-refinery/2026/"
+    },
+    {
+     "name": "Techeconomy",
+     "url": "https://techeconomy.ng/dangote-refinery-allots-533bn-ipo-shares-to-investors"
+    }
+   ]
+  },
+  {
    "section": "world",
    "developing": true,
    "published": "2026-11-30T05:30:00Z",
@@ -180,27 +226,27 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Kim's train crossed into China on Tuesday",
+   "changed": "Updated: Kim's train reached Beijing on Tuesday afternoon",
    "published": "2026-11-30T03:25:00Z",
-   "title": "Kim Jong Un travels to China by train for first state visit",
-   "why": "North Korean leader Kim Jong Un's train crossed into China at Dandong early on Tuesday, South Korean media report. Xi Jinping will host summit talks and a banquet in Beijing. It is the first state visit to China by a North Korean leader since 1982.",
-   "matters": "China accounts for about 98% of North Korea's foreign trade, and the visit comes before an expected Xi-Trump meeting.",
+   "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+   "why": "North Korean leader Kim Jong Un arrived in Beijing by armoured train early on Tuesday afternoon, China's Xinhua news agency says, after a journey of more than 20 hours. Xi Jinping will host a welcome ceremony, talks and a banquet. South Korea's spy agency expects Kim to return on Thursday.",
+   "matters": "It is the first state visit to China by a North Korean leader since 1982, and comes before an expected Xi-Trump meeting.",
    "sources": [
     {
-     "name": "SBS News",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871440"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+    },
+    {
+     "name": "Reuters (via ThePrint)",
+     "url": "https://theprint.in/world/factbox-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in-power/3113954"
     },
     {
      "name": "The Korea Herald",
      "url": "https://koreaherald.com/article/10954937"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-private-train-crosses-border-into-china-for-state-visit-report/12998908"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
     }
    ]
   },
@@ -660,30 +706,6 @@
    ]
   },
   {
-   "section": "culture",
-   "published": "2026-11-29T05:00:00Z",
-   "title": "Beach Boys co-founder and singer Mike Love dies at 85",
-   "why": "Mike Love, who co-founded the Beach Boys with his cousins the Wilson brothers in the early 1960s, died on Saturday aged 85, his publicist said. He co-wrote and sang on hits including 'Surfin' USA', 'California Girls' and 'Good Vibrations'. No cause was given.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740"
-    },
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://au.lifestyle.yahoo.com/beach-boys-co-founder-mike-052754157.html"
-    },
-    {
-     "name": "Jerusalem Post",
-     "url": "https://www.jpost.com/international/article-916416"
-    }
-   ]
-  },
-  {
    "section": "world",
    "developing": true,
    "changed": "Updated: Duterte pleaded not guilty on the trial's first day",
@@ -768,28 +790,27 @@
   {
    "section": "sport",
    "serious": false,
-   "developing": true,
-   "changed": "Updated: India closed day four on 115-1",
+   "changed": "Updated: rain washed out the final day and the match was drawn",
    "published": "2026-11-28T05:00:00Z",
-   "title": "India reach 115-1 chasing 418 to win Christchurch Test",
-   "why": "New Zealand declared at 307-5 on day four of the second Test at Christchurch's Hagley Oval, setting India 418 to win. Rachin Ravindra made 120. India closed on 115-1, with KL Rahul 50 not out, needing 303 more on the final day; rain is forecast.",
-   "matters": "The two-match series is level after a draw in Wellington, so this match decides it.",
+   "title": "Rain forces draw in Christchurch as India-New Zealand Test series ends 0-0",
+   "why": "Rain ended the second Test at Christchurch's Hagley Oval on Tuesday with India 150-1, still 268 short of their 418 target. Only about an hour of play was possible on the final day. KL Rahul finished unbeaten on 62. Both Tests were drawn, so the series ended 0-0.",
+   "matters": "The draw hurts both teams' hopes of reaching the World Test Championship final.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-india-115-1-in-chase-of-record-418-to-win-new-zealand-series"
-    },
-    {
-     "name": "IANS",
-     "url": "https://ianslive.in/2nd-test-nz-declare-second-innings-at-3075-set-india-418-run-target--20261130064514"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/418-target/2nd-test-new-zealand-set-418-run-target-for-india-after-ravindra-mitchell-batting-masterclass"
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/christchurch/2nd-test-day-5-rain-forces-draw-at-hagley-oval-as-india-new-zealand-series-ends-0-0"
     },
     {
      "name": "Outlook India",
-     "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-4-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights"
+     "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights"
+    },
+    {
+     "name": "CricTracker",
+     "url": "https://www.crictracker.com/cricket-news/rain-has-final-say-on-day-5-as-christchurch-test-ends-in-a-draw-wtc-final-hopes-hang-by-a-thread/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-new-zealand-india-series-drawn-as-rain-washes-out-second-test"
     }
    ]
   },
