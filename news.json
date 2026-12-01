@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T07:44:00Z",
+ "updated": "2026-12-01T13:45:00Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-01T12:30:00Z",
+   "title": "Marchand leads record-breaking start to swimming world championships in Beijing",
+   "why": "France's Léon Marchand won the 200m individual medley at the short-course world championships in Beijing on Tuesday in 1:46.98, almost two seconds inside his own world record. Australia's Lani Pallister and Americans Kate Douglass and Gretchen Walsh also set world records on the first day.",
+   "matters": "The championships, held in a 25m pool, run until 6 December.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-marchand-powers-to-world-gold-as-records-tumble-in-beijing-pool"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/swimming-world-championships-short-course-2026-kate-douglass-world-record"
+    },
+    {
+     "name": "World Aquatics",
+     "url": "https://www.worldaquatics.com/news/4617168/beijing-2026-live-reporting-from-day-one-evening-session"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-01T12:00:00Z",
+   "title": "Ford to end car production in Germany by mid-2028",
+   "why": "Ford said on Tuesday it will stop building cars at its factory in Cologne, its last German car plant, by June 2028, affecting about 2,300 jobs. The site will keep making parts and doing engineering work. Ford Europe says it cannot close the cost gap it faces in Germany.",
+   "matters": "Europe's carmakers face high costs, Chinese competition and pressure to switch to electric vehicles.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-ford-to-end-auto-production-in-germany-in-mid-2028"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028/"
+    },
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/ford-to-end-auto-production-at-cologne-factory-in-mid2028-source-says-5057841"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-01T09:54:00Z",
+   "title": "UN rights office says Israel likely committed war crimes in Lebanon",
+   "why": "The UN human rights office said on Tuesday it found reasonable grounds to believe Israel committed war crimes in Lebanon between March and June 2026, and that some acts may amount to crimes against humanity. The report also says Hezbollah committed war crimes in attacks on northern Israel.",
+   "matters": "Israel rejected the report as biased. It is not legally binding but recommends criminal investigations.",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168906"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: a daytime missile attack on Kyiv killed at least five",
+   "published": "2026-12-01T09:20:00Z",
+   "title": "Russian daytime missile attack on Kyiv kills at least five",
+   "why": "Russia fired cruise and ballistic missiles at Ukraine's capital, Kyiv, in a rare daytime attack on Tuesday. President Volodymyr Zelensky says at least five people were killed, and city officials say dozens were injured. The UK prime minister says shrapnel hit the British ambassador's residence; all staff are safe.",
+   "matters": "Ukraine's air force says Russia launched 36 cruise and four ballistic missiles, and that 23 cruise missiles were shot down.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-russian-day-time-missile-strikes-on-kyiv-kill-at-least-five"
+    },
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-01T00:30:00Z",
@@ -23,13 +111,106 @@
    ]
   },
   {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-01T00:00:00Z",
+   "title": "UN warns HIV funding cuts threaten progress on World AIDS Day",
+   "why": "International funding for HIV fell 18% in 2025, the biggest drop in almost two decades, UNAIDS says. About 1.2 million people caught HIV and 570,000 died of AIDS-related illnesses last year. Some 41 million people live with HIV, 32.1 million of them on treatment.",
+   "matters": "UNAIDS says a twice-yearly prevention injection could help, with cheaper generic versions expected from 2027.",
+   "sources": [
+    {
+     "name": "UNAIDS",
+     "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/11/1168904"
+    },
+    {
+     "name": "African News Agency (AFP)",
+     "url": "https://africannewsagency.com/world-aids-day-un-warns-hiv-funding-cuts-threaten-global-fight-against-aids/"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-01T00:00:00Z",
+   "title": "'Slopaganda' named Oxford word of the year for 2026",
+   "why": "Oxford University Press chose \"slopaganda\", meaning low-quality propaganda made with generative AI and spread online, as its 2026 word of the year. It beat \"doomerism\", \"microdrama\" and \"post-literate\". Oxford says use of the word rose by 1,300% compared with last year.",
+   "sources": [
+    {
+     "name": "Oxford University Press",
+     "url": "https://corp.oup.com/word-of-the-year/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-138557093"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-11-30T23:30:00Z",
+   "title": "Settlers attack churches in two West Bank villages, officials say",
+   "why": "Israeli settlers set fire to a church in Taybeh, near Ramallah in the occupied West Bank, early on Tuesday and sprayed \"religious war\" on its walls, church and military officials say. In nearby Aboud, attackers tried to burn another church. No one was hurt.",
+   "matters": "Israel's military and political leaders condemned the attacks and police opened investigations; no arrests have been reported.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east/"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-israeli-settler-attacks-on-west-bank-churches-spark-outcry"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-11-30T22:00:00Z",
+   "title": "Anthropic says its AI found a theoretical weakness in post-quantum encryption",
+   "why": "AI company Anthropic published four research papers on Monday describing a quantum algorithm, found with unreleased AI models, that in theory attacks the maths behind ML-KEM and ML-DSA, US encryption standards finalised in 2024. Anthropic says it poses no practical threat to today's systems.",
+   "matters": "Experts say the attack would need impossibly large computers, but urge continuing the switch to quantum-safe encryption.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "name": "Quantum Computing Report",
+     "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"
+    }
+   ]
+  },
+  {
    "section": "climate",
    "developing": true,
    "published": "2026-11-30T21:00:00Z",
    "title": "Los Angeles orders evacuations as storm brings rare top flood warning",
-   "why": "US forecasters put parts of Southern California, including Los Angeles, under a rare level 4 of 4 flash-flood risk for Tuesday, with 2 to 4 inches of rain expected. County officials ordered more than 215 homes near wildfire burn scars, including Pacific Palisades, to evacuate.",
+   "why": "US forecasters put parts of Southern California, including Los Angeles, under a rare level 4 of 4 flash-flood risk for Tuesday, with 3 to 6 inches of rain possible. More than 215 homes near wildfire burn scars were ordered to evacuate, and Universal Studios and the LA Zoo closed.",
    "matters": "Hillsides stripped by recent wildfires can turn heavy rain into fast-moving mudslides.",
    "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"
+    },
     {
      "name": "ABC News",
      "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"
@@ -47,7 +228,7 @@
      "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20101237/"
     }
    ],
-   "changed": "Updated: evacuation orders issued and the highest flood-risk level declared"
+   "changed": "Updated: closures as the storm peaked and California sent about 450 emergency staff"
   },
   {
    "section": "world",
@@ -161,43 +342,49 @@
   },
   {
    "section": "money",
+   "changed": "Updated: shares opened 24% above the offer price",
    "published": "2026-11-30T12:00:00Z",
-   "title": "Nigeria's Dangote refinery lists shares after Africa's biggest share sale",
-   "why": "Nigeria's Dangote oil refinery raised 2.798 trillion naira (about $2.05 billion) by selling 5.33 billion shares at 525 naira each, Reuters reports, Africa's largest initial public offering. Trading on the Nigerian Exchange was due to start on Tuesday 1 December.",
+   "title": "Nigeria's Dangote refinery shares jump 24% on first trading day",
+   "why": "Shares in Nigeria's Dangote oil refinery opened at 650 naira on the Nigerian Exchange on Tuesday, 24% above the 525-naira offer price, and rose as high as about 680 naira, AFP reports. The share sale raised more than $2 billion, Africa's largest initial public offering.",
    "sources": [
     {
-     "name": "CNBC Africa (Reuters)",
-     "url": "https://www.cnbcafrica.com/2026/nigerias-dangote-oil-refinery-to-list-shares-after-africas-largest-ever-ipo"
+     "name": "Yahoo Finance (AFP)",
+     "url": "https://uk.finance.yahoo.com/news/nigerias-dangote-shares-soar-historic-122827977.html"
     },
     {
-     "name": "GBC Ghana",
-     "url": "https://www.gbcghanaonline.com/news/business/dangote-refinery/2026/"
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/news/article/dangote-refinery-shares-open-at-n650-23-8-above-ipo-price"
     },
     {
-     "name": "Techeconomy",
-     "url": "https://techeconomy.ng/dangote-refinery-allots-533bn-ipo-shares-to-investors"
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/01/shares-in-dangote-refinery-begin-trading-on-nigerian-exchange/"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: the lower house passed the bills by 363 votes to 166",
    "published": "2026-11-30T05:30:00Z",
-   "title": "India's government tables plan to enlarge parliament and reserve seats for women",
-   "why": "At a special sitting of parliament on Monday, India's government introduced bills to expand the lower house from 543 to as many as 850 seats, redraw constituencies using 2011 census data and reserve a third of seats for women. Opposition protests forced an adjournment; a vote is expected Tuesday.",
-   "matters": "Critics call the redrawing gerrymandering and fear southern states will lose influence; the government calls the plan \"very well balanced\".",
+   "title": "India's lower house votes to enlarge parliament and reserve women's seats",
+   "why": "India's Lok Sabha on Tuesday passed a constitutional amendment and related bills by 363 votes to 166, above the two-thirds needed. They would expand the house from 543 to up to 850 seats and reserve a third for women by 2029. The upper house votes next.",
+   "matters": "Opposition parties back seats for women but object to linking them to redrawn constituencies; critics fear southern states will lose influence.",
    "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/india/2026/12/01/lok-sabha-passes-women-reservation-bills.html"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-parliament-session-delimitation-womens-reservation-bill-bjp-dmk-india-ncp-bloc-lok-sabha-dec-1"
+    },
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-passed-in-lok-sabha-voting-parliament-vote-count-bjp-congress-women-reservation-act-delimitation-commission-updates-10338346"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-india-parliament-overhaul-bill-sparks-opposition-alarm"
-    },
-    {
-     "name": "The Hans India",
-     "url": "https://www.thehansindia.com/news/national/delimitation-bill-lok-sabha-adjourned-amid-protests-as-centre-defends-proposal-1147155"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications"
     }
    ]
   },
@@ -226,27 +413,27 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Kim's train reached Beijing on Tuesday afternoon",
+   "changed": "Updated: Xi and Kim held talks in Beijing",
    "published": "2026-11-30T03:25:00Z",
-   "title": "Kim Jong Un arrives in Beijing for first state visit to China",
-   "why": "North Korean leader Kim Jong Un arrived in Beijing by armoured train early on Tuesday afternoon, China's Xinhua news agency says, after a journey of more than 20 hours. Xi Jinping will host a welcome ceremony, talks and a banquet. South Korea's spy agency expects Kim to return on Thursday.",
+   "title": "Xi Jinping holds talks with Kim Jong Un on first state visit",
+   "why": "China's President Xi Jinping welcomed North Korean leader Kim Jong Un in Beijing on Tuesday for talks. Xi said China's \"steadfast support\" for Kim remains unchanged and urged closer trade and cross-border infrastructure, state broadcaster CCTV reported. Kim is expected to stay two days.",
    "matters": "It is the first state visit to China by a North Korean leader since 1982, and comes before an expected Xi-Trump meeting.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2048311/xi-jinping-tells-north-koreas-kim-jong-un-he-has-chinas-steadfast-support"
+    },
+    {
+     "name": "CTV News (AP)",
+     "url": "https://www.ctvnews.ca/world/article/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit-to-china/"
     },
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
-    },
-    {
-     "name": "Reuters (via ThePrint)",
-     "url": "https://theprint.in/world/factbox-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in-power/3113954"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://koreaherald.com/article/10954937"
     }
    ]
   },
@@ -558,28 +745,6 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-11-29T13:20:00Z",
-   "title": "School bus plunges into ravine in Myanmar, killing at least 24",
-   "why": "A bus carrying students and staff of a private school in Mandalay left a mountain road near Pyin Oo Lwin, central Myanmar, on Sunday evening and fell into a ravine. At least 24 people were killed and 14 injured, rescuers and a regional fire official say.",
-   "matters": "Local media report at least 30 deaths in five crashes on the same route over three months.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AFP/AP)",
-     "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24"
-    },
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
@@ -604,104 +769,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-11-29T11:45:00Z",
-   "title": "England beat Australia by seven runs to win T20 series",
-   "why": "England made 181 for 7 at the Sydney Cricket Ground on Sunday and held Australia to 174 for 7, despite 119 from 57 balls by captain Mitch Marsh. Henry Crocombe took three wickets, including Marsh in the final over. England lead the five-match series 3-1.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-england-douse-marsh-s-fireworks-to-take-t20-series-over-australia"
-    },
-    {
-     "name": "AP (via Telangana Today)",
-     "url": "https://telanganatoday.com/england-beat-australia-by-seven-runs-to-take-unassailable-3-1-series-lead"
-    },
-    {
-     "name": "TNT Sports",
-     "url": "https://www.tntsports.co.uk/cricket/twenty20/2026-2027/australia-v-england-4th-t20i-latest-as-harry-brooks-side-look-to-complete-series-win-at-iconic-sydney-cricket-ground_lci50031933/liveevent.shtml"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: final results confirm the arms change passed",
-   "published": "2026-11-29T11:30:00Z",
-   "title": "Swiss voters approve easing limits on arms exports",
-   "why": "Swiss voters backed letting arms be sold to 36 partner countries even when they are at war, by 54.3% on Sunday, official results show; turnout was about 48%. Voters also approved restricting fireworks, with about 60% in favour, and rejected a VAT rise to fund pensions.",
-   "matters": "Supporters say Switzerland's arms industry needs foreign buyers; opponents warn Swiss weapons could reach conflicts. Ukraine stays excluded.",
-   "sources": [
-    {
-     "name": "swissinfo.ch",
-     "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
-    },
-    {
-     "name": "The New Arab (agencies)",
-     "url": "https://www.newarab.com/news/neutral-switzerland-narrowly-backs-easing-arms-export-rules"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/swiss-voters-back-easing-arms-export-restrictions-1st-referendum-results-show/4142048"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-11-29T10:27:00Z",
-   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-   "why": "Pakistan's military said on Sunday it had sent troops to Saudi Arabia to strengthen its defences after Houthi attacks; Al Jazeera reported about 100 soldiers. Houthi-run Al Masirah TV said Saudi forces attacked Yemen's Ras Isa port, and the Saudi-led coalition said it hit five targets there.",
-   "matters": "Pakistan says its troops are for defence only and will operate within Saudi territory.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-24-houthi-targets-in-yemen/4142353"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "serious": false,
-   "published": "2026-11-29T10:20:00Z",
-   "title": "Iran's rial falls past 3 million to the US dollar",
-   "why": "On 29 November the rial traded at more than 3 million to the dollar on Tehran's open market for the first time, currency trackers cited by Iran International say. A year earlier it was about 1.15 million, Al Jazeera reports.",
-   "matters": "A weaker rial pushes up prices; official figures put Iran's annual inflation at 88.7% in October.",
-   "sources": [
-    {
-     "name": "Iran International",
-     "url": "https://www.iranintl.com/en/202611292625"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
-    },
-    {
-     "name": "The Jerusalem Post",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-916465"
     }
    ]
   },
@@ -756,61 +823,6 @@
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: new strikes kill at least three; Russia claims capture of Kolomiytsi.",
-   "published": "2026-11-28T08:00:00Z",
-   "title": "Russian strikes kill at least three in Ukraine; Moscow claims village",
-   "why": "Ukrainian officials said Russian drone and bomb attacks killed at least three people overnight into Sunday, in the Odesa region, the city of Zaporizhzhia and Kremenchuk in central Ukraine. Russia's defence ministry said its forces captured the village of Kolomiytsi in Dnipropetrovsk region; this has not been independently verified.",
-   "matters": "Both sides have stepped up air attacks while US-mediated peace talks continue, Al Jazeera reports.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AP)",
-     "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
-    },
-    {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/91512"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "serious": false,
-   "changed": "Updated: rain washed out the final day and the match was drawn",
-   "published": "2026-11-28T05:00:00Z",
-   "title": "Rain forces draw in Christchurch as India-New Zealand Test series ends 0-0",
-   "why": "Rain ended the second Test at Christchurch's Hagley Oval on Tuesday with India 150-1, still 268 short of their 418 target. Only about an hour of play was possible on the final day. KL Rahul finished unbeaten on 62. Both Tests were drawn, so the series ended 0-0.",
-   "matters": "The draw hurts both teams' hopes of reaching the World Test Championship final.",
-   "sources": [
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/christchurch/2nd-test-day-5-rain-forces-draw-at-hagley-oval-as-india-new-zealand-series-ends-0-0"
-    },
-    {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights"
-    },
-    {
-     "name": "CricTracker",
-     "url": "https://www.crictracker.com/cricket-news/rain-has-final-say-on-day-5-as-christchurch-test-ends-in-a-draw-wtc-final-hopes-hang-by-a-thread/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-new-zealand-india-series-drawn-as-rain-washes-out-second-test"
     }
    ]
   },
