@@ -8368,5 +8368,179 @@
         ]
       }
     ]
+  },
+  {
+    "id": "072",
+    "published": "2026-12-03",
+    "title": "A panda flies to Belgium, Kim Jong Un’s grand Beijing trip and a record Black Friday",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Black Friday, Friday 27 November, shoppers in the United States spent a record amount online – more than $13 billion – according to Adobe, which tracks online sales.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Black Friday is the big shopping day straight after the US Thanksgiving holiday, when shops offer large discounts. Adobe, a software company that measures spending on thousands of shopping websites, said Americans spent $13.1 billion online that day, a new record and about 11% more than the $11.8 billion of Black Friday 2025. That was also more than Adobe itself had predicted. Adobe expects Cyber Monday, the online sales day that follows the weekend, to be even bigger.",
+        "sources": [
+          [
+            "ABC News · Black Friday shopping hit record high despite economic concerns",
+            "https://abcnews.com/GMA/News/black-friday-shopping-hit-record-high-despite-economic/story?id=138527957"
+          ],
+          [
+            "CNBC · Black Friday sales point to a strong holiday season for our favorite retail stocks",
+            "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
+          ],
+          [
+            "Fox Business · Black Friday online sales hit $13.1 billion, topping Adobe forecast",
+            "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three winners from the World Athletics Awards, held in Monaco on Sunday 29 November. Find their partners.",
+        "pairs": [
+          [
+            "Alison dos Santos",
+            "Brazilian hurdler named men’s World Athlete of the Year"
+          ],
+          [
+            "Masai Russell",
+            "American hurdler named women’s World Athlete of the Year"
+          ],
+          [
+            "Sabastian Sawe",
+            "Kenyan runner whose marathon in under two hours was named Moment of the Year"
+          ]
+        ],
+        "why": "The pairs are: Alison dos Santos – men’s World Athlete of the Year; Masai Russell – women’s World Athlete of the Year; Sabastian Sawe – Moment of the Year. The awards are athletics’ top yearly prizes, given by the sport’s world governing body, World Athletics. Dos Santos, from Brazil, and Russell, from the USA, were both unbeaten in their hurdles races in 2026, and both set world records on the same night in Zurich: 45.80 seconds in the men’s 400m hurdles and 12.09 seconds in the women’s 100m hurdles. Sawe won the brand-new Moment of the Year award for winning the London Marathon in 1 hour 59 minutes 30 seconds, the first official marathon ever run in under two hours.",
+        "sources": [
+          [
+            "World Athletics · Brazil’s Dos Santos and USA’s Russell named World Athletes of the Year",
+            "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year"
+          ],
+          [
+            "AFP (via The Sun, Malaysia) · Dos Santos and Russell named World Athletes of the Year",
+            "https://thesun.my/sports/dos-santos-and-russell-named-world-athletes-of-the-year/"
+          ],
+          [
+            "KBC (Kenya Broadcasting Corporation) · Brazil’s dos Santos and USA’s Masai named Athletes of the Year; Sawe bags Moment of the Year award",
+            "https://www.kbc.co.ke/brazils-dos-santos-and-usas-masai-named-athletes-of-the-year-sawe-bags-moment-of-the-year-award/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "She flew in from Sichuan in China and landed at Brussels Airport on Saturday 28 November",
+          "She must spend 90 days in quarantine before she is allowed into her outdoor garden",
+          "She will live near a male called Xing Hui at the Pairi Daiza animal park"
+        ],
+        "options": [
+          "A giant panda arrives at a zoo in Belgium",
+          "A tiger is released into a Belgian forest",
+          "A Chinese astronaut visits Belgium",
+          "A rare orchid goes on show in Brussels"
+        ],
+        "correct": 0,
+        "why": "It was: a giant panda arriving at a zoo in Belgium. Ran Ran, a nine-year-old female giant panda, flew from a panda breeding centre in Sichuan, the Chinese province where most wild giant pandas live, to Brussels on Saturday 28 November, and was then driven to Pairi Daiza, an animal park in southern Belgium. She will join Xing Hui, a male panda who has lived there since 2014; his earlier partner and their three cubs had returned to China. Like all newly arrived animals she must first spend 90 days in quarantine, a period kept apart for health checks. China lends pandas to foreign zoos as a sign of friendship, and her arrival marks 55 years of diplomatic ties between China and Belgium.",
+        "sources": [
+          [
+            "The Brussels Times · Giant panda arrives in Belgium after nine years in China",
+            "https://www.brusselstimes.com/belgium/2427717/giant-panda-arrives-in-belgium-after-nine-years-in-china"
+          ],
+          [
+            "Paris Match Belgique (Belga) · Pairi Daiza: la femelle panda géant Ran Ran est arrivée en Belgique",
+            "https://parismatch.be/actualites/environnement/2026/11/28/pairi-daiza-la-femelle-panda-geant-ran-ran-est-arrivee-en-belgique-photos-XYQ4W5OKRNBCPNRGB6OJWBRDNQ"
+          ],
+          [
+            "CGTN · Belgium welcomes giant panda Ran Ran from China",
+            "https://news.cgtn.com/news/2026-11-29/Belgium-welcomes-giant-panda-Ran-Ran-from-China-1SsBa0o9YJO/p.html"
+          ],
+          [
+            "Reuters (video, via Yahoo News) · Belgian zoo welcomes ‘Ran-Ran’ the giant panda",
+            "https://www.yahoo.com/news/videos/belgian-zoo-welcomes-ran-ran-223651083.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "How Sweden ended up with the same prime minister after a close election: put these in order, earliest first.",
+        "items": [
+          "The Centre Party decides to back Ulf Kristersson instead",
+          "Ulf Kristersson first becomes Sweden’s prime minister",
+          "Parliament approves Kristersson for a second term",
+          "A group of centre-left parties narrowly wins the general election"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Kristersson first becomes prime minister (October 2022), the centre-left group narrowly wins the election (13 September 2026), the Centre Party switches sides (Sunday 29 November 2026), then parliament approves him for a second term (Monday 30 November 2026). In September the centre-left parties, which included the Centre Party, won 176 of the 349 seats, but they could not agree on a government, so more than two months passed without one. When the Centre Party decided to join Kristersson’s centre-right side instead, his new four-party government (Moderates, Christian Democrats, Liberals and Centre) could take office. In Sweden a prime minister is accepted unless a majority of 175 MPs vote against, and only 158 did. His government is a minority one, so it will need support from other parties, mainly the Sweden Democrats, to pass laws.",
+        "sources": [
+          [
+            "Reuters (via The Star) · Sweden’s PM stays in power, relying again on far right",
+            "https://www.thestar.com.my/news/world/2026/11/30/swedish-parliament-expected-to-approve-centre-right039s-kristersson-as-new-prime-minister"
+          ],
+          [
+            "Euronews (via Yahoo News) · Swedish lawmakers elect Ulf Kristersson to second term as prime minister",
+            "https://www.yahoo.com/news/world/articles/swedish-lawmakers-elect-ulf-kristersson-141246257.html"
+          ],
+          [
+            "ABC News (Australia) · Sweden PM reinstated with support from far right after post-election deadlock",
+            "https://www.abc.net.au/news/2026-12-01/sweden-prime-minister-kristersson-reinstated-far-right-support/107445794"
+          ],
+          [
+            "RTÉ · Sweden’s Ulf Kristersson approved as PM for second term",
+            "https://rte.ie/news/world/2026/1130/1601154-swedish_parliament_approves_government"
+          ],
+          [
+            "AP (via Gulf News) · Swedish Parliament elects conservative prime minister (2022)",
+            "https://gulfnews.com/world/europe/swedish-parliament-elects-conservative-prime-minister-1.91322926"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Tuesday 1 December North Korea’s leader Kim Jong Un arrived in Beijing by train to meet China’s president Xi Jinping. What made this trip special?",
+        "options": [
+          "It was his first “state visit” to China, the grandest kind of official visit, and the first by a North Korean leader since 1982",
+          "It was the first time he had ever travelled outside North Korea",
+          "He went to sign a treaty officially ending the Korean War",
+          "It was the first time he had travelled by train"
+        ],
+        "correct": 0,
+        "why": "It was his first “state visit” to China. A state visit is the most formal kind of trip between countries, with a welcome ceremony, official talks and a banquet hosted by the head of state. Kim had already been to China six times since 2018, but those trips were less formal, so this was his seventh trip and the first state visit to China by a North Korean leader since his grandfather, Kim Il Sung, made one in 1982. He travelled, as usual, on his own armoured train, so the other options are wrong, and no peace treaty was on the agenda. The visit was due to last about three days.",
+        "sources": [
+          [
+            "AFP/AP (via Al Jazeera) · North Korea’s Kim Jong Un travels to China for first state visit",
+            "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          ],
+          [
+            "The Korea Times · Kim Jong-un arrives in Beijing for 1st state visit to China",
+            "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
+          ],
+          [
+            "AFP (via Yahoo News) · North Korea’s Kim Jong Un in China for state visit with Xi",
+            "https://www.yahoo.com/news/world/articles/north-koreas-kim-jong-un-044628466.html"
+          ],
+          [
+            "SBS (South Korea) · Train believed to carry North Korea’s Kim Jong-un arrives in Beijing",
+            "https://news.sbs.co.kr/english/article.do?news_id=N1008872248"
+          ]
+        ]
+      }
+    ]
   }
 ]
