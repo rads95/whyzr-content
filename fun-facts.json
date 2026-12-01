@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1834,6 +1834,28 @@
         {
           "name": "USDA National Agricultural Library",
           "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-?"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "folklore",
+      "emoji": "🪒",
+      "title": "Shaving makes hair grow thicker",
+      "myth": "Shave your legs or face and the hair will grow back thicker, darker and faster.",
+      "truth": "Studies going back to 1928 found shaving changes none of these. The razor just cuts off the tapered tip, so the blunt stubble feels coarse and looks darker until it grows out.",
+      "sources": [
+        {
+          "name": "Cleveland Clinic",
+          "url": "https://health.clevelandclinic.org/does-shaving-make-hair-thicker/"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/"
+        },
+        {
+          "name": "Which?",
+          "url": "https://www.which.co.uk/news/article/does-shaving-make-your-hair-grow-back-faster-aJdjk0U2FNj9"
         }
       ]
     }
