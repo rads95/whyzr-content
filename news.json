@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-01T13:45:00Z",
+ "updated": "2026-12-02T01:45:00Z",
  "items": [
+  {
+   "section": "money",
+   "lead": true,
+   "published": "2026-12-01T23:30:00Z",
+   "title": "Warren Buffett, investor who built Berkshire Hathaway, dies at 96",
+   "why": "US investor Warren Buffett died on Tuesday aged 96, Berkshire Hathaway announced. He took control of the struggling textile maker in 1965 and built it into one of the world's largest companies. He stepped down as chief executive in 2025 and pledged most of his fortune to charity.",
+   "matters": "His long-term \"value investing\" approach shaped how millions of people around the world save and invest.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/investor-warren-buffett-dies-at-96/5431796169266"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-01T20:30:00Z",
+   "title": "Saudi Arabia and Qatar sign defence cooperation agreement",
+   "why": "Saudi Arabia and Qatar signed a defence cooperation agreement on Tuesday, Saudi Defence Minister Prince Khalid bin Salman said, after meeting Qatar's defence minister in Riyadh. No details of its terms were published. It comes amid Saudi Arabia's conflict with Yemen's Houthis and wider tension involving Iran.",
+   "sources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+    },
+    {
+     "name": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3008691"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-01T17:00:00Z",
+   "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
+   "why": "British actor Sir Michael Caine died peacefully at home on Tuesday aged 93, his family said. He made more than 160 films over six decades, including Alfie and The Italian Job, and won two Oscars, for Hannah and Her Sisters and The Cider House Rules.",
+   "matters": "Many younger viewers know him as the butler Alfred in the Batman films of the 2000s.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-01T16:00:00Z",
+   "title": "El Salvador opens second mass trial of alleged gang members",
+   "why": "A court in El Salvador's capital, San Salvador, began trying 563 alleged members of the Barrio 18 gang together on Tuesday over more than 14,000 crimes since 2012, AFP reports. Most joined by video from the CECOT prison. Human Rights Watch calls such mass trials \"a mockery of justice\".",
+   "matters": "It is part of President Nayib Bukele's gang crackdown, which is popular at home but criticised by rights groups.",
+   "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/mass-trial-of-alleged-gang-members-starts-in-el-salvador-3014822"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members"
+    },
+    {
+     "name": "BBC (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/mass-trial-more-560-alleged-223823648.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-01T14:30:00Z",
+   "title": "Nvidia chief Jensen Huang questioned by US lawmakers behind closed doors",
+   "why": "Nvidia chief executive Jensen Huang was questioned for more than eight hours on Tuesday by two US House committees over how advanced chips reached China and his relationship with a woman US officials suspect of spying. Huang says he never shared sensitive information and Nvidia obeys export rules.",
+   "matters": "Nvidia makes most of the chips that power today's AI, so its dealings with China matter to governments worldwide.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-01T13:30:00Z",
+   "title": "Israel's Eisenkot signs coalition deal with Bennett to oust Netanyahu",
+   "why": "Former army chief Gadi Eisenkot signed a coalition deal with Naftali Bennett's party on Tuesday, saying he is \"closer than ever\" to replacing caretaker Prime Minister Benjamin Netanyahu. His four-party bloc holds 48 of 120 seats, so he would need outside support. Netanyahu has not conceded.",
+   "matters": "Netanyahu has been Israel's prime minister for most of the past 17 years.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
+    },
+    {
+     "name": "ABC Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526"
+    },
+    {
+     "name": "Daily Sabah (AFP)",
+     "url": "https://www.dailysabah.com/world/mid-east/bell-tolls-for-netanyahu-era-eisenkot-lands-key-coalition-deal"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-01T13:20:00Z",
+   "title": "Swiss court raises Gambian ex-minister's sentence to life in prison",
+   "why": "A Swiss appeals court in Bellinzona on Tuesday raised the sentence of Ousman Sonko, The Gambia's former interior minister, from 20 years to life for crimes against humanity under former ruler Yahya Jammeh. Sonko denies the charges; his lawyer says he will appeal to Switzerland's top court.",
+   "matters": "Switzerland tried him under \"universal jurisdiction\", which lets courts try the gravest crimes wherever they happened.",
+   "sources": [
+    {
+     "name": "Yahoo News (AFP)",
+     "url": "https://www.yahoo.com/news/world/articles/swiss-court-jails-gambian-ex-144013627.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister"
+    },
+    {
+     "name": "Swissinfo (Keystone-SDA)",
+     "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-court-confirms-life-sentence-for-ousman-sonko/92468841"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-01T12:30:00Z",
@@ -66,10 +214,28 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-01T09:30:00Z",
+   "title": "Greece says a Chinese group likely hacked two government ministries",
+   "why": "Hackers got into systems at Greece's foreign and justice ministries, and the head of Greece's cybersecurity authority, Michalis Bletsas, told Skai TV it appeared to be \"a Chinese group, known in our field\". A private company found the files online. A government spokesman said the authority found \"nothing concerning\".",
+   "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717"
+    },
+    {
+     "name": "KELO (Reuters)",
+     "url": "https://kelo.com/2026/12/01/greek-agency-says-chinese-group-may-be-behind-cyberattack-on-government-ministries/"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/chinese-hackers-suspected-in-cyberattacks-on-greek-ministries-official-says-3233616"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
-   "developing": true,
-   "changed": "Updated: a daytime missile attack on Kyiv killed at least five",
    "published": "2026-12-01T09:20:00Z",
    "title": "Russian daytime missile attack on Kyiv kills at least five",
    "why": "Russia fired cruise and ballistic missiles at Ukraine's capital, Kyiv, in a rare daytime attack on Tuesday. President Volodymyr Zelensky says at least five people were killed, and city officials say dozens were injured. The UK prime minister says shrapnel hit the British ambassador's residence; all staff are safe.",
@@ -203,8 +369,8 @@
    "section": "climate",
    "developing": true,
    "published": "2026-11-30T21:00:00Z",
-   "title": "Los Angeles orders evacuations as storm brings rare top flood warning",
-   "why": "US forecasters put parts of Southern California, including Los Angeles, under a rare level 4 of 4 flash-flood risk for Tuesday, with 3 to 6 inches of rain possible. More than 215 homes near wildfire burn scars were ordered to evacuate, and Universal Studios and the LA Zoo closed.",
+   "title": "Man presumed dead as storm floods Southern California",
+   "why": "A powerful storm dropped more than 5 inches of rain on parts of Southern California by Tuesday, forcing rescues from floodwater. Officials say a 72-year-old man is presumed dead after a debris flow hit his home in Lake Sherwood, Ventura County. About 217 Los Angeles properties were under evacuation orders.",
    "matters": "Hillsides stripped by recent wildfires can turn heavy rain into fast-moving mudslides.",
    "sources": [
     {
@@ -212,8 +378,12 @@
      "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639"
+     "name": "ABC7 Los Angeles",
+     "url": "https://abc7.com/story/72-year-old-man-presumed-dead-debris-flow-ventura-county-amid-severe-storm-southern-california-officials-say/20108436/"
+    },
+    {
+     "name": "KCLU",
+     "url": "https://www.kclu.org/2026-12-01/search-underway-for-72-year-old-man-swept-away-by-debris-flow-in-ventura-county"
     },
     {
      "name": "Fox Weather",
@@ -222,13 +392,10 @@
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews"
-    },
-    {
-     "name": "ABC7 Los Angeles",
-     "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20101237/"
     }
    ],
-   "changed": "Updated: closures as the storm peaked and California sent about 450 emergency staff"
+   "changed": "Updated: a man is presumed dead after a debris flow in Ventura County",
+   "serious": true
   },
   {
    "section": "world",
@@ -411,17 +578,20 @@
   },
   {
    "section": "world",
-   "lead": true,
    "developing": true,
-   "changed": "Updated: Xi and Kim held talks in Beijing",
+   "changed": "Updated: North Korean state media reported what the two leaders agreed",
    "published": "2026-11-30T03:25:00Z",
-   "title": "Xi Jinping holds talks with Kim Jong Un on first state visit",
-   "why": "China's President Xi Jinping welcomed North Korean leader Kim Jong Un in Beijing on Tuesday for talks. Xi said China's \"steadfast support\" for Kim remains unchanged and urged closer trade and cross-border infrastructure, state broadcaster CCTV reported. Kim is expected to stay two days.",
+   "title": "Xi and Kim agree to jointly defend sovereignty and security",
+   "why": "China's Xi Jinping and North Korea's Kim Jong Un agreed in Beijing on Tuesday to jointly defend their countries' sovereignty and security, North Korean state media say. State media did not mention North Korea's nuclear weapons. It is a North Korean leader's first state visit to China in 44 years.",
    "matters": "It is the first state visit to China by a North Korean leader since 1982, and comes before an expected Xi-Trump meeting.",
    "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+     "name": "Korea Times (Yonhap)",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna"
     },
     {
      "name": "Dawn (AFP)",
@@ -455,292 +625,6 @@
     {
      "name": "MassLive (via Yahoo News)",
      "url": "https://www.yahoo.com/news/articles/7-4-magnitude-earthquake-hits-114637661.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-11-30T01:30:00Z",
-   "title": "China's factory activity shrinks for a second month in November",
-   "why": "China's official manufacturing purchasing managers' index rose slightly to 49.4 in November from 49.3, but stayed below the 50 mark that separates growth from contraction, the National Bureau of Statistics says. The services and construction index was unchanged at 49.7.",
-   "matters": "China is the world's biggest manufacturer, so a slowdown there affects prices and trade worldwide.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-china-sees-second-month-of-contraction-in-factory-activity"
-    },
-    {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months"
-    },
-    {
-     "name": "People's Daily (Xinhua)",
-     "url": "https://en.people.cn/n3/2026/1130/c90000-20524387.html"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261130/47e7856d743b4d638f34acfbccd18b66/c.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-11-29T23:00:00Z",
-   "title": "Neymar passes 500 career goals with double in Santos win",
-   "why": "Brazil's Neymar scored a free kick and a penalty as Santos won 3-2 at Vitória in Brazil's top league on Sunday, taking his career total past 500 goals. The count, supplied by Neymar and Santos, includes friendlies and unofficial internationals.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-neymar-passes-500-goals-with-double-for-santos"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.goal.com/en/news/neymar-500-goal-milestone-santos-vitoria/bltf375eaa8459d46d6"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/neymar/neymar-completes-500-goals-in-professional-football-career-during-santos-serie-a-clash"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-11-29T22:30:00Z",
-   "title": "Italy beat Spain to win fourth Davis Cup title in a row",
-   "why": "Hosts Italy beat Spain 2-1 in the Davis Cup final in Bologna on Sunday. Carlos Alcaraz levelled the tie, but Lorenzo Musetti and Andrea Vavassori won the deciding doubles 6-2, 7-5 against Alcaraz and Marcel Granollers.",
-   "matters": "No nation had won four straight Davis Cups since the United States won five from 1968 to 1972.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-musetti-guides-italy-past-alcaraz-s-spain-to-davis-cup-glory"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/tennis/news/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters"
-    },
-    {
-     "name": "Davis Cup",
-     "url": "https://www.daviscup.com/en/news/italy-v-spain-finals-recap"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "serious": false,
-   "published": "2026-11-29T21:57:00Z",
-   "title": "Dos Santos and Russell named World Athletes of the Year",
-   "why": "Brazil's Alison dos Santos and American Masai Russell won World Athletics' top awards in Monaco on Sunday. Both went unbeaten in 2026 and set hurdles world records in Zurich: 45.80 seconds over 400m for dos Santos and 12.09 over 100m for Russell. Dos Santos is the first Brazilian winner.",
-   "matters": "Kenya's Sabastian Sawe was also honoured for the first official marathon under two hours.",
-   "sources": [
-    {
-     "name": "World Athletics",
-     "url": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-dos-santos-and-russell-named-world-athletes-of-the-year"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/masai-russell-alison-dos-santos-world-athletics-athlete-of-the-year-2026"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "serious": false,
-   "published": "2026-11-29T21:21:00Z",
-   "title": "Pakistan's first astronaut returns from China's space station",
-   "why": "Pakistan Air Force pilot Muhammad Zeeshan Ali landed in Inner Mongolia, northern China, early on 30 November Beijing time with two Chinese crewmates, after five days aboard the Tiangong station. He is the first foreign astronaut to visit China's station.",
-   "matters": "China is opening its space station to astronauts from other countries as it works towards a crewed Moon landing by 2030.",
-   "sources": [
-    {
-     "name": "France 24 (AP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2048019/zeeshan-comes-back-after-conquering-final-frontier"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261130/67f520b96af043c5a6bfabcdc44a99b9/c.html"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "serious": false,
-   "published": "2026-11-29T21:21:00Z",
-   "title": "Venezuela sets world record for largest marching band",
-   "why": "Thousands of musicians and dancers from 336 bands paraded through Caracas, Venezuela's capital, on Sunday 29 November. A Guinness World Records judge confirmed they beat Japan's 2025 record of 12,269 people; officials put the total at 13,919.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-venezuela-forms-world-s-largest-marching-band-with-13-000-members"
-    },
-    {
-     "name": "El Universal",
-     "url": "https://www.eluniversal.com/venezuela/246388/venezuela-culmino-intento-de-record-guinness-a-la-banda-de-marcha-mas-grande-del-mundo-y-espera"
-    },
-    {
-     "name": "RNV",
-     "url": "https://rnv.gob.ve/venezuela-record-guinness-banda-de-marcha-mas-grande/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": false,
-   "published": "2026-11-29T20:43:00Z",
-   "title": "Israel approves first pilot of foreign stabilisation force in Gaza",
-   "why": "Israel's caretaker government approved an initial pilot of the US-backed International Stabilisation Force in Gaza on 29 November. The government says the force's one mission is disarming Hamas, and that no rebuilding will start until that happens.",
-   "matters": "The foreign force is a central part of the US-brokered October 2025 ceasefire plan for Gaza.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-11-29T19:30:00Z",
-   "title": "France beat South Africa 40-34 to win first rugby Nations Championship",
-   "why": "Wing Théo Attissogbe scored his second try in the final play as France beat world champions South Africa 40-34 in the first Nations Championship final, at Twickenham in London, on Sunday. France had led 20-3 before the Springboks fought back to lead late on.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller-1"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham"
-    },
-    {
-     "name": "NZ Herald",
-     "url": "https://www.nzherald.co.nz/sport/rugby/france-v-south-africa-nations-championship-final-live-updates/WLXSOSMXLVABTGLC2OTW6AGMB4/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": true,
-   "published": "2026-11-29T18:43:00Z",
-   "title": "SpaceX denies report that Iran used Starlink against US forces",
-   "why": "The Washington Post reported on 28 November, citing unnamed sources, that Iranian forces used SpaceX's Starlink satellite internet against US forces. SpaceX called the report \"patently false\" and demanded a retraction; the Pentagon said it had no record of a related report.",
-   "matters": "Satellite internet services have become a contested tool in modern conflicts.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
-    },
-    {
-     "name": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/30/spacex-denies-report-of-iran-using-starlink-against-us"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-11-29T18:11:00Z",
-   "title": "Gunmen kill 11 coal miners in south-western Pakistan",
-   "why": "Gunmen stopped two vehicles carrying workers from the Chamalang coal mines in Kohlu district, Balochistan province, on 29 November and killed 11 miners, police say. No group has said it carried out the attack.",
-   "matters": "Workers in Balochistan, a province rich in coal and minerals, have faced repeated attacks by armed groups.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police"
-    },
-    {
-     "name": "Geo News",
-     "url": "https://www.geo.tv/latest/693128-11-coal-miners-killed-by-militants-in-balochistans-kohlu"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "serious": false,
-   "published": "2026-11-29T17:30:00Z",
-   "title": "Antonelli wins Qatar Grand Prix as Mercedes take one-two",
-   "why": "Italy's Kimi Antonelli, already this year's world champion, won the Qatar Grand Prix at Lusail on Sunday, 31.5 seconds ahead of Mercedes team-mate George Russell, whose car was slowed by debris lodged in its floor. McLaren's Oscar Piastri was third. It was Antonelli's tenth win of the season.",
-   "matters": "Max Verstappen is now sure of second in the drivers' standings, with only Abu Dhabi on 6 December left.",
-   "sources": [
-    {
-     "name": "Formula 1",
-     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-antonelli-wins-qatar-grand-prix-ahead-of-unfortunate-russell"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-11-29T17:00:00Z",
-   "title": "Chile arrests 14 French runners over entry to ancient Atacama Giant site",
-   "why": "Chilean police arrested 14 French runners in Calama, northern Chile, suspected of entering the protected hill of the Giant of Tarapacá, or Atacama Giant, an ancient geoglyph, on 23 November. Investigators are checking for damage; the runners' sponsor, Shinzo Paris, says they did not touch the figure.",
-   "matters": "The huge figure on a desert hillside is centuries old and protected as a national monument.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph"
-    },
-    {
-     "name": "BioBioChile",
-     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/29/detienen-a-los-14-deportistas-franceses-acusados-de-ingresar-y-danar-el-gigante-de-tarapaca.shtml"
-    },
-    {
-     "name": "Cooperativa",
-     "url": "https://www.cooperativa.cl/noticias/pais/region-de-arica/detuvieron-a-los-14-franceses-que-ingresaron-al-monumento-gigante-de/2026-11-29/092651.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "serious": false,
-   "published": "2026-11-29T16:17:00Z",
-   "title": "'Hunger Games' prequel stays top of US box office over Thanksgiving",
-   "why": "'The Hunger Games: Sunrise on the Reaping' took an estimated $83.5 million in North America over the five-day US Thanksgiving holiday, its second weekend. The comedy 'Focker-In-Law' was second with about $39.5 million and Disney's 'Hexed' third with $32 million.",
-   "matters": "Overall holiday cinema takings were well below last year's, according to industry estimates.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261129-hunger-games-fends-off-fockers-sequel-to-keep-top-box-office-spot"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/hunger-games-hexed-thanksgiving-box-office/"
     }
    ]
   },
@@ -823,29 +707,6 @@
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "published": "2026-11-28T02:05:00Z",
-   "title": "El Niño floods kill 34 in Ecuador and swamp Peru's Piura",
-   "why": "Ecuador's risk management agency said on Friday that rains linked to El Niño have killed 34 people and left about 47,000 homeless or affected since late August. In northern Peru, waist-high water filled the streets of Piura after 12 hours of rain, affecting about 2,000 families, civil defence officials say.",
-   "matters": "Forecasters expect this El Niño to be one of the strongest on record, bringing more heavy rain.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261128-el-nino-linked-deluges-flood-cities-in-peru-ecuador"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
-    },
-    {
-     "name": "El Tiempo",
-     "url": "https://eltiempo.com/mundo/latinoamerica/inundaciones-por-el-fenomeno-del-nino-ya-dejan-34-muertos-y-cerca-de-47-000-damnificados-en-ecuador-3604999"
     }
    ]
   }
