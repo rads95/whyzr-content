@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1856,6 +1856,28 @@
         {
           "name": "Which?",
           "url": "https://www.which.co.uk/news/article/does-shaving-make-your-hair-grow-back-faster-aJdjk0U2FNj9"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "category": "Weird but true",
+      "emoji": "🍌",
+      "title": "Bananas are slightly radioactive",
+      "text": "Your banana is very slightly radioactive. Bananas are rich in potassium, and a tiny share of all natural potassium is radioactive. The dose from eating one is minuscule, far less than a chest X-ray, so they are perfectly safe to eat.",
+      "sources": [
+        {
+          "name": "University of Groningen – Radiation protection A–Z",
+          "url": "https://www.rug.nl/education/courses/other-education/radiation-protection/a-z/a-z-data/banana-equivalent-dose?lang=en"
+        },
+        {
+          "name": "McGill University Office for Science and Society",
+          "url": "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive"
+        },
+        {
+          "name": "University of Wollongong",
+          "url": "https://www.uow.edu.au/media/2022/are-bananas-really-radioactive-.php"
         }
       ]
     }
