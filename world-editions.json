@@ -8542,5 +8542,175 @@
         ]
       }
     ]
+  },
+  {
+    "id": "073",
+    "published": "2026-12-04",
+    "title": "A colour called Aqua Splash, Bougainville’s independence vote and Oxford’s word of the year",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Kimi Antonelli, who had already won the 2026 Formula 1 world title, also won the Qatar Grand Prix on Sunday 29 November – his tenth race win of the season.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Kimi Antonelli, the young Italian driver for the Mercedes team, had already made sure of the 2026 world championship before the race in Qatar, and he still went on to win there – his tenth win of the year. His Mercedes team-mate George Russell finished second after a piece of debris got stuck under his car and slowed him down, and Oscar Piastri of McLaren was third. The season ends with the Abu Dhabi Grand Prix on Sunday 6 December.",
+        "sources": [
+          [
+            "Formula 1 · Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory",
+            "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+          ],
+          [
+            "Autosport · F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
+            "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/"
+          ],
+          [
+            "RaceFans · 2026 Qatar Grand Prix race result and championship points",
+            "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/"
+          ],
+          [
+            "Formula 1 · Official results: Qatar Grand Prix 2026",
+            "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three pieces of Ford’s announcement, on Tuesday 1 December, that it will stop making cars in Germany. Find their partners.",
+        "pairs": [
+          [
+            "Cologne",
+            "The German city on the river Rhine whose Ford factory will stop building cars in June 2028"
+          ],
+          [
+            "Explorer and Capri",
+            "The two electric Ford models built at that factory"
+          ],
+          [
+            "Chinese carmakers",
+            "Cheaper rivals Ford blamed, along with high wages and energy costs"
+          ]
+        ],
+        "why": "The pairs are: Cologne – the factory city; Explorer and Capri – the two electric cars made there; Chinese carmakers – the rivals Ford blamed. The American carmaker said it could find no way to make the Cologne factory profitable, so car building there will end in June 2028, affecting about 2,300 jobs. Ford said building cars in Germany costs too much, because of high wages and energy prices, while cheaper Chinese brands are winning buyers in Europe. The factory opened in 1931 and will keep making car parts, and Ford will keep its engineering and sales offices in the city, but it means the end of almost a century of Ford car-making in Germany.",
+        "sources": [
+          [
+            "CNBC · Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+            "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+          ],
+          [
+            "AP (via The Gleaner) · Ford to end a century of auto production in Germany, citing high costs and Chinese competition",
+            "https://jamaica-gleaner.com/article/business/20261202/ford-end-century-auto-production-germany-citing-high-costs-and-chinese"
+          ],
+          [
+            "WLNS (via Yahoo Finance) · Ford to close German car plant",
+            "https://finance.yahoo.com/economy/policy/articles/ford-close-german-car-plant-235327925.html"
+          ],
+          [
+            "International Business Times · Ford to stop making cars in Germany after a century",
+            "https://www.ibtimes.com/ford-end-car-production-germany-cologne-2028-3810358"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "It was announced on Tuesday 1 December, as the choice for 2027",
+          "Its name is Aqua Splash, and its official code is 14-4812",
+          "It takes over from Cloud Dancer, a soft white chosen for 2026"
+        ],
+        "options": [
+          "Pantone names its Colour of the Year",
+          "A sports drink launches a new flavour",
+          "A cruise company names its newest ship",
+          "Crayola adds a new crayon to its box"
+        ],
+        "correct": 0,
+        "why": "It was: Pantone naming its Colour of the Year. Pantone is an American company whose numbered colour codes are used by designers all over the world, and every year it picks one shade to sum up the mood of the year ahead. For 2027 it chose Aqua Splash, a watery blue-green that it says stands for calm, freshness and a wish to reconnect with nature in a very digital world. The choice follows two quieter shades: Cloud Dancer, a white, for 2026, and Mocha Mousse, a soft brown, for 2025. The colour of the year often turns up afterwards in clothes, furniture and products.",
+        "sources": [
+          [
+            "NPR (via WLRN) · Pantone waves in Aqua Splash as Color of the Year 2027",
+            "https://www.wlrn.org/npr-breaking-news/2026-12-01/pantone-waves-in-aqua-splash-as-color-of-the-year-2027"
+          ],
+          [
+            "ABC News (Australia) · Water-borne blue-green hue is 2027 Pantone colour of the year",
+            "https://www.abc.net.au/news/2026-12-02/pantone-colour-of-the-year-is-aqua-splash/107450142"
+          ],
+          [
+            "TIME · Why ‘Aqua Splash’ is Pantone’s 2027 Color of the Year",
+            "https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/"
+          ],
+          [
+            "Deseret News · Pantone chooses Aqua Splash for 2027 color of the year",
+            "https://www.deseret.com/entertainment/2026/12/01/pantone-chooses-aqua-splash-for-2027-color-of-the-year/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Bougainville, an island region of Papua New Guinea in the South Pacific, and its hope of becoming a country: put these in order, earliest first.",
+        "items": [
+          "Papua New Guinea’s parliament votes against Bougainville’s independence",
+          "A peace agreement promises Bougainville a vote on independence",
+          "The year Bougainville’s leaders have set as their target for full independence",
+          "Bougainville holds its vote, and 97.7% choose independence"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: the peace agreement (2001), the independence vote (2019), Papua New Guinea’s parliament saying no (Wednesday 2 December 2026), and then the leaders’ target year for independence (2030). The 2001 agreement, which ended years of conflict, promised Bougainville a vote, and in 2019 almost everyone voted to leave Papua New Guinea. But that vote was not binding: three-quarters of Papua New Guinea’s MPs had to agree, and on 2 December only 25 voted yes and 81 voted no. Prime Minister James Marape has instead offered 15 years of greater self-government before parliament looks at the question again, while Bougainville’s leaders say they still aim for full independence by 2030.",
+        "sources": [
+          [
+            "Reuters (via Free Malaysia Today) · Papua New Guinea’s parliament votes against Bougainville independence",
+            "https://www.freemalaysiatoday.com/category/world/2026/12/02/papua-new-guinea-s-parliament-votes-against-bougainville-independence"
+          ],
+          [
+            "AAP (via Yahoo News Australia) · PNG votes down attempt for Bougainville independence",
+            "https://au.news.yahoo.com/png-votes-down-attempt-bougainville-033635904.html"
+          ],
+          [
+            "The Brief · Papua New Guinea’s parliament rejects Bougainville independence motion",
+            "https://www.thebrief.news/en/standard/article/49343/papua-new-guineas-parliament-rejects-bougainville-independence-motion"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Tuesday 1 December Oxford University Press, which publishes the Oxford English Dictionary, named “slopaganda” its word of the year for 2026. What does it mean?",
+        "options": [
+          "Low-quality propaganda made with artificial intelligence (AI) and spread widely online, especially on social media",
+          "Messy, careless handwriting",
+          "Food waste from restaurants that is turned into animal feed",
+          "A political speech that goes on for far too long"
+        ],
+        "correct": 0,
+        "why": "It means low-quality propaganda made with AI and shared widely online. The word joins “slop”, a name people use for cheap, low-quality content churned out by AI, with “propaganda”, which means information used to push a cause or opinion. Oxford said use of the word shot up this year, reflecting growing worry about AI being used to make emotional, persuasive posts. The winner was picked from a shortlist that also included “doomerism”, “microdrama” and “post-literate”, using language data, public comment and a public vote. Last year’s Oxford word was “rage bait”.",
+        "sources": [
+          [
+            "Al Jazeera · ‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
+            "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence"
+          ],
+          [
+            "Yahoo News · Oxford’s 2026 Word of the Year is ‘slopaganda.’ Here’s what it means.",
+            "https://www.yahoo.com/news/world/article/oxfords-2026-word-of-the-year-is-slopaganda-heres-what-it-means-230700477.html"
+          ],
+          [
+            "USA Today (via Yahoo News) · ‘Slopaganda’ is Oxford’s Word of the Year 2026. What does it mean?",
+            "https://www.yahoo.com/news/us/articles/slopaganda-oxfords-word-2026-does-044520374.html"
+          ]
+        ]
+      }
+    ]
   }
 ]
