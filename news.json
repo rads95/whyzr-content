@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-02T01:45:00Z",
+ "updated": "2026-12-02T07:47:00Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-02T05:01:00Z",
+   "title": "Major League Baseball locks out players in salary cap dispute",
+   "why": "Major League Baseball locked out its players at 05:01 GMT on Wednesday after their labour agreement expired without a deal. Owners want a salary cap and floor, proposing $258.2 million and $180.2 million from 2028; the players' union rejects a cap. Trades and signings are frozen.",
+   "matters": "No games are lost yet, but a long dispute could hit spring training and the 2027 season.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-baseball-braces-for-work-stoppage-as-deadline-arrives"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
+    },
+    {
+     "name": "Yahoo Sports (Dallas Express)",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-announces-lockout-salary-cap-060106641.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-02T03:00:00Z",
+   "title": "Papua New Guinea's parliament rejects Bougainville's bid for independence",
+   "why": "Papua New Guinea's parliament voted 81 to 25 on Wednesday against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence; three-quarters of MPs were needed. Prime Minister James Marape proposed 15 years of self-government before revisiting the question. Bougainville's leaders have said they may declare independence anyway.",
+   "matters": "A 2001 peace deal that ended a civil war on the islands, which killed about 15,000 people, promised this referendum.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261201-png-holds-landmark-vote-on-bougainville-independence"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-02T03:00:00Z",
+   "title": "Early-summer heatwave to push all mainland Australian states to 40C",
+   "why": "Australia's first heatwave of summer is expected to bring 40C to every mainland state this week, and up to 46C in the interior. The Bureau of Meteorology issued an extreme heatwave warning for Sydney, where western suburbs may pass 40C on Friday. Tasmania is largely spared.",
+   "matters": "Officials warn older people, children and pregnant women to stay cool and drink water, as extreme heat can kill.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628"
+    },
+    {
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/australia/australia-weather-major-heatwave-to-send-temperatures-soaring-in-all-mainland-states-c-23240317"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261202/b611c73654e54b70a5152b9084a2131b/c.html"
+    }
+   ]
+  },
   {
    "section": "money",
    "lead": true,
@@ -25,6 +93,27 @@
   },
   {
    "section": "world",
+   "published": "2026-12-01T22:00:00Z",
+   "title": "US House votes 419-4 for new bill on Epstein files",
+   "why": "The US House of Representatives passed the Epstein Files Transparency Act II on Tuesday by 419 votes to 4. It would let victims, state prosecutors and lawmakers sue the Justice Department over withheld records. The department says it obeyed the 2025 law and calls the bill \"deeply flawed\".",
+   "matters": "It needs Senate approval and President Trump's signature to become law.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/world/us-house-approves-bill-to-force-release-of-more-epstein-files-3014841"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "published": "2026-12-01T20:30:00Z",
    "title": "Saudi Arabia and Qatar sign defence cooperation agreement",
    "why": "Saudi Arabia and Qatar signed a defence cooperation agreement on Tuesday, Saudi Defence Minister Prince Khalid bin Salman said, after meeting Qatar's defence minister in Riyadh. No details of its terms were published. It comes amid Saudi Arabia's conflict with Yemen's Houthis and wider tension involving Iran.",
@@ -40,6 +129,29 @@
     {
      "name": "Arab News Pakistan",
      "url": "https://www.arabnews.pk/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3008691"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-01T18:00:00Z",
+   "title": "Migrant boat from Senegal capsizes off Mauritania, many feared dead",
+   "why": "A boat carrying hundreds of migrants from Bargny, near Senegal's capital Dakar, capsized near Nouadhibou in Mauritania while heading for Spain's Canary Islands. Local officials give differing tolls: the mayor says at least 50 died, and an official in his office told Reuters at least 100.",
+   "matters": "Senegal's president has vowed to crack down on smugglers; crossings to the Canaries have risen sharply this year.",
+   "sources": [
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+    },
+    {
+     "name": "Baird Maritime (Reuters)",
+     "url": "https://bairdmaritime.com/security/incidents/piracy/europe-bound-boat-carrying-illegal-migrants-from-senegal-capsizes-off-mauritania-at-least-100-dead"
     }
    ]
   },
@@ -88,8 +200,8 @@
   {
    "section": "tech",
    "published": "2026-12-01T14:30:00Z",
-   "title": "Nvidia chief Jensen Huang questioned by US lawmakers behind closed doors",
-   "why": "Nvidia chief executive Jensen Huang was questioned for more than eight hours on Tuesday by two US House committees over how advanced chips reached China and his relationship with a woman US officials suspect of spying. Huang says he never shared sensitive information and Nvidia obeys export rules.",
+   "title": "Lawmakers accuse Nvidia chief of ‘willful blindness’ after closed-door questioning",
+   "why": "After questioning Nvidia boss Jensen Huang for about 11 hours on Tuesday, House Foreign Affairs chairman Brian Mast said Huang showed \"a willful blindness\" to national security risks from his chips. Huang says he never shared sensitive information and does not believe the woman officials suspect is a spy.",
    "matters": "Nvidia makes most of the chips that power today's AI, so its dealings with China matter to governments worldwide.",
    "sources": [
     {
@@ -97,14 +209,19 @@
      "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1202/1601390-nvidia-huang-congress/"
     },
     {
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
     }
-   ]
+   ],
+   "changed": "Updated: committee chairmen accused Huang of “willful blindness” after the hearing"
   },
   {
    "section": "world",
@@ -259,8 +376,8 @@
    "section": "tech",
    "published": "2026-12-01T00:30:00Z",
    "title": "Canada says hackers using AI tools got into government networks",
-   "why": "Canada's government said on Monday it had detected unauthorised activity in its networks over several weeks, apparently by attackers using AI-enabled tools. Some public websites may go offline while security fixes are made. Foreign Minister Anita Anand said an export-permit system was breached and has been restored.",
-   "matters": "Officials have not named the attackers; Britain's prime minister blamed AI tools for a government cyberattack there last week.",
+   "why": "Canada says attackers apparently using AI-enabled tools got into government networks over several weeks. Foreign Minister Anita Anand said a breach of the NEXCOL export-permit system affected about 125,000 documents and some 4,600 people and organisations; the system was restored on 28 November. The attackers have not been named.",
+   "matters": "Britain's prime minister blamed AI tools for a government cyberattack there last week.",
    "sources": [
     {
      "name": "AP (via Yahoo News)",
@@ -272,9 +389,14 @@
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+     "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+    },
+    {
+     "name": "Yahoo Finance (Canadian Press)",
+     "url": "https://ca.finance.yahoo.com/news/export-data-breach-affected-4-232943589.html"
     }
-   ]
+   ],
+   "changed": "Updated: the minister said about 125,000 documents were affected"
   },
   {
    "section": "health",
@@ -370,7 +492,7 @@
    "developing": true,
    "published": "2026-11-30T21:00:00Z",
    "title": "Man presumed dead as storm floods Southern California",
-   "why": "A powerful storm dropped more than 5 inches of rain on parts of Southern California by Tuesday, forcing rescues from floodwater. Officials say a 72-year-old man is presumed dead after a debris flow hit his home in Lake Sherwood, Ventura County. About 217 Los Angeles properties were under evacuation orders.",
+   "why": "A storm dropped more than 220mm of rain on parts of Ventura County, forcing rescues. Officials say a 72-year-old man is presumed dead after a debris flow hit his home in Lake Sherwood. Los Angeles Mayor Karen Bass says the heaviest rain has passed; San Diego faces flash flood warnings.",
    "matters": "Hillsides stripped by recent wildfires can turn heavy rain into fast-moving mudslides.",
    "sources": [
     {
@@ -392,9 +514,13 @@
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/"
     }
    ],
-   "changed": "Updated: a man is presumed dead after a debris flow in Ventura County",
+   "changed": "Updated: Los Angeles says the heaviest rain has passed; warnings move south to San Diego",
    "serious": true
   },
   {
@@ -557,74 +683,28 @@
   },
   {
    "section": "world",
-   "published": "2026-11-30T04:36:00Z",
-   "title": "Estonia closes its road border with Russia for at least six months",
-   "why": "Estonia's road and pedestrian crossings with Russia, including at Narva, close at 17:00 GMT on Monday 30 November, leaving only a freight rail link. Estonia says Russia's military intelligence ordered a foiled arson attack on a drone maker near Tallinn this month; Moscow denies it.",
-   "matters": "About 760,000 crossings were made this year, mostly at Narva, a largely Russian-speaking town, public broadcaster ERR reports.",
+   "developing": true,
+   "changed": "Updated: Xi said the two sides reached \"important\" agreements",
+   "published": "2026-11-30T03:25:00Z",
+   "title": "Xi says China and North Korea reached ‘important’ agreements during Kim visit",
+   "why": "China's Xi Jinping said he and North Korea's Kim Jong Un reached \"important\" agreements in Beijing on keeping up high-level contacts, practical cooperation, trade and cross-border infrastructure, Chinese state media report. Kim called ties with China his country's \"first strategic task\". State media readouts did not mention nuclear weapons.",
+   "matters": "It is a North Korean leader's first state visit to China since 1982; Seoul expects Kim home on 3 December.",
    "sources": [
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+     "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
     },
     {
-     "name": "ERR News",
-     "url": "https://news.err.ee/1610196794/estonia-to-close-border-crossings-with-russia-after-gru-linked-sabotage-attacks"
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: North Korean state media reported what the two leaders agreed",
-   "published": "2026-11-30T03:25:00Z",
-   "title": "Xi and Kim agree to jointly defend sovereignty and security",
-   "why": "China's Xi Jinping and North Korea's Kim Jong Un agreed in Beijing on Tuesday to jointly defend their countries' sovereignty and security, North Korean state media say. State media did not mention North Korea's nuclear weapons. It is a North Korean leader's first state visit to China in 44 years.",
-   "matters": "It is the first state visit to China by a North Korean leader since 1982, and comes before an expected Xi-Trump meeting.",
-   "sources": [
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-    },
-    {
-     "name": "Korea Times (Yonhap)",
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna"
-    },
-    {
-     "name": "Dawn (AFP)",
-     "url": "https://www.dawn.com/news/2048311/xi-jinping-tells-north-koreas-kim-jong-un-he-has-chinas-steadfast-support"
-    },
-    {
-     "name": "CTV News (AP)",
-     "url": "https://www.ctvnews.ca/world/article/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit-to-china/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-11-30T03:07:00Z",
-   "title": "Magnitude 7.4 earthquake off Alaska brings brief tsunami warning",
-   "why": "A magnitude 7.4 earthquake struck the Bering Sea about 290km east-southeast of Attu Station, in Alaska's Aleutian Islands, on Sunday evening, the US Geological Survey says. A tsunami warning for parts of the Aleutian and Pribilof islands was lifted within about two hours. No damage was reported.",
-   "matters": "Tsunami sirens sounded by mistake in parts of Washington state; officials there say they will review their procedures.",
-   "sources": [
-    {
-     "name": "i24NEWS",
-     "url": "https://www.i24news.tv/en/news/international/americas/artc-magnitude-7-4-earthquake-off-alaska-triggers-tsunami-warning"
-    },
-    {
-     "name": "Newsweek",
-     "url": "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
-    },
-    {
-     "name": "MassLive (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/articles/7-4-magnitude-earthquake-hits-114637661.html"
     }
    ]
   },
@@ -653,33 +733,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Duterte pleaded not guilty on the trial's first day",
-   "published": "2026-11-29T03:20:00Z",
-   "title": "Duterte pleads not guilty as his drug-war trial opens at The Hague",
-   "why": "Former Philippine president Rodrigo Duterte, 81, pleaded not guilty on Monday to three counts of crimes against humanity at the International Criminal Court in The Hague, over killings in his anti-drug campaign. Prosecutors have picked 84 alleged murders as examples; the trial is expected to run into 2027.",
-   "matters": "Police counted about 6,200 deaths in drug operations; rights groups estimate 20,000 to 30,000 people were killed.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-duterte-rejects-crimes-against-humanity-charges-at-landmark-icc-trial"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story/"
-    },
-    {
-     "name": "International Criminal Court",
-     "url": "https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026"
     }
    ]
   },
