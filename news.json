@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-02T07:47:00Z",
+ "updated": "2026-12-02T13:43:00Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-02T12:00:00Z",
+   "title": "More world records fall on day two of swimming worlds in Beijing",
+   "why": "Five more world records fell on Wednesday at the short-course world championships in Beijing, NBC Sports reports, making ten in two days. They include South Africa's Pieter Coetzé in the 100m backstroke (47.89), America's Claire Curzan (53.63) and China's Tang Qianting in the 100m breaststroke (1:02.17).",
+   "sources": [
+    {
+     "name": "AP (via Medicine Hat News)",
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/02/american-claire-curzan-sets-world-record-in-womens-100-meter-backstroke-at-short-course-worlds/"
+    },
+    {
+     "name": "NBC Sports (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/general/articles/claire-curzan-van-mathias-add-122847051.html"
+    },
+    {
+     "name": "Swimming World",
+     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-championships-day-2-womens-finals-live-action/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-02T09:00:00Z",
+   "title": "Erdoğan welcomes Trump's offer of F-35 jets to Turkey",
+   "why": "US President Donald Trump said on Tuesday that Turkey had agreed to give up its Russian-made S-400 air defence system so it can buy US F-35 fighter jets. President Recep Tayyip Erdoğan called it \"good news\" but has not confirmed the S-400 move.",
+   "matters": "Turkey, a NATO member, was removed from the F-35 programme in 2019 after buying the Russian system.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+    },
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/politics/diplomacy/erdogan-welcomes-trumps-decision-to-provide-f-35-jets"
+    },
+    {
+     "name": "Air & Space Forces Magazine",
+     "url": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-02T05:01:00Z",
@@ -71,7 +112,6 @@
   },
   {
    "section": "money",
-   "lead": true,
    "published": "2026-12-01T23:30:00Z",
    "title": "Warren Buffett, investor who built Berkshire Hathaway, dies at 96",
    "why": "US investor Warren Buffett died on Tuesday aged 96, Berkshire Hathaway announced. He took control of the struggling textile maker in 1965 and built it into one of the world's largest companies. He stepped down as chief executive in 2025 and pledged most of his fortune to charity.",
@@ -137,10 +177,22 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-01T18:00:00Z",
-   "title": "Migrant boat from Senegal capsizes off Mauritania, many feared dead",
-   "why": "A boat carrying hundreds of migrants from Bargny, near Senegal's capital Dakar, capsized near Nouadhibou in Mauritania while heading for Spain's Canary Islands. Local officials give differing tolls: the mayor says at least 50 died, and an official in his office told Reuters at least 100.",
+   "title": "At least 224 dead after migrant boat capsizes off Mauritania, official says",
+   "why": "A boat carrying migrants from Bargny, near Senegal's capital Dakar, capsized near Nouadhibou in Mauritania while heading for Spain's Canary Islands. An official in Bargny's mayor's office told the BBC at least 224 of the 395 people on board died and 171 survived. Earlier local tolls were lower.",
    "matters": "Senegal's president has vowed to crack down on smugglers; crossings to the Canaries have risen sharply this year.",
    "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
+    },
+    {
+     "name": "InfoMigrants (DW)",
+     "url": "https://www.infomigrants.net/en/post/75062/mauritania-dozens-killed-as-migrant-boat-capsize"
+    },
+    {
+     "name": "DNE Africa",
+     "url": "https://africa.dailynewsegypt.com/senegal-migrant-boat-mauritania/"
+    },
     {
      "name": "ABC News (AP)",
      "url": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397"
@@ -152,6 +204,29 @@
     {
      "name": "Baird Maritime (Reuters)",
      "url": "https://bairdmaritime.com/security/incidents/piracy/europe-bound-boat-carrying-illegal-migrants-from-senegal-capsizes-off-mauritania-at-least-100-dead"
+    }
+   ],
+   "changed": "Updated: an official now says at least 224 people died"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-01T18:00:00Z",
+   "title": "Hezbollah supporters block Beirut roads after explosives case sent to court",
+   "why": "Lebanon's cabinet on Tuesday referred 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, a state security court whose rulings are final. Hundreds of supporters blocked roads around Beirut, including the airport road. The army says a soldier died after being run over; the driver was arrested.",
+   "matters": "It is the Lebanese government's first such legal step against Hezbollah, which it wants to disarm.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"
+    },
+    {
+     "name": "Reuters (via Cyprus Mail)",
+     "url": "https://cyprus-mail.com/2026/12/02/hezbollah-supporters-block-beirut-roads-over-explosives-case"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/middle-east/levant-turkey/artc-hezbollah-supporters-block-beirut-roads-after-cabinet-refers-explosives-smuggling-case-to-court"
     }
    ]
   },
@@ -305,6 +380,33 @@
     {
      "name": "Investing.com (Reuters)",
      "url": "https://www.investing.com/news/stock-market-news/ford-to-end-auto-production-at-cologne-factory-in-mid2028-source-says-5057841"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "published": "2026-12-01T11:36:00Z",
+   "title": "Iran says tankers hit mines in Strait of Hormuz; US disputes it",
+   "why": "Iran's Revolutionary Guards say five tankers hit mines on Tuesday and caught fire while using routes Iran calls unauthorised; Iran's navy reported another early on Wednesday. A US official told ABC News no ships had been struck. The claims have not been independently verified.",
+   "matters": "Oil prices rose sharply on Tuesday after the Guards' claims, as traders weighed the risk to shipping.",
+   "sources": [
+    {
+     "name": "Reuters (via gCaptain)",
+     "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
     }
    ]
   },
@@ -569,6 +671,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-11-30T17:00:00Z",
+   "title": "Estonia closes its road border with Russia over alleged sabotage",
+   "why": "Estonia shut all its road crossings with Russia between Monday evening and Tuesday for at least six months. Its security service blames Russian intelligence for a foiled arson attempt on a drone factory near Tallinn and an earlier attack. The Kremlin denies involvement; Moscow called it a \"new Iron Curtain\".",
+   "matters": "Families and businesses in border towns such as Narva lose their direct route to Russia; rail freight continues.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+    },
+    {
+     "name": "AP (via PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/01/estonia-closes-road-border-crossings-Russia/3421796111869/"
+    }
+   ]
+  },
+  {
    "section": "tech",
    "published": "2026-11-30T15:00:00Z",
    "title": "Anthropic delays its next AI model by six weeks over safety",
@@ -608,49 +731,6 @@
     {
      "name": "Reuters (via ThePrint)",
      "url": "https://theprint.in/world/bolivia-orders-military-deployment-as-nationwide-strikes-kick-off/3113560/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: the court upheld his five-year prison sentence",
-   "published": "2026-11-30T13:02:00Z",
-   "title": "Sarkozy loses appeal and keeps five-year sentence over Libyan funding",
-   "why": "A Paris appeal court on Monday upheld former French president Nicolas Sarkozy's conviction for criminal conspiracy over seeking Libyan money for his 2007 campaign, with a five-year prison term, a €100,000 fine and a five-year voting ban. He will not return to prison while he appeals to France's highest court.",
-   "matters": "Sarkozy denies wrongdoing; the Court of Cassation could take a year or more to rule.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "changed": "Updated: shares opened 24% above the offer price",
-   "published": "2026-11-30T12:00:00Z",
-   "title": "Nigeria's Dangote refinery shares jump 24% on first trading day",
-   "why": "Shares in Nigeria's Dangote oil refinery opened at 650 naira on the Nigerian Exchange on Tuesday, 24% above the 525-naira offer price, and rose as high as about 680 naira, AFP reports. The share sale raised more than $2 billion, Africa's largest initial public offering.",
-   "sources": [
-    {
-     "name": "Yahoo Finance (AFP)",
-     "url": "https://uk.finance.yahoo.com/news/nigerias-dangote-shares-soar-historic-122827977.html"
-    },
-    {
-     "name": "BusinessDay",
-     "url": "https://businessday.ng/news/article/dangote-refinery-shares-open-at-n650-23-8-above-ipo-price"
-    },
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/01/shares-in-dangote-refinery-begin-trading-on-nigerian-exchange/"
     }
    ]
   },
