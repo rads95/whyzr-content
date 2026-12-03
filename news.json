@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-03T01:45:00Z",
+ "updated": "2026-12-03T07:51:00Z",
  "items": [
+  {
+   "section": "climate",
+   "published": "2026-12-03T07:00:00Z",
+   "title": "UN says strongest El Niño on record will last into 2027",
+   "why": "The World Meteorological Organization said on 3 December that the current El Niño, the strongest since records began in 1950, is near its peak and almost certain to last until March 2027. Pacific sea temperatures are forecast at a record 3.6°C above normal.",
+   "matters": "El Niño shifts rain and heat worldwide; UN food agencies estimate 49 million more people could face hunger by end-2027.",
+   "sources": [
+    {
+     "name": "WMO",
+     "url": "https://public.wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+    },
+    {
+     "name": "Reuters (via WIFC)",
+     "url": "https://wifc.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
+    },
+    {
+     "name": "AFP (via Gulf News)",
+     "url": "https://gulfnews.com/world/europe/strongest-el-ni%C3%B1o-on-record-set-to-peak-in-december-and-january-un-warns-1.500769806"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://infobae.com/america/agencias/2026/12/03/la-omm-preve-que-el-nino-mas-intenso-desde-1950-se-prolongue-hasta-marzo-de-2027"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-03T05:01:00Z",
+   "title": "About a third of Americans skipped needed care over cost, poll finds",
+   "why": "A West Health-Gallup survey of 21,772 US adults, released on 3 December, found about a third had gone without needed care in the previous three months because of cost. Nearly half (49%) said they had cut back on necessities such as food or fuel to pay for care.",
+   "matters": "Uninsured adults were the most likely to go without care, the survey found.",
+   "sources": [
+    {
+     "name": "AP (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/politics/2026/12/03/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/health/health-news/healthcare-medicine-costs-us-food-gas-gallup-poll-rcna612455"
+    },
+    {
+     "name": "Gallup",
+     "url": "https://news.gallup.com/poll/716444/residents-struggle-afford-healthcare.aspx"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-03T05:00:00Z",
+   "title": "Hong Kong records its hottest December day since records began in 1884",
+   "why": "The Hong Kong Observatory recorded 28.9C at its Tsim Sha Tsui headquarters at 1pm on Thursday 3 December, beating the previous December high of 28.7C. The Observatory blamed sunny skies, weak winds and a subtropical ridge holding back cooler northern air.",
+   "sources": [
+    {
+     "name": "Hong Kong Free Press",
+     "url": "https://hongkongfp.com/2026/12/03/hong-kong-logs-highest-ever-december-temperature-at-28-9-degrees-celsius/"
+    },
+    {
+     "name": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/news/article/350345/Hong-Kong-breaks-December-temperature-record-as-mercury-hits-289C"
+    },
+    {
+     "name": "Dimsum Daily",
+     "url": "https://www.dimsumdaily.hk/hong-kong-hits-record-december-high-of-28-9c/"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-03T04:10:00Z",
+   "title": "UNESCO adds North Korea's taekwondo to its intangible heritage list",
+   "why": "A UNESCO committee meeting in Xiamen, China, inscribed North Korea's 'Taekwon-Do, traditional martial art' on its heritage list on 3 December, the country's sixth entry. South Korea had hoped for a joint listing; its heritage agency says it will pursue its own.",
+   "sources": [
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/sports/north-korea-gets-unesco-intangible-heritage-inscription-for-taekwondo/13004393"
+    },
+    {
+     "name": "Kyunghyang Shinmun",
+     "url": "https://www.khan.co.kr/en/article/202612031310047/"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/politics/2026/12/03/north-korea-wins-solo-unesco-listing-for-taekwondo"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-03T03:15:00Z",
+   "title": "BHP and Lundin approve $8.7 billion copper mine in Argentina",
+   "why": "Mining companies BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña copper, gold and silver project on the Argentina–Chile border. Production is due in the second half of 2030, averaging about 200,000 tonnes of copper a year at first. The cost is 22% above earlier estimates.",
+   "matters": "Copper is essential for power grids, electric cars and data centres, and new mines are scarce.",
+   "sources": [
+    {
+     "name": "Lundin Mining (statement)",
+     "url": "https://www.prnewswire.co.uk/news-releases/lundin-mining-and-bhp-sanction-vicuna-stage-1-construction-activities-to-ramp-up-in-the-first-quarter-of-2027-302956189.html"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/bhp-lundin-mining-approve-87-bln-first-stage-of-vicuna-copper-project-5063145"
+    },
+    {
+     "name": "International Mining",
+     "url": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T03:00:00Z",
+   "title": "Malaysian court acquits ex-prime minister Muhyiddin of sedition after royal pardon",
+   "why": "Kuala Lumpur's High Court acquitted former Malaysian prime minister Muhyiddin Yassin on Thursday of sedition over 2024 remarks about the then king. Prosecutors withdrew the charge after the Sultan of Pahang pardoned him, and the judge granted a full acquittal.",
+   "sources": [
+    {
+     "name": "Free Malaysia Today",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/03/muhyiddin-acquitted-of-sedition-charge"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/03/muhyiddin-acquitted-of-sedition-charge-following-pahang-sultan039s-pardon"
+    },
+    {
+     "name": "Malaysiakini",
+     "url": "https://www.malaysiakini.com/news/890403-court-acquits-muhyiddin-of-sedition-after-pahang-sultans-pardon"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T01:00:00Z",
+   "title": "South Korea's top court upholds former first lady's five-year sentence",
+   "why": "South Korea's Supreme Court on Thursday upheld a five-year prison term for Kim Keon Hee, wife of ousted President Yoon Suk Yeol, for accepting luxury gifts, including jewellery and a Dior handbag, in return for favours such as government posts. It adds to a four-year sentence upheld last month.",
+   "matters": "Her husband, former President Yoon, has been sentenced to life in prison for rebellion and is appealing.",
+   "sources": [
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104"
+    },
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/south-korea-s-top-court-upholds-ex-first-lady-s-5-year-jail-term"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/supreme-court-upholds-kim-keon-hees-fiveyear-sentence-for-taking-bribes/13004138"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-02T22:59:00Z",
+   "title": "Four hurt as debris from intercepted Houthi missile hits Riyadh tower",
+   "why": "Saudi Civil Defence says four people, two Saudis and two Egyptians, were hurt early on Thursday when debris from an intercepted cruise missile fell on an office tower in Saudi Arabia's capital, Riyadh. The Saudi-led coalition says the missile was fired by Yemen's Houthis.",
+   "matters": "Fighting between Saudi Arabia and the Houthis has intensified since Yemen's war reignited in July.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3015004"
+    },
+    {
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/gulf/saudi/four-injured-as-debris-from-intercepted-houthi-cruise-missile-hits-riyadh-office-tower-1.500769556"
+    }
+   ],
+   "serious": true
+  },
   {
    "section": "sport",
    "published": "2026-12-02T21:00:00Z",
@@ -67,6 +237,90 @@
   },
   {
    "section": "world",
+   "published": "2026-12-02T17:00:00Z",
+   "title": "Lebanon extradites former Assad adviser to France over 2013 chemical attacks",
+   "why": "Lebanon handed Bassam al-Hassan, a former security adviser to Syria's ousted president Bashar al-Assad, to France on Wednesday. French prosecutors say he is suspected of complicity in crimes against humanity and war crimes over the 2013 sarin attacks near Damascus. He has not publicly responded.",
+   "matters": "The US estimates the 2013 attacks killed more than 1,400 people, including over 400 children.",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/03/assad-general-wanted-over-chemical-attacks-extradited-from-lebanon-to-france/"
+    },
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/middle-east/syrian-ex-general-accused-over-chemical-weapons-use-held-in-france-3014941"
+    }
+   ],
+   "serious": true
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-02T17:00:00Z",
+   "title": "Grammy-winning songwriter Kamille will represent the UK at Eurovision 2027",
+   "why": "The BBC announced on 2 December that Kamille, the South London writer behind Little Mix's 'Shout Out to My Ex', will sing for the UK in Burgas, Bulgaria, in May. Her song, which she wrote herself, has not yet been released.",
+   "matters": "The UK finished last in 2026 with one point, and has now picked an established hit-maker.",
+   "sources": [
+    {
+     "name": "Eurovision Song Contest (EBU)",
+     "url": "https://www.eurovision.com/stories/kamille-will-represent-united-kingdom-in-burgas/"
+    },
+    {
+     "name": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/kamille-eurovision-2027-uk-entry-song/"
+    },
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/02/eurovision-song-contest-2027-uk-act-kamille/"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-02T16:14:00Z",
+   "title": "Bad Bunny is Spotify's most-streamed artist of 2026, a record fifth time",
+   "why": "Spotify's yearly Wrapped round-up, released on 2 December, says the Puerto Rican singer drew more than 19.5 billion streams this year. His 2025 album 'DeBÍ TiRAR MáS FOToS' was the most-streamed album worldwide; Drake, Taylor Swift, The Weeknd and BTS followed him.",
+   "sources": [
+    {
+     "name": "Spotify",
+     "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Entertainment_News/Music/2026/12/02/spotify-wrapped-top-artists-most-streamed/3101796226209/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/pop-culture/music/spotify-wrapped-2026-new-features-top-artists-rcna612100"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-02T15:55:00Z",
+   "title": "UK Parliament bans smart glasses and other camera wearables from Westminster",
+   "why": "From 7 December, camera-enabled wearables, including smart glasses, camera pin badges and some earbuds, will be banned on the parliamentary estate in London, a spokesperson said on 2 December. Phones and current smartwatches are not affected, and exemptions may be given on medical or disability grounds.",
+   "matters": "Critics say such glasses can film people without their knowledge; Wales's parliament already bans them from its chamber.",
+   "sources": [
+    {
+     "name": "Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2643554/britain-bans-smart-glasses-from-parliament"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261203-uk-parliament-bans-smart-glasses-on-its-grounds"
+    },
+    {
+     "name": "Yahoo News (BBC)",
+     "url": "https://www.yahoo.com/news/world/articles/smart-glasses-banned-parliament-over-143142989.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "published": "2026-12-02T15:00:00Z",
    "title": "Trump declares Syria eligible for US military aid",
    "why": "US President Donald Trump has declared Syria eligible for US military assistance, in a determination signed on 20 November and published on Wednesday. It does not say what aid might be given, and Congress must approve any sales. Syria's foreign ministry called it an \"important development\".",
@@ -107,27 +361,77 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-02T10:00:00Z",
-   "title": "Russian strikes kill at least 17 across Ukraine, officials say",
-   "why": "Russian missiles and drones hit Kyiv, Kharkiv and other cities on Wednesday, a day after a deadly daytime attack on the capital. AP counts 17 dead, citing officials, including six at a Kharkiv bus station; Ukraine's interior minister later put the toll at 24. Germany's embassy in Kyiv was damaged.",
-   "matters": "Ukraine's deputy energy minister says the strikes cut power to consumers in eight regions as winter begins.",
+   "section": "science",
+   "published": "2026-12-02T11:00:00Z",
+   "title": "Gaia space telescope maps nearly 2 billion stars, finds 23 black holes",
+   "why": "The European Space Agency released Gaia's fourth data catalogue on 2 December, built from 1.5 trillion observations of about 2.8 billion stars and other objects. It reveals 23 new dormant black holes, the nearest about 650 light-years away, and thousands of possible giant planets.",
+   "matters": "The free catalogue gives scientists everywhere the most detailed 3D map of our galaxy so far.",
    "sources": [
     {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
+     "name": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
     },
+    {
+     "name": "AP (via Phys.org)",
+     "url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
+    },
+    {
+     "name": "National Geographic",
+     "url": "https://www.nationalgeographic.com/science/article/gaia-esa-star-map-black-holes-exoplanets"
+    },
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "changed": "Updated: the interior minister says at least 24 were killed; Kyiv's toll rose to 10",
+   "published": "2026-12-02T10:00:00Z",
+   "title": "Russian strikes kill at least 24 across Ukraine, officials say",
+   "why": "Russian missiles and drones hit Kyiv, Kharkiv, Zaporizhzhia and other cities on Wednesday, killing at least 24 people, Ukraine's interior minister says. Officials say 10 died in Kyiv and six at a Kharkiv bus station; Zaporizhzhia's toll rose to five on Thursday. Germany's embassy in Kyiv was damaged.",
+   "matters": "Ukraine's energy ministry says the strikes cut power in eight regions as winter begins.",
+   "sources": [
     {
      "name": "Al Jazeera (AFP)",
      "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
     },
     {
+     "name": "RFE/RL",
+     "url": "https://rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html"
+    },
+    {
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1246400.html"
+    },
+    {
      "name": "ZMINA",
      "url": "https://zmina.info/en/news-en/russian-attacks-kill-at-least-25-in-kyiv-kharkiv-zaporizhzhia-and-other-cities-on-2-december/"
     }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-02T10:00:00Z",
+   "title": "Roadside bomb kills children in Pakistan's Bannu, officials say",
+   "why": "A roadside bomb exploded as rickshaws carrying schoolchildren passed in Bannu, in north-west Pakistan, on Wednesday. Officials say at least three people were killed, including children, and at least 17 injured. Security sources blamed the banned Pakistani Taliban (TTP); no group has claimed it.",
+   "sources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/world/three-children-killed-in-blast-in-pakistan-authorities-say-3014911"
+    },
+    {
+     "name": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2643512/three-children-killed-10-injured-in-ied-blast-in-bannu"
+    }
    ],
-   "changed": "Updated: new strikes on Wednesday killed at least 17 people across Ukraine"
+   "serious": true
   },
   {
    "section": "world",
@@ -147,6 +451,26 @@
     {
      "name": "Air & Space Forces Magazine",
      "url": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-02T08:32:00Z",
+   "title": "US parents sue Google to take Gemini AI out of school products",
+   "why": "Parents from eight US states filed a proposed class action in a federal court in Marshall, Texas, on 1 December. They seek no money but want Gemini removed from Google's education tools, or switched on only with parental consent. Google says schools control classroom technology.",
+   "sources": [
+    {
+     "name": "GovTech (Bloomberg)",
+     "url": "https://www.govtech.com/education/k-12/parents-sue-google-to-disable-gemini-on-school-devices"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
     }
    ]
   },
@@ -291,22 +615,27 @@
   },
   {
    "section": "world",
+   "changed": "Updated: the Senate passed the bill unanimously; it now goes to President Trump",
    "published": "2026-12-01T22:00:00Z",
-   "title": "US House votes 419-4 for new bill on Epstein files",
-   "why": "The US House of Representatives passed the Epstein Files Transparency Act II on Tuesday by 419 votes to 4. It would let victims, state prosecutors and lawmakers sue the Justice Department over withheld records. The department says it obeyed the 2025 law and calls the bill \"deeply flawed\".",
-   "matters": "It needs Senate approval and President Trump's signature to become law.",
+   "title": "US Congress passes new Epstein files bill, sending it to Trump",
+   "why": "The US Senate unanimously passed the Epstein Files Transparency Act II on Wednesday, a day after the House approved it by 419 votes to 4. It would let victims, state prosecutors and lawmakers sue the Justice Department over withheld or redacted records.",
+   "matters": "President Trump has not said whether he will sign it; the Justice Department calls the bill \"deeply flawed\".",
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"
+    },
+    {
+     "name": "Citizen Digital (AFP)",
+     "url": "https://citizen.digital/article/us-congress-passes-bill-to-force-release-of-more-epstein-files-n394964"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases"
-    },
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/world/us-house-approves-bill-to-force-release-of-more-epstein-files-3014841"
     }
    ]
   },
@@ -355,11 +684,20 @@
    "section": "world",
    "serious": true,
    "developing": true,
+   "changed": "Updated: Senegal's president says nearly 200 are dead or missing; figures are still disputed",
    "published": "2026-12-01T18:00:00Z",
-   "title": "At least 224 dead after migrant boat capsizes off Mauritania, official says",
-   "why": "A boat carrying migrants from Bargny, near Senegal's capital Dakar, capsized near Nouadhibou in Mauritania while heading for Spain's Canary Islands. An official in Bargny's mayor's office told the BBC at least 224 of the 395 people on board died and 171 survived. Earlier local tolls were lower.",
+   "title": "Senegal's president says nearly 200 dead or missing after migrant boat disaster",
+   "why": "A boat that left Bargny, near Senegal's capital Dakar, on 19 November reached Nouadhibou in Mauritania on 28 November. President Bassirou Diomaye Faye says nearly 200 Senegalese died or are missing; the UN migration agency says at least 100 died. Mauritania's coast guard confirms one death.",
    "matters": "Senegal's president has vowed to crack down on smugglers; crossings to the Canaries have risen sharply this year.",
    "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/africa/20261202/36929752da024e2bb890f16704996984/c.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
+    },
     {
      "name": "Vatican News",
      "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
@@ -367,25 +705,8 @@
     {
      "name": "InfoMigrants (DW)",
      "url": "https://www.infomigrants.net/en/post/75062/mauritania-dozens-killed-as-migrant-boat-capsize"
-    },
-    {
-     "name": "DNE Africa",
-     "url": "https://africa.dailynewsegypt.com/senegal-migrant-boat-mauritania/"
-    },
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
-    },
-    {
-     "name": "Baird Maritime (Reuters)",
-     "url": "https://bairdmaritime.com/security/incidents/piracy/europe-bound-boat-carrying-illegal-migrants-from-senegal-capsizes-off-mauritania-at-least-100-dead"
     }
-   ],
-   "changed": "Updated: an official now says at least 224 people died"
+   ]
   },
   {
    "section": "world",
@@ -474,29 +795,30 @@
   },
   {
    "section": "tech",
+   "developing": true,
+   "changed": "Updated: Nvidia has been subpoenaed as a witness in a chip-smuggling probe; Huang faces Senate questioning on Thursday",
    "published": "2026-12-01T14:30:00Z",
    "title": "Lawmakers accuse Nvidia chief of ‘willful blindness’ after closed-door questioning",
-   "why": "After questioning Nvidia boss Jensen Huang for about 11 hours on Tuesday, House Foreign Affairs chairman Brian Mast said Huang showed \"a willful blindness\" to national security risks from his chips. Huang says he never shared sensitive information and does not believe the woman officials suspect is a spy.",
-   "matters": "Nvidia makes most of the chips that power today's AI, so its dealings with China matter to governments worldwide.",
+   "why": "The US Justice Department has subpoenaed Nvidia as a witness, not a target, in its investigation into AI chips allegedly smuggled to China, ABC News and Yahoo Finance report. Nvidia says it cooperates with all government requests. Jensen Huang testifies publicly to the Senate Banking Committee on 3 December.",
+   "matters": "The case tests whether US export controls can stop advanced AI chips reaching China.",
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
     },
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1202/1601390-nvidia-huang-congress/"
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261203-nvidia-ceo-faces-public-grilling-at-us-senate"
     }
-   ],
-   "changed": "Updated: committee chairmen accused Huang of “willful blindness” after the hearing"
+   ]
   },
   {
    "section": "world",
@@ -547,27 +869,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-01T12:30:00Z",
-   "title": "Marchand leads record-breaking start to swimming world championships in Beijing",
-   "why": "France's Léon Marchand won the 200m individual medley at the short-course world championships in Beijing on Tuesday in 1:46.98, almost two seconds inside his own world record. Australia's Lani Pallister and Americans Kate Douglass and Gretchen Walsh also set world records on the first day.",
-   "matters": "The championships, held in a 25m pool, run until 6 December.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-marchand-powers-to-world-gold-as-records-tumble-in-beijing-pool"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/swimming-world-championships-short-course-2026-kate-douglass-world-record"
-    },
-    {
-     "name": "World Aquatics",
-     "url": "https://www.worldaquatics.com/news/4617168/beijing-2026-live-reporting-from-day-one-evening-session"
-    }
-   ]
-  },
-  {
    "section": "money",
    "published": "2026-12-01T12:00:00Z",
    "title": "Ford to end car production in Germany by mid-2028",
@@ -592,33 +893,54 @@
    "section": "world",
    "lead": true,
    "developing": true,
+   "changed": "Updated: Iran's armed forces chief threatens regional oil terminals; oil rises for a third day",
    "published": "2026-12-01T11:36:00Z",
-   "title": "Iran says more tankers hit Hormuz mines; LNG tanker struck by projectile",
-   "why": "Iran's Revolutionary Guards say four \"non-compliant\" oil tankers caught fire after hitting mines in the 24 hours to Wednesday; the claims have not been independently confirmed. Separately, the UK's maritime agency UKMTO said an LNG tanker was hit by an unknown projectile leaving the strait. Its crew is safe.",
-   "matters": "Oil prices rose sharply on Tuesday after the Guards' claims, as traders weighed the risk to shipping.",
+   "title": "Iran threatens Gulf energy sites as tanker attacks lift oil prices",
+   "why": "Iran's armed forces chief, Ali Abdollahi, said on Wednesday that Iran would hit oil terminals across the region if its own energy sites were attacked. Iran's Revolutionary Guards say more tankers struck mines in the Strait of Hormuz, unconfirmed; UKMTO says a projectile hit an LNG tanker.",
+   "matters": "Oil prices edged up for a third day on Thursday, Reuters reports, with Brent crude near $95 a barrel.",
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+     "name": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/articles/iran-threatens-destroy-regional-energy-190312381.html"
     },
     {
-     "name": "The Peninsula",
-     "url": "https://thepeninsulaqatar.com/article/02/12/2026/lng-tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
     },
     {
-     "name": "Kayhan Life (Reuters)",
-     "url": "https://kayhanlife.com/news/iran/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says/"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
     },
     {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025"
     }
-   ],
-   "changed": "Updated: UKMTO says an LNG tanker was struck by a projectile; crew safe"
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-01T11:25:00Z",
+   "title": "South Koreans' rush for cheap Mounjaro overwhelms parcel services on Japanese island",
+   "why": "Japan Post stopped taking chilled parcels on Tsushima, a short ferry ride from Busan, from 1 December, and courier Yamato suspended a pick-up service, Reuters reports. South Koreans have been collecting the weight-loss drug there, where it costs under a quarter of the Korean price.",
+   "matters": "South Korea's health ministry says it will speed up a review of whether health insurance should cover obesity drugs.",
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters)",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-mounjaro-rush-strains-111926411.html"
+    },
+    {
+     "name": "MENAFN (Bloomberg)",
+     "url": "https://menafn.com/1112057480/Cheap-GLP-1S-In-Japan-Lead-To-Crackdown-After-Koreans-Rush-In"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10949124"
+    }
+   ]
   },
   {
    "section": "world",
@@ -663,114 +985,56 @@
    ]
   },
   {
-   "section": "climate",
-   "developing": true,
-   "published": "2026-11-30T21:00:00Z",
-   "title": "Man presumed dead as storm floods Southern California",
-   "why": "A storm dropped more than 220mm of rain on parts of Ventura County, forcing rescues. Officials say a 72-year-old man is presumed dead after a debris flow hit his home in Lake Sherwood. Los Angeles Mayor Karen Bass says the heaviest rain has passed; San Diego faces flash flood warnings.",
-   "matters": "Hillsides stripped by recent wildfires can turn heavy rain into fast-moving mudslides.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109"
-    },
-    {
-     "name": "ABC7 Los Angeles",
-     "url": "https://abc7.com/story/72-year-old-man-presumed-dead-debris-flow-ventura-county-amid-severe-storm-southern-california-officials-say/20108436/"
-    },
-    {
-     "name": "KCLU",
-     "url": "https://www.kclu.org/2026-12-01/search-underway-for-72-year-old-man-swept-away-by-debris-flow-in-ventura-county"
-    },
-    {
-     "name": "Fox Weather",
-     "url": "https://www.foxweather.com/weather-news/millions-brace-powerful-storm-rare-flood-threat-los-angeles"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-los-angeles-faces-life-threatening-flooding-as-potent-storm-brews"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/"
-    }
-   ],
-   "changed": "Updated: Los Angeles says the heaviest rain has passed; warnings move south to San Diego",
-   "serious": true
-  },
-  {
    "section": "world",
    "developing": true,
+   "changed": "Updated: the strike entered a third day; the government changed its diesel pricing formula",
    "published": "2026-11-30T14:00:00Z",
-   "title": "Bolivia deploys troops nationwide as transport unions strike over diesel prices",
-   "why": "Bolivia's armed forces deployed across the country on Monday as transport unions began an indefinite strike over higher diesel prices after subsidies were cut. The defence ministry says troops will guard critical infrastructure and essential services; police detained 21 protesters, Infobae reports.",
-   "matters": "President Rodrigo Paz's government says fuel prices must follow world markets; unions want the increase reversed.",
+   "title": "Bolivia's transport strike over diesel prices continues as talks stall",
+   "why": "Transport unions in Bolivia kept up an indefinite strike over diesel prices for a third day on Wednesday, with marches in La Paz and roadblocks in Santa Cruz and other regions. The government cut the diesel price and changed its pricing formula but refuses to scrap the decree ending subsidies.",
+   "matters": "Unions say they will attend new talks with the government but will keep the strike going.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+     "name": "France 24",
+     "url": "https://france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida"
     },
     {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/"
+     "name": "Jornada (EFE)",
+     "url": "https://jornada.com.bo/transportistas-marchan-en-el-tercer-dia-de-paro-contra-el-cambio-en-el-costo-del-diesel/"
     },
     {
-     "name": "Reuters (via ThePrint)",
-     "url": "https://theprint.in/world/bolivia-orders-military-deployment-as-nationwide-strikes-kick-off/3113560/"
+     "name": "El Deber",
+     "url": "https://eldeber.com.bo/pais/bolivia-amanece-6-puntos-bloqueo-cuatro-departamentos-conflicto-diesel_1796212986"
+    },
+    {
+     "name": "Erbol",
+     "url": "https://erbol.com.bo/nacional/choferes-anuncian-que-ir%C3%A1n-al-di%C3%A1logo-en-santa-cruz-pero-mantienen-el-paro"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: the lower house passed the bills by 363 votes to 166",
+   "changed": "Updated: the upper house is debating the bills; a vote is due on Thursday",
    "published": "2026-11-30T05:30:00Z",
    "title": "India's lower house votes to enlarge parliament and reserve women's seats",
-   "why": "India's Lok Sabha on Tuesday passed a constitutional amendment and related bills by 363 votes to 166, above the two-thirds needed. They would expand the house from 543 to up to 850 seats and reserve a third for women by 2029. The upper house votes next.",
-   "matters": "Opposition parties back seats for women but object to linking them to redrawn constituencies; critics fear southern states will lose influence.",
+   "why": "India's Lok Sabha passed a constitutional amendment and related bills on Tuesday by 363 votes to 166. They would expand the house from 543 to up to 850 seats and reserve a third for women by 2029. The upper house is debating them; a vote is due on Thursday.",
+   "matters": "It needs a two-thirds majority in the upper house to pass.",
    "sources": [
     {
      "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/12/01/lok-sabha-passes-women-reservation-bills.html"
+     "url": "https://www.theweek.in/news/india/2026/12/03/women-reservation-bill-rajya-sabha.html"
     },
     {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-parliament-session-delimitation-womens-reservation-bill-bjp-dmk-india-ncp-bloc-lok-sabha-dec-1"
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/law-minister-arjun-ram-meghwal-introduces-delimitation-bills-in-rajya-sabha/"
     },
     {
-     "name": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-passed-in-lok-sabha-voting-parliament-vote-count-bjp-congress-women-reservation-act-delimitation-commission-updates-10338346"
+     "name": "Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/india/rajya-sabha-takes-up-contentious-women-reservation-legislative-package-articleshow-28naa2w"
     },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-india-parliament-overhaul-bill-sparks-opposition-alarm"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Xi said the two sides reached \"important\" agreements",
-   "published": "2026-11-30T03:25:00Z",
-   "title": "Xi says China and North Korea reached ‘important’ agreements during Kim visit",
-   "why": "China's Xi Jinping said he and North Korea's Kim Jong Un reached \"important\" agreements in Beijing on keeping up high-level contacts, practical cooperation, trade and cross-border infrastructure, Chinese state media report. Kim called ties with China his country's \"first strategic task\". State media readouts did not mention nuclear weapons.",
-   "matters": "It is a North Korean leader's first state visit to China since 1982; Seoul expects Kim home on 3 December.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
     }
    ]
   },
