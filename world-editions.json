@@ -8712,5 +8712,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "074",
+    "published": "2026-12-05",
+    "title": "Chinese cooking joins UNESCO’s list, Bad Bunny’s record fifth crown and Taiwan’s nuclear vote",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Wednesday 2 December Morocco’s Achraf Hakimi was named African Footballer of the Year for the second year in a row, at a ceremony in Lagos, Nigeria.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Achraf Hakimi, a defender who plays for the French club Paris Saint-Germain and for Morocco, won the top men’s prize at the Confederation of African Football (CAF) Awards, just as he did last year. Winning it two years running is rare: Al Jazeera notes the last player to do it was Egypt’s Mohamed Salah in 2017 and 2018. The women’s prize went to Malawi’s striker Temwa Chawinga, and Morocco took home more awards than any other country on the night.",
+        "sources": [
+          [
+            "Al Jazeera · Achraf Hakimi, Temwa Chawinga named Africa’s best footballers in 2026",
+            "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards"
+          ],
+          [
+            "Pulse Nigeria · 2026 CAF Awards: Hakimi claims back-to-back POTY trophies",
+            "https://www.pulse.ng/story/2026-caf-awards-hakimi-poty-nigeria-2026120222174018633"
+          ],
+          [
+            "Legit.ng · Full list of winners as Achraf Hakimi wins 2026 CAF Player of the Year in Lagos",
+            "https://www.legit.ng/sports/football/1744540-full-list-winners-achraf-hakimi-wins-2026-caf-player-year-lagos/"
+          ],
+          [
+            "Naija News · 2026 CAF Awards: Achraf Hakimi wins men’s honour in Lagos",
+            "https://www.naijanews.com/2026/12/02/2026-caf-awards-achraf-hakimi-wins-mens-honour-in-lagos-see-all-winners/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three pieces of this week’s UNESCO meeting, where new traditions were added to its list of the world’s “intangible cultural heritage”. Find their partners.",
+        "pairs": [
+          [
+            "Chinese cuisine",
+            "Added on Tuesday 1 December: the knowledge and customs of how Chinese people prepare, cook and share food"
+          ],
+          [
+            "Shodō",
+            "Japan’s art of brush calligraphy, which became the country’s 24th entry on the list"
+          ],
+          [
+            "Xiamen",
+            "The city in south-east China where the UNESCO committee met – the first time China has hosted the meeting"
+          ]
+        ],
+        "why": "The pairs are: Chinese cuisine – the whole tradition of preparing and enjoying food in China; Shodō – Japanese brush calligraphy; Xiamen – the Chinese city hosting the meeting. UNESCO, the United Nations’ culture agency, keeps a list of “intangible” heritage: living traditions such as crafts, festivals and cooking, rather than buildings or places. China’s entry covers how ingredients are chosen and cooked, with methods like stir-frying in a wok and steaming, and China had been trying to get it listed since 2011. Shodō covers writing characters with brush, ink and paper, and also the carving of name seals.",
+        "sources": [
+          [
+            "BBC (via Yahoo News) · Chinese cuisine gains Unesco cultural heritage status",
+            "https://www.yahoo.com/news/world/articles/chinese-cuisine-gains-unesco-cultural-082331518.html"
+          ],
+          [
+            "Xinhua · Chinese cuisine enters UNESCO intangible cultural heritage list",
+            "https://english.news.cn/20261201/0f70110d94e2462784154bb4daabefbf/c.html"
+          ],
+          [
+            "France 24 · Chinese cuisine gains landmark UNESCO recognition",
+            "https://www.france24.com/en/video/20261202-chinese-cuisine-gains-landmark-unesco-recognition"
+          ],
+          [
+            "Jiji Press · “Shodo” Japanese calligraphy joins UNESCO cultural heritage list",
+            "https://jen.jiji.com/japan/society/2026120100970/"
+          ],
+          [
+            "Jiji Press (via The Nation, Thailand) · UNESCO lists shodo calligraphy as Japan’s 24th living heritage entry",
+            "https://www.nationthailand.com/news/world/40074197"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "It came out on Wednesday 2 December, and Bad Bunny came top worldwide for a record fifth time",
+          "The girl group KATSEYE won a brand-new “Global Breakthrough Artist” title",
+          "The song at number one was “End of Beginning” by Djo"
+        ],
+        "options": [
+          "Spotify Wrapped, the music app’s look back at the year",
+          "The nominations for the Grammy awards",
+          "The line-up for a big summer music festival",
+          "A list of the best-selling concert tours ever"
+        ],
+        "correct": 0,
+        "why": "It was: Spotify Wrapped. Every December the music-streaming app Spotify shows each listener a summary of what they played most that year, and it also reveals who was streamed most around the world. For 2026 the Puerto Rican singer Bad Bunny was the most-streamed artist on Spotify worldwide, the first artist ever to top the list five times, ahead of Drake and Taylor Swift. The most-streamed song globally was Djo’s “End of Beginning”, and the girl group KATSEYE became the first winner of a new “Global Breakthrough Artist” title.",
+        "sources": [
+          [
+            "Music Business Worldwide · Spotify Wrapped 2026: Bad Bunny is the platform’s most-streamed artist globally for a record fifth time",
+            "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/"
+          ],
+          [
+            "UPI · Bad Bunny, Taylor Swift among Spotify’s most-streamed artists of 2026",
+            "https://www.upi.com/Entertainment_News/Music/2026/12/02/spotify-wrapped-top-artists-most-streamed/3101796226209/"
+          ],
+          [
+            "Yahoo Entertainment · Who was the top artist of 2026? Spotify Wrapped stats revealed",
+            "https://www.yahoo.com/entertainment/music/new-albums/articles/top-artist-2026-spotify-wrapped-155544254.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Taiwan and nuclear power: put these in order, earliest first.",
+        "items": [
+          "Voters back ending Taiwan’s “nuclear-free homeland” policy",
+          "Voters reject switching on Taiwan’s unfinished Fourth Nuclear Power Plant",
+          "A vote to restart the Maanshan plant gets more yes than no votes, but fails because too few people voted yes",
+          "Taiwan’s last working nuclear reactor, at the Maanshan plant, is switched off"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: the Fourth Plant is rejected (December 2021), the last reactor is switched off (May 2025), the Maanshan restart vote fails (August 2025), and voters back ending the “nuclear-free homeland” policy (Saturday 28 November 2026). Taiwan’s government had planned for years to stop using nuclear power, and when Maanshan shut in May 2025 the island had no working reactors left. In Taiwan a referendum only passes if “yes” wins and the “yes” votes also add up to at least a quarter of all voters – the August 2025 vote missed that bar. This time about 62% voted yes, well over the bar, though no reactor restarts straight away: safety checks and other steps come first.",
+        "sources": [
+          [
+            "Taipei Times · Nuclear energy referendum passes with 7 million “yes” votes",
+            "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+          ],
+          [
+            "Focus Taiwan (CNA) · Nuclear power referendum passes",
+            "https://focustaiwan.tw/politics/202611280030"
+          ],
+          [
+            "World Nuclear News (via Eurasia Review) · Taiwan votes in favor of return to nuclear energy",
+            "https://www.eurasiareview.com/01122026-taiwan-votes-in-favor-of-return-to-nuclear-energy/"
+          ],
+          [
+            "Al Jazeera · Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+            "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai"
+          ],
+          [
+            "AFP (via Dawn) · Taiwanese vote against restarting nuclear plant",
+            "https://www.dawn.com/news/1936534"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "NASA’s Europa Clipper spacecraft, which is travelling to Jupiter, was scheduled to sweep past Earth on Thursday 3 December, about 3,200 km (2,000 miles) up. Why send it back past Earth?",
+        "options": [
+          "To use Earth’s gravity like a slingshot, speeding it up and steering it towards Jupiter",
+          "To bring back rock samples it had collected from Mars",
+          "To pick up extra fuel from the International Space Station",
+          "Because a fault had sent it the wrong way"
+        ],
+        "correct": 0,
+        "why": "It was to use Earth’s gravity as a slingshot. This trick is called a “gravity assist”: as a spacecraft swings close past a planet, the planet’s pull bends its path and gives it extra speed, saving a lot of fuel. Europa Clipper, launched in October 2024, already did the same thing at Mars in March 2025, and this pass by Earth is its last boost before it reaches Jupiter in April 2030. There it will fly close past Europa, an icy moon thought to hide a huge ocean under its frozen surface, to find out whether that ocean could support life.",
+        "sources": [
+          [
+            "NASA · NASA’s Europa Clipper zooming by Earth on way to Jupiter’s icy moon",
+            "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+          ],
+          [
+            "NASA · Europa Clipper Earth flyby",
+            "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+          ],
+          [
+            "EarthSky · Europa Clipper flies by Earth en route to Jupiter",
+            "https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/"
+          ],
+          [
+            "Telescope Advisor · Europa Clipper swings past Earth on Dec. 3, 2026",
+            "https://www.telescopeadvisor.com/europa-clipper-earth-flyby-december-2026/"
+          ]
+        ]
+      }
+    ]
   }
 ]
