@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-02T13:43:00Z",
+ "updated": "2026-12-03T01:45:00Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-02T21:00:00Z",
+   "title": "Hakimi and Chawinga named African footballers of the year",
+   "why": "Morocco and Paris Saint-Germain defender Achraf Hakimi won the Confederation of African Football's men's Player of the Year award for a second year running at a ceremony in Lagos, Nigeria, on Wednesday. Malawi forward Temwa Chawinga, of Kansas City Current, won the women's award.",
+   "matters": "Chawinga was top scorer at this year's Women's Africa Cup of Nations, where Malawi reached the final for the first time.",
+   "sources": [
+    {
+     "name": "CAF",
+     "url": "https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards"
+    },
+    {
+     "name": "Voice of Nigeria",
+     "url": "https://von.gov.ng/malawian-forward-temwa-chawinga-claims-caf-womens-best-accolade/"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-02T19:00:00Z",
+   "title": "Sindarov draws with Gukesh to keep two-point world chess lead",
+   "why": "Uzbekistan's Javokhir Sindarov drew game seven of the World Chess Championship in Geneva with India's defending champion Gukesh Dommaraju on Wednesday after 48 moves, keeping a 4.5-2.5 lead at the halfway point. The first player to 7.5 points in the 14-game match wins. Game eight is on Thursday.",
+   "sources": [
+    {
+     "name": "FIDE",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
+    },
+    {
+     "name": "Chess.com",
+     "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/sports/world-chess-championship-game-7-ends-in-chaotic-draw-sindarov-maintains-4-5-2-5-lead"
+    }
+   ],
+   "changed": "Updated: game seven was drawn; Sindarov still leads 4.5-2.5"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-02T17:00:00Z",
+   "title": "Famine warning signs \"flashing red\" in three African countries, UN says",
+   "why": "UN Secretary-General António Guterres said on Wednesday that famine warning signs are \"flashing red\" in Sudan, South Sudan and Somalia. More than 19 million people in Sudan face acute food insecurity, and aid plans for the three countries are less than half funded, leaving a $2.8 billion gap.",
+   "matters": "Guterres pointed to 2017, when early funding helped stop famine in the same region.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/un-chief-warns-of-famine-threat-in-somalia-south-sudan-sudan/4145848"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261203/3a06734d0a394a788358521b2dd58fce/c.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-02T15:00:00Z",
+   "title": "Trump declares Syria eligible for US military aid",
+   "why": "US President Donald Trump has declared Syria eligible for US military assistance, in a determination signed on 20 November and published on Wednesday. It does not say what aid might be given, and Congress must approve any sales. Syria's foreign ministry called it an \"important development\".",
+   "matters": "It is the latest US step towards normal ties with Syria since Bashar al-Assad was overthrown in December 2024.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/trump-clears-syria-to-receive-us-military-aid-in-latest-step-toward-normalization/"
+    },
+    {
+     "name": "SANA",
+     "url": "https://sana.sy/en/politics/2363829/"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-02T12:00:00Z",
@@ -23,6 +108,29 @@
   },
   {
    "section": "world",
+   "serious": true,
+   "published": "2026-12-02T10:00:00Z",
+   "title": "Russian strikes kill at least 17 across Ukraine, officials say",
+   "why": "Russian missiles and drones hit Kyiv, Kharkiv and other cities on Wednesday, a day after a deadly daytime attack on the capital. AP counts 17 dead, citing officials, including six at a Kharkiv bus station; Ukraine's interior minister later put the toll at 24. Germany's embassy in Kyiv was damaged.",
+   "matters": "Ukraine's deputy energy minister says the strikes cut power to consumers in eight regions as winter begins.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
+    },
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+    },
+    {
+     "name": "ZMINA",
+     "url": "https://zmina.info/en/news-en/russian-attacks-kill-at-least-25-in-kyiv-kharkiv-zaporizhzhia-and-other-cities-on-2-december/"
+    }
+   ],
+   "changed": "Updated: new strikes on Wednesday killed at least 17 people across Ukraine"
+  },
+  {
+   "section": "world",
    "published": "2026-12-02T09:00:00Z",
    "title": "Erdoğan welcomes Trump's offer of F-35 jets to Turkey",
    "why": "US President Donald Trump said on Tuesday that Turkey had agreed to give up its Russian-made S-400 air defence system so it can buy US F-35 fighter jets. President Recep Tayyip Erdoğan called it \"good news\" but has not confirmed the S-400 move.",
@@ -39,6 +147,47 @@
     {
      "name": "Air & Space Forces Magazine",
      "url": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-02T08:00:00Z",
+   "title": "Winter storm floods more than 20,000 tents in Gaza, authorities say",
+   "why": "Heavy rain flooded tents sheltering displaced Palestinians and some hospital wards in Gaza on Wednesday. Gaza's Hamas-run media office says more than 20,000 tents were flooded or damaged. Israel's COGAT says it has let in over 103,000 tents in recent months; the UN says many winter supplies remain restricted.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
+    },
+    {
+     "name": "RTÉ (Reuters)",
+     "url": "https://www.rte.ie/news/middle-east/2026/1202/1601502-gaza-floods-israel/"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261202/ae0dbe59663849939d3ee21655ccea07/c.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-02T07:30:00Z",
+   "title": "UAE quits US-led group seeking an end to Sudan's war",
+   "why": "The United Arab Emirates said on Wednesday it was leaving the Quad, which also includes the US, Saudi Arabia and Egypt, because its call for an immediate ceasefire and civilian rule did not win consensus. Sudan's army accuses the UAE of arming the RSF; the UAE denies it.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/uae-withdraws-quad-group-sudan-nusseibeh-un-bid-hits-crunch-time"
+    },
+    {
+     "name": "DNE Africa",
+     "url": "https://africa.dailynewsegypt.com/uae-sudan-quad-withdrawal/"
     }
    ]
   },
@@ -68,7 +217,7 @@
    "developing": true,
    "published": "2026-12-02T03:00:00Z",
    "title": "Papua New Guinea's parliament rejects Bougainville's bid for independence",
-   "why": "Papua New Guinea's parliament voted 81 to 25 on Wednesday against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence; three-quarters of MPs were needed. Prime Minister James Marape proposed 15 years of self-government before revisiting the question. Bougainville's leaders have said they may declare independence anyway.",
+   "why": "Papua New Guinea's parliament voted 81 to 25 on Wednesday against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence. Prime Minister James Marape proposed 15 years of self-government first. Bougainville's president, Ishmael Toroama, said it was not \"the final answer\" and vowed to pursue independence through legal means.",
    "matters": "A 2001 peace deal that ended a civil war on the islands, which killed about 15,000 people, promised this referendum.",
    "sources": [
     {
@@ -86,8 +235,17 @@
     {
      "name": "RNZ",
      "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"
+    },
+    {
+     "name": "PINA",
+     "url": "https://pina.com.fj/2026/12/03/president-toroama-vows-to-pursue-bougainvillle-independence-after-png-parliament-vote/"
+    },
+    {
+     "name": "NBC PNG",
+     "url": "https://www.nbc.com.pg/post/43315/toroama-says-bougainville-independence-pursuit-will-continue"
     }
-   ]
+   ],
+   "changed": "Updated: Bougainville's president vows to pursue independence legally and urges calm"
   },
   {
    "section": "climate",
@@ -149,6 +307,27 @@
     {
      "name": "Arab News (Reuters)",
      "url": "https://www.arabnews.com/world/us-house-approves-bill-to-force-release-of-more-epstein-files-3014841"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-01T22:00:00Z",
+   "title": "Chile's central bank chief Rosanna Costa to step down in February",
+   "why": "Rosanna Costa, the first woman to lead Chile's central bank, said on Tuesday she will step down as its president and leave its board on 3 February 2027, almost three years before her board term ends. President José Antonio Kast will pick her successor from the board.",
+   "matters": "The change comes as Chile's economy shrank 1.7% in October and unemployment reached a five-year high.",
+   "sources": [
+    {
+     "name": "Central Banking",
+     "url": "https://www.centralbanking.com/central-banks/governance/people/7978126/chile-central-bank-head-submits-resignation"
+    },
+    {
+     "name": "Gestión (Bloomberg/EFE)",
+     "url": "https://gestion.pe/mundo/internacional/presidenta-del-banco-central-de-chile-presento-su-renuncia-noticia/"
+    },
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/chile-central-bank-president-costa-resigns"
     }
    ]
   },
@@ -231,6 +410,27 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-01T17:45:00Z",
+   "title": "Amazon releases Ergo, its first open-weight AI model",
+   "why": "Amazon unveiled Ergo at its AWS re:Invent conference in Las Vegas on Tuesday. The 1.1-trillion-parameter model, aimed at coding and AI agents, can be downloaded free for commercial use or run on Amazon's cloud for $1 per million input tokens.",
+   "matters": "CNBC says Amazon pitches it as a US-made option as Washington weighs limits on Chinese AI models.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+     "name": "AWS",
+     "url": "https://aws.amazon.com/products/ergo/"
+    }
+   ]
+  },
+  {
    "section": "culture",
    "published": "2026-12-01T17:00:00Z",
    "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
@@ -302,23 +502,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-01T13:30:00Z",
-   "title": "Israel's Eisenkot signs coalition deal with Bennett to oust Netanyahu",
-   "why": "Former army chief Gadi Eisenkot signed a coalition deal with Naftali Bennett's party on Tuesday, saying he is \"closer than ever\" to replacing caretaker Prime Minister Benjamin Netanyahu. His four-party bloc holds 48 of 120 seats, so he would need outside support. Netanyahu has not conceded.",
+   "title": "Bennett rules out Eisenkot government relying on largest Arab party",
+   "why": "Former prime minister Naftali Bennett, who signed a coalition deal with Gadi Eisenkot on Tuesday, said on Wednesday he would not back a government resting on the Joint List, the largest Arab-led party. Such a government \"will fall within a short time\", he said. Eisenkot's deadline is Sunday.",
    "matters": "Netanyahu has been Israel's prime minister for most of the past 17 years.",
    "sources": [
     {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/f5ef84baba0d"
+    },
+    {
      "name": "Times of Israel",
      "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
-    },
-    {
-     "name": "ABC Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526"
-    },
-    {
-     "name": "Daily Sabah (AFP)",
-     "url": "https://www.dailysabah.com/world/mid-east/bell-tolls-for-netanyahu-era-eisenkot-lands-key-coalition-deal"
     }
-   ]
+   ],
+   "changed": "Updated: Bennett says he will not back a government relying on the Joint List"
   },
   {
    "section": "world",
@@ -388,13 +593,21 @@
    "lead": true,
    "developing": true,
    "published": "2026-12-01T11:36:00Z",
-   "title": "Iran says tankers hit mines in Strait of Hormuz; US disputes it",
-   "why": "Iran's Revolutionary Guards say five tankers hit mines on Tuesday and caught fire while using routes Iran calls unauthorised; Iran's navy reported another early on Wednesday. A US official told ABC News no ships had been struck. The claims have not been independently verified.",
+   "title": "Iran says more tankers hit Hormuz mines; LNG tanker struck by projectile",
+   "why": "Iran's Revolutionary Guards say four \"non-compliant\" oil tankers caught fire after hitting mines in the 24 hours to Wednesday; the claims have not been independently confirmed. Separately, the UK's maritime agency UKMTO said an LNG tanker was hit by an unknown projectile leaving the strait. Its crew is safe.",
    "matters": "Oil prices rose sharply on Tuesday after the Guards' claims, as traders weighed the risk to shipping.",
    "sources": [
     {
-     "name": "Reuters (via gCaptain)",
-     "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+     "name": "The Peninsula",
+     "url": "https://thepeninsulaqatar.com/article/02/12/2026/lng-tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto"
+    },
+    {
+     "name": "Kayhan Life (Reuters)",
+     "url": "https://kayhanlife.com/news/iran/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says/"
     },
     {
      "name": "Middle East Eye",
@@ -403,12 +616,9 @@
     {
      "name": "ABC News",
      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
     }
-   ]
+   ],
+   "changed": "Updated: UKMTO says an LNG tanker was struck by a projectile; crew safe"
   },
   {
    "section": "world",
@@ -453,143 +663,6 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-01T09:20:00Z",
-   "title": "Russian daytime missile attack on Kyiv kills at least five",
-   "why": "Russia fired cruise and ballistic missiles at Ukraine's capital, Kyiv, in a rare daytime attack on Tuesday. President Volodymyr Zelensky says at least five people were killed, and city officials say dozens were injured. The UK prime minister says shrapnel hit the British ambassador's residence; all staff are safe.",
-   "matters": "Ukraine's air force says Russia launched 36 cruise and four ballistic missiles, and that 23 cruise missiles were shot down.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-russian-day-time-missile-strikes-on-kyiv-kill-at-least-five"
-    },
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-01T00:30:00Z",
-   "title": "Canada says hackers using AI tools got into government networks",
-   "why": "Canada says attackers apparently using AI-enabled tools got into government networks over several weeks. Foreign Minister Anita Anand said a breach of the NEXCOL export-permit system affected about 125,000 documents and some 4,600 people and organisations; the system was restored on 28 November. The attackers have not been named.",
-   "matters": "Britain's prime minister blamed AI tools for a government cyberattack there last week.",
-   "sources": [
-    {
-     "name": "AP (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-canada-says-it-was-targeted-by-ai-enabled-cyberattack"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
-    },
-    {
-     "name": "Yahoo Finance (Canadian Press)",
-     "url": "https://ca.finance.yahoo.com/news/export-data-breach-affected-4-232943589.html"
-    }
-   ],
-   "changed": "Updated: the minister said about 125,000 documents were affected"
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-01T00:00:00Z",
-   "title": "UN warns HIV funding cuts threaten progress on World AIDS Day",
-   "why": "International funding for HIV fell 18% in 2025, the biggest drop in almost two decades, UNAIDS says. About 1.2 million people caught HIV and 570,000 died of AIDS-related illnesses last year. Some 41 million people live with HIV, 32.1 million of them on treatment.",
-   "matters": "UNAIDS says a twice-yearly prevention injection could help, with cheaper generic versions expected from 2027.",
-   "sources": [
-    {
-     "name": "UNAIDS",
-     "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/11/1168904"
-    },
-    {
-     "name": "African News Agency (AFP)",
-     "url": "https://africannewsagency.com/world-aids-day-un-warns-hiv-funding-cuts-threaten-global-fight-against-aids/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-01T00:00:00Z",
-   "title": "'Slopaganda' named Oxford word of the year for 2026",
-   "why": "Oxford University Press chose \"slopaganda\", meaning low-quality propaganda made with generative AI and spread online, as its 2026 word of the year. It beat \"doomerism\", \"microdrama\" and \"post-literate\". Oxford says use of the word rose by 1,300% compared with last year.",
-   "sources": [
-    {
-     "name": "Oxford University Press",
-     "url": "https://corp.oup.com/word-of-the-year/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence"
-    },
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-138557093"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-11-30T23:30:00Z",
-   "title": "Settlers attack churches in two West Bank villages, officials say",
-   "why": "Israeli settlers set fire to a church in Taybeh, near Ramallah in the occupied West Bank, early on Tuesday and sprayed \"religious war\" on its walls, church and military officials say. In nearby Aboud, attackers tried to burn another church. No one was hurt.",
-   "matters": "Israel's military and political leaders condemned the attacks and police opened investigations; no arrests have been reported.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east/"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-israeli-settler-attacks-on-west-bank-churches-spark-outcry"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-11-30T22:00:00Z",
-   "title": "Anthropic says its AI found a theoretical weakness in post-quantum encryption",
-   "why": "AI company Anthropic published four research papers on Monday describing a quantum algorithm, found with unreleased AI models, that in theory attacks the maths behind ML-KEM and ML-DSA, US encryption standards finalised in 2024. Anthropic says it poses no practical threat to today's systems.",
-   "matters": "Experts say the attack would need impossibly large computers, but urge continuing the switch to quantum-safe encryption.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
-    },
-    {
-     "name": "Quantum Computing Report",
-     "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "developing": true,
    "published": "2026-11-30T21:00:00Z",
@@ -624,93 +697,6 @@
    ],
    "changed": "Updated: Los Angeles says the heaviest rain has passed; warnings move south to San Diego",
    "serious": true
-  },
-  {
-   "section": "world",
-   "published": "2026-11-30T19:30:00Z",
-   "title": "Poland's president vetoes bills to ease near-total abortion ban",
-   "why": "Polish President Karol Nawrocki on Monday vetoed two bills, citing the right to life: one allowing abortion for severe foetal abnormalities, the other ending prison terms of up to three years for helping a woman get an abortion. The coalition lacks the votes to overturn them.",
-   "matters": "Prime Minister Donald Tusk called the vetoes an attack on women's rights and says his government will look for another way.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-nationalist-polish-president-vetoes-liberalising-abortion"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/polish-president-nawrocki-vetoes-liberalising-abortion"
-    },
-    {
-     "name": "Notes from Poland",
-     "url": "https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-11-30T17:00:00Z",
-   "title": "Sindarov beats Gukesh again to lead world chess final 4-2",
-   "why": "Uzbekistan's Javokhir Sindarov beat India's defending champion Gukesh Dommaraju in game six of the World Chess Championship in Geneva on Monday, a day after winning game five. The first four games were drawn. The first player to 7.5 points in the 14-game match takes the title.",
-   "sources": [
-    {
-     "name": "ChessBase",
-     "url": "https://en.chessbase.com/post/world-championship-2026-6"
-    },
-    {
-     "name": "World Chess",
-     "url": "https://worldchess.com/news/sindarov-stuns-gukesh-rook-sacrifice-world-championship-game-6"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure"
-    },
-    {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-11-30T17:00:00Z",
-   "title": "Estonia closes its road border with Russia over alleged sabotage",
-   "why": "Estonia shut all its road crossings with Russia between Monday evening and Tuesday for at least six months. Its security service blames Russian intelligence for a foiled arson attempt on a drone factory near Tallinn and an earlier attack. The Kremlin denies involvement; Moscow called it a \"new Iron Curtain\".",
-   "matters": "Families and businesses in border towns such as Narva lose their direct route to Russia; rail freight continues.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
-    },
-    {
-     "name": "AP (via PBS NewsHour)",
-     "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/01/estonia-closes-road-border-crossings-Russia/3421796111869/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-11-30T15:00:00Z",
-   "title": "Anthropic delays its next AI model by six weeks over safety",
-   "why": "AI company Anthropic said on Monday it has delayed its next frontier model by at least six weeks, to January, to strengthen security and safety work. Chief executive Dario Amodei also called for US laws letting the government halt models that become too powerful to control.",
-   "matters": "A leading AI developer is voluntarily slowing work while asking lawmakers to set limits for the whole industry.",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
-    },
-    {
-     "name": "CyberScoop",
-     "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/"
-    }
-   ]
   },
   {
    "section": "world",
@@ -813,33 +799,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Sánchez resigned as Socialist leader on Monday",
-   "published": "2026-11-29T01:40:00Z",
-   "title": "Spain's Sánchez quits as Socialist leader after conservatives win election",
-   "why": "Pedro Sánchez resigned as Socialist party leader on Monday and will not take his parliamentary seat, a day after losing Spain's snap election; he stays acting prime minister. The People's Party won 132 of 350 seats and far-right Vox 52, together above the 176 needed.",
-   "matters": "A PP-Vox deal would bring the far right into Spain's national government for the first time since the return to democracy.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-what-s-next-for-spain-after-the-right-defeats-sanchez"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/spain-s-sanchez-quits-socialist-party-leadership-gives-up-parliamentary-seat-after-election-defeat/4142769"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
     }
    ]
   }
