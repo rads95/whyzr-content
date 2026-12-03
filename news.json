@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-03T07:51:00Z",
+ "updated": "2026-12-03T13:46:00Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-03T10:00:00Z",
+   "title": "Vatican abuse commission says Church leaders 'gaslighted' victims",
+   "why": "The Vatican's child protection commission said in its third annual report on Thursday that many abuse survivors feel manipulated by bishops, citing \"manipulation and gaslighting\" in cover-ups. It found slow case handling and weak safeguarding in several religious orders, and urged Mother Teresa's Missionaries of Charity to act urgently.",
+   "matters": "It recommends that negligent bishops and religious superiors can be removed in serious cases.",
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
+    },
+    {
+     "name": "Reuters (via WHTC)",
+     "url": "https://whtc.com/2026/12/03/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/"
+    },
+    {
+     "name": "CNN (via KVIA)",
+     "url": "https://kvia.com/news/us-world/cnn-world/2026/12/03/vatican-anti-abuse-body-accuses-catholic-church-of-gaslighting-victims/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T09:00:00Z",
+   "title": "Spain's conservatives and far right begin talks on new government",
+   "why": "Spain's conservative People's Party (PP) and far-right Vox said on Thursday that their leaders, Alberto Núñez Feijóo and Santiago Abascal, had met in Madrid to start talks after the 29 November election. The PP won 132 seats and Vox 52; 176 are needed for a majority.",
+   "matters": "Neither party has said whether Vox would join the cabinet or back a PP government from outside.",
+   "sources": [
+    {
+     "name": "The Local Spain (AFP)",
+     "url": "https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://es.euronews.com/2026/12/03/feijoo-abascal-celebran-primera-reunion-crean-equipo-negociador-formar-gobierno-espana"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-se-vieron-el-miercoles-para-empezar-a-negociar-un-gobierno-y-esperan-cerrarlo-lo-mas-pronto-posible/"
+    }
+   ]
+  },
   {
    "section": "climate",
    "published": "2026-12-03T07:00:00Z",
@@ -23,6 +66,70 @@
     {
      "name": "Infobae",
      "url": "https://infobae.com/america/agencias/2026/12/03/la-omm-preve-que-el-nino-mas-intenso-desde-1950-se-prolongue-hasta-marzo-de-2027"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-03T06:00:00Z",
+   "title": "US agencies and tech giants urge urgent upgrade of encryption",
+   "why": "The US National Security Agency said on 2 December that AI companies had reported findings affecting some encryption in use today, and told national security systems to move faster to post-quantum cryptography. Amazon, Apple, Google, Microsoft, OpenAI and Anthropic backed the call. Officials say there is no immediate, widespread threat.",
+   "matters": "Bitcoin, which relies on similar maths, fell more than 10% on Thursday to its lowest level since 2024.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-03T06:00:00Z",
+   "title": "Nepal declares 3,915 missing people dead after August floods",
+   "why": "Nepal's disaster authority declared 3,915 people missing since August's floods dead on Thursday, including 623 foreigners from 19 countries. The BBC and AFP report this raises Nepal's overall toll to 5,366. The floods followed a glacier collapse near the border with China on 26 August.",
+   "matters": "Death certificates let families claim compensation, insurance and inheritance; Nepal cut the waiting period from 12 years to six weeks.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216"
+    },
+    {
+     "name": "Yahoo News (BBC)",
+     "url": "https://www.yahoo.com/news/world/articles/nepal-confirms-thousands-more-deaths-062152368.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T06:00:00Z",
+   "title": "Bangladesh's ousted leader Sheikh Hasina delays planned return from India",
+   "why": "Former Bangladeshi prime minister Sheikh Hasina, in exile in India since August 2024, says she will return by 31 December rather than on 16 December, saying no flights were available. Bangladesh's government says she can return only through extradition and would be arrested.",
+   "matters": "She was sentenced to death in absentia in 2025 over a deadly 2024 crackdown on protesters; she rejects the verdict.",
+   "sources": [
+    {
+     "name": "Yahoo News (AP/Reuters)",
+     "url": "https://www.yahoo.com/news/world/articles/sheikh-hasina-says-return-bangladesh-083129141.html"
+    },
+    {
+     "name": "Scroll (PTI)",
+     "url": "https://scroll.in/latest/1097516/sheikh-hasina-postpones-return-to-bangladesh-says-will-go-back-before-december-ends"
+    },
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/world/2026/12/03/sheikh-hasina-postpones-bangladesh-return.html"
     }
    ]
   },
@@ -215,6 +322,27 @@
   },
   {
    "section": "world",
+   "published": "2026-12-02T18:00:00Z",
+   "title": "Norway's Labour party drops Nobel Peace Prize committee chair",
+   "why": "Norway's governing Labour party decided on Wednesday not to renominate Jørgen Watne Frydnes as chair of the Norwegian Nobel Committee, putting forward theologian Sturla Stålsett instead. Broadcaster NRK says it is the first time an incumbent chair has not been renominated. Labour gave no reason; Frydnes denies past mismanagement claims.",
+   "matters": "The committee warned political involvement could cast doubt on its independence. This year's prize is awarded on 10 December.",
+   "sources": [
+    {
+     "name": "Yahoo News (AP)",
+     "url": "https://www.yahoo.com/news/politics/articles/head-nobel-peace-prize-committee-123746626.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "serious": true,
    "published": "2026-12-02T17:00:00Z",
    "title": "Famine warning signs \"flashing red\" in three African countries, UN says",
@@ -388,29 +516,30 @@
   {
    "section": "world",
    "serious": true,
-   "changed": "Updated: the interior minister says at least 24 were killed; Kyiv's toll rose to 10",
+   "changed": "Updated: a strike on a Kyiv shopping centre killed four on Thursday; Germany summoned Russia's envoy",
    "published": "2026-12-02T10:00:00Z",
-   "title": "Russian strikes kill at least 24 across Ukraine, officials say",
-   "why": "Russian missiles and drones hit Kyiv, Kharkiv, Zaporizhzhia and other cities on Wednesday, killing at least 24 people, Ukraine's interior minister says. Officials say 10 died in Kyiv and six at a Kharkiv bus station; Zaporizhzhia's toll rose to five on Thursday. Germany's embassy in Kyiv was damaged.",
-   "matters": "Ukraine's energy ministry says the strikes cut power in eight regions as winter begins.",
+   "title": "Russian strike on Kyiv shopping centre kills four, officials say",
+   "why": "A Russian strike hit a shopping centre in Kyiv's Obolon district in Thursday's morning rush hour, killing four people and injuring 26, police and Mayor Vitali Klitschko say. Wednesday's strikes across Ukraine killed at least 24, officials say. Germany summoned Russia's ambassador over damage to its Kyiv embassy.",
+   "matters": "Ukraine's prime minister says Russia also hit bridges, railways and energy sites in seven regions overnight.",
    "sources": [
     {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261203-four-killed-in-russian-attack-on-kyiv-shopping-centre"
     },
     {
-     "name": "RFE/RL",
-     "url": "https://rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
     },
     {
      "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/general/1246400.html"
+     "url": "https://en.interfax.com.ua/news/general/1246554.html"
     },
     {
-     "name": "ZMINA",
-     "url": "https://zmina.info/en/news-en/russian-attacks-kill-at-least-25-in-kyiv-kharkiv-zaporizhzhia-and-other-cities-on-2-december/"
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/91961"
     }
-   ]
+   ],
+   "developing": true
   },
   {
    "section": "world",
@@ -796,23 +925,23 @@
   {
    "section": "tech",
    "developing": true,
-   "changed": "Updated: Nvidia has been subpoenaed as a witness in a chip-smuggling probe; Huang faces Senate questioning on Thursday",
+   "changed": "Updated: Huang's written testimony denies sharing secrets; the public hearing is on Thursday",
    "published": "2026-12-01T14:30:00Z",
-   "title": "Lawmakers accuse Nvidia chief of ‘willful blindness’ after closed-door questioning",
-   "why": "The US Justice Department has subpoenaed Nvidia as a witness, not a target, in its investigation into AI chips allegedly smuggled to China, ABC News and Yahoo Finance report. Nvidia says it cooperates with all government requests. Jensen Huang testifies publicly to the Senate Banking Committee on 3 December.",
+   "title": "Nvidia chief denies sharing secrets ahead of US Senate hearing",
+   "why": "In written testimony for Thursday's Senate Banking Committee hearing, Nvidia's Jensen Huang says he never gave sensitive information to Alice Huang, a former executive at chip buyer Megaspeed whom US officials suspect of spying for China. He says he did not believe Megaspeed was diverting chips to China.",
    "matters": "The case tests whether US export controls can stop advanced AI chips reaching China.",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
     },
     {
      "name": "France 24",
@@ -824,174 +953,61 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-01T13:30:00Z",
-   "title": "Bennett rules out Eisenkot government relying on largest Arab party",
-   "why": "Former prime minister Naftali Bennett, who signed a coalition deal with Gadi Eisenkot on Tuesday, said on Wednesday he would not back a government resting on the Joint List, the largest Arab-led party. Such a government \"will fall within a short time\", he said. Eisenkot's deadline is Sunday.",
-   "matters": "Netanyahu has been Israel's prime minister for most of the past 17 years.",
+   "title": "Bennett's six lawmakers break with him to pursue Eisenkot government",
+   "why": "All six lawmakers in former Israeli prime minister Naftali Bennett's faction said on Thursday they would negotiate independently with Gadi Eisenkot, after Bennett refused to back a government relying on the Arab-led Joint List. Eisenkot has until Sunday to form a government, with a possible 14-day extension.",
+   "matters": "Eisenkot's bloc holds 48 of parliament's 120 seats, so he still needs support or abstentions from other parties.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
     },
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support"
+     "url": "https://www.france24.com/en/live-news/20261203-eisenkot-survives-ally-s-bid-to-torpedo-israel-coalition-efforts"
     },
     {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/f5ef84baba0d"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/"
+     "name": "Ynet",
+     "url": "https://www.ynetnews.com/article/hyvn9cc17x"
     }
    ],
-   "changed": "Updated: Bennett says he will not back a government relying on the Joint List"
-  },
-  {
-   "section": "world",
-   "published": "2026-12-01T13:20:00Z",
-   "title": "Swiss court raises Gambian ex-minister's sentence to life in prison",
-   "why": "A Swiss appeals court in Bellinzona on Tuesday raised the sentence of Ousman Sonko, The Gambia's former interior minister, from 20 years to life for crimes against humanity under former ruler Yahya Jammeh. Sonko denies the charges; his lawyer says he will appeal to Switzerland's top court.",
-   "matters": "Switzerland tried him under \"universal jurisdiction\", which lets courts try the gravest crimes wherever they happened.",
-   "sources": [
-    {
-     "name": "Yahoo News (AFP)",
-     "url": "https://www.yahoo.com/news/world/articles/swiss-court-jails-gambian-ex-144013627.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister"
-    },
-    {
-     "name": "Swissinfo (Keystone-SDA)",
-     "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-court-confirms-life-sentence-for-ousman-sonko/92468841"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-01T12:00:00Z",
-   "title": "Ford to end car production in Germany by mid-2028",
-   "why": "Ford said on Tuesday it will stop building cars at its factory in Cologne, its last German car plant, by June 2028, affecting about 2,300 jobs. The site will keep making parts and doing engineering work. Ford Europe says it cannot close the cost gap it faces in Germany.",
-   "matters": "Europe's carmakers face high costs, Chinese competition and pressure to switch to electric vehicles.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-ford-to-end-auto-production-in-germany-in-mid-2028"
-    },
-    {
-     "name": "electrive",
-     "url": "https://www.electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028/"
-    },
-    {
-     "name": "Investing.com (Reuters)",
-     "url": "https://www.investing.com/news/stock-market-news/ford-to-end-auto-production-at-cologne-factory-in-mid2028-source-says-5057841"
-    }
-   ]
+   "changed": "Updated: Bennett's six lawmakers split from him and will negotiate with Eisenkot directly"
   },
   {
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Iran's armed forces chief threatens regional oil terminals; oil rises for a third day",
+   "changed": "Updated: the Guards claim another tanker struck a mine on Thursday",
    "published": "2026-12-01T11:36:00Z",
-   "title": "Iran threatens Gulf energy sites as tanker attacks lift oil prices",
-   "why": "Iran's armed forces chief, Ali Abdollahi, said on Wednesday that Iran would hit oil terminals across the region if its own energy sites were attacked. Iran's Revolutionary Guards say more tankers struck mines in the Strait of Hormuz, unconfirmed; UKMTO says a projectile hit an LNG tanker.",
+   "title": "Iran says another tanker hit a mine in the Strait of Hormuz",
+   "why": "Iran's Revolutionary Guards said on Thursday that an oil tanker caught fire after hitting a sea mine while leaving the Strait of Hormuz by a route Iran calls unauthorised. They did not name the ship. Maritime security agencies usually report fewer incidents than the Guards claim.",
    "matters": "Oil prices edged up for a third day on Thursday, Reuters reports, with Brent crude near $95 a barrel.",
    "sources": [
     {
-     "name": "Yahoo News (Reuters)",
-     "url": "https://www.yahoo.com/news/articles/iran-threatens-destroy-regional-energy-190312381.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
     },
     {
      "name": "Arab News (Reuters)",
      "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-01T11:25:00Z",
-   "title": "South Koreans' rush for cheap Mounjaro overwhelms parcel services on Japanese island",
-   "why": "Japan Post stopped taking chilled parcels on Tsushima, a short ferry ride from Busan, from 1 December, and courier Yamato suspended a pick-up service, Reuters reports. South Koreans have been collecting the weight-loss drug there, where it costs under a quarter of the Korean price.",
-   "matters": "South Korea's health ministry says it will speed up a review of whether health insurance should cover obesity drugs.",
-   "sources": [
-    {
-     "name": "Yahoo News (Reuters)",
-     "url": "https://www.yahoo.com/news/world/articles/south-korean-mounjaro-rush-strains-111926411.html"
     },
     {
-     "name": "MENAFN (Bloomberg)",
-     "url": "https://menafn.com/1112057480/Cheap-GLP-1S-In-Japan-Lead-To-Crackdown-After-Koreans-Rush-In"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10949124"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-01T09:54:00Z",
-   "title": "UN rights office says Israel likely committed war crimes in Lebanon",
-   "why": "The UN human rights office said on Tuesday it found reasonable grounds to believe Israel committed war crimes in Lebanon between March and June 2026, and that some acts may amount to crimes against humanity. The report also says Hezbollah committed war crimes in attacks on northern Israel.",
-   "matters": "Israel rejected the report as biased. It is not legally binding but recommends criminal investigations.",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168906"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-01T09:30:00Z",
-   "title": "Greece says a Chinese group likely hacked two government ministries",
-   "why": "Hackers got into systems at Greece's foreign and justice ministries, and the head of Greece's cybersecurity authority, Michalis Bletsas, told Skai TV it appeared to be \"a Chinese group, known in our field\". A private company found the files online. A government spokesman said the authority found \"nothing concerning\".",
-   "sources": [
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717"
-    },
-    {
-     "name": "KELO (Reuters)",
-     "url": "https://kelo.com/2026/12/01/greek-agency-says-chinese-group-may-be-behind-cyberattack-on-government-ministries/"
-    },
-    {
-     "name": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/region/chinese-hackers-suspected-in-cyberattacks-on-greek-ministries-official-says-3233616"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: the strike entered a third day; the government changed its diesel pricing formula",
+   "changed": "Updated: the strike continued on Thursday; talks are set for Friday",
    "published": "2026-11-30T14:00:00Z",
    "title": "Bolivia's transport strike over diesel prices continues as talks stall",
-   "why": "Transport unions in Bolivia kept up an indefinite strike over diesel prices for a third day on Wednesday, with marches in La Paz and roadblocks in Santa Cruz and other regions. The government cut the diesel price and changed its pricing formula but refuses to scrap the decree ending subsidies.",
-   "matters": "Unions say they will attend new talks with the government but will keep the strike going.",
+   "why": "Transport unions in Bolivia kept up an indefinite strike over diesel prices on Thursday, with roadblocks in Santa Cruz and other regions. The government cut the diesel price and changed its pricing formula but refuses to scrap the decree ending subsidies. Talks are due in Santa Cruz on Friday.",
+   "matters": "Unions plan to meet on 7 December to decide whether to continue the strike.",
    "sources": [
     {
      "name": "France 24",
@@ -1008,61 +1024,36 @@
     {
      "name": "Erbol",
      "url": "https://erbol.com.bo/nacional/choferes-anuncian-que-ir%C3%A1n-al-di%C3%A1logo-en-santa-cruz-pero-mantienen-el-paro"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/"
     }
    ]
   },
   {
    "section": "world",
-   "developing": true,
-   "changed": "Updated: the upper house is debating the bills; a vote is due on Thursday",
+   "changed": "Updated: the upper house passed the bills on Thursday",
    "published": "2026-11-30T05:30:00Z",
-   "title": "India's lower house votes to enlarge parliament and reserve women's seats",
-   "why": "India's Lok Sabha passed a constitutional amendment and related bills on Tuesday by 363 votes to 166. They would expand the house from 543 to up to 850 seats and reserve a third for women by 2029. The upper house is debating them; a vote is due on Thursday.",
-   "matters": "It needs a two-thirds majority in the upper house to pass.",
+   "title": "India's parliament passes plan to enlarge it and reserve women's seats",
+   "why": "India's upper house passed a constitutional amendment and two related bills on Thursday by 177 votes to 65, after the lower house approved them on Tuesday. They would expand the Lok Sabha to up to 850 seats and reserve a third of seats for women from 2029.",
+   "matters": "At least half of India's state legislatures must now ratify the amendment; opposition parties warn of gerrymandering.",
    "sources": [
     {
      "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/12/03/women-reservation-bill-rajya-sabha.html"
+     "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html"
     },
     {
      "name": "DD News",
-     "url": "https://ddnews.gov.in/en/law-minister-arjun-ram-meghwal-introduces-delimitation-bills-in-rajya-sabha/"
+     "url": "https://ddnews.gov.in/en/parliament-passes-delimitation-bill-with-rajya-sabha-nod-after-marathon-debate/"
     },
     {
-     "name": "Asianet Newsable",
-     "url": "https://newsable.asianetnews.com/india/rajya-sabha-takes-up-contentious-women-reservation-legislative-package-articleshow-28naa2w"
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah"
     },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261130-india-parliament-overhaul-bill-sparks-opposition-alarm"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: a trial of a vaccine designed for this strain has begun",
-   "published": "2026-11-29T12:00:00Z",
-   "title": "Ebola outbreak in Congo passes 6,000 deaths as vaccine trial begins",
-   "why": "Congo's official figures show 6,025 deaths and 12,254 cases. On Monday, health workers in Bunia, Ituri province, gave the first doses in an efficacy trial of ChAdOx1 BDBV, the first vaccine designed against this Bundibugyo strain, made by Oxford University and India's Serum Institute.",
-   "matters": "There is still no approved vaccine or treatment for this strain; the WHO hopes for first trial results in January.",
-   "sources": [
-    {
-     "name": "CEPI",
-     "url": "https://cepi.net/first-vaccine-designed-bundibugyo-ebolavirus-begins-efficacy-testing-drc"
-    },
-    {
-     "name": "CIDRAP",
-     "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing"
-    },
-    {
-     "name": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/trial-of-vaccine-against-strain-behind-dr-congo-s-worst-ebola-outbreak-begins"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
     }
    ]
   }
