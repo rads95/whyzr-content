@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1904,6 +1904,36 @@
         {
           "name": "The Register",
           "url": "https://www.theregister.com/2001/03/07/worlds_first_webcam_coffee_pot/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "tale",
+      "emoji": "🐈",
+      "title": "Dick Whittington and his cat",
+      "story": "A poor orphan, Dick, came to London to seek his fortune and owned just one thing: a cat. It sailed on his master's ship to a king whose palace was overrun with rats, and was bought for a fortune. Just as Dick was running away, Bow bells seemed to ring: \"Turn again, Whittington, Lord Mayor of London!\"",
+      "origin": "Richard Whittington was real, but he was a knight's son from Gloucestershire who grew rich as a London cloth merchant and was Mayor of London in 1397, 1406 and 1419. He died in 1423. There is no evidence he had a cat; the cat story was attached to him more than 150 years after his death.",
+      "sources": [
+        {
+          "name": "The Lord Mayor's Show",
+          "url": "https://lordmayorsshow.london/history/dick-whittington"
+        },
+        {
+          "name": "University of Kent Special Collections",
+          "url": "https://blogs.kent.ac.uk/specialcollections/2023/07/19/the-man-the-myth-the-legend-richard-whittingtons-lasting-legacy-in-pantomime/"
+        },
+        {
+          "name": "History Hit",
+          "url": "https://www.historyhit.com/dick-whittington-londons-most-famous-mayor/"
+        },
+        {
+          "name": "Historic UK",
+          "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Richard-Dick-Whittington/"
+        },
+        {
+          "name": "Myths and Legends of the World (Gale), via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/humanities/news-wires-white-papers-and-books/whittington-dick"
         }
       ]
     }
