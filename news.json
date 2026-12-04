@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T07:43:00Z",
+ "updated": "2026-12-04T13:45:00Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-04T07:00:00Z",
+   "title": "Five killed in fire at Russia's main nuclear weapons research centre",
+   "why": "Five employees died after an emergency set off a fire on Thursday evening at Russia's main nuclear research centre in Sarov, about 400 km east of Moscow, Russian officials say. The centre says it happened at a non-nuclear site and poses no threat to people or the environment.",
+   "matters": "The centre designs Russia's nuclear warheads; officials have given no cause, and local authorities say it was not linked to drone attacks.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-04T06:54:00Z",
@@ -19,6 +41,54 @@
     {
      "name": "Reuters (via Yahoo News)",
      "url": "https://www.yahoo.com/news/world/articles/south-korea-court-reduces-yoons-070145889.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-04T05:23:00Z",
+   "title": "At least 62 killed in riots across Indonesia's Papua region, police say",
+   "why": "Indonesian police say at least 62 people died in riots that broke out on Wednesday in several cities in Papua, 39 of them in Wamena. More than 11,000 people have left their homes. The unrest followed a deadly fire at a Papuan student dormitory in Kendari, on Sulawesi.",
+   "matters": "Papua has had a low-level independence insurgency since Indonesia took control in the 1960s; rights groups are urging restraint.",
+   "sources": [
+    {
+     "name": "AP (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+    },
+    {
+     "name": "France 24 (Reuters/AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
+    },
+    {
+     "name": "Antara",
+     "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-04T01:15:00Z",
+   "title": "Venezuelan opposition figure Edmundo González returns home after two years in exile",
+   "why": "Edmundo González, widely recognised abroad as the winner of Venezuela's 2024 presidential election, landed near Caracas on Thursday night on a flight from Madrid. Opposition leader María Corina Machado met him; opposition groups said security forces restricted access to the airport.",
+   "matters": "Acting president Delcy Rodríguez has promised elections but has not set a date.",
+   "sources": [
+    {
+     "name": "El Tiempo (EFE)",
+     "url": "https://www.eltiempo.com/mundo/venezuela/edmundo-gonzalez-urrutia-llego-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana-y-meses-despues-de-la-captura-de-nicolas-maduro-su-avion-aterrizo-3606830"
+    },
+    {
+     "name": "La Nación (Chile)",
+     "url": "https://www.lanacion.cl/edmundo-gonzalez-regreso-a-venezuela-tras-dos-anos-de-exilio-lo-recibio-maria-corina-machado/"
+    },
+    {
+     "name": "El Español (via Yahoo Noticias)",
+     "url": "https://es-us.noticias.yahoo.com/edmundo-gonz%C3%A1lez-regresa-venezuela-a%C3%B1os-025343095.html"
     }
    ]
   },
@@ -984,31 +1054,6 @@
    ]
   },
   {
-   "section": "science",
-   "published": "2026-12-02T11:00:00Z",
-   "title": "Gaia space telescope maps nearly 2 billion stars, finds 23 black holes",
-   "why": "The European Space Agency released Gaia's fourth data catalogue on 2 December, built from 1.5 trillion observations of about 2.8 billion stars and other objects. It reveals 23 new dormant black holes, the nearest about 650 light-years away, and thousands of possible giant planets.",
-   "matters": "The free catalogue gives scientists everywhere the most detailed 3D map of our galaxy so far.",
-   "sources": [
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-    },
-    {
-     "name": "AP (via Phys.org)",
-     "url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
-    },
-    {
-     "name": "National Geographic",
-     "url": "https://www.nationalgeographic.com/science/article/gaia-esa-star-map-black-holes-exoplanets"
-    },
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets/"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "changed": "Updated: Kyiv's mayor says Thursday's death toll in the capital rose to at least 10",
@@ -1035,68 +1080,6 @@
     }
    ],
    "developing": true
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T10:00:00Z",
-   "title": "Roadside bomb kills children in Pakistan's Bannu, officials say",
-   "why": "A roadside bomb exploded as rickshaws carrying schoolchildren passed in Bannu, in north-west Pakistan, on Wednesday. Officials say at least three people were killed, including children, and at least 17 injured. Security sources blamed the banned Pakistani Taliban (TTP); no group has claimed it.",
-   "sources": [
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road"
-    },
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/world/three-children-killed-in-blast-in-pakistan-authorities-say-3014911"
-    },
-    {
-     "name": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2643512/three-children-killed-10-injured-in-ied-blast-in-bannu"
-    }
-   ],
-   "serious": true
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T09:00:00Z",
-   "title": "Erdoğan welcomes Trump's offer of F-35 jets to Turkey",
-   "why": "US President Donald Trump said on Tuesday that Turkey had agreed to give up its Russian-made S-400 air defence system so it can buy US F-35 fighter jets. President Recep Tayyip Erdoğan called it \"good news\" but has not confirmed the S-400 move.",
-   "matters": "Turkey, a NATO member, was removed from the F-35 programme in 2019 after buying the Russian system.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
-    },
-    {
-     "name": "Daily Sabah",
-     "url": "https://www.dailysabah.com/politics/diplomacy/erdogan-welcomes-trumps-decision-to-provide-f-35-jets"
-    },
-    {
-     "name": "Air & Space Forces Magazine",
-     "url": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-02T08:32:00Z",
-   "title": "US parents sue Google to take Gemini AI out of school products",
-   "why": "Parents from eight US states filed a proposed class action in a federal court in Marshall, Texas, on 1 December. They seek no money but want Gemini removed from Google's education tools, or switched on only with parental consent. Google says schools control classroom technology.",
-   "sources": [
-    {
-     "name": "GovTech (Bloomberg)",
-     "url": "https://www.govtech.com/education/k-12/parents-sue-google-to-disable-gemini-on-school-devices"
-    },
-    {
-     "name": "Fox Business",
-     "url": "https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
-    }
-   ]
   },
   {
    "section": "world",
@@ -1181,50 +1164,23 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: the Guards claim another tanker struck a mine on Thursday",
+   "changed": "Updated: the Guards now say three tankers hit mines from Thursday night",
    "published": "2026-12-01T11:36:00Z",
-   "title": "Iran says another tanker hit a mine in the Strait of Hormuz",
-   "why": "Iran's Revolutionary Guards said on Thursday that an oil tanker caught fire after hitting a sea mine while leaving the Strait of Hormuz by a route Iran calls unauthorised. They did not name the ship. Maritime security agencies usually report fewer incidents than the Guards claim.",
-   "matters": "Oil prices edged up for a third day on Thursday, Reuters reports, with Brent crude near $95 a barrel.",
+   "title": "Iran says three more tankers hit mines in the Strait of Hormuz",
+   "why": "Iran's Revolutionary Guards said on Friday that three tankers trying to cross the Strait of Hormuz struck mines from Thursday night, causing fires and explosions, and that two others turned back. They did not name the ships, and the claims could not be independently verified.",
+   "matters": "Iran's security council chief says the strait stays closed until the US meets seven conditions, including lifting its naval blockade.",
    "sources": [
     {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
+     "name": "AP (via Arab News)",
+     "url": "https://www.arabnews.com/middle-east/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-3015204"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+     "name": "Reuters (via Anews)",
+     "url": "https://anewz.tv/world/world-news/27720/three-tankers-hit-mines-in-strait-of-hormuz-iran-says/news"
     },
     {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: the strike is weakening in La Paz and Cochabamba; talks are on Friday",
-   "published": "2026-11-30T14:00:00Z",
-   "title": "Bolivia's diesel strike weakens in some cities ahead of Friday talks",
-   "why": "Bolivia’s transport strike over diesel prices lost strength in La Paz and Cochabamba on Thursday, its fourth day, but roadblocks continued in Santa Cruz and Potosí. Heavy hauliers in La Paz agreed a preliminary deal to hold diesel at Bs 17.95 for three months. National talks are due on Friday.",
-   "matters": "The government says it will not scrap the decree ending diesel subsidies, which it links to commitments to the IMF.",
-   "sources": [
-    {
-     "name": "Visión 360",
-     "url": "https://www.vision360.bo/noticias/2026/12/03/80060-paro-del-transporte-pierde-fuerza-en-ciudades-y-el-dialogo-se-alista-sin-ceder-posiciones-sobre-el-diesel"
-    },
-    {
-     "name": "Bloomberg Línea",
-     "url": "https://www.bloomberglinea.com/latinoamerica/bolivia/paro-de-transporte-en-bolivia-y-precio-del-diesel-hoy-cuanto-cuesta-el-litro-y-que-se-negocia-el-viernes/"
-    },
-    {
-     "name": "FM Bolivia",
-     "url": "https://fmbolivia.com.bo/nacional/paro-del-transporte-se-debilita-en-la-paz-mientras-gobierno-y-choferes-alistan-dialogo-por-el-precio-del-diesel-21970"
+     "name": "HNGN",
+     "url": "https://www.hngn.com/articles/274042/20261204/iran-says-three-tankers-hit-mines-vows-hormuz-stays-shut.htm"
     }
    ]
   }
