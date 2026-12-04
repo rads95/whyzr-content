@@ -1,6 +1,364 @@
 {
- "updated": "2026-12-03T13:46:00Z",
+ "updated": "2026-12-04T01:50:00Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-04T00:50:00Z",
+   "title": "Australian court finds Woolworths misled shoppers with fake discounts",
+   "why": "Australia's Federal Court ruled on Friday that supermarket chain Woolworths misled shoppers with \"Prices Dropped\" tickets, because 12 sample products had not been sold at the higher \"was\" price for long enough. The competition regulator, the ACCC, says it will seek large penalties.",
+   "matters": "Woolworths and rival Coles, found to have done something similar in May, sell nearly two-thirds of Australia's groceries.",
+   "sources": [
+    {
+     "name": "Reuters (via WMBD)",
+     "url": "https://wmbdradio.com/2026/12/03/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds/"
+    },
+    {
+     "name": "SBS News (AAP)",
+     "url": "https://www.sbs.com.au/news/article/woolworths-misled-shoppers-fake-prices-dropped-discounts-federal-court/l4x411oq1"
+    },
+    {
+     "name": "CHOICE",
+     "url": "https://choice.com.au/shopping/everyday-shopping/supermarkets/articles/court-rules-that-woolworths-misled-shoppers-with-fake-promos"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-03T21:00:00Z",
+   "title": "Tiger Woods shoots 77 in first tournament round for over two years",
+   "why": "Tiger Woods shot a five-over-par 77 on Thursday at the Hero World Challenge in the Bahamas, his first tournament in 867 days. He is last in the 20-player field, 12 shots behind leader Matt Fitzpatrick of England.",
+   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; three rounds remain and there is no cut.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-04/tiger-woods-golf-return-hero-world-challenge/107460882"
+    },
+    {
+     "name": "TSN",
+     "url": "https://www.tsn.ca/golf/article/woods-struggles-in-return-sits-last-after-first-round-at-hero-world-challenge/"
+    },
+    {
+     "name": "NBC Sports (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/golf/articles/tiger-woods-makes-competitive-return-230104965.html"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "serious": false,
+   "published": "2026-12-03T20:14:00Z",
+   "title": "NASA's Europa Clipper swings past Earth on its way to Jupiter",
+   "why": "NASA's Europa Clipper spacecraft flew about 3,200 km above Earth at 20:14 UTC on 3 December, using Earth's gravity to gain speed. NASA says it is working normally; teams also tested its nine science instruments. It is due to reach Jupiter in April 2030.",
+   "matters": "The probe will study whether Jupiter's moon Europa, with an ocean beneath its ice, could support life.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+    },
+    {
+     "name": "BBC Sky at Night Magazine",
+     "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "serious": false,
+   "published": "2026-12-03T19:00:00Z",
+   "title": "Baby squid grow their brains with neurons made outside the brain",
+   "why": "US scientists found that newly hatched bobtail squid make almost all their new brain cells in two small organs behind the eyes, from where the cells travel into the brain. The study, published in Science on 3 December, helps explain how the brain grows more than 200-fold in months.",
+   "matters": "It suggests animals evolved more than one way to build a big brain.",
+   "sources": [
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/"
+    },
+    {
+     "name": "Live Science",
+     "url": "https://www.yahoo.com/news/science/articles/baby-squid-brains-grow-200-204130674.html"
+    },
+    {
+     "name": "Johns Hopkins Medicine (Phys.org)",
+     "url": "https://phys.org/news/2026-12-squid-brains-neurons.html"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": false,
+   "published": "2026-12-03T18:45:00Z",
+   "title": "Canada's Carney admits country will miss its 2030 climate target",
+   "why": "Prime Minister Mark Carney said on Thursday that Canada is on track to cut emissions by about 25% from 2005 levels by 2030, short of its 40–45% Paris pledge. His new Net-Zero Action Agenda swaps the 2030 target for yearly indicators and keeps net zero by 2050.",
+   "matters": "It is the government's first public admission it will miss the goal; environmental groups called the new plan a \"smokescreen\".",
+   "sources": [
+    {
+     "name": "AP (via Mongabay)",
+     "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/canada-emissions-mark-carney/6651796332952/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": false,
+   "published": "2026-12-03T18:30:00Z",
+   "title": "Trump signs law speeding up US energy permits, easing environmental reviews",
+   "why": "US President Donald Trump signed the Bipartisan American Affordability and Jobs Act on Thursday in Washington. It sets deadlines for environmental reviews, limits lawsuits and makes permits harder to revoke. Clean-energy and oil groups backed it; many environmental and Native American groups opposed it.",
+   "matters": "Supporters say big projects could be approved in two to three years instead of six to eight; critics say protections are weakened.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-03T18:00:00Z",
+   "title": "YouTube to pay $415 million for five years of Oscars rights",
+   "why": "The Academy of Motion Picture Arts and Sciences disclosed in its financial report on Thursday that YouTube will pay $415 million to stream the Oscars worldwide from 2029 to 2033, about $83 million a year. Disney is due to pay nearly $149 million in 2028, its final year.",
+   "matters": "From 2029 the Oscars leave broadcast TV, streaming live and free on YouTube around the world.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
+    },
+    {
+     "name": "NBC News (Reuters)",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/oscars-take-pay-cut-move-youtube-disney-rcna612691"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/awards/youtube-paid-415-million-oscars-deal-2029/"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-03T17:50:00Z",
+   "title": "FDA approves first treatment specifically for rare brain lymphoma",
+   "why": "The US Food and Drug Administration on Thursday gave accelerated approval to tirabrutinib (Velexbru), a daily pill, for adults whose primary central nervous system lymphoma has returned after treatment. In a trial of 47 patients, 68% saw tumours shrink or disappear. About 1,500 Americans are diagnosed each year.",
+   "matters": "The FDA called this cancer \"historically underserved by drug development\"; the pill has been approved in Japan since 2020.",
+   "sources": [
+    {
+     "name": "FDA",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+    },
+    {
+     "name": "Pharmacy Times",
+     "url": "https://www.pharmacytimes.com/view/fda-approves-tirabrutinib-for-primary-cns-lymphoma"
+    },
+    {
+     "name": "WFLA (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/science/articles/fda-approves-1st-ever-specific-180730638.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "changed": "Updated: game 8 drawn; Sindarov still leads 5-3 with six games left.",
+   "published": "2026-12-03T17:00:00Z",
+   "title": "Sindarov draws again with Gukesh to keep 5-3 world chess lead",
+   "why": "Game 8 of the World Chess Championship near Geneva, Switzerland, ended in a 41-move draw on Thursday. Uzbek challenger Javokhir Sindarov leads India's defending champion Gukesh Dommaraju 5-3 and needs 2.5 more points from the last six games to win the title.",
+   "matters": "Gukesh has yet to win a game in the match; game 9 is on Friday 4 December.",
+   "sources": [
+    {
+     "name": "FIDE",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
+    },
+    {
+     "name": "ChessBase India",
+     "url": "https://chessbase.in/news/world-championship-2026-game-8-report"
+    },
+    {
+     "name": "DT Next (PTI)",
+     "url": "https://www.dtnext.in/news/sports/world-chess-championship-sindarov-draws-with-ease-in-game-8-against-gukesh"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T14:47:00Z",
+   "title": "US general says international force will enter Gaza within 60 days",
+   "why": "The US commander of the International Stabilization Force, Maj Gen Jasper Jeffers, said on Thursday that up to 500 troops would deploy to Israeli-controlled Rafah, in southern Gaza, within 60 days. Morocco, Kosovo and Albania have agreed to contribute, according to the Board of Peace.",
+   "matters": "Israel's foreign ministry says the force's only job is to disarm Hamas; Washington says no US troops will enter Gaza.",
+   "sources": [
+    {
+     "name": "Reuters (via Al-Monitor)",
+     "url": "https://www.al-monitor.com/originals/2026/12/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/06f96b2319bf"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-03T14:30:00Z",
+   "title": "Japan and US agree to coordinate closely as yen slides past 160",
+   "why": "Japan's finance minister Satsuki Katayama and US Treasury Secretary Scott Bessent held a 25-minute online call on Thursday after the yen fell to 161.47 per dollar, a four-month low. Katayama said Japan would take \"firm and decisive action\" against excessive moves if needed.",
+   "matters": "A weak yen makes imports such as food and fuel dearer in Japan, and markets are watching for possible intervention.",
+   "sources": [
+    {
+     "name": "Reuters (via Lufkin Daily News)",
+     "url": "https://lufkindailynews.com/news_reuters/business/japan-us-finance-chiefs-reaffirm-fx-cooperation-as-yen-slumps/article_719de6d7-8a02-5a00-9cc8-8b8aae53deee.html"
+    },
+    {
+     "name": "Kyodo (via Japan Today)",
+     "url": "https://japantoday.com/category/politics/update3-japan-vows-action-against-excessive-yen-moves-katayama-after-u.s.-talks"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "changed": "Updated: six more world records on day three take the total to 18.",
+   "published": "2026-12-03T14:30:00Z",
+   "title": "Swimming worlds in Beijing reach 18 world records after day three",
+   "why": "Six more world records fell on Thursday at the short-course (25m) world championships in Beijing, making 18 in three days. China's Zhang Zhanshuo broke a 2012 record in the 400m freestyle (3:31.81) and France's Léon Marchand set a new 200m butterfly mark.",
+   "matters": "Three days remain; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
+   "sources": [
+    {
+     "name": "World Aquatics",
+     "url": "https://www.worldaquatics.com/news/4618460/tang-qianting-zhang-zhanshuo-win-first-golds-for-china-as-world-records-continue-to-tumble"
+    },
+    {
+     "name": "Canadian Press / AP (via Medicine Hat News)",
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/03/6-more-world-records-set-at-short-course-swim-worlds-in-beijing-capped-by-zhang-in-mens-400-free/"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/kate-douglass-world-record-swimming-world-championships-short-course-2026"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-03T14:00:00Z",
+   "title": "Ethiopia's parliament votes to make Prime Minister Abiy Ahmed president",
+   "why": "Ethiopian lawmakers approved constitutional changes on Thursday that replace the parliamentary system with a presidential one. Prime Minister Abiy Ahmed is due to take office as president on 9 April 2027 for a six-year term, with a limit of two terms.",
+   "matters": "The changes also loosen land ownership rules and raise official working languages from one to five, AP reports.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    },
+    {
+     "name": "AP (via WINK News)",
+     "url": "https://www.winknews.com/news/international/ethiopian-lawmakers-approve-constitutional-changes-that-will-see-prime-minister-become-president/article_cf984e14-a337-5264-aed9-c60b7a57a494.html"
+    },
+    {
+     "name": "KT Press",
+     "url": "https://www.ktpress.rw/2026/12/ethiopia-replaces-parliamentary-system-with-executive-presidency-clearing-way-for-abiy-ahmed/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-03T12:33:00Z",
+   "title": "Syria's navy chief among four officers killed at Saudi base",
+   "why": "Syria's defence ministry said on Thursday that four officers, including navy commander Mohammad al-Saud, died during a joint exercise at a Saudi naval camp; Damascus and Riyadh called it an error. Syrian officials told AP and Reuters a Houthi strike from Yemen was responsible.",
+   "matters": "It is the first official confirmation that Syrian troops are stationed in Saudi Arabia, AP says.",
+   "sources": [
+    {
+     "name": "AP (via NBC News)",
+     "url": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676"
+    },
+    {
+     "name": "Reuters (via Business Recorder)",
+     "url": "https://www.brecorder.com/news/40452013/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
+    },
+    {
+     "name": "Ynet News",
+     "url": "https://www.ynetnews.com/article/hjydqv1xxx"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: a child has drowned and the tent damage figure has risen to about 22,500.",
+   "published": "2026-12-03T12:00:00Z",
+   "title": "Child drowns as Gaza storm floods or damages 22,500 tents, authorities say",
+   "why": "A five-year-old boy drowned in floodwater near Khan Younis, Gaza's Hamas-run authorities said on Thursday. Their media office says about 22,500 tents were flooded or damaged and more than 5,000 families affected; the UN counts more than 2,800 damaged shelters. Israel says over 60,000 approved tents have yet to enter.",
+   "matters": "UN chief António Guterres called on Israel to open more crossings, saying Gazans should not face a \"fourth winter\" without shelter.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168928"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "serious": false,
+   "published": "2026-12-03T11:00:00Z",
+   "title": "EU says Meta broke digital rules by failing to stop scam ads",
+   "why": "The European Commission said on 3 December that Meta breached the Digital Services Act by not properly tackling scam adverts on Facebook and Instagram, including AI-made fakes of public figures. Meta rejects the preliminary findings. A final ruling could bring a fine of up to 6% of global turnover.",
+   "matters": "Online financial scams cost Europeans billions of euros, according to an EU official.",
+   "sources": [
+    {
+     "name": "European Commission",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261203-eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/meta-faces-hefty-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers.html"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
@@ -20,6 +378,28 @@
     {
      "name": "CNN (via KVIA)",
      "url": "https://kvia.com/news/us-world/cnn-world/2026/12/03/vatican-anti-abuse-body-accuses-catholic-church-of-gaslighting-victims/"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": false,
+   "published": "2026-12-03T10:00:00Z",
+   "title": "Flu patients in England's hospitals hit record for this time of year",
+   "why": "NHS England said on Thursday an average of 3,834 flu patients a day were in hospital in the week to 29 November, more than double the same week last year and the highest for this time of year since records began in 2021. Recent winter peaks reached about 5,000.",
+   "matters": "Officials urge vaccination: only about a third of under-65s with health conditions have had this season's flu jab.",
+   "sources": [
+    {
+     "name": "BBC (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/early-flu-surge-sees-record-104142756.html"
+    },
+    {
+     "name": "UKHSA",
+     "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-3-december-2026-week-49"
+    },
+    {
+     "name": "Nursing Times",
+     "url": "https://www.nursingtimes.net/public-health/vaccination-plea-as-hospitals-hit-by-early-flu-wave-03-12-2026/"
     }
    ]
   },
@@ -45,6 +425,50 @@
    ]
   },
   {
+   "section": "tech",
+   "serious": false,
+   "published": "2026-12-03T08:00:00Z",
+   "title": "China's MiniMax launches giant AI model built for Huawei chips",
+   "why": "Shanghai-based MiniMax released M4, a 2.7-trillion-parameter AI model, on 3 December. It says the model runs faster on Huawei's Ascend chips than smaller rivals do on Nvidia hardware; those claims have not been independently checked. Its Hong Kong shares closed 19% higher.",
+   "matters": "It shows Chinese firms trying to build leading AI without US chips, after tighter US curbs in November.",
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    },
+    {
+     "name": "Investing.com (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "serious": false,
+   "published": "2026-12-03T08:00:00Z",
+   "title": "Sei whale and Arabian oryx move further from extinction, IUCN says",
+   "why": "The International Union for Conservation of Nature's Red List update on Thursday moved the sei whale from Endangered to Vulnerable, as numbers roughly tripled to about 45,000 since the 1970s. The Arabian oryx, once extinct in the wild, became Near Threatened. Of 180,090 species assessed, 50,633 are threatened.",
+   "matters": "It shows protection can work: whaling bans let sei whales recover, while the update also lists 44% of freshwater molluscs as threatened.",
+   "sources": [
+    {
+     "name": "IUCN",
+     "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red"
+    },
+    {
+     "name": "Reuters (via WHBL)",
+     "url": "https://whbl.com/2026/12/03/sei-whale-population-triples-after-protections-scientists-say/"
+    },
+    {
+     "name": "Down To Earth",
+     "url": "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn"
+    }
+   ]
+  },
+  {
    "section": "climate",
    "published": "2026-12-03T07:00:00Z",
    "title": "UN says strongest El Niño on record will last into 2027",
@@ -66,27 +490,6 @@
     {
      "name": "Infobae",
      "url": "https://infobae.com/america/agencias/2026/12/03/la-omm-preve-que-el-nino-mas-intenso-desde-1950-se-prolongue-hasta-marzo-de-2027"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-03T06:00:00Z",
-   "title": "US agencies and tech giants urge urgent upgrade of encryption",
-   "why": "The US National Security Agency said on 2 December that AI companies had reported findings affecting some encryption in use today, and told national security systems to move faster to post-quantum cryptography. Amazon, Apple, Google, Microsoft, OpenAI and Anthropic backed the call. Officials say there is no immediate, widespread threat.",
-   "matters": "Bitcoin, which relies on similar maths, fell more than 10% on Thursday to its lowest level since 2024.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
-    },
-    {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
-    },
-    {
-     "name": "Fox Business",
-     "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
     }
    ]
   },
@@ -130,6 +533,30 @@
     {
      "name": "The Week",
      "url": "https://www.theweek.in/news/world/2026/12/03/sheikh-hasina-postpones-bangladesh-return.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "serious": false,
+   "developing": true,
+   "changed": "Updated: reports say the NSA asked AI labs to pause cryptography research; UK cyber agency calls the discovery valid",
+   "published": "2026-12-03T06:00:00Z",
+   "title": "NSA reportedly asked OpenAI and Anthropic to pause cryptography research",
+   "why": "The New York Times reported on 3 December that the US National Security Agency asked OpenAI and Anthropic to pause cryptography research and keep further work to small teams working with it. Neither company commented. Britain's cyber agency called the AI discovery \"valid\" but not an immediate threat.",
+   "matters": "Encryption protects online banking and messaging; US, UK and German officials say there is no immediate threat.",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption"
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
     }
    ]
   },
@@ -257,6 +684,26 @@
    ]
   },
   {
+   "section": "curious",
+   "published": "2026-12-03T01:00:00Z",
+   "title": "Trump pardons boxing great Joe Louis over decades-old tax debt",
+   "why": "US President Donald Trump has granted a posthumous pardon to Joe Louis, world heavyweight champion from 1937 to 1949, who died in 1981. Louis owed the US tax agency more than $500,000 after a 1950 audit and returned to the ring to try to pay it.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261203-trump-pardons-boxing-legend-joe-louis-over-tax-issues"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/detroit/news/trump-issues-posthumous-pardon-joe-louis/"
+    },
+    {
+     "name": "BBC (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/boxing/articles/heavyweight-great-louis-given-posthumous-074021790.html"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-02T22:59:00Z",
    "title": "Four hurt as debris from intercepted Houthi missile hits Riyadh tower",
@@ -298,27 +745,6 @@
      "url": "https://von.gov.ng/malawian-forward-temwa-chawinga-claims-caf-womens-best-accolade/"
     }
    ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-02T19:00:00Z",
-   "title": "Sindarov draws with Gukesh to keep two-point world chess lead",
-   "why": "Uzbekistan's Javokhir Sindarov drew game seven of the World Chess Championship in Geneva with India's defending champion Gukesh Dommaraju on Wednesday after 48 moves, keeping a 4.5-2.5 lead at the halfway point. The first player to 7.5 points in the 14-game match wins. Game eight is on Thursday.",
-   "sources": [
-    {
-     "name": "FIDE",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
-    },
-    {
-     "name": "Chess.com",
-     "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/sports/world-chess-championship-game-7-ends-in-chaotic-draw-sindarov-maintains-4-5-2-5-lead"
-    }
-   ],
-   "changed": "Updated: game seven was drawn; Sindarov still leads 4.5-2.5"
   },
   {
    "section": "world",
@@ -469,26 +895,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-02T12:00:00Z",
-   "title": "More world records fall on day two of swimming worlds in Beijing",
-   "why": "Five more world records fell on Wednesday at the short-course world championships in Beijing, NBC Sports reports, making ten in two days. They include South Africa's Pieter Coetzé in the 100m backstroke (47.89), America's Claire Curzan (53.63) and China's Tang Qianting in the 100m breaststroke (1:02.17).",
-   "sources": [
-    {
-     "name": "AP (via Medicine Hat News)",
-     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/02/american-claire-curzan-sets-world-record-in-womens-100-meter-backstroke-at-short-course-worlds/"
-    },
-    {
-     "name": "NBC Sports (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/general/articles/claire-curzan-van-mathias-add-122847051.html"
-    },
-    {
-     "name": "Swimming World",
-     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-championships-day-2-womens-finals-live-action/"
-    }
-   ]
-  },
-  {
    "section": "science",
    "published": "2026-12-02T11:00:00Z",
    "title": "Gaia space telescope maps nearly 2 billion stars, finds 23 black holes",
@@ -604,27 +1010,6 @@
    ]
   },
   {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-02T08:00:00Z",
-   "title": "Winter storm floods more than 20,000 tents in Gaza, authorities say",
-   "why": "Heavy rain flooded tents sheltering displaced Palestinians and some hospital wards in Gaza on Wednesday. Gaza's Hamas-run media office says more than 20,000 tents were flooded or damaged. Israel's COGAT says it has let in over 103,000 tents in recent months; the UN says many winter supplies remain restricted.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
-    },
-    {
-     "name": "RTÉ (Reuters)",
-     "url": "https://www.rte.ie/news/middle-east/2026/1202/1601502-gaza-floods-israel/"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261202/ae0dbe59663849939d3ee21655ccea07/c.html"
-    }
-   ]
-  },
-  {
    "section": "world",
    "published": "2026-12-02T07:30:00Z",
    "title": "UAE quits US-led group seeking an end to Sudan's war",
@@ -667,7 +1052,6 @@
   },
   {
    "section": "world",
-   "developing": true,
    "published": "2026-12-02T03:00:00Z",
    "title": "Papua New Guinea's parliament rejects Bougainville's bid for independence",
    "why": "Papua New Guinea's parliament voted 81 to 25 on Wednesday against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence. Prime Minister James Marape proposed 15 years of self-government first. Bougainville's president, Ishmael Toroama, said it was not \"the final answer\" and vowed to pursue independence through legal means.",
@@ -722,94 +1106,6 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-01T23:30:00Z",
-   "title": "Warren Buffett, investor who built Berkshire Hathaway, dies at 96",
-   "why": "US investor Warren Buffett died on Tuesday aged 96, Berkshire Hathaway announced. He took control of the struggling textile maker in 1965 and built it into one of the world's largest companies. He stepped down as chief executive in 2025 and pledged most of his fortune to charity.",
-   "matters": "His long-term \"value investing\" approach shaped how millions of people around the world save and invest.",
-   "sources": [
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/US/2026/12/01/investor-warren-buffett-dies-at-96/5431796169266"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: the Senate passed the bill unanimously; it now goes to President Trump",
-   "published": "2026-12-01T22:00:00Z",
-   "title": "US Congress passes new Epstein files bill, sending it to Trump",
-   "why": "The US Senate unanimously passed the Epstein Files Transparency Act II on Wednesday, a day after the House approved it by 419 votes to 4. It would let victims, state prosecutors and lawmakers sue the Justice Department over withheld or redacted records.",
-   "matters": "President Trump has not said whether he will sign it; the Justice Department calls the bill \"deeply flawed\".",
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
-    },
-    {
-     "name": "Time",
-     "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"
-    },
-    {
-     "name": "Citizen Digital (AFP)",
-     "url": "https://citizen.digital/article/us-congress-passes-bill-to-force-release-of-more-epstein-files-n394964"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-01T22:00:00Z",
-   "title": "Chile's central bank chief Rosanna Costa to step down in February",
-   "why": "Rosanna Costa, the first woman to lead Chile's central bank, said on Tuesday she will step down as its president and leave its board on 3 February 2027, almost three years before her board term ends. President José Antonio Kast will pick her successor from the board.",
-   "matters": "The change comes as Chile's economy shrank 1.7% in October and unemployment reached a five-year high.",
-   "sources": [
-    {
-     "name": "Central Banking",
-     "url": "https://www.centralbanking.com/central-banks/governance/people/7978126/chile-central-bank-head-submits-resignation"
-    },
-    {
-     "name": "Gestión (Bloomberg/EFE)",
-     "url": "https://gestion.pe/mundo/internacional/presidenta-del-banco-central-de-chile-presento-su-renuncia-noticia/"
-    },
-    {
-     "name": "Rio Times",
-     "url": "https://www.riotimesonline.com/chile-central-bank-president-costa-resigns"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-01T20:30:00Z",
-   "title": "Saudi Arabia and Qatar sign defence cooperation agreement",
-   "why": "Saudi Arabia and Qatar signed a defence cooperation agreement on Tuesday, Saudi Defence Minister Prince Khalid bin Salman said, after meeting Qatar's defence minister in Riyadh. No details of its terms were published. It comes amid Saudi Arabia's conflict with Yemen's Houthis and wider tension involving Iran.",
-   "sources": [
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
-    },
-    {
-     "name": "Arab News Pakistan",
-     "url": "https://www.arabnews.pk/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3008691"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -838,114 +1134,26 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-01T18:00:00Z",
-   "title": "Hezbollah supporters block Beirut roads after explosives case sent to court",
-   "why": "Lebanon's cabinet on Tuesday referred 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, a state security court whose rulings are final. Hundreds of supporters blocked roads around Beirut, including the airport road. The army says a soldier died after being run over; the driver was arrested.",
-   "matters": "It is the Lebanese government's first such legal step against Hezbollah, which it wants to disarm.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"
-    },
-    {
-     "name": "Reuters (via Cyprus Mail)",
-     "url": "https://cyprus-mail.com/2026/12/02/hezbollah-supporters-block-beirut-roads-over-explosives-case"
-    },
-    {
-     "name": "i24NEWS",
-     "url": "https://www.i24news.tv/en/news/middle-east/levant-turkey/artc-hezbollah-supporters-block-beirut-roads-after-cabinet-refers-explosives-smuggling-case-to-court"
-    }
-   ]
-  },
-  {
    "section": "tech",
-   "published": "2026-12-01T17:45:00Z",
-   "title": "Amazon releases Ergo, its first open-weight AI model",
-   "why": "Amazon unveiled Ergo at its AWS re:Invent conference in Las Vegas on Tuesday. The 1.1-trillion-parameter model, aimed at coding and AI agents, can be downloaded free for commercial use or run on Amazon's cloud for $1 per million input tokens.",
-   "matters": "CNBC says Amazon pitches it as a US-made option as Washington weighs limits on Chinese AI models.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-    },
-    {
-     "name": "AWS",
-     "url": "https://aws.amazon.com/products/ergo/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-01T17:00:00Z",
-   "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-   "why": "British actor Sir Michael Caine died peacefully at home on Tuesday aged 93, his family said. He made more than 160 films over six decades, including Alfie and The Italian Job, and won two Oscars, for Hannah and Her Sisters and The Cider House Rules.",
-   "matters": "Many younger viewers know him as the butler Alfred in the Batman films of the 2000s.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-01T16:00:00Z",
-   "title": "El Salvador opens second mass trial of alleged gang members",
-   "why": "A court in El Salvador's capital, San Salvador, began trying 563 alleged members of the Barrio 18 gang together on Tuesday over more than 14,000 crimes since 2012, AFP reports. Most joined by video from the CECOT prison. Human Rights Watch calls such mass trials \"a mockery of justice\".",
-   "matters": "It is part of President Nayib Bukele's gang crackdown, which is popular at home but criticised by rights groups.",
-   "sources": [
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/world/mass-trial-of-alleged-gang-members-starts-in-el-salvador-3014822"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members"
-    },
-    {
-     "name": "BBC (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/mass-trial-more-560-alleged-223823648.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
+   "serious": false,
    "developing": true,
-   "changed": "Updated: Huang's written testimony denies sharing secrets; the public hearing is on Thursday",
+   "changed": "Updated: at the hearing Huang admitted chips are being smuggled and senators may subpoena Commerce Secretary Lutnick",
    "published": "2026-12-01T14:30:00Z",
-   "title": "Nvidia chief denies sharing secrets ahead of US Senate hearing",
-   "why": "In written testimony for Thursday's Senate Banking Committee hearing, Nvidia's Jensen Huang says he never gave sensitive information to Alice Huang, a former executive at chip buyer Megaspeed whom US officials suspect of spying for China. He says he did not believe Megaspeed was diverting chips to China.",
+   "title": "Nvidia chief admits chips are smuggled into China at Senate hearing",
+   "why": "At a three-hour Senate Banking Committee hearing on 3 December, Jensen Huang said computers containing Nvidia chips are being smuggled into China, but denied knowingly selling to smugglers. Senators from both parties doubted his account, and the committee may subpoena Commerce Secretary Howard Lutnick.",
    "matters": "The case tests whether US export controls can stop advanced AI chips reaching China.",
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
-    },
-    {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261203-nvidia-ceo-faces-public-grilling-at-us-senate"
+     "url": "https://www.france24.com/en/live-news/20261203-five-takeaways-from-nvidia-chief-s-bruising-us-senate-hearing"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002"
     }
    ]
   },
@@ -1003,57 +1211,23 @@
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: the strike continued on Thursday; talks are set for Friday",
+   "changed": "Updated: the strike is weakening in La Paz and Cochabamba; talks are on Friday",
    "published": "2026-11-30T14:00:00Z",
-   "title": "Bolivia's transport strike over diesel prices continues as talks stall",
-   "why": "Transport unions in Bolivia kept up an indefinite strike over diesel prices on Thursday, with roadblocks in Santa Cruz and other regions. The government cut the diesel price and changed its pricing formula but refuses to scrap the decree ending subsidies. Talks are due in Santa Cruz on Friday.",
-   "matters": "Unions plan to meet on 7 December to decide whether to continue the strike.",
+   "title": "Bolivia's diesel strike weakens in some cities ahead of Friday talks",
+   "why": "Bolivia’s transport strike over diesel prices lost strength in La Paz and Cochabamba on Thursday, its fourth day, but roadblocks continued in Santa Cruz and Potosí. Heavy hauliers in La Paz agreed a preliminary deal to hold diesel at Bs 17.95 for three months. National talks are due on Friday.",
+   "matters": "The government says it will not scrap the decree ending diesel subsidies, which it links to commitments to the IMF.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida"
+     "name": "Visión 360",
+     "url": "https://www.vision360.bo/noticias/2026/12/03/80060-paro-del-transporte-pierde-fuerza-en-ciudades-y-el-dialogo-se-alista-sin-ceder-posiciones-sobre-el-diesel"
     },
     {
-     "name": "Jornada (EFE)",
-     "url": "https://jornada.com.bo/transportistas-marchan-en-el-tercer-dia-de-paro-contra-el-cambio-en-el-costo-del-diesel/"
+     "name": "Bloomberg Línea",
+     "url": "https://www.bloomberglinea.com/latinoamerica/bolivia/paro-de-transporte-en-bolivia-y-precio-del-diesel-hoy-cuanto-cuesta-el-litro-y-que-se-negocia-el-viernes/"
     },
     {
-     "name": "El Deber",
-     "url": "https://eldeber.com.bo/pais/bolivia-amanece-6-puntos-bloqueo-cuatro-departamentos-conflicto-diesel_1796212986"
-    },
-    {
-     "name": "Erbol",
-     "url": "https://erbol.com.bo/nacional/choferes-anuncian-que-ir%C3%A1n-al-di%C3%A1logo-en-santa-cruz-pero-mantienen-el-paro"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: the upper house passed the bills on Thursday",
-   "published": "2026-11-30T05:30:00Z",
-   "title": "India's parliament passes plan to enlarge it and reserve women's seats",
-   "why": "India's upper house passed a constitutional amendment and two related bills on Thursday by 177 votes to 65, after the lower house approved them on Tuesday. They would expand the Lok Sabha to up to 850 seats and reserve a third of seats for women from 2029.",
-   "matters": "At least half of India's state legislatures must now ratify the amendment; opposition parties warn of gerrymandering.",
-   "sources": [
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html"
-    },
-    {
-     "name": "DD News",
-     "url": "https://ddnews.gov.in/en/parliament-passes-delimitation-bill-with-rajya-sabha-nod-after-marathon-debate/"
-    },
-    {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261130-india-parliament-overhaul-bill-sparks-opposition-alarm"
+     "name": "FM Bolivia",
+     "url": "https://fmbolivia.com.bo/nacional/paro-del-transporte-se-debilita-en-la-paz-mientras-gobierno-y-choferes-alistan-dialogo-por-el-precio-del-diesel-21970"
     }
    ]
   }
