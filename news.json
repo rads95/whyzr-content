@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-04T01:50:00Z",
+ "updated": "2026-12-04T07:43:00Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-04T06:54:00Z",
+   "title": "South Korean appeals court cuts Yoon's drone case sentence to 23 years",
+   "why": "The Seoul High Court on Friday reduced former President Yoon Suk Yeol's prison term from 30 to 23 years for ordering drone flights over North Korea's capital, Pyongyang,. Prosecutors say the 2024 flights were meant to justify his December 2024 martial law declaration.",
+   "matters": "Yoon is already serving a life sentence for insurrection, which is being appealed separately.",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/society/2026/12/04/yoon-kim-yong-hyun-get-23-years-in-appeals-court-over"
+    },
+    {
+     "name": "Reuters (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/south-korea-court-reduces-yoons-070145889.html"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-04T00:50:00Z",
@@ -175,6 +196,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-03T17:13:00Z",
+   "title": "Russia summons UK and French envoys over call transcript both call fake",
+   "why": "Russia summoned the British and French ambassadors on Thursday over a purported transcript of a call between France's President Emmanuel Macron and UK Prime Minister Andy Burnham. Russia's foreign minister says it is authentic but gave no evidence. Paris called it a \"crude forgery\"; Downing Street called it \"fake\".",
+   "matters": "Russia's defence ministry used the document to accuse European powers of plotting against its Kaliningrad region, raising tensions further.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+    },
+    {
+     "name": "Mediazona",
+     "url": "https://en.zona.media/article/2026/12/03/well-wisher"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/"
+    }
+   ]
+  },
+  {
    "section": "sport",
    "developing": true,
    "changed": "Updated: game 8 drawn; Sindarov still leads 5-3 with six games left.",
@@ -194,6 +236,28 @@
     {
      "name": "DT Next (PTI)",
      "url": "https://www.dtnext.in/news/sports/world-chess-championship-sindarov-draws-with-ease-in-game-8-against-gukesh"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-03T16:00:00Z",
+   "title": "Venezuela's earthquake recovery will cost about $22 billion, assessment finds",
+   "why": "Rebuilding after the twin earthquakes of 24 June, which killed more than 6,500 people according to official figures, will cost about $21.95 billion, an assessment by Venezuela with UN, EU and World Bank support says. Housing makes up $17 billion; about 91,000 homes need rebuilding.",
+   "matters": "The UN says the figure is a technical benchmark, not money that has been pledged.",
+   "sources": [
+    {
+     "name": "Reuters (via ThePrint)",
+     "url": "https://theprint.in/world/venezuela-puts-quake-recovery-bill-at-21-95-billion-un-says/3117083/"
+    },
+    {
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/venezuela/2026/12/04/venezuela-y-la-onu-estimaron-en-usd-17000-millones-las-necesidades-de-vivienda-provocadas-por-el-doble-terremoto/"
+    },
+    {
+     "name": "El Nacional (via Correo del Caroní)",
+     "url": "https://correodelcaroni.com/laboral-economia/venezuela-requiere-21-945-millones-de-dolares-para-la-reconstruccion-tras-doble-terremoto-vivienda-concentra-77/"
     }
    ]
   },
@@ -356,6 +420,27 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/03/meta-faces-hefty-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-03T10:19:00Z",
+   "title": "Bitcoin falls to two-year low on encryption fears",
+   "why": "Bitcoin fell as low as about $50,900 on Thursday, its lowest since August 2024, after US agencies and big tech firms urged a faster switch to stronger encryption. It was near $51,600 early on Friday, the BBC reports.",
+   "matters": "Officials and analysts say no practical attack on bitcoin's security has been shown.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+    },
+    {
+     "name": "BBC (via Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/news/bitcoin-two-low-over-ai-043355019.html"
     }
    ]
   },
@@ -540,23 +625,27 @@
    "section": "tech",
    "serious": false,
    "developing": true,
-   "changed": "Updated: reports say the NSA asked AI labs to pause cryptography research; UK cyber agency calls the discovery valid",
+   "changed": "Updated: eight tech firms publicly backed the NSA's call to move to post-quantum encryption",
    "published": "2026-12-03T06:00:00Z",
-   "title": "NSA reportedly asked OpenAI and Anthropic to pause cryptography research",
-   "why": "The New York Times reported on 3 December that the US National Security Agency asked OpenAI and Anthropic to pause cryptography research and keep further work to small teams working with it. Neither company commented. Britain's cyber agency called the AI discovery \"valid\" but not an immediate threat.",
-   "matters": "Encryption protects online banking and messaging; US, UK and German officials say there is no immediate threat.",
+   "title": "Tech giants back US call to speed up switch to stronger encryption",
+   "why": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged organisations to adopt post-quantum encryption \"as soon as possible\", backing an NSA warning that AI-driven findings threaten some current cryptography. US agencies say there is no immediate, widespread threat.",
+   "matters": "Encryption protects online banking and messaging; the agencies want systems upgraded before any weakness can be used.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
     {
      "name": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption"
-    },
-    {
-     "name": "Gizmodo",
-     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
-    },
-    {
-     "name": "The Register",
-     "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
     }
    ]
   },
@@ -922,27 +1011,27 @@
   {
    "section": "world",
    "serious": true,
-   "changed": "Updated: a strike on a Kyiv shopping centre killed four on Thursday; Germany summoned Russia's envoy",
+   "changed": "Updated: Kyiv's mayor says Thursday's death toll in the capital rose to at least 10",
    "published": "2026-12-02T10:00:00Z",
-   "title": "Russian strike on Kyiv shopping centre kills four, officials say",
-   "why": "A Russian strike hit a shopping centre in Kyiv's Obolon district in Thursday's morning rush hour, killing four people and injuring 26, police and Mayor Vitali Klitschko say. Wednesday's strikes across Ukraine killed at least 24, officials say. Germany summoned Russia's ambassador over damage to its Kyiv embassy.",
-   "matters": "Ukraine's prime minister says Russia also hit bridges, railways and energy sites in seven regions overnight.",
+   "title": "Russian strikes on Kyiv kill at least 10, mayor says",
+   "why": "Russian strikes on Kyiv on Thursday, the third day of heavy attacks on the capital, killed at least 10 people, Mayor Vitali Klitschko says, including four at a shopping centre. Police say six died in strikes on homes in Zaporizhzhia. Wednesday's attacks across Ukraine killed at least 24, officials say.",
+   "matters": "The UN called the attacks on Kyiv \"some of the most intense\" since Russia's full-scale invasion in 2022.",
    "sources": [
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261203-four-killed-in-russian-attack-on-kyiv-shopping-centre"
+     "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50"
     },
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
-    },
-    {
-     "name": "Interfax-Ukraine",
-     "url": "https://en.interfax.com.ua/news/general/1246554.html"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/91961"
     }
    ],
    "developing": true
@@ -1011,102 +1100,6 @@
   },
   {
    "section": "world",
-   "published": "2026-12-02T07:30:00Z",
-   "title": "UAE quits US-led group seeking an end to Sudan's war",
-   "why": "The United Arab Emirates said on Wednesday it was leaving the Quad, which also includes the US, Saudi Arabia and Egypt, because its call for an immediate ceasefire and civilian rule did not win consensus. Sudan's army accuses the UAE of arming the RSF; the UAE denies it.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
-    },
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/news/uae-withdraws-quad-group-sudan-nusseibeh-un-bid-hits-crunch-time"
-    },
-    {
-     "name": "DNE Africa",
-     "url": "https://africa.dailynewsegypt.com/uae-sudan-quad-withdrawal/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-02T05:01:00Z",
-   "title": "Major League Baseball locks out players in salary cap dispute",
-   "why": "Major League Baseball locked out its players at 05:01 GMT on Wednesday after their labour agreement expired without a deal. Owners want a salary cap and floor, proposing $258.2 million and $180.2 million from 2028; the players' union rejects a cap. Trades and signings are frozen.",
-   "matters": "No games are lost yet, but a long dispute could hit spring training and the 2027 season.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-baseball-braces-for-work-stoppage-as-deadline-arrives"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
-    },
-    {
-     "name": "Yahoo Sports (Dallas Express)",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-announces-lockout-salary-cap-060106641.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T03:00:00Z",
-   "title": "Papua New Guinea's parliament rejects Bougainville's bid for independence",
-   "why": "Papua New Guinea's parliament voted 81 to 25 on Wednesday against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence. Prime Minister James Marape proposed 15 years of self-government first. Bougainville's president, Ishmael Toroama, said it was not \"the final answer\" and vowed to pursue independence through legal means.",
-   "matters": "A 2001 peace deal that ended a civil war on the islands, which killed about 15,000 people, promised this referendum.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261201-png-holds-landmark-vote-on-bougainville-independence"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"
-    },
-    {
-     "name": "PINA",
-     "url": "https://pina.com.fj/2026/12/03/president-toroama-vows-to-pursue-bougainvillle-independence-after-png-parliament-vote/"
-    },
-    {
-     "name": "NBC PNG",
-     "url": "https://www.nbc.com.pg/post/43315/toroama-says-bougainville-independence-pursuit-will-continue"
-    }
-   ],
-   "changed": "Updated: Bougainville's president vows to pursue independence legally and urges calm"
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-02T03:00:00Z",
-   "title": "Early-summer heatwave to push all mainland Australian states to 40C",
-   "why": "Australia's first heatwave of summer is expected to bring 40C to every mainland state this week, and up to 46C in the interior. The Bureau of Meteorology issued an extreme heatwave warning for Sydney, where western suburbs may pass 40C on Friday. Tasmania is largely spared.",
-   "matters": "Officials warn older people, children and pregnant women to stay cool and drink water, as extreme heat can kill.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628"
-    },
-    {
-     "name": "The Nightly",
-     "url": "https://thenightly.com.au/australia/australia-weather-major-heatwave-to-send-temperatures-soaring-in-all-mainland-states-c-23240317"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261202/b611c73654e54b70a5152b9084a2131b/c.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "serious": true,
    "developing": true,
    "changed": "Updated: Senegal's president says nearly 200 are dead or missing; figures are still disputed",
@@ -1161,24 +1154,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-01T13:30:00Z",
-   "title": "Bennett's six lawmakers break with him to pursue Eisenkot government",
-   "why": "All six lawmakers in former Israeli prime minister Naftali Bennett's faction said on Thursday they would negotiate independently with Gadi Eisenkot, after Bennett refused to back a government relying on the Arab-led Joint List. Eisenkot has until Sunday to form a government, with a possible 14-day extension.",
-   "matters": "Eisenkot's bloc holds 48 of parliament's 120 seats, so he still needs support or abstentions from other parties.",
+   "title": "Eisenkot reaches draft deal with ultra-Orthodox party, pending rabbis' approval",
+   "why": "Israeli media report that Gadi Eisenkot's Yashar party and the ultra-Orthodox United Torah Judaism agreed a draft deal on Thursday that would keep military service exemptions for full-time religious students. The party's two senior rabbis must still approve it. Eisenkot's mandate to form a government expires on Sunday.",
+   "matters": "Exempting religious students from the army is one of Israel's most divisive issues; critics say the deal may not survive court review.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261203-eisenkot-survives-ally-s-bid-to-torpedo-israel-coalition-efforts"
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/yashar-utj-reportedly-reach-new-draft-exemption-deal-eisenkot-said-eyeing-new-government-monday/"
     },
     {
      "name": "Ynet",
-     "url": "https://www.ynetnews.com/article/hyvn9cc17x"
+     "url": "https://www.ynetnews.com/article/b1gzsiklmg"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-exclusive-eisenkot-agrees-with-utj-on-torah-study-law-50-haredi-draft-target-adviser-calls-it-absurd"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
     }
    ],
-   "changed": "Updated: Bennett's six lawmakers split from him and will negotiate with Eisenkot directly"
+   "changed": "Updated: Eisenkot's party and United Torah Judaism reportedly agree a draft deal on military service exemptions"
   },
   {
    "section": "world",
