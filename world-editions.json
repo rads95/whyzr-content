@@ -8894,5 +8894,163 @@
         ]
       }
     ]
+  },
+  {
+    "id": "075",
+    "published": "2026-12-06",
+    "title": "A robot that solves a Rubik’s Cube in a blink, a pardon for Joe Louis and the strongest El Niño on record",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "After losing 2-1 at Newcastle on Wednesday 2 December, Manchester United – one of the most famous football clubs in the world – were second from bottom of England’s Premier League.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Newcastle beat Manchester United 2-1, and the defeat left United 19th out of 20 teams – inside the bottom three, the “relegation zone”. Teams that finish the season in the bottom three are relegated, which means they drop down to the league below. United’s new manager Mauricio Pochettino has lost all three league games since taking over.",
+        "sources": [
+          [
+            "Al Jazeera (AFP) · Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
+            "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows"
+          ],
+          [
+            "Sky Sports · Newcastle 2-1 Man Utd: Mauricio Pochettino loses third league game as Harvey Barnes strikes twice",
+            "https://www.skysports.com/football/news/13618389/newcastle-2-1-man-utd-mauricio-pochettino-loses-third-league-game-as-harvey-barnes-strikes-twice"
+          ],
+          [
+            "Yahoo Sports · Luke Shaw backs Manchester United to escape relegation battle despite 19th-place crisis",
+            "https://sports.yahoo.com/soccer/articles/luke-shaw-backs-manchester-united-084200499.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three pieces of the new map of our galaxy, released by the European Space Agency on Wednesday 2 December. Find their partners.",
+        "pairs": [
+          [
+            "Gaia",
+            "The European space telescope that measured the stars from 2013 until it was switched off in 2025"
+          ],
+          [
+            "Milky Way",
+            "Our home galaxy, now mapped using light from about 2 billion of its stars"
+          ],
+          [
+            "Dormant black holes",
+            "Black holes that are not swallowing anything, so they give off no light – found by spotting stars wobbling around them"
+          ]
+        ],
+        "why": "The pairs are: Gaia – the space telescope; Milky Way – our galaxy, which it mapped; dormant black holes – quiet black holes spotted from the way they tug on nearby stars. Gaia was launched in December 2013 and spent about 11 years measuring the position, movement and brightness of stars, before being switched off in 2025 when it ran low on fuel. This new release covers the first half of the mission and is the most detailed map of the Milky Way ever made. Because a “dormant” black hole gives off no light, astronomers can only find it by watching a star swing around an invisible partner, and Gaia found many more of these than were known before.",
+        "sources": [
+          [
+            "AP (via The Boston Globe) · Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+            "https://www.bostonglobe.com/2026/12/02/world/milky-way-gaia-telescope/"
+          ],
+          [
+            "BBC Sky at Night Magazine · Astounding all-sky map of our Galaxy shows light from 2 billion stars",
+            "https://www.skyatnightmagazine.com/news/gaia-data-release-4-december-2026"
+          ],
+          [
+            "European Space Agency · Gaia DR4: Milky Way",
+            "https://www.cosmos.esa.int/web/gaia/dr4-milky-way"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A machine built by the Japanese company Mitsubishi Electric",
+          "A famous puzzle cube with six coloured faces",
+          "A time of 0.081 seconds – faster than the blink of an eye"
+        ],
+        "options": [
+          "A robot sets a new world record for solving a Rubik’s Cube",
+          "A new high-speed train breaks a speed record in Japan",
+          "A computer beats the world champion at chess",
+          "A camera takes the fastest photo ever"
+        ],
+        "correct": 0,
+        "why": "It was: a robot set a new world record for solving a Rubik’s Cube. Guinness World Records confirmed on Thursday 26 November that Mitsubishi Electric’s robot solved the famous puzzle cube in 0.081 seconds, and the company announced it on 1 December. That beat the old robot record of 0.103 seconds, set by students at Purdue University in the United States, and made it the first robot to solve the cube in under a tenth of a second.",
+        "sources": [
+          [
+            "Mitsubishi Electric · Mitsubishi Electric reclaims Guinness World Records title for fastest robot to solve puzzle cube",
+            "https://www.mitsubishielectric.com/en/pr/2026/1201_fa/"
+          ],
+          [
+            "Euronews · Japanese robot solves Rubik’s Cube in 0.081 seconds, setting new world record",
+            "https://www.euronews.com/video/2026/12/03/japanese-robot-solves-rubiks-cube-in-0081-seconds-setting-new-world-record"
+          ],
+          [
+            "Guinness World Records · Fastest robot to solve a puzzle cube",
+            "https://www.guinnessworldrecords.com/world-records/fastest-robot-to-solve-a-rubiks-cube"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Joe Louis, one of the greatest boxers of all time, was given a pardon by US President Donald Trump this week. Put these in order, earliest first.",
+        "items": [
+          "Louis is pardoned for his old tax debts, 45 years after his death",
+          "Louis becomes world heavyweight boxing champion",
+          "Louis comes out of retirement to help pay a huge tax bill",
+          "Louis beats Germany’s Max Schmeling in a famous rematch"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: he becomes heavyweight champion (1937), he beats Max Schmeling (1938), he comes back to boxing to pay his tax bill (1950), and he is pardoned (Wednesday 2 December 2026). Louis held the world heavyweight title from 1937 until he first retired in 1949, and in 1938 he beat Schmeling in the first round, getting revenge for a 1936 defeat. After he first retired, the US tax agency said he owed it more than $500,000, so he went back into the ring. A pardon is an official act of forgiveness by a head of state; Trump’s statement said Louis had been wrongly taxed on money from charity fights he held for the US military during the Second World War.",
+        "sources": [
+          [
+            "BBC (via Yahoo Sports) · Heavyweight great Louis given posthumous pardon by Trump",
+            "https://sports.yahoo.com/boxing/articles/heavyweight-great-louis-given-posthumous-074021790.html"
+          ],
+          [
+            "Al Jazeera (AFP, Anadolu) · Trump pardons boxing legend Joe Louis over tax issues",
+            "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues"
+          ],
+          [
+            "Detroit Free Press (via Yahoo News) · Trump gives posthumous pardon for Detroit boxing legend Joe Louis",
+            "https://www.yahoo.com/news/politics/articles/trump-gives-posthumous-pardon-detroit-171532130.html"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Thursday 3 December the UN’s weather agency said this year’s El Niño is the strongest since modern records began in 1950. What is El Niño?",
+        "options": [
+          "A natural warming of the surface of the Pacific Ocean near the equator, which shifts weather around the world",
+          "A giant storm that forms every year over the Atlantic Ocean",
+          "A cold wind that blows from the Arctic into Europe in winter",
+          "A layer of dust from the Sahara desert that drifts over South America"
+        ],
+        "correct": 0,
+        "why": "It is a natural warming of the Pacific Ocean’s surface near the equator. Every two to seven years the water in the central and eastern Pacific gets much warmer than usual, which changes winds and rainfall around the world – bringing floods to some places and droughts to others – and pushes up global temperatures for a while. The World Meteorological Organization (WMO), the UN’s weather agency, says this one is expected to peak in December or January and to last until at least March 2027.",
+        "sources": [
+          [
+            "World Meteorological Organization · Record-breaking El Niño set to continue until at least March 2027",
+            "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+          ],
+          [
+            "AFP (via Yahoo News) · El Nino warming spell is strongest ever recorded: UN",
+            "https://www.yahoo.com/news/science/articles/el-nino-warming-spell-strongest-123439116.html"
+          ],
+          [
+            "USA Today (via Yahoo News) · El Niño now strongest on record amid “gobsmacking” temperatures",
+            "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html"
+          ]
+        ]
+      }
+    ]
   }
 ]
