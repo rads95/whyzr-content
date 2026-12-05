@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1934,6 +1934,28 @@
         {
           "name": "Myths and Legends of the World (Gale), via Encyclopedia.com",
           "url": "https://www.encyclopedia.com/humanities/news-wires-white-papers-and-books/whittington-dick"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "category": "Animals",
+      "emoji": "🦆",
+      "title": "Platypuses glow under UV light",
+      "text": "Platypus fur looks plain brown, but shine ultraviolet light on it and it glows blue-green. Scientists spotted this in 2020 while checking museum specimens in Chicago and Nebraska. Nobody knows yet what the glow is for.",
+      "sources": [
+        {
+          "name": "Science News",
+          "url": "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur"
+        },
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/glowing-platypus"
+        },
+        {
+          "name": "ScienceDaily (De Gruyter release)",
+          "url": "https://www.sciencedaily.com/releases/2020/10/201029105011.htm"
         }
       ]
     }
