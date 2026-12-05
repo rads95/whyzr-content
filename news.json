@@ -1,6 +1,246 @@
 {
- "updated": "2026-12-04T13:45:00Z",
+ "updated": "2026-12-05T01:44:00Z",
  "items": [
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "published": "2026-12-04T23:00:00Z",
+   "title": "US F-16 goes down near Strait of Hormuz; pilot rescued, Trump says",
+   "why": "A US Air Force F-16 crashed near the Strait of Hormuz on Friday while on a mission near the waterway. President Donald Trump said the pilot was rescued and in \"great shape\". The cause is not yet known: Trump said nobody knows whether it was shot down or failed mechanically.",
+   "matters": "It is the latest incident in the US war with Iran around a waterway that carries much of the world's oil.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    },
+    {
+     "name": "RTÉ / Reuters",
+     "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.yahoo.com/news/us/articles/us-pilot-rescued-f-16-000042258.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-04T19:08:00Z",
+   "title": "TSMC adds $100 billion to its Arizona chip plans as Trump visits",
+   "why": "Taiwan's TSMC, the world's biggest contract chipmaker, announced an extra $100 billion of US investment on Friday at the groundbreaking for its fifth factory in Phoenix, Arizona. President Donald Trump attended and called it the largest industrial investment in American history.",
+   "matters": "TSMC makes most of the world's advanced chips, used in phones and AI systems.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+    },
+    {
+     "name": "AZFamily / AP",
+     "url": "https://www.azfamily.com/2026/12/04/trump-tech-ceos-celebrate-tsmcs-expanded-arizona-chip-plant-groundbreaking/"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "changed": "Updated: game 9 drawn; Sindarov leads 5.5-3.5 with five games left.",
+   "published": "2026-12-04T18:30:00Z",
+   "title": "Sindarov draws game 9 with Gukesh to lead world chess final 5.5-3.5",
+   "why": "Game 9 of the World Chess Championship near Geneva, Switzerland, ended in a 41-move draw on Friday after both players had winning chances. Uzbek challenger Javokhir Sindarov leads India's defending champion Gukesh Dommaraju 5.5-3.5, with five games left. Game 10 is on Sunday.",
+   "matters": "Gukesh has yet to win a game in the match; game 9 is on Friday 4 December.",
+   "sources": [
+    {
+     "name": "FIDE",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/fide/world-chess-championship-seesaw-battle-in-game-9-ends-in-draw-amid-time-scramble"
+    },
+    {
+     "name": "ChessBase",
+     "url": "https://en.chessbase.com/post/world-championship-2026-live"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-04T18:00:00Z",
+   "title": "At least 23 migrants, including four children, die off Tunisia",
+   "why": "A migrant boat sank off Tunisia's eastern coast near Mahdia on Friday, killing at least 23 people from sub-Saharan Africa, including four children, Tunisian officials and a rights group say. About 15 people were rescued and searches continued for anyone missing.",
+   "matters": "The UN migration agency says more than 1,100 people have died or gone missing on the central Mediterranean route this year.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
+    },
+    {
+     "name": "Arab News / Reuters",
+     "url": "https://www.arabnews.com/middle-east/at-least-23-african-migrants-die-after-boat-sinks-off-tunisia-3015265"
+    },
+    {
+     "name": "SANA",
+     "url": "https://sana.sy/en/middle-east/2364635/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-04T17:30:00Z",
+   "title": "Christine Lagarde picked to chair the World Economic Forum",
+   "why": "The World Economic Forum's board voted unanimously on Friday to offer its chair to Christine Lagarde, the outgoing European Central Bank president, who said she intends to accept. She would start in late March, subject to approval by the ECB's ethics committee.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum"
+    },
+    {
+     "name": "FMT / AFP",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/outgoing-ecb-chief-lagarde-named-world-economic-forum-chief"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-04T17:00:00Z",
+   "title": "Small plane drops leaflets and mashed potato packets over Havana",
+   "why": "A small plane flew over Cuba's capital, Havana, on Friday dropping leaflets calling for free elections, plus packets of instant mashed potatoes, AFP reports. Cuba's president called it a \"flagrant violation\" of its airspace. A US official said Washington was not involved.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-04T16:16:00Z",
+   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "why": "A US federal judge in Greenbelt, Maryland, sentenced John Bolton, 78, Donald Trump's former national security adviser, to six months in prison on Friday for keeping classified information in diaries. He had pleaded guilty to one count. Prosecutors had sought five years; he must report on 8 February.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-04T16:13:00Z",
+   "title": "Hezbollah supporters clash with Lebanese security forces on fourth day of protests",
+   "why": "Hezbollah supporters threw stones and fireworks near the prime minister's office in Beirut on Friday, and security forces used tear gas, AFP and Reuters report. The army says five soldiers were hurt during the week. The protests oppose a government decision to send a Hezbollah explosives case to court.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests"
+    },
+    {
+     "name": "Al-Monitor / Reuters",
+     "url": "https://www.al-monitor.com/originals/2026/12/anti-government-protesters-gather-across-lebanon-day-rage-called-hezbollah"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+    }
+   ],
+   "serious": true
+  },
+  {
+   "section": "money",
+   "published": "2026-12-04T13:30:00Z",
+   "title": "US economy unexpectedly sheds 6,000 jobs in November",
+   "why": "US employers cut 6,000 jobs in November, the Labor Department said on Friday, against forecasts of a gain of around 90,000. The unemployment rate still fell to 4.0% from 4.1%, partly because fewer people were looking for work. Pay rose 3% over the year.",
+   "matters": "Jobs data shapes interest-rate decisions that affect borrowing costs and markets around the world.",
+   "sources": [
+    {
+     "name": "BLS",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "changed": "Updated: five more world records on day four take the total to 23.",
+   "published": "2026-12-04T13:00:00Z",
+   "title": "Swimming worlds in Beijing reach 23 world records after day four",
+   "why": "Five more world records fell on Friday at the short-course (25m) world championships in Beijing, making 23 in four days. The US men's 4x200m freestyle relay swam 6:38.39, France's Léon Marchand set a 200m freestyle mark on his relay leg and South Africa's Pieter Coetze won the 50m backstroke.",
+   "matters": "Three days remain; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.wdio.com/ap-top-news/world-records-tally-reaches-23-after-4-of-6-days-at-the-short-course-swimming-worlds/"
+    },
+    {
+     "name": "World Aquatics",
+     "url": "https://www.worldaquatics.com/news/4618895/day-4"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261204-marchand-torches-200m-free-record-in-relay-but-us-triumphant-in-beijing"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-04T11:39:00Z",
+   "title": "Uzbek president's daughter elected leader of the governing party",
+   "why": "Saida Mirziyoyeva, 42, head of Uzbekistan's presidential administration and daughter of President Shavkat Mirziyoyev, was unanimously elected leader of the largest party in parliament at a congress in Tashkent on Friday. The party also renamed itself New Uzbekistan.",
+   "matters": "It raises her profile further as the second most powerful figure in Central Asia's most populous country.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"
+    },
+    {
+     "name": "Gazeta.uz",
+     "url": "https://www.gazeta.uz/en/2026/12/04/saida-mirziyoyeva/"
+    },
+    {
+     "name": "Caspian Post",
+     "url": "https://caspianpost.com/uzbekistan/new-uzbekistan-party-names-presidential-administration-head-its-leader"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
@@ -68,6 +308,26 @@
     {
      "name": "Antara",
      "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-04T02:00:00Z",
+   "title": "Philippine Vice President Sara Duterte testifies at her impeachment trial",
+   "why": "Sara Duterte took the stand for the first time on Friday at her Senate trial in Manila on a charge of unexplained wealth, calling the case an attempt to stop her running for president in 2028. Her defence then rested. A verdict is tentatively set for 17 December.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://www.news4jax.com/news/world/2026/12/04/philippine-vice-president-testifies-in-her-impeachment-trial-on-charge-of-having-unexplained-wealth/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261204-duterte-defends-wealth-decries-allies-persecution-at-impeachment-trial"
+    },
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011713/sara-duterte-defense-rests-after-vp-testimony-in-impeachment-trial/story/"
     }
    ]
   },
@@ -287,29 +547,6 @@
    ]
   },
   {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: game 8 drawn; Sindarov still leads 5-3 with six games left.",
-   "published": "2026-12-03T17:00:00Z",
-   "title": "Sindarov draws again with Gukesh to keep 5-3 world chess lead",
-   "why": "Game 8 of the World Chess Championship near Geneva, Switzerland, ended in a 41-move draw on Thursday. Uzbek challenger Javokhir Sindarov leads India's defending champion Gukesh Dommaraju 5-3 and needs 2.5 more points from the last six games to win the title.",
-   "matters": "Gukesh has yet to win a game in the match; game 9 is on Friday 4 December.",
-   "sources": [
-    {
-     "name": "FIDE",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
-    },
-    {
-     "name": "ChessBase India",
-     "url": "https://chessbase.in/news/world-championship-2026-game-8-report"
-    },
-    {
-     "name": "DT Next (PTI)",
-     "url": "https://www.dtnext.in/news/sports/world-chess-championship-sindarov-draws-with-ease-in-game-8-against-gukesh"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "published": "2026-12-03T16:00:00Z",
@@ -370,29 +607,6 @@
     {
      "name": "Seoul Economic Daily",
      "url": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: six more world records on day three take the total to 18.",
-   "published": "2026-12-03T14:30:00Z",
-   "title": "Swimming worlds in Beijing reach 18 world records after day three",
-   "why": "Six more world records fell on Thursday at the short-course (25m) world championships in Beijing, making 18 in three days. China's Zhang Zhanshuo broke a 2012 record in the 400m freestyle (3:31.81) and France's Léon Marchand set a new 200m butterfly mark.",
-   "matters": "Three days remain; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
-   "sources": [
-    {
-     "name": "World Aquatics",
-     "url": "https://www.worldaquatics.com/news/4618460/tang-qianting-zhang-zhanshuo-win-first-golds-for-china-as-world-records-continue-to-tumble"
-    },
-    {
-     "name": "Canadian Press / AP (via Medicine Hat News)",
-     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/03/6-more-world-records-set-at-short-course-swim-worlds-in-beijing-capped-by-zhang-in-mens-400-free/"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/kate-douglass-world-record-swimming-world-championships-short-course-2026"
     }
    ]
   },
@@ -823,238 +1037,6 @@
   },
   {
    "section": "world",
-   "published": "2026-12-03T01:00:00Z",
-   "title": "South Korea's top court upholds former first lady's five-year sentence",
-   "why": "South Korea's Supreme Court on Thursday upheld a five-year prison term for Kim Keon Hee, wife of ousted President Yoon Suk Yeol, for accepting luxury gifts, including jewellery and a Dior handbag, in return for favours such as government posts. It adds to a four-year sentence upheld last month.",
-   "matters": "Her husband, former President Yoon, has been sentenced to life in prison for rebellion and is appealing.",
-   "sources": [
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104"
-    },
-    {
-     "name": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/south-korea-s-top-court-upholds-ex-first-lady-s-5-year-jail-term"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/supreme-court-upholds-kim-keon-hees-fiveyear-sentence-for-taking-bribes/13004138"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-03T01:00:00Z",
-   "title": "Trump pardons boxing great Joe Louis over decades-old tax debt",
-   "why": "US President Donald Trump has granted a posthumous pardon to Joe Louis, world heavyweight champion from 1937 to 1949, who died in 1981. Louis owed the US tax agency more than $500,000 after a 1950 audit and returned to the ring to try to pay it.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261203-trump-pardons-boxing-legend-joe-louis-over-tax-issues"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/detroit/news/trump-issues-posthumous-pardon-joe-louis/"
-    },
-    {
-     "name": "BBC (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/boxing/articles/heavyweight-great-louis-given-posthumous-074021790.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T22:59:00Z",
-   "title": "Four hurt as debris from intercepted Houthi missile hits Riyadh tower",
-   "why": "Saudi Civil Defence says four people, two Saudis and two Egyptians, were hurt early on Thursday when debris from an intercepted cruise missile fell on an office tower in Saudi Arabia's capital, Riyadh. The Saudi-led coalition says the missile was fired by Yemen's Houthis.",
-   "matters": "Fighting between Saudi Arabia and the Houthis has intensified since Yemen's war reignited in July.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3015004"
-    },
-    {
-     "name": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/gulf/saudi/four-injured-as-debris-from-intercepted-houthi-cruise-missile-hits-riyadh-office-tower-1.500769556"
-    }
-   ],
-   "serious": true
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-02T21:00:00Z",
-   "title": "Hakimi and Chawinga named African footballers of the year",
-   "why": "Morocco and Paris Saint-Germain defender Achraf Hakimi won the Confederation of African Football's men's Player of the Year award for a second year running at a ceremony in Lagos, Nigeria, on Wednesday. Malawi forward Temwa Chawinga, of Kansas City Current, won the women's award.",
-   "matters": "Chawinga was top scorer at this year's Women's Africa Cup of Nations, where Malawi reached the final for the first time.",
-   "sources": [
-    {
-     "name": "CAF",
-     "url": "https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards"
-    },
-    {
-     "name": "Voice of Nigeria",
-     "url": "https://von.gov.ng/malawian-forward-temwa-chawinga-claims-caf-womens-best-accolade/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T18:00:00Z",
-   "title": "Norway's Labour party drops Nobel Peace Prize committee chair",
-   "why": "Norway's governing Labour party decided on Wednesday not to renominate Jørgen Watne Frydnes as chair of the Norwegian Nobel Committee, putting forward theologian Sturla Stålsett instead. Broadcaster NRK says it is the first time an incumbent chair has not been renominated. Labour gave no reason; Frydnes denies past mismanagement claims.",
-   "matters": "The committee warned political involvement could cast doubt on its independence. This year's prize is awarded on 10 December.",
-   "sources": [
-    {
-     "name": "Yahoo News (AP)",
-     "url": "https://www.yahoo.com/news/politics/articles/head-nobel-peace-prize-committee-123746626.html"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-02T17:00:00Z",
-   "title": "Famine warning signs \"flashing red\" in three African countries, UN says",
-   "why": "UN Secretary-General António Guterres said on Wednesday that famine warning signs are \"flashing red\" in Sudan, South Sudan and Somalia. More than 19 million people in Sudan face acute food insecurity, and aid plans for the three countries are less than half funded, leaving a $2.8 billion gap.",
-   "matters": "Guterres pointed to 2017, when early funding helped stop famine in the same region.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/un-chief-warns-of-famine-threat-in-somalia-south-sudan-sudan/4145848"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261203/3a06734d0a394a788358521b2dd58fce/c.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T17:00:00Z",
-   "title": "Lebanon extradites former Assad adviser to France over 2013 chemical attacks",
-   "why": "Lebanon handed Bassam al-Hassan, a former security adviser to Syria's ousted president Bashar al-Assad, to France on Wednesday. French prosecutors say he is suspected of complicity in crimes against humanity and war crimes over the 2013 sarin attacks near Damascus. He has not publicly responded.",
-   "matters": "The US estimates the 2013 attacks killed more than 1,400 people, including over 400 children.",
-   "sources": [
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/03/assad-general-wanted-over-chemical-attacks-extradited-from-lebanon-to-france/"
-    },
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/syrian-ex-general-accused-over-chemical-weapons-use-held-in-france-3014941"
-    }
-   ],
-   "serious": true
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-02T17:00:00Z",
-   "title": "Grammy-winning songwriter Kamille will represent the UK at Eurovision 2027",
-   "why": "The BBC announced on 2 December that Kamille, the South London writer behind Little Mix's 'Shout Out to My Ex', will sing for the UK in Burgas, Bulgaria, in May. Her song, which she wrote herself, has not yet been released.",
-   "matters": "The UK finished last in 2026 with one point, and has now picked an established hit-maker.",
-   "sources": [
-    {
-     "name": "Eurovision Song Contest (EBU)",
-     "url": "https://www.eurovision.com/stories/kamille-will-represent-united-kingdom-in-burgas/"
-    },
-    {
-     "name": "Official Charts",
-     "url": "https://www.officialcharts.com/chart-news/kamille-eurovision-2027-uk-entry-song/"
-    },
-    {
-     "name": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/02/eurovision-song-contest-2027-uk-act-kamille/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-02T16:14:00Z",
-   "title": "Bad Bunny is Spotify's most-streamed artist of 2026, a record fifth time",
-   "why": "Spotify's yearly Wrapped round-up, released on 2 December, says the Puerto Rican singer drew more than 19.5 billion streams this year. His 2025 album 'DeBÍ TiRAR MáS FOToS' was the most-streamed album worldwide; Drake, Taylor Swift, The Weeknd and BTS followed him.",
-   "sources": [
-    {
-     "name": "Spotify",
-     "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Entertainment_News/Music/2026/12/02/spotify-wrapped-top-artists-most-streamed/3101796226209/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/pop-culture/music/spotify-wrapped-2026-new-features-top-artists-rcna612100"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-02T15:55:00Z",
-   "title": "UK Parliament bans smart glasses and other camera wearables from Westminster",
-   "why": "From 7 December, camera-enabled wearables, including smart glasses, camera pin badges and some earbuds, will be banned on the parliamentary estate in London, a spokesperson said on 2 December. Phones and current smartwatches are not affected, and exemptions may be given on medical or disability grounds.",
-   "matters": "Critics say such glasses can film people without their knowledge; Wales's parliament already bans them from its chamber.",
-   "sources": [
-    {
-     "name": "Express Tribune (Reuters)",
-     "url": "https://tribune.com.pk/story/2643554/britain-bans-smart-glasses-from-parliament"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261203-uk-parliament-bans-smart-glasses-on-its-grounds"
-    },
-    {
-     "name": "Yahoo News (BBC)",
-     "url": "https://www.yahoo.com/news/world/articles/smart-glasses-banned-parliament-over-143142989.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-02T15:00:00Z",
-   "title": "Trump declares Syria eligible for US military aid",
-   "why": "US President Donald Trump has declared Syria eligible for US military assistance, in a determination signed on 20 November and published on Wednesday. It does not say what aid might be given, and Congress must approve any sales. Syria's foreign ministry called it an \"important development\".",
-   "matters": "It is the latest US step towards normal ties with Syria since Bashar al-Assad was overthrown in December 2024.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/trump-clears-syria-to-receive-us-military-aid-in-latest-step-toward-normalization/"
-    },
-    {
-     "name": "SANA",
-     "url": "https://sana.sy/en/politics/2363829/"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "serious": true,
    "changed": "Updated: Kyiv's mayor says Thursday's death toll in the capital rose to at least 10",
    "published": "2026-12-02T10:00:00Z",
@@ -1162,7 +1144,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "developing": true,
    "changed": "Updated: the Guards now say three tankers hit mines from Thursday night",
    "published": "2026-12-01T11:36:00Z",
