@@ -1,26 +1,183 @@
 {
- "updated": "2026-12-05T01:44:00Z",
+ "updated": "2026-12-05T07:45:00Z",
  "items": [
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-05T06:34:00Z",
+   "title": "Gambia votes in presidential election as Barrow seeks a third term",
+   "why": "About 1.1 million registered voters in The Gambia choose a president on Saturday by dropping marbles into drums marked with each candidate's picture. President Adama Barrow faces six challengers, chief among them Ousainou Darboe and Talib Bensouda. The most votes wins outright; results are expected on Sunday.",
+   "matters": "Barrow has twice failed to get presidential term limits through parliament, a central issue in the campaign.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
+    },
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-05T06:00:00Z",
+   "title": "Militants take about 30 hostages at Reko Diq mine in Pakistan",
+   "why": "Armed separatists attacked a camp at the Barrick-run Reko Diq copper-gold project in Balochistan province, south-western Pakistan, and took hostages, including foreigners. Australia says about 30 people were seized, at least two of them Australian. The Balochistan Liberation Front claimed it; security forces say a rescue operation is under way.",
+   "matters": "Reko Diq is one of the world's largest untapped copper-gold deposits; Pakistan blames India-backed groups, which India denies.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-05T04:47:00Z",
+   "title": "Trump names UN ambassador Mike Waltz as White House press secretary",
+   "why": "President Donald Trump said on Friday night that Mike Waltz, the US ambassador to the UN and his former national security adviser, will become press secretary on 1 January. The post has been largely vacant since Karoline Leavitt left in August. A new UN envoy will be named later.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-05T04:00:00Z",
+   "title": "Nauru requires HIV tests for travellers arriving from Fiji",
+   "why": "Nauru, a Pacific island nation, now requires travellers from Fiji to show a recent HIV test or be tested within 48 hours of arrival. The rule took effect on 1 December. Nauru's health officials cite Fiji's declared HIV emergency, where about one adult in 60 now has the virus.",
+   "matters": "Health experts in Fiji warn such rules can deepen stigma and discourage people from getting tested.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-05/naoero-imposes-compulsory-hiv-testing-for-fiji-travellers/107462340"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261205-nauru-imposes-mandatory-hiv-testing-for-travellers-from-fiji"
+    },
+    {
+     "name": "Fijivillage",
+     "url": "https://www.fijivillage.com/news/hiv-test-now-required-for-fijians-travelling-to-nauru-b1ffda/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-05T00:30:00Z",
+   "title": "Fire in expressway tunnel in eastern China kills 26",
+   "why": "A lorry caught fire late on Friday in a tunnel in Fujian province, eastern China, and smoke trapped vehicles behind it, killing 26 people, state media say. Most of the dead were on a bus. State broadcaster CCTV says the driver, who uncoupled his cab and drove off, was detained.",
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP/AP)",
+     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+    },
+    {
+     "name": "China Daily",
+     "url": "https://global.chinadaily.com.cn/a/202612/05/WS6b136c82e4b03ebf851a06d9.html"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-04T23:31:00Z",
+   "title": "Trump pardons jazz singer Billie Holiday over 1947 drug conviction",
+   "why": "President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, who was sentenced to a year and a day in 1947 on a federal narcotics charge in Philadelphia. Boxer Joe Louis was also pardoned, among 63 clemency grants listed by the Justice Department on Friday.",
+   "matters": "Holiday, who died in 1959, is one of the most influential singers of the 20th century.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/"
+    },
+    {
+     "name": "The Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/politics/billie-holiday-pardoned-trump-20261204.html"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
    "developing": true,
    "published": "2026-12-04T23:00:00Z",
-   "title": "US F-16 goes down near Strait of Hormuz; pilot rescued, Trump says",
-   "why": "A US Air Force F-16 crashed near the Strait of Hormuz on Friday while on a mission near the waterway. President Donald Trump said the pilot was rescued and in \"great shape\". The cause is not yet known: Trump said nobody knows whether it was shot down or failed mechanically.",
+   "title": "US F-16 goes down near Strait of Hormuz; drone boat rescues pilot",
+   "why": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. US Central Command says the pilot ejected near the coast of Oman, was rescued and is in good condition, and that the cause is under investigation. US officials say an unmanned boat carried out the rescue.",
    "matters": "It is the latest incident in the US war with Iran around a waterway that carries much of the world's oil.",
    "sources": [
     {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran"
+    },
+    {
+     "name": "Dawn / Reuters",
+     "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+    }
+   ],
+   "changed": "Updated: the US military says the pilot ejected near Oman and was picked up by a drone boat; the cause is still under investigation."
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-04T19:30:00Z",
+   "title": "Odermatt wins season's first World Cup downhill at Beaver Creek",
+   "why": "Switzerland's Marco Odermatt won the opening men's downhill of the alpine skiing World Cup season at Beaver Creek, Colorado, on Friday, 0.45 seconds ahead of Austria's Marco Schwarz, with Swiss Stefan Rogentin third. It was his 55th World Cup win, third-most among men.",
+   "sources": [
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/marco-odermatt-beaver-creek-downhill-world-cup-2026"
     },
     {
-     "name": "RTÉ / Reuters",
-     "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/sport/others/2026/12/05/alpine-skiing-odermatt-launches-downhill-title-defence-with-beaver-creek-win"
     },
     {
-     "name": "USA Today",
-     "url": "https://www.yahoo.com/news/us/articles/us-pilot-rescued-f-16-000042258.html"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261204-odermatt-wins-opening-downhill-of-season-in-colorado"
     }
    ]
   },
@@ -376,23 +533,24 @@
   {
    "section": "sport",
    "published": "2026-12-03T21:00:00Z",
-   "title": "Tiger Woods shoots 77 in first tournament round for over two years",
-   "why": "Tiger Woods shot a five-over-par 77 on Thursday at the Hero World Challenge in the Bahamas, his first tournament in 867 days. He is last in the 20-player field, 12 shots behind leader Matt Fitzpatrick of England.",
-   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; three rounds remain and there is no cut.",
+   "title": "Tiger Woods last after 75 as Scheffler leads Hero World Challenge",
+   "why": "Tiger Woods shot a three-over-par 75 in Friday's second round of the Hero World Challenge in the Bahamas, his first tournament in over two years, and is last of 20 players at eight over. Scottie Scheffler leads at 10 under, one shot ahead of Xander Schauffele.",
+   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; two rounds remain and there is no cut.",
    "sources": [
     {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-04/tiger-woods-golf-return-hero-world-challenge/107460882"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261204-woods-struggles-through-second-round-at-bahamas-pga"
     },
     {
-     "name": "TSN",
-     "url": "https://www.tsn.ca/golf/article/woods-struggles-in-return-sits-last-after-first-round-at-hero-world-challenge/"
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/golf/news/scottie-scheffler-takes-lead-at-2026-hero-world-challenge-round-2"
     },
     {
-     "name": "NBC Sports (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/golf/articles/tiger-woods-makes-competitive-return-230104965.html"
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/golf/news/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead"
     }
-   ]
+   ],
+   "changed": "Updated: Woods improved to 75 in round two but remains last; Scheffler now leads."
   },
   {
    "section": "science",
@@ -838,232 +996,6 @@
    ]
   },
   {
-   "section": "climate",
-   "published": "2026-12-03T07:00:00Z",
-   "title": "UN says strongest El Niño on record will last into 2027",
-   "why": "The World Meteorological Organization said on 3 December that the current El Niño, the strongest since records began in 1950, is near its peak and almost certain to last until March 2027. Pacific sea temperatures are forecast at a record 3.6°C above normal.",
-   "matters": "El Niño shifts rain and heat worldwide; UN food agencies estimate 49 million more people could face hunger by end-2027.",
-   "sources": [
-    {
-     "name": "WMO",
-     "url": "https://public.wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
-    },
-    {
-     "name": "Reuters (via WIFC)",
-     "url": "https://wifc.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
-    },
-    {
-     "name": "AFP (via Gulf News)",
-     "url": "https://gulfnews.com/world/europe/strongest-el-ni%C3%B1o-on-record-set-to-peak-in-december-and-january-un-warns-1.500769806"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://infobae.com/america/agencias/2026/12/03/la-omm-preve-que-el-nino-mas-intenso-desde-1950-se-prolongue-hasta-marzo-de-2027"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-03T06:00:00Z",
-   "title": "Nepal declares 3,915 missing people dead after August floods",
-   "why": "Nepal's disaster authority declared 3,915 people missing since August's floods dead on Thursday, including 623 foreigners from 19 countries. The BBC and AFP report this raises Nepal's overall toll to 5,366. The floods followed a glacier collapse near the border with China on 26 August.",
-   "matters": "Death certificates let families claim compensation, insurance and inheritance; Nepal cut the waiting period from 12 years to six weeks.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216"
-    },
-    {
-     "name": "Yahoo News (BBC)",
-     "url": "https://www.yahoo.com/news/world/articles/nepal-confirms-thousands-more-deaths-062152368.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T06:00:00Z",
-   "title": "Bangladesh's ousted leader Sheikh Hasina delays planned return from India",
-   "why": "Former Bangladeshi prime minister Sheikh Hasina, in exile in India since August 2024, says she will return by 31 December rather than on 16 December, saying no flights were available. Bangladesh's government says she can return only through extradition and would be arrested.",
-   "matters": "She was sentenced to death in absentia in 2025 over a deadly 2024 crackdown on protesters; she rejects the verdict.",
-   "sources": [
-    {
-     "name": "Yahoo News (AP/Reuters)",
-     "url": "https://www.yahoo.com/news/world/articles/sheikh-hasina-says-return-bangladesh-083129141.html"
-    },
-    {
-     "name": "Scroll (PTI)",
-     "url": "https://scroll.in/latest/1097516/sheikh-hasina-postpones-return-to-bangladesh-says-will-go-back-before-december-ends"
-    },
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/world/2026/12/03/sheikh-hasina-postpones-bangladesh-return.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "developing": true,
-   "changed": "Updated: eight tech firms publicly backed the NSA's call to move to post-quantum encryption",
-   "published": "2026-12-03T06:00:00Z",
-   "title": "Tech giants back US call to speed up switch to stronger encryption",
-   "why": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged organisations to adopt post-quantum encryption \"as soon as possible\", backing an NSA warning that AI-driven findings threaten some current cryptography. US agencies say there is no immediate, widespread threat.",
-   "matters": "Encryption protects online banking and messaging; the agencies want systems upgraded before any weakness can be used.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-03T05:01:00Z",
-   "title": "About a third of Americans skipped needed care over cost, poll finds",
-   "why": "A West Health-Gallup survey of 21,772 US adults, released on 3 December, found about a third had gone without needed care in the previous three months because of cost. Nearly half (49%) said they had cut back on necessities such as food or fuel to pay for care.",
-   "matters": "Uninsured adults were the most likely to go without care, the survey found.",
-   "sources": [
-    {
-     "name": "AP (via ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/news/politics/2026/12/03/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/health/health-news/healthcare-medicine-costs-us-food-gas-gallup-poll-rcna612455"
-    },
-    {
-     "name": "Gallup",
-     "url": "https://news.gallup.com/poll/716444/residents-struggle-afford-healthcare.aspx"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-03T05:00:00Z",
-   "title": "Hong Kong records its hottest December day since records began in 1884",
-   "why": "The Hong Kong Observatory recorded 28.9C at its Tsim Sha Tsui headquarters at 1pm on Thursday 3 December, beating the previous December high of 28.7C. The Observatory blamed sunny skies, weak winds and a subtropical ridge holding back cooler northern air.",
-   "sources": [
-    {
-     "name": "Hong Kong Free Press",
-     "url": "https://hongkongfp.com/2026/12/03/hong-kong-logs-highest-ever-december-temperature-at-28-9-degrees-celsius/"
-    },
-    {
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/news/article/350345/Hong-Kong-breaks-December-temperature-record-as-mercury-hits-289C"
-    },
-    {
-     "name": "Dimsum Daily",
-     "url": "https://www.dimsumdaily.hk/hong-kong-hits-record-december-high-of-28-9c/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-03T04:10:00Z",
-   "title": "UNESCO adds North Korea's taekwondo to its intangible heritage list",
-   "why": "A UNESCO committee meeting in Xiamen, China, inscribed North Korea's 'Taekwon-Do, traditional martial art' on its heritage list on 3 December, the country's sixth entry. South Korea had hoped for a joint listing; its heritage agency says it will pursue its own.",
-   "sources": [
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/sports/north-korea-gets-unesco-intangible-heritage-inscription-for-taekwondo/13004393"
-    },
-    {
-     "name": "Kyunghyang Shinmun",
-     "url": "https://www.khan.co.kr/en/article/202612031310047/"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/politics/2026/12/03/north-korea-wins-solo-unesco-listing-for-taekwondo"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-03T03:15:00Z",
-   "title": "BHP and Lundin approve $8.7 billion copper mine in Argentina",
-   "why": "Mining companies BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña copper, gold and silver project on the Argentina–Chile border. Production is due in the second half of 2030, averaging about 200,000 tonnes of copper a year at first. The cost is 22% above earlier estimates.",
-   "matters": "Copper is essential for power grids, electric cars and data centres, and new mines are scarce.",
-   "sources": [
-    {
-     "name": "Lundin Mining (statement)",
-     "url": "https://www.prnewswire.co.uk/news-releases/lundin-mining-and-bhp-sanction-vicuna-stage-1-construction-activities-to-ramp-up-in-the-first-quarter-of-2027-302956189.html"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/stock-market-news/bhp-lundin-mining-approve-87-bln-first-stage-of-vicuna-copper-project-5063145"
-    },
-    {
-     "name": "International Mining",
-     "url": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T03:00:00Z",
-   "title": "Malaysian court acquits ex-prime minister Muhyiddin of sedition after royal pardon",
-   "why": "Kuala Lumpur's High Court acquitted former Malaysian prime minister Muhyiddin Yassin on Thursday of sedition over 2024 remarks about the then king. Prosecutors withdrew the charge after the Sultan of Pahang pardoned him, and the judge granted a full acquittal.",
-   "sources": [
-    {
-     "name": "Free Malaysia Today",
-     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/03/muhyiddin-acquitted-of-sedition-charge"
-    },
-    {
-     "name": "The Star",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/03/muhyiddin-acquitted-of-sedition-charge-following-pahang-sultan039s-pardon"
-    },
-    {
-     "name": "Malaysiakini",
-     "url": "https://www.malaysiakini.com/news/890403-court-acquits-muhyiddin-of-sedition-after-pahang-sultans-pardon"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: Kyiv's mayor says Thursday's death toll in the capital rose to at least 10",
-   "published": "2026-12-02T10:00:00Z",
-   "title": "Russian strikes on Kyiv kill at least 10, mayor says",
-   "why": "Russian strikes on Kyiv on Thursday, the third day of heavy attacks on the capital, killed at least 10 people, Mayor Vitali Klitschko says, including four at a shopping centre. Police say six died in strikes on homes in Zaporizhzhia. Wednesday's attacks across Ukraine killed at least 24, officials say.",
-   "matters": "The UN called the attacks on Kyiv \"some of the most intense\" since Russia's full-scale invasion in 2022.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
-    }
-   ],
-   "developing": true
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -1095,23 +1027,23 @@
    "section": "tech",
    "serious": false,
    "developing": true,
-   "changed": "Updated: at the hearing Huang admitted chips are being smuggled and senators may subpoena Commerce Secretary Lutnick",
+   "changed": "Updated: House committees released the transcript of Huang's closed-door interview, following his Senate hearing on 3 December.",
    "published": "2026-12-01T14:30:00Z",
-   "title": "Nvidia chief admits chips are smuggled into China at Senate hearing",
-   "why": "At a three-hour Senate Banking Committee hearing on 3 December, Jensen Huang said computers containing Nvidia chips are being smuggled into China, but denied knowingly selling to smugglers. Senators from both parties doubted his account, and the committee may subpoena Commerce Secretary Howard Lutnick.",
-   "matters": "The case tests whether US export controls can stop advanced AI chips reaching China.",
+   "title": "Nvidia's Huang said 'I don't know' 122 times, House transcript shows",
+   "why": "US House committees on Friday released the transcript of Nvidia chief Jensen Huang's closed-door interview on 1 December. The committee chairs say he said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours, and accused him of \"wilful blindness\".",
+   "matters": "Nvidia makes most chips used for AI; lawmakers are probing whether its chips reach China illegally.",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261203-five-takeaways-from-nvidia-chief-s-bruising-us-senate-hearing"
+     "name": "House Foreign Affairs Committee",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002"
+     "name": "NPR (via KNPR)",
+     "url": "https://knpr.org/npr/2026-12-04/nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by-the-house"
     }
    ]
   },
