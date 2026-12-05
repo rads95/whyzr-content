@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-05T07:45:00Z",
+ "updated": "2026-12-05T13:43:00Z",
  "items": [
+  {
+   "section": "sport",
+   "developing": true,
+   "changed": "Updated: four more world records on day five.",
+   "published": "2026-12-05T12:30:00Z",
+   "title": "Marchand and Douglass add world records on day five in Beijing",
+   "why": "Four more world records fell on Saturday at the short-course (25m) world championships in Beijing. France's Léon Marchand won the 400m medley in 3:52.23, American Kate Douglass twice lowered the 50m freestyle mark, and the US won the mixed medley relay. World Aquatics counts 27 records so far.",
+   "matters": "One day remains; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
+   "sources": [
+    {
+     "name": "World Aquatics",
+     "url": "https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/gretchen-walsh-kate-douglass-swimming-world-championships-short-course-2026"
+    },
+    {
+     "name": "Swimming World",
+     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-5-mens-finals-leon-marchand-shatters-world-record-in-400-im/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-05T11:00:00Z",
+   "title": "Canada's Mark Carney to receive Europe's Charlemagne Prize",
+   "why": "Canadian Prime Minister Mark Carney will receive the 2027 Charlemagne Prize, the organisers in Aachen, Germany, announced on Saturday. He is the first Canadian to win the award, given for work on European unity. The jury cited closer ties between Canada and the EU. The ceremony is on 6 May.",
+   "sources": [
+    {
+     "name": "Charlemagne Prize",
+     "url": "https://www.karlspreis.de/en/laureates/laureate-2027"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261205-canadian-pm-carney-to-be-awarded-charlemagne-prize"
+    },
+    {
+     "name": "Blue News",
+     "url": "https://www.bluewin.ch/en/news/canadian-prime-minister-carney-receives-the-charlemagne-prize-li.3699690"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-05T08:00:00Z",
+   "title": "Paris marks 100 years since the death of painter Claude Monet",
+   "why": "French Impressionist Claude Monet died 100 years ago on Saturday, on 5 December 1926. Paris museums are marking the centenary: the Musée de l'Orangerie is showing nearly 40 of his paintings in \"Monet, Painting Time\" until late January, beside its giant \"Water Lilies\" panels.",
+   "matters": "Events run across Paris and Normandy, including a tribute at his grave in Giverny, where he painted his water-lily garden.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death"
+    },
+    {
+     "name": "AP (via WTOP)",
+     "url": "https://wtop.com/world/2026/12/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos"
+    },
+    {
+     "name": "Normandy Tourism",
+     "url": "https://en.normandie-tourisme.fr/highlight/claude-monet-2026/"
+    }
+   ]
+  },
   {
    "section": "world",
    "developing": true,
@@ -20,6 +84,10 @@
     {
      "name": "Africanews",
      "url": "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
+    },
+    {
+     "name": "Al Jazeera (5 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
     }
    ]
   },
@@ -28,21 +96,48 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-05T06:00:00Z",
-   "title": "Militants take about 30 hostages at Reko Diq mine in Pakistan",
-   "why": "Armed separatists attacked a camp at the Barrick-run Reko Diq copper-gold project in Balochistan province, south-western Pakistan, and took hostages, including foreigners. Australia says about 30 people were seized, at least two of them Australian. The Balochistan Liberation Front claimed it; security forces say a rescue operation is under way.",
+   "title": "Five killed and about two dozen held after attack on Pakistan mine",
+   "why": "Separatist fighters attacked the Barrick-run Reko Diq copper-gold mine camp in Balochistan, south-western Pakistan, on Saturday. Provincial officials say four civilians and a security officer were killed, about 950 people were secured, and about two dozen hostages, some foreign, are still held. Australia says two citizens are believed among them.",
    "matters": "Reko Diq is one of the world's largest untapped copper-gold deposits; Pakistan blames India-backed groups, which India denies.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
     },
     {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    }
+   ],
+   "changed": "Updated: officials say five people were killed and about two dozen hostages remain as a rescue operation continues."
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-05T06:00:00Z",
+   "title": "Russian missile and drone strikes kill at least four in Ukraine",
+   "why": "Russian missiles and drones hit Kyiv, the town of Kaniv and other areas overnight into Saturday, killing at least four people, President Volodymyr Zelensky says. Ukraine says the Kaniv dam on the Dnipro River was a main target; it is closed to traffic. Russia says it hit military targets.",
+   "matters": "EU foreign policy chief Kaja Kallas says Russia's recent attacks on civilian targets could amount to war crimes.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/05/4-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
     }
    ]
   },
@@ -139,27 +234,69 @@
    "developing": true,
    "published": "2026-12-04T23:00:00Z",
    "title": "US F-16 goes down near Strait of Hormuz; drone boat rescues pilot",
-   "why": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. US Central Command says the pilot ejected near the coast of Oman, was rescued and is in good condition, and that the cause is under investigation. US officials say an unmanned boat carried out the rescue.",
+   "why": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. US Central Command says the pilot ejected near Oman, was rescued and is in good condition, and that the cause is under investigation. Iran's military now says another US jet shot it down by mistake.",
    "matters": "It is the latest incident in the US war with Iran around a waterway that carries much of the world's oil.",
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran"
-    },
-    {
-     "name": "Dawn / Reuters",
-     "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/centcom/iran-claims-us-f-16-crash-due-to-friendly-fire-in-hormuz-centcom-says-pilot-successfully-rescued"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
     }
    ],
-   "changed": "Updated: the US military says the pilot ejected near Oman and was picked up by a drone boat; the cause is still under investigation."
+   "changed": "Updated: Iran's military says the jet was hit by another US F-16; the US says the cause is under investigation."
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-04T22:00:00Z",
+   "title": "Argentina tests Patagonian sea after chemical plant fire spill",
+   "why": "Officials in Chubut province, southern Argentina, are testing the sea off Rada Tilly after liquid from a fire at energy firm PECOM's chemical plant in Comodoro Rivadavia reached the Atlantic via a stream. They say the leak is contained, but advise people to stay out of the water.",
+   "matters": "Test results, expected next week, will show which substances reached the sea and beaches.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261205-argentina-checking-for-environmental-damage-after-chemical-accident"
+    },
+    {
+     "name": "El Patagónico",
+     "url": "https://www.elpatagonico.com/el-club-nautico-rada-tilly-suspendio-las-actividades-el-mar-una-mancha-amarilla-n6352881"
+    },
+    {
+     "name": "Cadena 3",
+     "url": "https://www.cadena3.com/noticia/sociedad/preocupacion-en-rada-tilly-por-el-derrame-de-liquidos-quimicos-tras-explosion-en-planta-de-pecom_619422"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-04T21:50:00Z",
+   "title": "Nvidia delays quarterly report, citing weaknesses in its internal controls",
+   "why": "Nvidia, the world's leading AI chipmaker, told US regulators on Friday it will miss the deadline for its quarterly report. It cited \"material weaknesses\" in its financial controls and an ongoing board investigation into chief executive Jensen Huang. Its shares fell almost 8% on Friday.",
+   "matters": "Nvidia's chips power much of the world's AI; it says it expects to file within a five-day extension.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
+    }
+   ]
   },
   {
    "section": "sport",
@@ -209,7 +346,7 @@
    "published": "2026-12-04T18:30:00Z",
    "title": "Sindarov draws game 9 with Gukesh to lead world chess final 5.5-3.5",
    "why": "Game 9 of the World Chess Championship near Geneva, Switzerland, ended in a 41-move draw on Friday after both players had winning chances. Uzbek challenger Javokhir Sindarov leads India's defending champion Gukesh Dommaraju 5.5-3.5, with five games left. Game 10 is on Sunday.",
-   "matters": "Gukesh has yet to win a game in the match; game 9 is on Friday 4 December.",
+   "matters": "Gukesh has yet to win a game in the match.",
    "sources": [
     {
      "name": "FIDE",
@@ -351,29 +488,6 @@
     {
      "name": "Fox Business",
      "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: five more world records on day four take the total to 23.",
-   "published": "2026-12-04T13:00:00Z",
-   "title": "Swimming worlds in Beijing reach 23 world records after day four",
-   "why": "Five more world records fell on Friday at the short-course (25m) world championships in Beijing, making 23 in four days. The US men's 4x200m freestyle relay swam 6:38.39, France's Léon Marchand set a 200m freestyle mark on his relay leg and South Africa's Pieter Coetze won the 50m backstroke.",
-   "matters": "Three days remain; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://www.wdio.com/ap-top-news/world-records-tally-reaches-23-after-4-of-6-days-at-the-short-course-swimming-worlds/"
-    },
-    {
-     "name": "World Aquatics",
-     "url": "https://www.worldaquatics.com/news/4618895/day-4"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261204-marchand-torches-200m-free-record-in-relay-but-us-triumphant-in-beijing"
     }
    ]
   },
@@ -790,32 +904,6 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-03T12:33:00Z",
-   "title": "Syria's navy chief among four officers killed at Saudi base",
-   "why": "Syria's defence ministry said on Thursday that four officers, including navy commander Mohammad al-Saud, died during a joint exercise at a Saudi naval camp; Damascus and Riyadh called it an error. Syrian officials told AP and Reuters a Houthi strike from Yemen was responsible.",
-   "matters": "It is the first official confirmation that Syrian troops are stationed in Saudi Arabia, AP says.",
-   "sources": [
-    {
-     "name": "AP (via NBC News)",
-     "url": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676"
-    },
-    {
-     "name": "Reuters (via Business Recorder)",
-     "url": "https://www.brecorder.com/news/40452013/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes"
-    },
-    {
-     "name": "Ynet News",
-     "url": "https://www.ynetnews.com/article/hjydqv1xxx"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "serious": true,
    "developing": true,
@@ -844,158 +932,6 @@
    ]
   },
   {
-   "section": "tech",
-   "serious": false,
-   "published": "2026-12-03T11:00:00Z",
-   "title": "EU says Meta broke digital rules by failing to stop scam ads",
-   "why": "The European Commission said on 3 December that Meta breached the Digital Services Act by not properly tackling scam adverts on Facebook and Instagram, including AI-made fakes of public figures. Meta rejects the preliminary findings. A final ruling could bring a fine of up to 6% of global turnover.",
-   "matters": "Online financial scams cost Europeans billions of euros, according to an EU official.",
-   "sources": [
-    {
-     "name": "European Commission",
-     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261203-eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/meta-faces-hefty-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-03T10:19:00Z",
-   "title": "Bitcoin falls to two-year low on encryption fears",
-   "why": "Bitcoin fell as low as about $50,900 on Thursday, its lowest since August 2024, after US agencies and big tech firms urged a faster switch to stronger encryption. It was near $51,600 early on Friday, the BBC reports.",
-   "matters": "Officials and analysts say no practical attack on bitcoin's security has been shown.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
-    },
-    {
-     "name": "BBC (via Yahoo Finance)",
-     "url": "https://ca.finance.yahoo.com/news/bitcoin-two-low-over-ai-043355019.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-03T10:00:00Z",
-   "title": "Vatican abuse commission says Church leaders 'gaslighted' victims",
-   "why": "The Vatican's child protection commission said in its third annual report on Thursday that many abuse survivors feel manipulated by bishops, citing \"manipulation and gaslighting\" in cover-ups. It found slow case handling and weak safeguarding in several religious orders, and urged Mother Teresa's Missionaries of Charity to act urgently.",
-   "matters": "It recommends that negligent bishops and religious superiors can be removed in serious cases.",
-   "sources": [
-    {
-     "name": "Vatican News",
-     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
-    },
-    {
-     "name": "Reuters (via WHTC)",
-     "url": "https://whtc.com/2026/12/03/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/"
-    },
-    {
-     "name": "CNN (via KVIA)",
-     "url": "https://kvia.com/news/us-world/cnn-world/2026/12/03/vatican-anti-abuse-body-accuses-catholic-church-of-gaslighting-victims/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": false,
-   "published": "2026-12-03T10:00:00Z",
-   "title": "Flu patients in England's hospitals hit record for this time of year",
-   "why": "NHS England said on Thursday an average of 3,834 flu patients a day were in hospital in the week to 29 November, more than double the same week last year and the highest for this time of year since records began in 2021. Recent winter peaks reached about 5,000.",
-   "matters": "Officials urge vaccination: only about a third of under-65s with health conditions have had this season's flu jab.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/early-flu-surge-sees-record-104142756.html"
-    },
-    {
-     "name": "UKHSA",
-     "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-3-december-2026-week-49"
-    },
-    {
-     "name": "Nursing Times",
-     "url": "https://www.nursingtimes.net/public-health/vaccination-plea-as-hospitals-hit-by-early-flu-wave-03-12-2026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T09:00:00Z",
-   "title": "Spain's conservatives and far right begin talks on new government",
-   "why": "Spain's conservative People's Party (PP) and far-right Vox said on Thursday that their leaders, Alberto Núñez Feijóo and Santiago Abascal, had met in Madrid to start talks after the 29 November election. The PP won 132 seats and Vox 52; 176 are needed for a majority.",
-   "matters": "Neither party has said whether Vox would join the cabinet or back a PP government from outside.",
-   "sources": [
-    {
-     "name": "The Local Spain (AFP)",
-     "url": "https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://es.euronews.com/2026/12/03/feijoo-abascal-celebran-primera-reunion-crean-equipo-negociador-formar-gobierno-espana"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-se-vieron-el-miercoles-para-empezar-a-negociar-un-gobierno-y-esperan-cerrarlo-lo-mas-pronto-posible/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "published": "2026-12-03T08:00:00Z",
-   "title": "China's MiniMax launches giant AI model built for Huawei chips",
-   "why": "Shanghai-based MiniMax released M4, a 2.7-trillion-parameter AI model, on 3 December. It says the model runs faster on Huawei's Ascend chips than smaller rivals do on Nvidia hardware; those claims have not been independently checked. Its Hong Kong shares closed 19% higher.",
-   "matters": "It shows Chinese firms trying to build leading AI without US chips, after tighter US curbs in November.",
-   "sources": [
-    {
-     "name": "VentureBeat",
-     "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
-    },
-    {
-     "name": "Investing.com (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "serious": false,
-   "published": "2026-12-03T08:00:00Z",
-   "title": "Sei whale and Arabian oryx move further from extinction, IUCN says",
-   "why": "The International Union for Conservation of Nature's Red List update on Thursday moved the sei whale from Endangered to Vulnerable, as numbers roughly tripled to about 45,000 since the 1970s. The Arabian oryx, once extinct in the wild, became Near Threatened. Of 180,090 species assessed, 50,633 are threatened.",
-   "matters": "It shows protection can work: whaling bans let sei whales recover, while the update also lists 44% of freshwater molluscs as threatened.",
-   "sources": [
-    {
-     "name": "IUCN",
-     "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red"
-    },
-    {
-     "name": "Reuters (via WHBL)",
-     "url": "https://whbl.com/2026/12/03/sei-whale-population-triples-after-protections-scientists-say/"
-    },
-    {
-     "name": "Down To Earth",
-     "url": "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -1020,80 +956,6 @@
     {
      "name": "InfoMigrants (DW)",
      "url": "https://www.infomigrants.net/en/post/75062/mauritania-dozens-killed-as-migrant-boat-capsize"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "developing": true,
-   "changed": "Updated: House committees released the transcript of Huang's closed-door interview, following his Senate hearing on 3 December.",
-   "published": "2026-12-01T14:30:00Z",
-   "title": "Nvidia's Huang said 'I don't know' 122 times, House transcript shows",
-   "why": "US House committees on Friday released the transcript of Nvidia chief Jensen Huang's closed-door interview on 1 December. The committee chairs say he said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours, and accused him of \"wilful blindness\".",
-   "matters": "Nvidia makes most chips used for AI; lawmakers are probing whether its chips reach China illegally.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
-    },
-    {
-     "name": "House Foreign Affairs Committee",
-     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
-    },
-    {
-     "name": "NPR (via KNPR)",
-     "url": "https://knpr.org/npr/2026-12-04/nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by-the-house"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "published": "2026-12-01T13:30:00Z",
-   "title": "Eisenkot reaches draft deal with ultra-Orthodox party, pending rabbis' approval",
-   "why": "Israeli media report that Gadi Eisenkot's Yashar party and the ultra-Orthodox United Torah Judaism agreed a draft deal on Thursday that would keep military service exemptions for full-time religious students. The party's two senior rabbis must still approve it. Eisenkot's mandate to form a government expires on Sunday.",
-   "matters": "Exempting religious students from the army is one of Israel's most divisive issues; critics say the deal may not survive court review.",
-   "sources": [
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/yashar-utj-reportedly-reach-new-draft-exemption-deal-eisenkot-said-eyeing-new-government-monday/"
-    },
-    {
-     "name": "Ynet",
-     "url": "https://www.ynetnews.com/article/b1gzsiklmg"
-    },
-    {
-     "name": "i24NEWS",
-     "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-exclusive-eisenkot-agrees-with-utj-on-torah-study-law-50-haredi-draft-target-adviser-calls-it-absurd"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
-    }
-   ],
-   "changed": "Updated: Eisenkot's party and United Torah Judaism reportedly agree a draft deal on military service exemptions"
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: the Guards now say three tankers hit mines from Thursday night",
-   "published": "2026-12-01T11:36:00Z",
-   "title": "Iran says three more tankers hit mines in the Strait of Hormuz",
-   "why": "Iran's Revolutionary Guards said on Friday that three tankers trying to cross the Strait of Hormuz struck mines from Thursday night, causing fires and explosions, and that two others turned back. They did not name the ships, and the claims could not be independently verified.",
-   "matters": "Iran's security council chief says the strait stays closed until the US meets seven conditions, including lifting its naval blockade.",
-   "sources": [
-    {
-     "name": "AP (via Arab News)",
-     "url": "https://www.arabnews.com/middle-east/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-3015204"
-    },
-    {
-     "name": "Reuters (via Anews)",
-     "url": "https://anewz.tv/world/world-news/27720/three-tankers-hit-mines-in-strait-of-hormuz-iran-says/news"
-    },
-    {
-     "name": "HNGN",
-     "url": "https://www.hngn.com/articles/274042/20261204/iran-says-three-tankers-hit-mines-vows-hormuz-stays-shut.htm"
     }
    ]
   }
