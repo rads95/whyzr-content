@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-05T13:43:00Z",
+ "updated": "2026-12-06T01:45:39Z",
  "items": [
+  {
+   "section": "world",
+   "lead": true,
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-05T21:00:00Z",
+   "title": "Tankers hit off UAE; Iran says five ships burned in Hormuz",
+   "why": "Iran's Revolutionary Guards said on Saturday that five tankers caught fire in the Strait of Hormuz while using what they called unauthorised routes. The UK's maritime agency, UKMTO, separately reported four attacks on tankers anchored off the UAE on Friday and Saturday, injuring several crew. The causes are unconfirmed.",
+   "matters": "The strait normally carries much of the world's oil; attacks there push up energy costs worldwide.",
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
+    },
+    {
+     "name": "The Times of Israel (AP)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-5-oil-tankers-have-exploded-trying-to-transit-strait-of-hormuz/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-05T19:17:00Z",
+   "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+   "why": "Nidal Hasan, the former army psychiatrist who killed 13 people at Fort Hood, Texas, in 2009, was executed by firing squad there on Saturday, the US Army says. It was the first US military execution since 1961. The Supreme Court refused a last-minute appeal.",
+   "matters": "President Donald Trump called it an \"act of justice\"; some legal experts warned it could make Hasan a martyr to extremists.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-05T18:30:00Z",
+   "title": "Austria's Haaser wins Beaver Creek super-G for first World Cup victory",
+   "why": "Raphael Haaser of Austria won the men's super-G at Beaver Creek, Colorado, on Saturday in 1:09.76, his first World Cup win after eight podiums. Switzerland's Marco Odermatt, Friday's downhill winner, was 0.17 seconds behind, with Austria's Vincent Kriechmayr third.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261205-austrian-haaser-captures-super-g-crown-at-beaver-creek"
+    },
+    {
+     "name": "Ski Racing",
+     "url": "https://skiracing.com/haaser-wins-beaver-creek-super-g-2026/"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/olympics/news/raphael-haaser-alpine-skiing-world-cup-beaver-creek-super-g"
+    }
+   ]
+  },
   {
    "section": "sport",
    "developing": true,
@@ -68,63 +134,56 @@
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: voting has closed and counting is under way.",
    "published": "2026-12-05T06:34:00Z",
-   "title": "Gambia votes in presidential election as Barrow seeks a third term",
-   "why": "About 1.1 million registered voters in The Gambia choose a president on Saturday by dropping marbles into drums marked with each candidate's picture. President Adama Barrow faces six challengers, chief among them Ousainou Darboe and Talib Bensouda. The most votes wins outright; results are expected on Sunday.",
+   "title": "Gambia counts votes as Barrow seeks a third term as president",
+   "why": "Gambians voted on Saturday by dropping marbles into drums marked with each candidate's picture, and counting is under way. President Adama Barrow faces six challengers, chief among them Ousainou Darboe and Talib Bensouda. The most votes wins outright; results are usually announced the next day.",
    "matters": "Barrow has twice failed to get presidential term limits through parliament, a central issue in the campaign.",
    "sources": [
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+     "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
+     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
     },
     {
      "name": "Africanews",
      "url": "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
-    },
-    {
-     "name": "Al Jazeera (5 Dec)",
-     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
     }
    ]
   },
   {
    "section": "world",
    "serious": true,
-   "developing": true,
+   "changed": "Updated: the government says the operation has ended, with eight hostages, a soldier and all seven attackers killed.",
    "published": "2026-12-05T06:00:00Z",
-   "title": "Five killed and about two dozen held after attack on Pakistan mine",
-   "why": "Separatist fighters attacked the Barrick-run Reko Diq copper-gold mine camp in Balochistan, south-western Pakistan, on Saturday. Provincial officials say four civilians and a security officer were killed, about 950 people were secured, and about two dozen hostages, some foreign, are still held. Australia says two citizens are believed among them.",
-   "matters": "Reko Diq is one of the world's largest untapped copper-gold deposits; Pakistan blames India-backed groups, which India denies.",
+   "title": "Eight hostages killed in attack on Pakistan's Reko Diq mine camp",
+   "why": "Pakistan's government says eight hostages, including an Australian and two South Africans, plus a soldier were killed after separatists stormed the Barrick-run Reko Diq mine camp in Balochistan. It says all seven attackers died and more than 1,000 workers were evacuated. The Balochistan Liberation Front claimed the attack.",
+   "matters": "Barrick has suspended all work at Reko Diq, one of the world's largest copper-gold deposits; Pakistan blames India, which denies involvement.",
    "sources": [
     {
      "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt"
+     "url": "https://www.dawn.com/news/2049174"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+     "name": "Arab News (AP)",
+     "url": "https://www.arabnews.com/world/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-3015389"
     }
-   ],
-   "changed": "Updated: officials say five people were killed and about two dozen hostages remain as a rescue operation continues."
+   ]
   },
   {
    "section": "world",
    "serious": true,
+   "changed": "Updated: the death toll has risen to at least 12.",
    "published": "2026-12-05T06:00:00Z",
-   "title": "Russian missile and drone strikes kill at least four in Ukraine",
-   "why": "Russian missiles and drones hit Kyiv, the town of Kaniv and other areas overnight into Saturday, killing at least four people, President Volodymyr Zelensky says. Ukraine says the Kaniv dam on the Dnipro River was a main target; it is closed to traffic. Russia says it hit military targets.",
+   "title": "Russian strikes kill at least 12 across Ukraine, officials say",
+   "why": "Russian missiles, drones and glide bombs killed at least 12 people across Ukraine overnight and on Saturday, Ukrainian officials say, four of them in Zaporizhzhia. Ukraine says the Kaniv dam on the Dnipro was a main target. Russia says it hit military and energy targets.",
    "matters": "EU foreign policy chief Kaja Kallas says Russia's recent attacks on civilian targets could amount to war crimes.",
    "sources": [
     {
@@ -132,12 +191,12 @@
      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
     },
     {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/12/05/4-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
     }
    ]
   },
@@ -187,6 +246,26 @@
    ]
   },
   {
+   "section": "science",
+   "published": "2026-12-05T03:59:00Z",
+   "title": "China's Tianwen-2 probe collects samples from a tiny near-Earth asteroid",
+   "why": "China's Tianwen-2 spacecraft touched down on the asteroid 2016 HO3, also called Kamo'oalewa, at 11:59 Beijing time on Saturday and collected surface material, China's space agency says. It called the asteroid the smallest body ever sampled. The capsule should reach Earth by the end of 2027.",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html"
+    },
+    {
+     "name": "SpaceNews",
+     "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"
+    },
+    {
+     "name": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "published": "2026-12-05T00:30:00Z",
@@ -230,8 +309,8 @@
   },
   {
    "section": "world",
-   "lead": true,
    "developing": true,
+   "changed": "Updated: Iran's military says the jet was hit by another US F-16; the US says the cause is under investigation.",
    "published": "2026-12-04T23:00:00Z",
    "title": "US F-16 goes down near Strait of Hormuz; drone boat rescues pilot",
    "why": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. US Central Command says the pilot ejected near Oman, was rescued and is in good condition, and that the cause is under investigation. Iran's military now says another US jet shot it down by mistake.",
@@ -253,8 +332,7 @@
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
     }
-   ],
-   "changed": "Updated: Iran's military says the jet was hit by another US F-16; the US says the cause is under investigation."
+   ]
   },
   {
    "section": "climate",
@@ -450,25 +528,27 @@
   },
   {
    "section": "world",
+   "serious": true,
    "developing": true,
+   "changed": "Updated: Hezbollah says protests will go on indefinitely and they have spread to the Bekaa Valley.",
    "published": "2026-12-04T16:13:00Z",
-   "title": "Hezbollah supporters clash with Lebanese security forces on fourth day of protests",
-   "why": "Hezbollah supporters threw stones and fireworks near the prime minister's office in Beirut on Friday, and security forces used tear gas, AFP and Reuters report. The army says five soldiers were hurt during the week. The protests oppose a government decision to send a Hezbollah explosives case to court.",
+   "title": "Hezbollah vows to keep protesting 'indefinitely' as Beirut unrest continues",
+   "why": "Hezbollah leader Naim Qassem said on Friday that protests against Lebanon's government would continue indefinitely, but that the group does not want to clash with the army. Supporters blocked roads in Beirut and the Bekaa Valley. Prime Minister Nawaf Salam says more than 80 soldiers and police have been hurt.",
+   "matters": "The army chief met a Hezbollah MP to keep protests peaceful; the dispute is over a Hezbollah explosives case sent to court.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests"
+     "name": "Al-Monitor (AFP)",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
     },
     {
-     "name": "Al-Monitor / Reuters",
-     "url": "https://www.al-monitor.com/originals/2026/12/anti-government-protesters-gather-across-lebanon-day-rage-called-hezbollah"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/"
     }
-   ],
-   "serious": true
+   ]
   },
   {
    "section": "money",
@@ -538,7 +618,7 @@
    "section": "world",
    "published": "2026-12-04T06:54:00Z",
    "title": "South Korean appeals court cuts Yoon's drone case sentence to 23 years",
-   "why": "The Seoul High Court on Friday reduced former President Yoon Suk Yeol's prison term from 30 to 23 years for ordering drone flights over North Korea's capital, Pyongyang,. Prosecutors say the 2024 flights were meant to justify his December 2024 martial law declaration.",
+   "why": "The Seoul High Court on Friday reduced former President Yoon Suk Yeol's prison term from 30 to 23 years for ordering drone flights over North Korea's capital, Pyongyang. Prosecutors say the 2024 flights were meant to justify his December 2024 martial law declaration.",
    "matters": "Yoon is already serving a life sentence for insurrection, which is being appealed separately.",
    "sources": [
     {
@@ -583,6 +663,27 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-04T04:30:00Z",
+   "title": "India's central bank raises interest rates sharply to 6% as prices climb",
+   "why": "The Reserve Bank of India raised its main lending rate by half a percentage point to 6% on Friday, its second rise in a row. Five of six policymakers backed the bigger move. Retail inflation reached about 6.1% in October, above the bank's tolerance limit, driven mainly by food prices.",
+   "matters": "Loans and mortgages are likely to cost more for many of India's 1.4 billion people.",
+   "sources": [
+    {
+     "name": "Reserve Bank of India",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/rbi-raises-repo-rate-by-50-basis-points-to-6-loans-may-get-costlier/"
+    },
+    {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/business/rbis-aggressive-repo-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-percent-enn26120500796"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-04T02:00:00Z",
    "title": "Philippine Vice President Sara Duterte testifies at her impeachment trial",
@@ -603,303 +704,25 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-04T01:15:00Z",
-   "title": "Venezuelan opposition figure Edmundo González returns home after two years in exile",
-   "why": "Edmundo González, widely recognised abroad as the winner of Venezuela's 2024 presidential election, landed near Caracas on Thursday night on a flight from Madrid. Opposition leader María Corina Machado met him; opposition groups said security forces restricted access to the airport.",
-   "matters": "Acting president Delcy Rodríguez has promised elections but has not set a date.",
-   "sources": [
-    {
-     "name": "El Tiempo (EFE)",
-     "url": "https://www.eltiempo.com/mundo/venezuela/edmundo-gonzalez-urrutia-llego-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana-y-meses-despues-de-la-captura-de-nicolas-maduro-su-avion-aterrizo-3606830"
-    },
-    {
-     "name": "La Nación (Chile)",
-     "url": "https://www.lanacion.cl/edmundo-gonzalez-regreso-a-venezuela-tras-dos-anos-de-exilio-lo-recibio-maria-corina-machado/"
-    },
-    {
-     "name": "El Español (via Yahoo Noticias)",
-     "url": "https://es-us.noticias.yahoo.com/edmundo-gonz%C3%A1lez-regresa-venezuela-a%C3%B1os-025343095.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-04T00:50:00Z",
-   "title": "Australian court finds Woolworths misled shoppers with fake discounts",
-   "why": "Australia's Federal Court ruled on Friday that supermarket chain Woolworths misled shoppers with \"Prices Dropped\" tickets, because 12 sample products had not been sold at the higher \"was\" price for long enough. The competition regulator, the ACCC, says it will seek large penalties.",
-   "matters": "Woolworths and rival Coles, found to have done something similar in May, sell nearly two-thirds of Australia's groceries.",
-   "sources": [
-    {
-     "name": "Reuters (via WMBD)",
-     "url": "https://wmbdradio.com/2026/12/03/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds/"
-    },
-    {
-     "name": "SBS News (AAP)",
-     "url": "https://www.sbs.com.au/news/article/woolworths-misled-shoppers-fake-prices-dropped-discounts-federal-court/l4x411oq1"
-    },
-    {
-     "name": "CHOICE",
-     "url": "https://choice.com.au/shopping/everyday-shopping/supermarkets/articles/court-rules-that-woolworths-misled-shoppers-with-fake-promos"
-    }
-   ]
-  },
-  {
    "section": "sport",
+   "developing": true,
+   "changed": "Updated: after round three Burns has joined Scheffler in the lead; Woods improved to 73.",
    "published": "2026-12-03T21:00:00Z",
-   "title": "Tiger Woods last after 75 as Scheffler leads Hero World Challenge",
-   "why": "Tiger Woods shot a three-over-par 75 in Friday's second round of the Hero World Challenge in the Bahamas, his first tournament in over two years, and is last of 20 players at eight over. Scottie Scheffler leads at 10 under, one shot ahead of Xander Schauffele.",
-   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; two rounds remain and there is no cut.",
+   "title": "Scheffler and Burns share Hero World Challenge lead; Woods still last",
+   "why": "Scottie Scheffler and Sam Burns share the lead at 14 under par going into Sunday's final round of the Hero World Challenge in the Bahamas. Tiger Woods, in his first event in two years, shot 73 but is last at nine over.",
+   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; he plays alone on Sunday after Justin Thomas withdrew.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261204-woods-struggles-through-second-round-at-bahamas-pga"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-3/live/"
     },
     {
      "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/golf/news/scottie-scheffler-takes-lead-at-2026-hero-world-challenge-round-2"
+     "url": "https://www.nbcsports.com/golf/news/scheffler-burns-set-for-final-pairing-at-hero-world-challenge-woods-going-solo"
     },
     {
      "name": "Sky Sports",
-     "url": "https://www.skysports.com/golf/news/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead"
-    }
-   ],
-   "changed": "Updated: Woods improved to 75 in round two but remains last; Scheffler now leads."
-  },
-  {
-   "section": "science",
-   "serious": false,
-   "published": "2026-12-03T20:14:00Z",
-   "title": "NASA's Europa Clipper swings past Earth on its way to Jupiter",
-   "why": "NASA's Europa Clipper spacecraft flew about 3,200 km above Earth at 20:14 UTC on 3 December, using Earth's gravity to gain speed. NASA says it is working normally; teams also tested its nine science instruments. It is due to reach Jupiter in April 2030.",
-   "matters": "The probe will study whether Jupiter's moon Europa, with an ocean beneath its ice, could support life.",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
-    },
-    {
-     "name": "BBC Sky at Night Magazine",
-     "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "serious": false,
-   "published": "2026-12-03T19:00:00Z",
-   "title": "Baby squid grow their brains with neurons made outside the brain",
-   "why": "US scientists found that newly hatched bobtail squid make almost all their new brain cells in two small organs behind the eyes, from where the cells travel into the brain. The study, published in Science on 3 December, helps explain how the brain grows more than 200-fold in months.",
-   "matters": "It suggests animals evolved more than one way to build a big brain.",
-   "sources": [
-    {
-     "name": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/"
-    },
-    {
-     "name": "Live Science",
-     "url": "https://www.yahoo.com/news/science/articles/baby-squid-brains-grow-200-204130674.html"
-    },
-    {
-     "name": "Johns Hopkins Medicine (Phys.org)",
-     "url": "https://phys.org/news/2026-12-squid-brains-neurons.html"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": false,
-   "published": "2026-12-03T18:45:00Z",
-   "title": "Canada's Carney admits country will miss its 2030 climate target",
-   "why": "Prime Minister Mark Carney said on Thursday that Canada is on track to cut emissions by about 25% from 2005 levels by 2030, short of its 40–45% Paris pledge. His new Net-Zero Action Agenda swaps the 2030 target for yearly indicators and keeps net zero by 2050.",
-   "matters": "It is the government's first public admission it will miss the goal; environmental groups called the new plan a \"smokescreen\".",
-   "sources": [
-    {
-     "name": "AP (via Mongabay)",
-     "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/"
-    },
-    {
-     "name": "Global News",
-     "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/canada-emissions-mark-carney/6651796332952/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": false,
-   "published": "2026-12-03T18:30:00Z",
-   "title": "Trump signs law speeding up US energy permits, easing environmental reviews",
-   "why": "US President Donald Trump signed the Bipartisan American Affordability and Jobs Act on Thursday in Washington. It sets deadlines for environmental reviews, limits lawsuits and makes permits harder to revoke. Clean-energy and oil groups backed it; many environmental and Native American groups opposed it.",
-   "matters": "Supporters say big projects could be approved in two to three years instead of six to eight; critics say protections are weakened.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-03T18:00:00Z",
-   "title": "YouTube to pay $415 million for five years of Oscars rights",
-   "why": "The Academy of Motion Picture Arts and Sciences disclosed in its financial report on Thursday that YouTube will pay $415 million to stream the Oscars worldwide from 2029 to 2033, about $83 million a year. Disney is due to pay nearly $149 million in 2028, its final year.",
-   "matters": "From 2029 the Oscars leave broadcast TV, streaming live and free on YouTube around the world.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
-    },
-    {
-     "name": "NBC News (Reuters)",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/oscars-take-pay-cut-move-youtube-disney-rcna612691"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/awards/youtube-paid-415-million-oscars-deal-2029/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-03T17:50:00Z",
-   "title": "FDA approves first treatment specifically for rare brain lymphoma",
-   "why": "The US Food and Drug Administration on Thursday gave accelerated approval to tirabrutinib (Velexbru), a daily pill, for adults whose primary central nervous system lymphoma has returned after treatment. In a trial of 47 patients, 68% saw tumours shrink or disappear. About 1,500 Americans are diagnosed each year.",
-   "matters": "The FDA called this cancer \"historically underserved by drug development\"; the pill has been approved in Japan since 2020.",
-   "sources": [
-    {
-     "name": "FDA",
-     "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
-    },
-    {
-     "name": "Pharmacy Times",
-     "url": "https://www.pharmacytimes.com/view/fda-approves-tirabrutinib-for-primary-cns-lymphoma"
-    },
-    {
-     "name": "WFLA (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/science/articles/fda-approves-1st-ever-specific-180730638.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T17:13:00Z",
-   "title": "Russia summons UK and French envoys over call transcript both call fake",
-   "why": "Russia summoned the British and French ambassadors on Thursday over a purported transcript of a call between France's President Emmanuel Macron and UK Prime Minister Andy Burnham. Russia's foreign minister says it is authentic but gave no evidence. Paris called it a \"crude forgery\"; Downing Street called it \"fake\".",
-   "matters": "Russia's defence ministry used the document to accuse European powers of plotting against its Kaliningrad region, raising tensions further.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
-    },
-    {
-     "name": "Mediazona",
-     "url": "https://en.zona.media/article/2026/12/03/well-wisher"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-03T16:00:00Z",
-   "title": "Venezuela's earthquake recovery will cost about $22 billion, assessment finds",
-   "why": "Rebuilding after the twin earthquakes of 24 June, which killed more than 6,500 people according to official figures, will cost about $21.95 billion, an assessment by Venezuela with UN, EU and World Bank support says. Housing makes up $17 billion; about 91,000 homes need rebuilding.",
-   "matters": "The UN says the figure is a technical benchmark, not money that has been pledged.",
-   "sources": [
-    {
-     "name": "Reuters (via ThePrint)",
-     "url": "https://theprint.in/world/venezuela-puts-quake-recovery-bill-at-21-95-billion-un-says/3117083/"
-    },
-    {
-     "name": "Infobae (EFE)",
-     "url": "https://www.infobae.com/venezuela/2026/12/04/venezuela-y-la-onu-estimaron-en-usd-17000-millones-las-necesidades-de-vivienda-provocadas-por-el-doble-terremoto/"
-    },
-    {
-     "name": "El Nacional (via Correo del Caroní)",
-     "url": "https://correodelcaroni.com/laboral-economia/venezuela-requiere-21-945-millones-de-dolares-para-la-reconstruccion-tras-doble-terremoto-vivienda-concentra-77/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T14:47:00Z",
-   "title": "US general says international force will enter Gaza within 60 days",
-   "why": "The US commander of the International Stabilization Force, Maj Gen Jasper Jeffers, said on Thursday that up to 500 troops would deploy to Israeli-controlled Rafah, in southern Gaza, within 60 days. Morocco, Kosovo and Albania have agreed to contribute, according to the Board of Peace.",
-   "matters": "Israel's foreign ministry says the force's only job is to disarm Hamas; Washington says no US troops will enter Gaza.",
-   "sources": [
-    {
-     "name": "Reuters (via Al-Monitor)",
-     "url": "https://www.al-monitor.com/originals/2026/12/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/06f96b2319bf"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-03T14:30:00Z",
-   "title": "Japan and US agree to coordinate closely as yen slides past 160",
-   "why": "Japan's finance minister Satsuki Katayama and US Treasury Secretary Scott Bessent held a 25-minute online call on Thursday after the yen fell to 161.47 per dollar, a four-month low. Katayama said Japan would take \"firm and decisive action\" against excessive moves if needed.",
-   "matters": "A weak yen makes imports such as food and fuel dearer in Japan, and markets are watching for possible intervention.",
-   "sources": [
-    {
-     "name": "Reuters (via Lufkin Daily News)",
-     "url": "https://lufkindailynews.com/news_reuters/business/japan-us-finance-chiefs-reaffirm-fx-cooperation-as-yen-slumps/article_719de6d7-8a02-5a00-9cc8-8b8aae53deee.html"
-    },
-    {
-     "name": "Kyodo (via Japan Today)",
-     "url": "https://japantoday.com/category/politics/update3-japan-vows-action-against-excessive-yen-moves-katayama-after-u.s.-talks"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/03/us-japan-hold-emergency-talks-as-yen-slides-to-161"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-03T14:00:00Z",
-   "title": "Ethiopia's parliament votes to make Prime Minister Abiy Ahmed president",
-   "why": "Ethiopian lawmakers approved constitutional changes on Thursday that replace the parliamentary system with a presidential one. Prime Minister Abiy Ahmed is due to take office as president on 9 April 2027 for a six-year term, with a limit of two terms.",
-   "matters": "The changes also loosen land ownership rules and raise official working languages from one to five, AP reports.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
-    },
-    {
-     "name": "AP (via WINK News)",
-     "url": "https://www.winknews.com/news/international/ethiopian-lawmakers-approve-constitutional-changes-that-will-see-prime-minister-become-president/article_cf984e14-a337-5264-aed9-c60b7a57a494.html"
-    },
-    {
-     "name": "KT Press",
-     "url": "https://www.ktpress.rw/2026/12/ethiopia-replaces-parliamentary-system-with-executive-presidency-clearing-way-for-abiy-ahmed/"
+     "url": "https://www.skysports.com/golf/news/13620316/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
     }
    ]
   },
@@ -928,34 +751,6 @@
     {
      "name": "The National",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Senegal's president says nearly 200 are dead or missing; figures are still disputed",
-   "published": "2026-12-01T18:00:00Z",
-   "title": "Senegal's president says nearly 200 dead or missing after migrant boat disaster",
-   "why": "A boat that left Bargny, near Senegal's capital Dakar, on 19 November reached Nouadhibou in Mauritania on 28 November. President Bassirou Diomaye Faye says nearly 200 Senegalese died or are missing; the UN migration agency says at least 100 died. Mauritania's coast guard confirms one death.",
-   "matters": "Senegal's president has vowed to crack down on smugglers; crossings to the Canaries have risen sharply this year.",
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/africa/20261202/36929752da024e2bb890f16704996984/c.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
-    },
-    {
-     "name": "Vatican News",
-     "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
-    },
-    {
-     "name": "InfoMigrants (DW)",
-     "url": "https://www.infomigrants.net/en/post/75062/mauritania-dozens-killed-as-migrant-boat-capsize"
     }
    ]
   }
