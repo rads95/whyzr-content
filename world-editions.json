@@ -9234,5 +9234,199 @@
         ]
       }
     ]
+  },
+  {
+    "id": "077",
+    "published": "2026-12-08",
+    "title": "Voting with marbles, a record-hot December day in Hong Kong and a European prize for Canada",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "In The Gambia’s presidential election on Saturday 5 December, voters did not mark a paper ballot. Instead, each voter dropped a marble into a metal drum showing a photo of the candidate they wanted.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. In The Gambia, a small country in West Africa, each candidate has a metal drum painted in their party’s colour and showing their photo, and voters drop a marble into the drum of their choice. Inside, the marble hits a bell, so officials can hear that one vote was cast; when polls close, the marbles are counted on trays while party representatives watch. The system goes back to the 1960s, when few people could read the English-language ballots, so marbles made sure everyone could vote. President Adama Barrow was seeking a third term against six challengers, and results were expected the next day.",
+        "sources": [
+          [
+            "Al Jazeera · Inside The Gambia’s election: why votes are cast with marbles and bells",
+            "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
+          ],
+          [
+            "AP (via ABC News) · Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+            "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"
+          ],
+          [
+            "Reuters (via TRT Afrika) · Polls open in Gambia as incumbent Barrow seeks third term",
+            "https://www.trtafrika.com/english/article/2c57a5286840"
+          ],
+          [
+            "France 24 · Gambians vote with marbles as Barrow seeks third term",
+            "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the World Short Course Swimming Championships in Beijing, China, where world records kept falling this week. Find their partners.",
+        "pairs": [
+          [
+            "Léon Marchand",
+            "The French swimming star who smashed the world record in the 400m individual medley, a race using all four strokes"
+          ],
+          [
+            "Kate Douglass",
+            "The American who broke the world record in the 50m freestyle twice in one day"
+          ],
+          [
+            "The Water Cube",
+            "The famous Beijing pool, first built for the 2008 Olympics, where the championships were held"
+          ]
+        ],
+        "why": "The pairs are: Léon Marchand – the 400m individual medley world record; Kate Douglass – two 50m freestyle world records in one day; the Water Cube – the Beijing pool built for the 2008 Olympics. On Saturday 5 December Marchand cut more than two seconds off the 400m medley record, and Douglass set the 50m freestyle record first in the morning heats and again in the semi-finals. “Short course” means the races are swum in a 25-metre pool instead of the usual 50-metre Olympic one, so swimmers turn more often and times are faster. More than 25 world records fell during the six-day championships, which ran from 1 to 6 December.",
+        "sources": [
+          [
+            "Reuters (via The Star) · Marchand smashes 400m medley world record, Douglass breaks 50m freestyle record twice",
+            "https://www.thestar.com.my/sport/swimming/2026/12/05/swimming-marchand-smashes-400m-medley-world-record-douglass-breaks-50m-freestyle-record-twice"
+          ],
+          [
+            "AP (via Jamaica Gleaner) · Atkinson’s longstanding world record among 27 broken at short-course champs",
+            "https://jamaica-gleaner.com/article/sports/20261206/atkinsons-longstanding-world-record-among-27-broken-short-course-champs"
+          ],
+          [
+            "AFP (via Flashscore) · France star Marchand powers to world medley gold as records tumble in Beijing pool",
+            "https://www.flashscore.co.uk/news/france-star-marchand-powers-to-world-medley-gold-as-records-tumble-in-beijing-pool/v18lDXgm/"
+          ],
+          [
+            "World Aquatics · Swimming Championships (25m) Beijing 2026 – event information, Water Cube, 1–6 December",
+            "https://resources.fina.org/fina/document/2026/07/20/dfc02f02-2c6d-4139-a9e1-ef1d8ce151dc/Summons_World-Swimming-Championships-25m-2026-Beijing_ver-1_17.07.2026.pdf"
+          ],
+          [
+            "China Daily Hong Kong · China’s Tang, Zhang win two golds at short-course swimming worlds",
+            "https://www.chinadailyhk.com/article/643690"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A city of skyscrapers on China’s south coast, famous for its harbour",
+          "Weather records that go back to 1884",
+          "A thermometer reading of almost 29°C – in December"
+        ],
+        "options": [
+          "Hong Kong has its hottest December day on record",
+          "Hong Kong’s harbour freezes over for the first time",
+          "Shanghai bans air conditioning in winter",
+          "Singapore has its coldest day ever"
+        ],
+        "correct": 0,
+        "why": "It was: Hong Kong had its hottest December day since records began. On Thursday 3 December the Hong Kong Observatory, the city’s weather service, measured 28.9°C, beating the old December record of 28.7°C from 1953. Records there go back to 1884, so this was the warmest December day in more than 140 years. It came just after Hong Kong’s warmest autumn on record; the Observatory said weak winter winds from the north and sunny, still weather kept the city unusually warm.",
+        "sources": [
+          [
+            "Hong Kong Free Press · Hong Kong logs highest-ever December temperature at 28.9 degrees Celsius",
+            "https://hongkongfp.com/2026/12/03/hong-kong-logs-highest-ever-december-temperature-at-28-9-degrees-celsius/"
+          ],
+          [
+            "The Standard (Hong Kong) · Hong Kong breaks December temperature record as mercury hits 28.9°C",
+            "https://www.thestandard.com.hk/news/article/350345/Hong-Kong-breaks-December-temperature-record-as-mercury-hits-289C"
+          ],
+          [
+            "Euronews (AFP) · Hong Kong swelters through hottest December day on record",
+            "https://www.euronews.com/2026/12/03/hong-kong-swelters-through-hottest-december-day-on-record"
+          ],
+          [
+            "Phys.org (AFP) · Hong Kong logs hottest December day on record",
+            "https://phys.org/news/2026-12-hong-kong-hottest-december-day.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Saturday 5 December Canada’s prime minister, Mark Carney, was named as the next winner of the Charlemagne Prize, an award given in the German city of Aachen for work on European unity. Put these in order, earliest first.",
+        "items": [
+          "Mario Draghi, a former head of the European Central Bank, wins this year’s prize",
+          "Mark Carney is named as the next winner – the first Canadian ever",
+          "The Charlemagne Prize is awarded for the very first time",
+          "Ukraine’s president, Volodymyr Zelensky, and the Ukrainian people win the prize"
+        ],
+        "correctOrder": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "why": "The right order is: the prize is first awarded (1950), Volodymyr Zelensky and the Ukrainian people win it (2023), Mario Draghi wins it (2026), and Mark Carney is named as the next winner (Saturday 5 December 2026). The prize board said Carney was chosen for bringing Canada and Europe closer together as equal partners; he will receive the award, which includes one million euros, in Aachen on 6 May 2027. Choosing someone from outside Europe is unusual, and Carney will be the first Canadian to win it. Past winners also include Winston Churchill and Ursula von der Leyen, the head of the European Commission.",
+        "sources": [
+          [
+            "City of Aachen · The International Charlemagne Prize (first awarded 1950; 2023 and 2026 winners; Carney named for 2027)",
+            "https://www.aachen.de/:translation/en/stadt-aachen/de/karlspreis/"
+          ],
+          [
+            "Charlemagne Prize (official site) · Laureates",
+            "https://www.karlspreis.de/en/laureates"
+          ],
+          [
+            "dpa (via Yahoo News) · Canadian Prime Minister Carney to receive 2027 Charlemagne Prize",
+            "https://www.yahoo.com/news/world/articles/canadian-prime-minister-carney-receive-140326057.html"
+          ],
+          [
+            "Keystone-SDA (via blue News) · Canadian Prime Minister Carney receives the Charlemagne Prize",
+            "https://www.bluewin.ch/en/news/canadian-prime-minister-carney-receives-the-charlemagne-prize-li.3699690"
+          ],
+          [
+            "Euronews · Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+            "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties"
+          ],
+          [
+            "Reuters (via The Star) · Zelenskiy collects Charlemagne Prize on behalf of Ukrainian people (May 2023)",
+            "https://thestar.com.my/news/world/2023/05/15/zelenskiy-collects-charlemagne-prize-on-behalf-of-ukrainian-people"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Friday 4 December the OECD, a Paris-based group of 38 mostly wealthy countries that advises governments, updated its forecast for how fast the world economy will grow this year. What did it do?",
+        "options": [
+          "Raised it – the world economy is holding up better than it expected",
+          "Cut it sharply and warned of a worldwide recession",
+          "Kept it exactly the same as before",
+          "Said the world economy will shrink this year"
+        ],
+        "correct": 0,
+        "why": "It raised it. The OECD now expects the world economy to grow by 3.2% this year, up from the 2.9% it forecast in September, saying the economy has “defied expectations”. Energy prices jumped this year after oil and gas supplies from the Gulf region were disrupted, but government help for households and firms, the use of stored energy, a quick search for other suppliers and huge spending on artificial intelligence, especially in the United States, kept growth going. It also warned that the cushions are “wearing thin” and that high energy prices or a fall in the value of AI companies could slow growth.",
+        "sources": [
+          [
+            "OECD · Economic Outlook, Volume 2026 Issue 2 – Editorial: Growth holds, but with thinner buffers",
+            "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf"
+          ],
+          [
+            "Euronews · OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+            "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock"
+          ],
+          [
+            "RTÉ News · Global economy ‘defied expectations’ as OECD ups forecast",
+            "https://www.rte.ie/news/business/2026/1204/1601688-oecd-global-outlook/"
+          ],
+          [
+            "TRT World · OECD raises 2026 global growth forecast to 3.2% despite energy shock",
+            "https://www.trtworld.com/article/d4481f6a843b"
+          ],
+          [
+            "Asharq Al-Awsat · OECD hikes 2026 global growth forecast to 3.2% despite energy shock",
+            "https://english.aawsat.com/business/5348942-oecd-hikes-2026-global-growth-forecast-32-despite-energy-shock"
+          ]
+        ]
+      }
+    ]
   }
 ]
