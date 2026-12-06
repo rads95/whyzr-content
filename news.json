@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-06T01:45:39Z",
+ "updated": "2026-12-06T07:41:28Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-06T06:15:00Z",
+   "title": "Israel says it killed Hamas military chief in Gaza City strike",
+   "why": "Israel's prime minister's office says an overnight air strike on a Gaza City apartment tower killed Nafez Sabih, head of Hamas's armed wing in Gaza. Sources close to Hamas confirmed his death to AFP. Hospital officials say at least three other people were killed.",
+   "matters": "Israel keeps striking Gaza despite the October 2025 ceasefire; Palestinian authorities say more than 1,700 people have been killed since.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    },
+    {
+     "name": "Al Jazeera (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hamas-commander-061758933.html"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5349591-israel-says-killed-hamas-military-commander-gaza"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
@@ -64,6 +87,50 @@
     {
      "name": "NBC Sports",
      "url": "https://www.nbcsports.com/olympics/news/raphael-haaser-alpine-skiing-world-cup-beaver-creek-super-g"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-05T17:45:00Z",
+   "title": "Venezuelan opposition leader Machado's convoy attacked on way to pilgrimage",
+   "why": "Government supporters hit vehicles in opposition leader María Corina Machado's convoy with sticks and stones on Saturday as it travelled to a Catholic pilgrimage in Guanare, western Venezuela, a press union says. No one was hurt. Interim president Delcy Rodríguez called for an end to political violence.",
+   "matters": "Machado, a Nobel Peace Prize winner back from exile, is calling for a presidential election in July 2027.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261205-machado-convoy-attacked-during-venezuela-pilgrimage-to-basilica"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/venezuela/2026/12/05/la-caravana-de-maria-corina-machado-fue-atacada-por-grupos-chavistas-mientras-viajaba-a-una-peregrinacion-catolica/"
+    },
+    {
+     "name": "El Comercio (EFE)",
+     "url": "https://elcomercio.pe/mundo/venezuela/venezuela-la-caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas-en-la-via-a-la-peregrinacion-guanare-lara-chavismo-ultimas-noticia"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-05T15:00:00Z",
+   "title": "El Niño floods kill at least two on Ecuador's Pacific coast",
+   "why": "Heavy rain flooded parts of Ecuador's coast on Saturday. The national risk management agency says two people died and one is missing in San Vicente, Manabí province, and two fishermen are missing off Esmeraldas. Officials count at least 36 weather-related deaths since late August.",
+   "matters": "The World Meteorological Organization says this El Niño, the strongest since 1950, will almost certainly last through March 2027.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador"
+    },
+    {
+     "name": "Primicias",
+     "url": "https://primicias.ec/sociedad/fenomeno-elnino-ecuador-lluvias-inundaciones-losrios-manabi-5diciembre-138723"
     }
    ]
   },
@@ -595,49 +662,6 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-04T07:00:00Z",
-   "title": "Five killed in fire at Russia's main nuclear weapons research centre",
-   "why": "Five employees died after an emergency set off a fire on Thursday evening at Russia's main nuclear research centre in Sarov, about 400 km east of Moscow, Russian officials say. The centre says it happened at a non-nuclear site and poses no threat to people or the environment.",
-   "matters": "The centre designs Russia's nuclear warheads; officials have given no cause, and local authorities say it was not linked to drone attacks.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
-    },
-    {
-     "name": "RFE/RL",
-     "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-04T06:54:00Z",
-   "title": "South Korean appeals court cuts Yoon's drone case sentence to 23 years",
-   "why": "The Seoul High Court on Friday reduced former President Yoon Suk Yeol's prison term from 30 to 23 years for ordering drone flights over North Korea's capital, Pyongyang. Prosecutors say the 2024 flights were meant to justify his December 2024 martial law declaration.",
-   "matters": "Yoon is already serving a life sentence for insurrection, which is being appealed separately.",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/society/2026/12/04/yoon-kim-yong-hyun-get-23-years-in-appeals-court-over"
-    },
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/south-korea-court-reduces-yoons-070145889.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
    "developing": true,
    "published": "2026-12-04T05:23:00Z",
    "title": "At least 62 killed in riots across Indonesia's Papua region, police say",
@@ -659,47 +683,6 @@
     {
      "name": "Antara",
      "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-04T04:30:00Z",
-   "title": "India's central bank raises interest rates sharply to 6% as prices climb",
-   "why": "The Reserve Bank of India raised its main lending rate by half a percentage point to 6% on Friday, its second rise in a row. Five of six policymakers backed the bigger move. Retail inflation reached about 6.1% in October, above the bank's tolerance limit, driven mainly by food prices.",
-   "matters": "Loans and mortgages are likely to cost more for many of India's 1.4 billion people.",
-   "sources": [
-    {
-     "name": "Reserve Bank of India",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
-    },
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/business/rbi-raises-repo-rate-by-50-basis-points-to-6-loans-may-get-costlier/"
-    },
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/business/rbis-aggressive-repo-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-percent-enn26120500796"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-04T02:00:00Z",
-   "title": "Philippine Vice President Sara Duterte testifies at her impeachment trial",
-   "why": "Sara Duterte took the stand for the first time on Friday at her Senate trial in Manila on a charge of unexplained wealth, calling the case an attempt to stop her running for president in 2028. Her defence then rested. A verdict is tentatively set for 17 December.",
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://www.news4jax.com/news/world/2026/12/04/philippine-vice-president-testifies-in-her-impeachment-trial-on-charge-of-having-unexplained-wealth/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261204-duterte-defends-wealth-decries-allies-persecution-at-impeachment-trial"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1011713/sara-duterte-defense-rests-after-vp-testimony-in-impeachment-trial/story/"
     }
    ]
   },
