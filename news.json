@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-06T07:41:28Z",
+ "updated": "2026-12-06T13:42:10Z",
  "items": [
+  {
+   "section": "health",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-06T10:00:00Z",
+   "title": "WHO says fighting in eastern Congo is crippling Ebola response",
+   "why": "WHO chief Tedros Adhanom Ghebreyesus warned on Sunday that containing Ebola in the Democratic Republic of Congo will become \"nearly impossible\" if violence continues. Two drivers carrying supplies for the response were killed at a checkpoint. Government figures show more than 12,000 cases and 6,000 deaths.",
+   "matters": "It is Congo's worst Ebola outbreak, caused by the Bundibugyo strain, which has no approved vaccine or treatment.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+    },
+    {
+     "name": "Reuters (via KFGO)",
+     "url": "https://kfgo.com/2026/12/06/two-workers-transporting-ebola-supplies-killed-in-congo-attack-whos-tedros-says/"
+    },
+    {
+     "name": "The Brussels Times (Belga)",
+     "url": "https://www.brusselstimes.com/news/2438383/ebola-outbreak-nearly-impossible-to-contain-in-dr-congo"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-06T08:00:00Z",
+   "title": "Israel's Eisenkot faces Sunday night deadline to form a government",
+   "why": "Gadi Eisenkot, Israel's former army chief, must tell President Isaac Herzog by 23:59 local time on Sunday that he has formed a government, or ask for 14 more days. His bloc holds 47 of the 120 seats in parliament, and he is negotiating with ultra-Orthodox and Arab-led parties.",
+   "matters": "Success would end Benjamin Netanyahu's time as prime minister; Eisenkot says he could otherwise form a minority government or call new elections.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-06T07:00:00Z",
+   "title": "Chile's Joaquín Niemann wins Australian Open golf in a play-off",
+   "why": "Joaquín Niemann of Chile won the Australian Open at Kingston Heath in Melbourne on Sunday, beating Japan's Ryo Hisatsune with a birdie at the first play-off hole. Both finished on 14 under par after Hisatsune shot a course-record 63. Australia's Min Woo Lee was third.",
+   "matters": "It is Niemann's second Australian Open title, after his first in 2023.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261206-niemann-holds-nerve-to-win-australian-open-in-play-off-as-mcilroy-crashes"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952"
+    },
+    {
+     "name": "AP (via KSAT)",
+     "url": "https://www.ksat.com/sports/2026/12/06/niemann-wins-australian-open-after-tense-playoff-with-hisatsune-mcilroy-fades/"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
@@ -21,6 +87,27 @@
     {
      "name": "Asharq Al-Awsat",
      "url": "https://english.aawsat.com/arab-world/5349591-israel-says-killed-hamas-military-commander-gaza"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-05T22:00:00Z",
+   "title": "OpenAI and Anthropic speed up switch to stronger encryption after finding weaknesses",
+   "why": "AI companies OpenAI and Anthropic said on Saturday that their researchers found weaknesses in some widely used internet encryption while testing unreleased models. They say there is no immediate threat to the public, have told the US government, and will move their systems to post-quantum encryption by mid-2027.",
+   "matters": "Encryption protects everyday banking, messaging and shopping online; other tech firms are urging a faster move to newer standards.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
     }
    ]
   },
@@ -136,24 +223,23 @@
   },
   {
    "section": "sport",
-   "developing": true,
-   "changed": "Updated: four more world records on day five.",
+   "changed": "Updated: the championships have ended, with five more world records on the final day.",
    "published": "2026-12-05T12:30:00Z",
-   "title": "Marchand and Douglass add world records on day five in Beijing",
-   "why": "Four more world records fell on Saturday at the short-course (25m) world championships in Beijing. France's Léon Marchand won the 400m medley in 3:52.23, American Kate Douglass twice lowered the 50m freestyle mark, and the US won the mixed medley relay. World Aquatics counts 27 records so far.",
-   "matters": "One day remains; the most world records at one short-course worlds is 30, set in Budapest in 2024.",
+   "title": "Short-course swimming worlds end in Beijing with record 32 world records",
+   "why": "The short-course (25m) world championships ended in Beijing on Sunday with five more world records, taking the total to 32, World Aquatics says. American Kate Douglass won eight golds in eight events. Claire Curzan and Hungary's Hubert Kós set 200m backstroke records.",
+   "matters": "It beats the 30 world records set at the previous short-course worlds in Budapest in 2024.",
    "sources": [
     {
      "name": "World Aquatics",
-     "url": "https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session"
+     "url": "https://www.worldaquatics.com/news/4619634/beijing-2026-live-reporting-from-day-six-evening-session"
     },
     {
      "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/gretchen-walsh-kate-douglass-swimming-world-championships-short-course-2026"
+     "url": "https://www.nbcsports.com/olympics/news/kate-douglass-medals-world-championships-short-course-2026"
     },
     {
      "name": "Swimming World",
-     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-5-mens-finals-leon-marchand-shatters-world-record-in-400-im/"
+     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-6-womens-finals-kate-douglass-fires-off-world-record-in-uva-sweep-of-50-freestyle/"
     }
    ]
   },
@@ -618,48 +704,6 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-04T13:30:00Z",
-   "title": "US economy unexpectedly sheds 6,000 jobs in November",
-   "why": "US employers cut 6,000 jobs in November, the Labor Department said on Friday, against forecasts of a gain of around 90,000. The unemployment rate still fell to 4.0% from 4.1%, partly because fewer people were looking for work. Pay rose 3% over the year.",
-   "matters": "Jobs data shapes interest-rate decisions that affect borrowing costs and markets around the world.",
-   "sources": [
-    {
-     "name": "BLS",
-     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-    },
-    {
-     "name": "Fox Business",
-     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-04T11:39:00Z",
-   "title": "Uzbek president's daughter elected leader of the governing party",
-   "why": "Saida Mirziyoyeva, 42, head of Uzbekistan's presidential administration and daughter of President Shavkat Mirziyoyev, was unanimously elected leader of the largest party in parliament at a congress in Tashkent on Friday. The party also renamed itself New Uzbekistan.",
-   "matters": "It raises her profile further as the second most powerful figure in Central Asia's most populous country.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"
-    },
-    {
-     "name": "Gazeta.uz",
-     "url": "https://www.gazeta.uz/en/2026/12/04/saida-mirziyoyeva/"
-    },
-    {
-     "name": "Caspian Post",
-     "url": "https://caspianpost.com/uzbekistan/new-uzbekistan-party-names-presidential-administration-head-its-leader"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -689,23 +733,22 @@
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: after round three Burns has joined Scheffler in the lead; Woods improved to 73.",
+   "changed": "Updated: still level after the third round.",
    "published": "2026-12-03T21:00:00Z",
-   "title": "Scheffler and Burns share Hero World Challenge lead; Woods still last",
-   "why": "Scottie Scheffler and Sam Burns share the lead at 14 under par going into Sunday's final round of the Hero World Challenge in the Bahamas. Tiger Woods, in his first event in two years, shot 73 but is last at nine over.",
-   "matters": "Woods, 50, has had back surgeries and a ruptured Achilles since 2024; he plays alone on Sunday after Justin Thomas withdrew.",
+   "title": "Scheffler and Burns tied for Hero World Challenge lead before final round",
+   "why": "Scottie Scheffler and Sam Burns share the lead at 14 under par after Saturday's third round of the Hero World Challenge in the Bahamas. Burns shot a bogey-free 64 and Scheffler a 68. Cameron Young, Xander Schauffele and Matt Fitzpatrick are one shot behind. Tiger Woods shot 73.",
    "sources": [
+    {
+     "name": "AP (via News4Jax)",
+     "url": "https://www.news4jax.com/sports/2026/12/05/scheffler-and-burns-share-the-world-challenge-lead-with-stars-lined-up-behind-them-and-woods-in-last/"
+    },
     {
      "name": "CBS Sports",
      "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-3/live/"
     },
     {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/golf/news/scheffler-burns-set-for-final-pairing-at-hero-world-challenge-woods-going-solo"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/golf/news/13620316/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
+     "name": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/05/sports/golf-world-hero-challenge-round-3/"
     }
    ]
   },
