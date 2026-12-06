@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1956,6 +1956,32 @@
         {
           "name": "ScienceDaily (De Gruyter release)",
           "url": "https://www.sciencedaily.com/releases/2020/10/201029105011.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🌶️",
+      "title": "Chilli heat barely bothers birds",
+      "text": "The burn in chillies comes from capsaicin, and mammals hate it, but birds’ heat sensors barely respond to it. That suits the plant: mice chew up the seeds, while birds swallow them whole and drop them somewhere new, ready to sprout. Only the very hottest peppers seem to put birds off.",
+      "sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/chilis-heat-deters-poor-s/"
+        },
+        {
+          "name": "University of Florida News",
+          "url": "https://archive.news.ufl.edu/articles/2001/07/for-peppers-hot-quite-literally-the-spice-of-life-uf-research-shows.html"
+        },
+        {
+          "name": "Duke University Scholars (Jordt & Julius, Cell 2002)",
+          "url": "https://scholars.duke.edu/individual/pub1003152"
+        },
+        {
+          "name": "Audubon",
+          "url": "https://www.audubon.org/magazine/hot-take-seems-birds-can-taste-spice-after-all"
         }
       ]
     }
