@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-07T01:45:15Z",
+ "updated": "2026-12-07T07:44:16Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-07T05:00:00Z",
+   "title": "Search for missing flight MH370 resumes in the southern Indian Ocean",
+   "why": "Malaysia's transport ministry says the deep-sea search for Malaysia Airlines flight MH370 restarted on Sunday. US-based firm Ocean Infinity's ship Armada 86-05 will search about 7,500 sq km, on and off for 60 days. The Boeing 777 vanished in 2014 with 239 people aboard.",
+   "matters": "Under a \"no find, no fee\" deal, Ocean Infinity is paid $70 million only if the wreckage is found.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/asiapacific/20261207/03e303eed9934a7d9c17f59dbaa5ee6f/c.html"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-07T02:45:00Z",
+   "title": "La Scala opens its season with an Otello free of blackface",
+   "why": "Milan's La Scala opera house opens its season on Monday, 7 December, with Verdi's Otello, conducted by its new music director, Myung-Whun Chung. American tenor Brian Jagde sings the title role. It is the first time La Scala has staged the opera without blackface make-up.",
+   "matters": "The choice has sparked debate in Italy; La Scala says no other major opera house has used blackface since at least 2015.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-otello-returns-to-italy-s-la-scala-this-time-without-blackface"
+    },
+    {
+     "name": "Africanews (AP)",
+     "url": "https://www.africanews.com/amp/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/"
+    },
+    {
+     "name": "Sky TG24",
+     "url": "https://tg24.sky.it/spettacolo/2026/11/30/teatro-scala-prima-otello"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-06T21:00:00Z",
@@ -18,6 +60,48 @@
     {
      "name": "Sky Sports",
      "url": "https://www.skysports.com/golf/live-blog/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-06T21:00:00Z",
+   "title": "Odermatt wins Beaver Creek giant slalom for 56th World Cup victory",
+   "why": "Switzerland's Marco Odermatt won the men's giant slalom at Beaver Creek, Colorado, on Sunday, 0.64 seconds ahead of Brazil's Lucas Pinheiro Braathen, with Switzerland's Loïc Meillard third. It ended Pinheiro Braathen's run of five giant slalom wins in a row.",
+   "matters": "Odermatt's 56th win makes him the most successful Swiss skier in World Cup history.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261206-odermatt-takes-giant-slalom-title-at-beaver-creek"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/marco-odermatt-earns-gs-win-snaps-lucas-pinheiro-138709370"
+    },
+    {
+     "name": "Ski Racing",
+     "url": "https://skiracing.com/marco-odermatt-wins-beaver-creek-gs-ends-pinheiro-braathens-streak/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T20:00:00Z",
+   "title": "Pro-reunification party wins most seats in Northern Cyprus election",
+   "why": "The centre-left Republican Turkish Party (CTP) won about 40% of the vote and 25 of 50 seats in Sunday's parliamentary election in the Turkish Cypriot north of Cyprus, unofficial results show, one short of a majority. The nationalist National Unity Party won 18. Turnout was 71%.",
+   "matters": "CTP backs reunifying the island; UN chief António Guterres meets both Cypriot leaders in New York on 10 December.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/turkiye/ctp-wins-trnc-general-election-with-4018-of-vote/4149984"
+    },
+    {
+     "name": "Euronews (Turkish)",
+     "url": "https://tr.euronews.com/2026/12/07/kuzey-kibrista-secim-muhalefetteki-cumhuriyetci-turk-partisi-zafer-ilan-etti"
     }
    ]
   },
@@ -164,6 +248,50 @@
     {
      "name": "The National",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/06/iranian-women-granted-motorcycle-licences-but-told-they-must-wear-hijab/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T12:00:00Z",
+   "title": "Brazil's Supreme Court majority backs law that could cut Bolsonaro's sentence",
+   "why": "Six of Brazil's 10 Supreme Court justices voted by Sunday to uphold a law changing how sentences are calculated for crimes against democracy. It could shorten penalties for about 400 people convicted over the coup plot and 8 January 2023 riots, including former president Jair Bolsonaro.",
+   "matters": "Bolsonaro is serving 27 years for plotting a coup; any cuts will be decided case by case, the court says.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/decisao-do-stf-sobre-dosimetria-indica-deferencia-ao-congresso-diz-jurista/"
+    },
+    {
+     "name": "JOTA",
+     "url": "https://www.jota.info/stf/com-voto-de-dino-stf-tem-maioria-a-favor-da-dosimetria-que-alivia-penas-do-8-1"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-06T12:00:00Z",
+   "title": "India's Telangana state issues Nipah virus alert after suspected infections",
+   "why": "Health officials in Telangana, southern India, have warned people not to drink palm toddy or raw palm sap after several people fell ill in two villages in Jagtial district. Fruit bats can contaminate the sap with the Nipah virus. A federal team is helping with testing in Hyderabad.",
+   "matters": "Nipah can cause deadly brain swelling and has no approved vaccine or treatment, the World Health Organization says.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/india/telangana-issues-nipah-virus-advisory-after-suspected-infections-linked-to-contaminated-palm-toddy"
+    },
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/how-nipah-spreads-from-fruit-bats"
     }
    ]
   },
@@ -426,6 +554,29 @@
   },
   {
    "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-05T12:00:00Z",
+   "title": "Death toll in attacks on villages in central Nigeria rises to 98",
+   "why": "At least 98 people were killed in attacks on villages in Barkin Ladi, in Nigeria's Plateau State, on Thursday and Friday, a local Berom youth group says; 11 are missing. The figure has not been independently confirmed. It is unclear who carried out the attacks.",
+   "matters": "Plateau's governor, Caleb Mutfwang, says attackers came from other states and has suspended political campaigning across the state.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+    },
+    {
+     "name": "Vanguard (via allAfrica)",
+     "url": "https://allafrica.com/stories/202612070186.html"
+    },
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "published": "2026-12-05T11:00:00Z",
    "title": "Canada's Mark Carney to receive Europe's Charlemagne Prize",
    "why": "Canadian Prime Minister Mark Carney will receive the 2027 Charlemagne Prize, the organisers in Aachen, Germany, announced on Saturday. He is the first Canadian to win the award, given for work on European unity. The jury cited closer ties between Canada and the EU. The ceremony is on 6 May.",
@@ -445,156 +596,27 @@
    ]
   },
   {
-   "section": "culture",
-   "published": "2026-12-05T08:00:00Z",
-   "title": "Paris marks 100 years since the death of painter Claude Monet",
-   "why": "French Impressionist Claude Monet died 100 years ago on Saturday, on 5 December 1926. Paris museums are marking the centenary: the Musée de l'Orangerie is showing nearly 40 of his paintings in \"Monet, Painting Time\" until late January, beside its giant \"Water Lilies\" panels.",
-   "matters": "Events run across Paris and Normandy, including a tribute at his grave in Giverny, where he painted his water-lily garden.",
+   "section": "money",
+   "published": "2026-12-05T10:00:00Z",
+   "title": "Bitcoin falls to its lowest since early 2024 on AI encryption fears",
+   "why": "Bitcoin fell close to $40,000 at the weekend, its lowest level since January 2024, after the US National Security Agency and AI firms warned about weaknesses in some encryption. It has lost about half its value in a month. AFP says it recovered to about $48,000 on Monday.",
+   "matters": "Binance says there is no public evidence that any computer can break the signatures that protect bitcoin.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
     },
     {
-     "name": "AP (via WTOP)",
-     "url": "https://wtop.com/world/2026/12/paris-museums-celebrate-french-painter-monet-100-years-after-his-death-in-photos"
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/business/bitcoin-tumbles-toward-threeyear-low-as-quantum-fears-trigger-crypto-rout/13008005"
     },
     {
-     "name": "Normandy Tourism",
-     "url": "https://en.normandie-tourisme.fr/highlight/claude-monet-2026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: the electoral commission has declared Barrow the winner.",
-   "published": "2026-12-05T06:34:00Z",
-   "title": "Gambia's President Adama Barrow wins a third term",
-   "why": "Gambia's electoral commission said on Sunday that President Adama Barrow won Saturday's election with about 39% of the vote. Ousainou Darboe of the United Democratic Party came second with about 34%. About 1.15 million people were registered to vote.",
-   "matters": "Barrow has twice failed to get presidential term limits through parliament, a central issue in the campaign.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+     "name": "The Star (SCMP)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/bitcoin-plunges-to-two-year-low-as-ai-encryption-warnings-spark-panic"
     },
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
-    },
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: the government says the operation has ended, with eight hostages, a soldier and all seven attackers killed.",
-   "published": "2026-12-05T06:00:00Z",
-   "title": "Eight hostages killed in attack on Pakistan's Reko Diq mine camp",
-   "why": "Pakistan's government says eight hostages, including an Australian and two South Africans, plus a soldier were killed after separatists stormed the Barrick-run Reko Diq mine camp in Balochistan. It says all seven attackers died and more than 1,000 workers were evacuated. The Balochistan Liberation Front claimed the attack.",
-   "matters": "Barrick has suspended all work at Reko Diq, one of the world's largest copper-gold deposits; Pakistan blames India, which denies involvement.",
-   "sources": [
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049174"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
-    },
-    {
-     "name": "Arab News (AP)",
-     "url": "https://www.arabnews.com/world/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-3015389"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: the death toll has risen to at least 12.",
-   "published": "2026-12-05T06:00:00Z",
-   "title": "Russian strikes kill at least 12 across Ukraine, officials say",
-   "why": "Russian missiles, drones and glide bombs killed at least 12 people across Ukraine overnight and on Saturday, Ukrainian officials say, four of them in Zaporizhzhia. Ukraine says the Kaniv dam on the Dnipro was a main target. Russia says it hit military and energy targets.",
-   "matters": "EU foreign policy chief Kaja Kallas says Russia's recent attacks on civilian targets could amount to war crimes.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
-    },
-    {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-05T04:47:00Z",
-   "title": "Trump names UN ambassador Mike Waltz as White House press secretary",
-   "why": "President Donald Trump said on Friday night that Mike Waltz, the US ambassador to the UN and his former national security adviser, will become press secretary on 1 January. The post has been largely vacant since Karoline Leavitt left in August. A new UN envoy will be named later.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
-    },
-    {
-     "name": "Dawn (AFP)",
-     "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-05T04:00:00Z",
-   "title": "Nauru requires HIV tests for travellers arriving from Fiji",
-   "why": "Nauru, a Pacific island nation, now requires travellers from Fiji to show a recent HIV test or be tested within 48 hours of arrival. The rule took effect on 1 December. Nauru's health officials cite Fiji's declared HIV emergency, where about one adult in 60 now has the virus.",
-   "matters": "Health experts in Fiji warn such rules can deepen stigma and discourage people from getting tested.",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-05/naoero-imposes-compulsory-hiv-testing-for-fiji-travellers/107462340"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261205-nauru-imposes-mandatory-hiv-testing-for-travellers-from-fiji"
-    },
-    {
-     "name": "Fijivillage",
-     "url": "https://www.fijivillage.com/news/hiv-test-now-required-for-fijians-travelling-to-nauru-b1ffda/"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-05T03:59:00Z",
-   "title": "China's Tianwen-2 probe collects samples from a tiny near-Earth asteroid",
-   "why": "China's Tianwen-2 spacecraft touched down on the asteroid 2016 HO3, also called Kamo'oalewa, at 11:59 Beijing time on Saturday and collected surface material, China's space agency says. It called the asteroid the smallest body ever sampled. The capsule should reach Earth by the end of 2027.",
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html"
-    },
-    {
-     "name": "SpaceNews",
-     "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"
-    },
-    {
-     "name": "CGTN",
-     "url": "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html"
+     "url": "https://www.france24.com/en/live-news/20261207-stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses"
     }
    ]
   },
@@ -685,27 +707,28 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-04T05:23:00Z",
-   "title": "At least 62 killed in riots across Indonesia's Papua region, police say",
-   "why": "Indonesian police say at least 62 people died in riots that broke out on Wednesday in several cities in Papua, 39 of them in Wamena. More than 11,000 people have left their homes. The unrest followed a deadly fire at a Papuan student dormitory in Kendari, on Sulawesi.",
-   "matters": "Papua has had a low-level independence insurgency since Indonesia took control in the 1960s; rights groups are urging restraint.",
+   "title": "At least 64 killed in Indonesia's Papua riots; hundreds flown out",
+   "why": "Indonesian police say at least 64 people died in riots that began last week, 39 of them in Wamena and two in Kendari, on Sulawesi. More than 11,100 people have been displaced. The military says it flew 806 people from Wamena to Jayapura on Sunday.",
+   "matters": "Papua has had a low-level independence insurgency since Indonesia took control in the 1960s; about 14,000 soldiers are now deployed there.",
    "sources": [
     {
-     "name": "AP (via ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary/"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities"
+    },
+    {
+     "name": "LiCAS News",
+     "url": "https://licas.news/2026/12/05/indonesias-papua-unrest-kills-64-displaces-more-than-11100"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
     },
     {
-     "name": "France 24 (Reuters/AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
-    },
-    {
      "name": "Antara",
      "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
     }
-   ]
+   ],
+   "changed": "Updated: police raised the death toll to 64; the military began flying people out of Wamena."
   }
  ]
 }
