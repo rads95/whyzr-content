@@ -9428,5 +9428,171 @@
         ]
       }
     ]
+  },
+  {
+    "id": "078",
+    "published": "2026-12-09",
+    "title": "A skier passes a legend, a bridge for mountain lions and the secret of a strong eggshell",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Sunday 6 December Norway’s Johannes Klaebo, the cross-country skier who won six gold medals at this year’s Winter Olympics, won his 115th World Cup race in his home town of Trondheim – more than any skier in the history of the sport.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Klaebo won a 20km race in Trondheim, Norway, for his 115th World Cup win, beating the old record of 114 set by another Norwegian, Marit Bjørgen, who has retired. The World Cup is the season-long series of top races held every winter between the Olympics and world championships. Klaebo, who is 30, already has 11 Olympic gold medals – more than any other Winter Olympian – after winning all six men’s cross-country races at the Milano Cortina Games in February. He said it was important to him to break the record at home.",
+        "sources": [
+          [
+            "FIS (International Ski and Snowboard Federation) · Klaebo breaks Bjorgen’s record in Trondheim with 115th World Cup win",
+            "https://www.fis-ski.com/cross-country/news/2026-27/klaebo-breaks-bjorgen-s-record-in-trondheim-with-115th-world-cup-win"
+          ],
+          [
+            "Reuters (via WHTC) · Cross country-Klaebo sets record with 115th World Cup race",
+            "https://whtc.com/2026/12/06/cross-country-klaebo-sets-record-with-115th-world-cup-race/"
+          ],
+          [
+            "NBC Sports · Johannes Hoesflot Klaebo breaks World Cup wins record",
+            "https://www.nbcsports.com/olympics/news/johannes-hoesflot-klaebo-world-cup-wins-record-cross-country-skiing"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the world’s largest wildlife bridge, which officially opened over a motorway near Los Angeles, USA, on Wednesday 2 December. Find their partners.",
+        "pairs": [
+          [
+            "P-22",
+            "The famous mountain lion who lived in a Los Angeles park and became the face of the campaign to build the bridge"
+          ],
+          [
+            "Wallis Annenberg",
+            "The late philanthropist the bridge is named after, whose gift helped get the project started"
+          ],
+          [
+            "Highway 101",
+            "The busy motorway, used by around 300,000 cars a day, that the bridge carries animals across"
+          ]
+        ],
+        "why": "The pairs are: P-22 – the mountain lion who became the symbol of the campaign; Wallis Annenberg – the philanthropist the bridge is named after; Highway 101 – the busy motorway it crosses. The Wallis Annenberg Wildlife Crossing is a planted bridge in Agoura Hills, near Los Angeles, that lets mountain lions, coyotes, deer and other animals cross the road safely instead of being trapped or hit by cars. P-22 became famous after crossing two motorways to live in Griffith Park in the middle of the city; he was put down in 2022 after he was probably hit by a car, and never saw the bridge finished. The project cost about $114 million and took around four years to build.",
+        "sources": [
+          [
+            "AP (via WBTV) · World’s largest wildlife crossing opens over busy freeway near Los Angeles",
+            "https://www.wbtv.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp"
+          ],
+          [
+            "ABC News · What to know about the world’s largest wildlife crossing in Los Angeles County",
+            "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"
+          ],
+          [
+            "FOX 11 Los Angeles · World’s largest wildlife crossing officially opens over 101 Freeway in Agoura Hills",
+            "https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"
+          ],
+          [
+            "KTLA · Wallis Annenberg Wildlife Crossing opens",
+            "https://ktla.com/news/california/wallis-annenberg-wildlife-crossing-opens-2/amp/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A hard outer layer that can hold up a parent sitting on it",
+          "A thin, stretchy lining hidden just underneath",
+          "A tiny beak tapping from the inside"
+        ],
+        "options": [
+          "Scientists explain why eggs are strong outside but easy to break from inside",
+          "A chicken lays the world’s largest egg",
+          "Scientists find a way to make eggs that never break",
+          "A bird is found that hatches without breaking its shell"
+        ],
+        "correct": 0,
+        "why": "It was: scientists explained why birds’ eggs are strong from the outside but easy for a chick to break from the inside. In a study published in the journal Nature on Wednesday 2 December, a team from Princeton University and the University of Pennsylvania, in the USA, found that the hard shell and the soft membrane (the thin skin-like lining under it) work together. When something presses from outside, the membrane stretches and soaks up the force, so even a cracked egg holds together; but once a chick’s beak tears the membrane from inside, cracks spread easily and it can break out. The researchers say the idea could inspire new materials, such as car windscreens that resist knocks from outside but let people escape in an emergency.",
+        "sources": [
+          [
+            "Reuters (via TimesLIVE) · Scientists crack the code of a bird eggshell’s biomechanics",
+            "https://www.timeslive.co.za/news/2026-12-03-scientists-crack-the-code-of-a-bird-eggshells-biomechanics/"
+          ],
+          [
+            "Nautilus · The engineering marvels of the perfectly imperfect eggshell",
+            "https://nautil.us/the-engineering-marvels-of-the-perfectly-imperfect-eggshell-1287281/"
+          ],
+          [
+            "Nature World News · Why birds’ eggs are strong enough to sit on but easy for a chick to break",
+            "https://www.natureworldnews.com/articles/74219/20261203/why-birds-eggs-are-strong-enough-sit-easy-chick-break.htm"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Sunday 6 December Chuck Schumer, the top Democrat in the US Senate, said he will not run for re-election in 2028. Put these moments in his career in order, earliest first.",
+        "items": [
+          "Senate Democrats vote to keep him as their leader, beating a challenger",
+          "He is first elected as a US senator for New York",
+          "He announces he will not run for the Senate again in 2028",
+          "He becomes leader of the Democrats in the Senate, taking over from Harry Reid"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: he is first elected to the Senate (1998), he becomes leader of the Senate Democrats (2017), Senate Democrats vote to keep him as leader (Tuesday 1 December 2026), and he announces he will not run again (Sunday 6 December 2026). Schumer, who is 76, told a news conference in New York that it was time to “pass the baton” to a new generation. Only five days earlier his fellow Democratic senators had backed him as leader by 38 votes to 12 over a challenger, Chris Van Hollen. Because the Democrats will control the Senate from January, he is set to lead it as majority leader until his term ends.",
+        "sources": [
+          [
+            "CBS News · Sen. Chuck Schumer announces he will not run for reelection in 2028",
+            "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
+          ],
+          [
+            "NBC News · Sen. Chuck Schumer says he will not seek re-election in 2028",
+            "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+          ],
+          [
+            "CNBC · Senate Democratic leader Chuck Schumer won’t seek reelection in 2028",
+            "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+          ],
+          [
+            "AP (via CTV News) · Schumer is re-elected US Democratic leader, defeating an insurgent challenge from Van Hollen",
+            "https://www.ctvnews.ca/world/article/schumer-is-re-elected-us-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Friday 4 December the Reserve Bank of India, the country’s central bank, made its decision on interest rates, after prices in India had been rising faster than its comfort limit. What did it do?",
+        "options": [
+          "Raised its main interest rate by more than most experts expected",
+          "Cut its main interest rate to help people borrow",
+          "Kept its main interest rate exactly the same",
+          "Scrapped interest rates for a year"
+        ],
+        "correct": 0,
+        "why": "It raised its main interest rate, and by more than expected. The bank put its key rate, called the repo rate, up by half a percentage point to 6%, while most economists had expected a rise of only a quarter of a point. The repo rate is what the central bank charges ordinary banks to borrow, so when it goes up, loans and home-loan repayments usually get dearer, which slows spending and helps bring rising prices back down. The bank acted because inflation – how fast prices are rising – went above its upper limit of 6% in October for the first time in two years.",
+        "sources": [
+          [
+            "The Nation (Thailand), with Reuters poll · India delivers surprise half-point rate hike as inflation risks grow",
+            "https://www.nationthailand.com/news/world/40074266"
+          ],
+          [
+            "The Week (India) · Last MPC of 2026: RBI hikes repo rate by 50bps to 6% to tackle inflation",
+            "https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.amp.html"
+          ],
+          [
+            "PTI (via Siasat) · RBI hikes repo rate by 50 basis points to 6 pc to tame inflation",
+            "https://www.siasat.com/rbi-hikes-repo-rate-by-50-basis-points-to-6-pc-to-tame-inflation-3593035/"
+          ]
+        ]
+      }
+    ]
   }
 ]
