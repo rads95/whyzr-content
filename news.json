@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-07T07:44:16Z",
+ "updated": "2026-12-07T13:45:22Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-07T11:59:00Z",
+   "title": "Tesla and SpaceX call off merger talks after failing to agree price",
+   "why": "Elon Musk's Tesla and SpaceX said on Monday they had ended talks on combining the two companies because they could not agree on terms, including valuation. Tesla shares fell about 9% before US markets opened, while SpaceX shares rose slightly.",
+   "matters": "A combined company would have joined Tesla's cars and robots with SpaceX's rockets, Starlink satellites and AI business.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-07T11:30:00Z",
+   "title": "Regulators approve Bezos-backed group's minority stake in Liverpool",
+   "why": "England's Independent Football Regulator, the Premier League and the Women's Super League have approved a consortium led by Amit Bhatia, and including Jeff Bezos, buying about 38% of Liverpool. Fenway Sports Group keeps majority control of the club.",
+   "matters": "Reports value the club at £5 billion or more.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake"
+    },
+    {
+     "name": "The Independent (via LiveScore)",
+     "url": "https://www.livescore.com/en/news/football/premier-league/jeff-bezos-consortiums-minority-takeover-of-liverpool-approved-by-regulator-the-independent/"
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/sport/football/2026/12/07/soccer-bezos-backed-minority-investment-in-liverpool-receives-regulatory-approval"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-07T09:00:00Z",
+   "title": "NASA to reveal first images from its new Roman Space Telescope",
+   "why": "NASA will show the first images from the Nancy Grace Roman Space Telescope on Monday, 7 December, at 20:30 GMT, at a scientific meeting in San Francisco. The telescope launched on 30 August and orbits about 1.5 million km from Earth.",
+   "matters": "NASA says Roman surveys the sky over 1,000 times faster than Hubble, to study dark energy and find planets.",
+   "sources": [
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2049626/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope"
+    },
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-07T08:00:00Z",
+   "title": "French billionaire Vincent Bolloré goes on trial over alleged Togo bribery",
+   "why": "French media tycoon Vincent Bolloré, 74, went on trial in Paris on Monday, accused of bribing Togo's president, Faure Gnassingbé, in 2009–2011 to win port contracts in the capital, Lomé. He faces up to 10 years in prison if convicted. A man slapped him at the courthouse and was detained.",
+   "matters": "Togo's president is not on trial and has not been questioned, because he has head-of-state immunity.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-french-billionaire-on-trial-over-alleged-corruption-in-togo"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/07/vincent-bollore-in-paris-court-over-african-ports-corruption-case-in-togo-and-guinea"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-07T05:00:00Z",
@@ -40,6 +124,69 @@
     {
      "name": "Sky TG24",
      "url": "https://tg24.sky.it/spettacolo/2026/11/30/teatro-scala-prima-otello"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-07T02:00:00Z",
+   "title": "China shows stealth jets and drones as its biggest air show opens",
+   "why": "China's biggest air show opened in Zhuhai, in Guangdong province, on Monday, with stealth fighters such as the J-35A, drones and a military humanoid robot. State planemaker COMAC announced orders for 210 of its C919 passenger jets from Chinese airlines and leasing firms.",
+   "matters": "The C919, a rival to Boeing's 737 and Airbus's A320, is not yet approved by US or European regulators.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-china-s-state-plane-maker-announces-deals-for-210-passenger-jets"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2049619/china-showcases-stealth-fighters-drones-at-biggest-air-show-as-us-officers-look-on"
+    },
+    {
+     "name": "FlightGlobal",
+     "url": "https://www.flightglobal.com/airframers/2026/12/comac-kicks-off-airshow-china-with-domestic-c919-commitments/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-07T01:00:00Z",
+   "title": "Thai Prime Minister Anutin faces four-day no-confidence debate",
+   "why": "Thailand's opposition began a no-confidence debate on Monday against Prime Minister Anutin Charnvirakul and 17 ministers, accusing them of corruption and abuse of power, which the government denies. Members of parliament vote on each minister on Friday, 11 December.",
+   "matters": "The governing coalition holds 293 of 499 seats, so the government is expected to survive.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/thai-pm-anutin-and-17-ministers-face-no-confidence-debate-from-dec-7"
+    },
+    {
+     "name": "The Nation Thailand",
+     "url": "https://nationthailand.com/news/politics/40074261"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-07T00:00:00Z",
+   "title": "World's top arms makers post record $766 billion in sales, SIPRI says",
+   "why": "The world's 100 biggest arms companies earned a record $766 billion from weapons and military services in 2025, up 7.7%, the Stockholm International Peace Research Institute (SIPRI) says. US military AI firms Anduril and Palantir joined the list for the first time, growing fastest.",
+   "matters": "SIPRI links the rise to the wars in Ukraine and the Middle East; European firms grew 13%.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261207-us-ai-giants-join-top-arms-makers-amid-record-sales-sipri"
+    },
+    {
+     "name": "SIPRI",
+     "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025"
+    },
+    {
+     "name": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/arms-makers-revenues-hit-record-766-billion-as-war-rearmament-and-ai-fuel-demand-sipri-says/"
     }
    ]
   },
@@ -102,6 +249,27 @@
     {
      "name": "Euronews (Turkish)",
      "url": "https://tr.euronews.com/2026/12/07/kuzey-kibrista-secim-muhalefetteki-cumhuriyetci-turk-partisi-zafer-ilan-etti"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T19:00:00Z",
+   "title": "Gambia's President Adama Barrow wins a third term",
+   "why": "Adama Barrow won the Gambia's presidential election with 39.3% of the vote, the electoral commission announced on Sunday. Ousainou Darboe of the United Democratic Party came second with 34.5%. About 69% of 1.15 million registered voters took part.",
+   "matters": "Barrow had promised a two-term limit, but constitutional reforms to bring one in failed in parliament in 2020 and 2025.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+    },
+    {
+     "name": "Premium Times (via allAfrica)",
+     "url": "https://allafrica.com/stories/202612070164.html"
     }
    ]
   },
@@ -322,23 +490,27 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Eisenkot says he has formed a government; parliament must vote on it within seven days.",
+   "changed": "Updated: a parliament vote is expected within days; Netanyahu's allies have attacked the plan.",
    "published": "2026-12-06T08:00:00Z",
    "title": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
-   "why": "Gadi Eisenkot, Israel's former army chief, told President Isaac Herzog on Sunday evening that he had formed a government, less than three hours before the deadline. His partners hold 47 of parliament's 120 seats, so it may start as a minority government.",
-   "matters": "Parliament must approve it within seven days; if Eisenkot fails, Benjamin Netanyahu gets the next chance to form a government.",
+   "why": "Gadi Eisenkot, Israel's former army chief, told President Isaac Herzog on Sunday he had formed a government. His partners hold 47 of parliament's 120 seats, short of the 61 needed for a majority, so it would start as a minority government. A confidence vote is expected this week.",
+   "matters": "If approved, it would replace Benjamin Netanyahu, who remains caretaker prime minister until then.",
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+     "url": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu"
     },
     {
      "name": "JNS",
      "url": "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"
-    },
-    {
-     "name": "AP (via The Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261207/israels-eisenkot-says-he-has-formed-new-government-for-parliament-approval"
     }
    ]
   },
@@ -360,6 +532,28 @@
     {
      "name": "AP (via KSAT)",
      "url": "https://www.ksat.com/sports/2026/12/06/niemann-wins-australian-open-after-tense-playoff-with-hisatsune-mcilroy-fades/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-06T06:26:00Z",
+   "title": "Tornado injures at least 25 in Siloam Springs, Arkansas",
+   "why": "A tornado hit Siloam Springs, a city in north-western Arkansas in the US, shortly after midnight on Sunday, injuring at least 25 people and damaging or destroying more than 200 buildings, officials say. No deaths were reported. Governor Sarah Huckabee Sanders declared a state of emergency.",
+   "matters": "The US National Weather Service rated it EF3, with winds of 219 to 266 km/h (136 to 165 mph).",
+   "sources": [
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635"
+    },
+    {
+     "name": "Fox Weather",
+     "url": "https://www.foxweather.com/extreme-weather/video-arkansas-community-path-destruction-tornado-outbreak-south"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes"
     }
    ]
   },
@@ -531,28 +725,6 @@
    "changed": "Updated: a landslide killed five children; at least three bodies have been recovered in San Vicente."
   },
   {
-   "section": "sport",
-   "changed": "Updated: the championships have ended, with five more world records on the final day.",
-   "published": "2026-12-05T12:30:00Z",
-   "title": "Short-course swimming worlds end in Beijing with record 32 world records",
-   "why": "The short-course (25m) world championships ended in Beijing on Sunday with five more world records, taking the total to 32, World Aquatics says. American Kate Douglass won eight golds in eight events. Claire Curzan and Hungary's Hubert Kós set 200m backstroke records.",
-   "matters": "It beats the 30 world records set at the previous short-course worlds in Budapest in 2024.",
-   "sources": [
-    {
-     "name": "World Aquatics",
-     "url": "https://www.worldaquatics.com/news/4619634/beijing-2026-live-reporting-from-day-six-evening-session"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/kate-douglass-medals-world-championships-short-course-2026"
-    },
-    {
-     "name": "Swimming World",
-     "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-6-womens-finals-kate-douglass-fires-off-world-record-in-uva-sweep-of-50-freestyle/"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -577,46 +749,24 @@
   },
   {
    "section": "world",
-   "published": "2026-12-05T11:00:00Z",
-   "title": "Canada's Mark Carney to receive Europe's Charlemagne Prize",
-   "why": "Canadian Prime Minister Mark Carney will receive the 2027 Charlemagne Prize, the organisers in Aachen, Germany, announced on Saturday. He is the first Canadian to win the award, given for work on European unity. The jury cited closer ties between Canada and the EU. The ceremony is on 6 May.",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-04T23:28:00Z",
+   "title": "Pakistan blames India for deadly attack on Reko Diq mine; India denies",
+   "why": "Officials say at least seven civilians, including an Australian and two South Africans, and a soldier were killed when militants stormed Barrick Mining's Reko Diq camp in Balochistan, Pakistan, on Saturday. Pakistan's interior minister blamed India's intelligence agency; India called this baseless.",
+   "matters": "A Baloch separatist group claimed the attack; Barrick has suspended all work at the copper and gold site.",
    "sources": [
     {
-     "name": "Charlemagne Prize",
-     "url": "https://www.karlspreis.de/en/laureates/laureate-2027"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261205-canadian-pm-carney-to-be-awarded-charlemagne-prize"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049629/pm-visits-australian-south-african-high-commissions-condoles-deaths-of-foreign-nationals-in-reko-diq-attack"
     },
     {
-     "name": "Blue News",
-     "url": "https://www.bluewin.ch/en/news/canadian-prime-minister-carney-receives-the-charlemagne-prize-li.3699690"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-05T10:00:00Z",
-   "title": "Bitcoin falls to its lowest since early 2024 on AI encryption fears",
-   "why": "Bitcoin fell close to $40,000 at the weekend, its lowest level since January 2024, after the US National Security Agency and AI firms warned about weaknesses in some encryption. It has lost about half its value in a month. AFP says it recovered to about $48,000 on Monday.",
-   "matters": "Binance says there is no public evidence that any computer can break the signatures that protect bitcoin.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/business/bitcoin-tumbles-toward-threeyear-low-as-quantum-fears-trigger-crypto-rout/13008005"
-    },
-    {
-     "name": "The Star (SCMP)",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/bitcoin-plunges-to-two-year-low-as-ai-encryption-warnings-spark-panic"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261207-stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses"
+     "name": "CP24 (Reuters)",
+     "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
     }
    ]
   },
@@ -674,10 +824,10 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: protesters blocked the main airport road on Sunday and President Aoun urged calm.",
+   "changed": "Updated: Hezbollah's leader says protests will go on indefinitely; more than 110 soldiers and police have been injured, the government says.",
    "published": "2026-12-04T16:13:00Z",
    "title": "Hezbollah supporters block Beirut airport road as President Aoun urges calm",
-   "why": "Hezbollah supporters blocked the main road to Beirut's airport with trucks, rubble and burning tyres on Sunday, the sixth day of protests. President Joseph Aoun urged them to stay peaceful. The government says more than 80 soldiers and security personnel have been injured.",
+   "why": "Hezbollah supporters blocked roads across Lebanon, including the main road to Beirut's airport, for a sixth day on Sunday. Prime Minister Nawaf Salam says 86 soldiers and more than 25 police officers have been injured. Hezbollah leader Naim Qassem says the protests will continue indefinitely.",
    "matters": "The protests are over an explosives-smuggling case sent to a national security court; the government has approved a plan to disarm Hezbollah.",
    "sources": [
     {
@@ -689,16 +839,12 @@
      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
     },
     {
-     "name": "Al-Monitor (AFP)",
-     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+     "name": "Jiji Press (AFP)",
+     "url": "https://jen.jiji.com/afp/20261207049669a/"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/"
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261207/c71b3d8912d5444faec01ba813190519/c.html"
     }
    ]
   },
