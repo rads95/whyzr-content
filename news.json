@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-06T13:42:10Z",
+ "updated": "2026-12-07T01:45:15Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-06T21:00:00Z",
+   "title": "Scottie Scheffler wins Hero World Challenge for the third time",
+   "why": "American Scottie Scheffler won the Hero World Challenge in the Bahamas on Sunday with a bogey-free final round of 64, finishing 22 under par, two shots ahead of Cameron Young. Host Tiger Woods finished last at 12 over par.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261206-woods-has-much-work-to-do-after-rough-comeback-start"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/golf/breaking-news/article/hero-world-challenge-purse-payouts-scottie-scheffler-rolls-to-win-in-bahamas-earns-1-million-as-tiger-woods-finishes-in-last-212915246.html"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/golf/live-blog/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T18:00:00Z",
+   "title": "Thousands march across Mexico against electoral rules",
+   "why": "Thousands of people marched in Mexico City and dozens of other cities on Sunday against electoral rules they say favour the governing Morena party. Protesters want a fully independent electoral institute. President Claudia Sheinbaum rejects the claims, saying the rules follow existing law.",
+   "matters": "Under the same seat rules in 2024, Morena and its allies won about 54% of votes but 73% of lower-house seats.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules"
+    },
+    {
+     "name": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/07/thousands-flood-mexico-streets-in-protest-over-election-rules"
+    },
+    {
+     "name": "Expansión",
+     "url": "https://politica.expansion.mx/presidencia/2026/12/06/sheinbaum-democracia-instituto-electoral"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-06T18:00:00Z",
+   "title": "Hunger Games prequel tops North American box office for third weekend",
+   "why": "\"The Hunger Games: Sunrise on the Reaping\" took about $22 million in the US and Canada this weekend, early estimates show, topping the chart for a third week. It has earned about $268 million there. \"Focker-In-Law\" was second with $9.1 million.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261206-hunger-games-prequel-tops-n-america-box-office-for-third-week-running"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-violent-night-2/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-06T16:16:00Z",
+   "title": "Houthi drone hits Riyadh's Faisaliah Tower; Saudi officials report no injuries",
+   "why": "A drone hit the Faisaliah Tower, a landmark office and shopping tower in Saudi Arabia's capital, Riyadh, on Sunday, causing minor damage, Saudi civil defence says. Yemen's Houthis claimed the attack as a response to Saudi-led strikes on Sanaa. The coalition says it intercepted other drones.",
+   "matters": "It follows other Houthi attacks on Riyadh since fighting with the Saudi-backed Yemeni government resumed this year.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-06T16:00:00Z",
+   "title": "Trump demands 'giant' rate cut days before an expected Fed rise",
+   "why": "US President Donald Trump called on Sunday for a \"giant\" interest rate cut. The Federal Reserve, led by Kevin Warsh, announces its decision on Wednesday, 9 December, and markets widely expect it to raise rates instead, with inflation well above its 2% target.",
+   "matters": "US interest rates affect borrowing costs, currencies and markets around the world.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+    },
+    {
+     "name": "Semafor (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-calls-giant-rate-cut-223930241.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T15:00:00Z",
+   "title": "US Senate Democratic leader Chuck Schumer will not seek re-election",
+   "why": "Chuck Schumer, who leads the Democrats in the US Senate, said on Sunday he will not run again in 2028. The 76-year-old New York senator will serve out his current term, which ends in January 2029.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-6-rcna612956"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-06T15:00:00Z",
+   "title": "Verstappen wins F1 season finale in Abu Dhabi",
+   "why": "Max Verstappen of Red Bull won the Abu Dhabi Grand Prix on Sunday, his record sixth win at the Yas Marina circuit, finishing 1.672 seconds ahead of McLaren's Oscar Piastri. Mercedes' Kimi Antonelli, this year's world champion, was third.",
+   "matters": "It was Verstappen's last race with engineer Gianpiero Lambiase, who is moving to McLaren.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261206-tearful-verstappen-ends-season-with-record-sixth-win-at-abu-dhabi"
+    },
+    {
+     "name": "Formula 1",
+     "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-06T12:00:00Z",
+   "title": "Iran opens motorcycle licences to women, with a headscarf requirement",
+   "why": "Iran's police chief, Ahmad-Reza Radan, said on Sunday there is \"no longer any legal prohibition\" on women getting motorcycle licences. Applicants must follow the hijab dress code, and most will be limited to small engines. Exams run by female instructors are due to start on 22 December.",
+   "matters": "Officials say licensing could cut accidents; motorcycles are involved in nearly half of Iran's road deaths.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+    },
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2049442/iranian-authorities-says-women-can-apply-for-motorcycle-licences-must-wear-hijab"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/06/iranian-women-granted-motorcycle-licences-but-told-they-must-wear-hijab/"
+    }
+   ]
+  },
   {
    "section": "health",
    "serious": true,
@@ -26,23 +192,25 @@
   },
   {
    "section": "world",
+   "lead": true,
    "developing": true,
+   "changed": "Updated: Eisenkot says he has formed a government; parliament must vote on it within seven days.",
    "published": "2026-12-06T08:00:00Z",
-   "title": "Israel's Eisenkot faces Sunday night deadline to form a government",
-   "why": "Gadi Eisenkot, Israel's former army chief, must tell President Isaac Herzog by 23:59 local time on Sunday that he has formed a government, or ask for 14 more days. His bloc holds 47 of the 120 seats in parliament, and he is negotiating with ultra-Orthodox and Arab-led parties.",
-   "matters": "Success would end Benjamin Netanyahu's time as prime minister; Eisenkot says he could otherwise form a minority government or call new elections.",
+   "title": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
+   "why": "Gadi Eisenkot, Israel's former army chief, told President Isaac Herzog on Sunday evening that he had formed a government, less than three hours before the deadline. His partners hold 47 of parliament's 120 seats, so it may start as a minority government.",
+   "matters": "Parliament must approve it within seven days; if Eisenkot fails, Benjamin Netanyahu gets the next chance to form a government.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
+     "name": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
     },
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/"
+     "name": "JNS",
+     "url": "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+     "name": "AP (via The Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261207/israels-eisenkot-says-he-has-formed-new-government-for-parliament-approval"
     }
    ]
   },
@@ -113,27 +281,31 @@
   },
   {
    "section": "world",
-   "lead": true,
    "serious": true,
    "developing": true,
    "published": "2026-12-05T21:00:00Z",
-   "title": "Tankers hit off UAE; Iran says five ships burned in Hormuz",
-   "why": "Iran's Revolutionary Guards said on Saturday that five tankers caught fire in the Strait of Hormuz while using what they called unauthorised routes. The UK's maritime agency, UKMTO, separately reported four attacks on tankers anchored off the UAE on Friday and Saturday, injuring several crew. The causes are unconfirmed.",
-   "matters": "The strait normally carries much of the world's oil; attacks there push up energy costs worldwide.",
+   "title": "Iran says more tankers hit mines near the Strait of Hormuz",
+   "why": "Iran's Revolutionary Guards and army said on Sunday that two more oil tankers hit mines and caught fire, a day after the Guards said five tankers burned. The UK's maritime agency, UKMTO, reported a tanker hit by a projectile off Khor Fakkan, UAE; all crew were safe.",
+   "matters": "Iran's claims have not been independently confirmed; the strait normally carries about a fifth of the world's oil.",
    "sources": [
     {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    },
+    {
+     "name": "GMA News (AFP)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/iran/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc"
     },
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
-    },
-    {
-     "name": "The Times of Israel (AP)",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-claims-5-oil-tankers-have-exploded-trying-to-transit-strait-of-hormuz/"
     }
-   ]
+   ],
+   "changed": "Updated: Iran says two more tankers hit mines on Sunday; UKMTO reported another tanker hit off the UAE."
   },
   {
    "section": "world",
@@ -203,13 +375,21 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-05T15:00:00Z",
-   "title": "El Niño floods kill at least two on Ecuador's Pacific coast",
-   "why": "Heavy rain flooded parts of Ecuador's coast on Saturday. The national risk management agency says two people died and one is missing in San Vicente, Manabí province, and two fishermen are missing off Esmeraldas. Officials count at least 36 weather-related deaths since late August.",
+   "title": "Landslide kills five children as El Niño rains hit Ecuador",
+   "why": "A landslide buried a family home in Nuevo Israel, in Ecuador's Santo Domingo province, late on Saturday, killing five children, the ECU 911 emergency service says. In San Vicente, Manabí, at least three bodies have been recovered after a stream overflowed. Searches continue.",
    "matters": "The World Meteorological Organization says this El Niño, the strongest since 1950, will almost certainly last through March 2027.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+     "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261207/4fb044b4171f423785842472dcd7580c/c.html"
     },
     {
      "name": "France 24",
@@ -219,7 +399,8 @@
      "name": "Primicias",
      "url": "https://primicias.ec/sociedad/fenomeno-elnino-ecuador-lluvias-inundaciones-losrios-manabi-5diciembre-138723"
     }
-   ]
+   ],
+   "changed": "Updated: a landslide killed five children; at least three bodies have been recovered in San Vicente."
   },
   {
    "section": "sport",
@@ -286,24 +467,23 @@
   },
   {
    "section": "world",
-   "developing": true,
-   "changed": "Updated: voting has closed and counting is under way.",
+   "changed": "Updated: the electoral commission has declared Barrow the winner.",
    "published": "2026-12-05T06:34:00Z",
-   "title": "Gambia counts votes as Barrow seeks a third term as president",
-   "why": "Gambians voted on Saturday by dropping marbles into drums marked with each candidate's picture, and counting is under way. President Adama Barrow faces six challengers, chief among them Ousainou Darboe and Talib Bensouda. The most votes wins outright; results are usually announced the next day.",
+   "title": "Gambia's President Adama Barrow wins a third term",
+   "why": "Gambia's electoral commission said on Sunday that President Adama Barrow won Saturday's election with about 39% of the vote. Ousainou Darboe of the United Democratic Party came second with about 34%. About 1.15 million people were registered to vote.",
    "matters": "Barrow has twice failed to get presidential term limits through parliament, a central issue in the campaign.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261205-gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     },
     {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623"
     }
    ]
   },
@@ -420,262 +600,51 @@
   },
   {
    "section": "world",
-   "serious": true,
-   "published": "2026-12-05T00:30:00Z",
-   "title": "Fire in expressway tunnel in eastern China kills 26",
-   "why": "A lorry caught fire late on Friday in a tunnel in Fujian province, eastern China, and smoke trapped vehicles behind it, killing 26 people, state media say. Most of the dead were on a bus. State broadcaster CCTV says the driver, who uncoupled his cab and drove off, was detained.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AFP/AP)",
-     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
-    },
-    {
-     "name": "China Daily",
-     "url": "https://global.chinadaily.com.cn/a/202612/05/WS6b136c82e4b03ebf851a06d9.html"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-04T23:31:00Z",
-   "title": "Trump pardons jazz singer Billie Holiday over 1947 drug conviction",
-   "why": "President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, who was sentenced to a year and a day in 1947 on a federal narcotics charge in Philadelphia. Boxer Joe Louis was also pardoned, among 63 clemency grants listed by the Justice Department on Friday.",
-   "matters": "Holiday, who died in 1959, is one of the most influential singers of the 20th century.",
+   "developing": true,
+   "changed": "Updated: the US military says another US aircraft hit the jet by mistake.",
+   "published": "2026-12-04T23:00:00Z",
+   "title": "US says its F-16 near Hormuz was downed by another US aircraft",
+   "why": "US Central Command said on Sunday that an F-16 that went down near the Strait of Hormuz on Friday was hit through \"incorrect targeting\" by another US aircraft. The pilot ejected off Oman and is in good condition. The finding is preliminary and an investigation continues.",
+   "matters": "The Pentagon says it will now use the term \"incorrect targeting\" instead of \"friendly fire\".",
    "sources": [
     {
      "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
+     "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/"
+     "name": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html"
     },
-    {
-     "name": "The Philadelphia Inquirer",
-     "url": "https://www.inquirer.com/politics/billie-holiday-pardoned-trump-20261204.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Iran's military says the jet was hit by another US F-16; the US says the cause is under investigation.",
-   "published": "2026-12-04T23:00:00Z",
-   "title": "US F-16 goes down near Strait of Hormuz; drone boat rescues pilot",
-   "why": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. US Central Command says the pilot ejected near Oman, was rescued and is in good condition, and that the cause is under investigation. Iran's military now says another US jet shot it down by mistake.",
-   "matters": "It is the latest incident in the US war with Iran around a waterway that carries much of the world's oil.",
-   "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    },
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/centcom/iran-claims-us-f-16-crash-due-to-friendly-fire-in-hormuz-centcom-says-pilot-successfully-rescued"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-04T22:00:00Z",
-   "title": "Argentina tests Patagonian sea after chemical plant fire spill",
-   "why": "Officials in Chubut province, southern Argentina, are testing the sea off Rada Tilly after liquid from a fire at energy firm PECOM's chemical plant in Comodoro Rivadavia reached the Atlantic via a stream. They say the leak is contained, but advise people to stay out of the water.",
-   "matters": "Test results, expected next week, will show which substances reached the sea and beaches.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261205-argentina-checking-for-environmental-damage-after-chemical-accident"
-    },
-    {
-     "name": "El Patagónico",
-     "url": "https://www.elpatagonico.com/el-club-nautico-rada-tilly-suspendio-las-actividades-el-mar-una-mancha-amarilla-n6352881"
-    },
-    {
-     "name": "Cadena 3",
-     "url": "https://www.cadena3.com/noticia/sociedad/preocupacion-en-rada-tilly-por-el-derrame-de-liquidos-quimicos-tras-explosion-en-planta-de-pecom_619422"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-04T21:50:00Z",
-   "title": "Nvidia delays quarterly report, citing weaknesses in its internal controls",
-   "why": "Nvidia, the world's leading AI chipmaker, told US regulators on Friday it will miss the deadline for its quarterly report. It cited \"material weaknesses\" in its financial controls and an ongoing board investigation into chief executive Jensen Huang. Its shares fell almost 8% on Friday.",
-   "matters": "Nvidia's chips power much of the world's AI; it says it expects to file within a five-day extension.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-04T19:30:00Z",
-   "title": "Odermatt wins season's first World Cup downhill at Beaver Creek",
-   "why": "Switzerland's Marco Odermatt won the opening men's downhill of the alpine skiing World Cup season at Beaver Creek, Colorado, on Friday, 0.45 seconds ahead of Austria's Marco Schwarz, with Swiss Stefan Rogentin third. It was his 55th World Cup win, third-most among men.",
-   "sources": [
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/olympics/news/marco-odermatt-beaver-creek-downhill-world-cup-2026"
-    },
-    {
-     "name": "The Star (Reuters)",
-     "url": "https://www.thestar.com.my/sport/others/2026/12/05/alpine-skiing-odermatt-launches-downhill-title-defence-with-beaver-creek-win"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261204-odermatt-wins-opening-downhill-of-season-in-colorado"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-04T19:08:00Z",
-   "title": "TSMC adds $100 billion to its Arizona chip plans as Trump visits",
-   "why": "Taiwan's TSMC, the world's biggest contract chipmaker, announced an extra $100 billion of US investment on Friday at the groundbreaking for its fifth factory in Phoenix, Arizona. President Donald Trump attended and called it the largest industrial investment in American history.",
-   "matters": "TSMC makes most of the world's advanced chips, used in phones and AI systems.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
-    },
-    {
-     "name": "AZFamily / AP",
-     "url": "https://www.azfamily.com/2026/12/04/trump-tech-ceos-celebrate-tsmcs-expanded-arizona-chip-plant-groundbreaking/"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
     }
    ]
   },
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: game 9 drawn; Sindarov leads 5.5-3.5 with five games left.",
+   "changed": "Updated: game 10 drawn; Sindarov leads 6-4 with four games left.",
    "published": "2026-12-04T18:30:00Z",
-   "title": "Sindarov draws game 9 with Gukesh to lead world chess final 5.5-3.5",
-   "why": "Game 9 of the World Chess Championship near Geneva, Switzerland, ended in a 41-move draw on Friday after both players had winning chances. Uzbek challenger Javokhir Sindarov leads India's defending champion Gukesh Dommaraju 5.5-3.5, with five games left. Game 10 is on Sunday.",
-   "matters": "Gukesh has yet to win a game in the match.",
+   "title": "Gukesh misses win as Sindarov keeps 6-4 lead in world chess final",
+   "why": "Game 10 of the World Chess Championship in Geneva ended in a 43-move draw on Sunday after India's defending champion Gukesh Dommaraju missed a winning chance. Uzbek challenger Javokhir Sindarov leads 6-4 with four games left. Game 11 is on Monday.",
+   "matters": "Sindarov needs 1.5 points from the last four games to become world champion.",
    "sources": [
     {
      "name": "FIDE",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/"
     },
     {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/fide/world-chess-championship-seesaw-battle-in-game-9-ends-in-draw-amid-time-scramble"
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw"
     },
     {
-     "name": "ChessBase",
-     "url": "https://en.chessbase.com/post/world-championship-2026-live"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-04T18:00:00Z",
-   "title": "At least 23 migrants, including four children, die off Tunisia",
-   "why": "A migrant boat sank off Tunisia's eastern coast near Mahdia on Friday, killing at least 23 people from sub-Saharan Africa, including four children, Tunisian officials and a rights group say. About 15 people were rescued and searches continued for anyone missing.",
-   "matters": "The UN migration agency says more than 1,100 people have died or gone missing on the central Mediterranean route this year.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
-    },
-    {
-     "name": "Arab News / Reuters",
-     "url": "https://www.arabnews.com/middle-east/at-least-23-african-migrants-die-after-boat-sinks-off-tunisia-3015265"
-    },
-    {
-     "name": "SANA",
-     "url": "https://sana.sy/en/middle-east/2364635/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-04T17:30:00Z",
-   "title": "Christine Lagarde picked to chair the World Economic Forum",
-   "why": "The World Economic Forum's board voted unanimously on Friday to offer its chair to Christine Lagarde, the outgoing European Central Bank president, who said she intends to accept. She would start in late March, subject to approval by the ECB's ethics committee.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum"
-    },
-    {
-     "name": "FMT / AFP",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/outgoing-ecb-chief-lagarde-named-world-economic-forum-chief"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-04T17:00:00Z",
-   "title": "Small plane drops leaflets and mashed potato packets over Havana",
-   "why": "A small plane flew over Cuba's capital, Havana, on Friday dropping leaflets calling for free elections, plus packets of instant mashed potatoes, AFP reports. Cuba's president called it a \"flagrant violation\" of its airspace. A US official said Washington was not involved.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-04T16:16:00Z",
-   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-   "why": "A US federal judge in Greenbelt, Maryland, sentenced John Bolton, 78, Donald Trump's former national security adviser, to six months in prison on Friday for keeping classified information in diaries. He had pleaded guilty to one count. Prosecutors had sought five years; he must report on 8 February.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
+     "name": "World Chess",
+     "url": "https://worldchess.com/news/gukesh-misses-win-sindarov-world-championship-game-10"
     }
    ]
   },
@@ -683,12 +652,20 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Hezbollah says protests will go on indefinitely and they have spread to the Bekaa Valley.",
+   "changed": "Updated: protesters blocked the main airport road on Sunday and President Aoun urged calm.",
    "published": "2026-12-04T16:13:00Z",
-   "title": "Hezbollah vows to keep protesting 'indefinitely' as Beirut unrest continues",
-   "why": "Hezbollah leader Naim Qassem said on Friday that protests against Lebanon's government would continue indefinitely, but that the group does not want to clash with the army. Supporters blocked roads in Beirut and the Bekaa Valley. Prime Minister Nawaf Salam says more than 80 soldiers and police have been hurt.",
-   "matters": "The army chief met a Hezbollah MP to keep protests peaceful; the dispute is over a Hezbollah explosives case sent to court.",
+   "title": "Hezbollah supporters block Beirut airport road as President Aoun urges calm",
+   "why": "Hezbollah supporters blocked the main road to Beirut's airport with trucks, rubble and burning tyres on Sunday, the sixth day of protests. President Joseph Aoun urged them to stay peaceful. The government says more than 80 soldiers and security personnel have been injured.",
+   "matters": "The protests are over an explosives-smuggling case sent to a national security court; the government has approved a plan to disarm Hezbollah.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+    },
     {
      "name": "Al-Monitor (AFP)",
      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
@@ -727,56 +704,6 @@
     {
      "name": "Antara",
      "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: still level after the third round.",
-   "published": "2026-12-03T21:00:00Z",
-   "title": "Scheffler and Burns tied for Hero World Challenge lead before final round",
-   "why": "Scottie Scheffler and Sam Burns share the lead at 14 under par after Saturday's third round of the Hero World Challenge in the Bahamas. Burns shot a bogey-free 64 and Scheffler a 68. Cameron Young, Xander Schauffele and Matt Fitzpatrick are one shot behind. Tiger Woods shot 73.",
-   "sources": [
-    {
-     "name": "AP (via News4Jax)",
-     "url": "https://www.news4jax.com/sports/2026/12/05/scheffler-and-burns-share-the-world-challenge-lead-with-stars-lined-up-behind-them-and-woods-in-last/"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/golf/news/hero-world-challenge-leaderboard-2026-live-updates-tiger-woods-round-3/live/"
-    },
-    {
-     "name": "The Boston Globe",
-     "url": "https://www.bostonglobe.com/2026/12/05/sports/golf-world-hero-challenge-round-3/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: a child has drowned and the tent damage figure has risen to about 22,500.",
-   "published": "2026-12-03T12:00:00Z",
-   "title": "Child drowns as Gaza storm floods or damages 22,500 tents, authorities say",
-   "why": "A five-year-old boy drowned in floodwater near Khan Younis, Gaza's Hamas-run authorities said on Thursday. Their media office says about 22,500 tents were flooded or damaged and more than 5,000 families affected; the UN counts more than 2,800 damaged shelters. Israel says over 60,000 approved tents have yet to enter.",
-   "matters": "UN chief António Guterres called on Israel to open more crossings, saying Gazans should not face a \"fourth winter\" without shelter.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168928"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/"
     }
    ]
   }
