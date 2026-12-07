@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "facts": [
     {
       "date": "2026-09-20",
@@ -1982,6 +1982,32 @@
         {
           "name": "Audubon",
           "url": "https://www.audubon.org/magazine/hot-take-seems-birds-can-taste-spice-after-all"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "folklore",
+      "emoji": "🪶",
+      "title": "Ostriches hiding heads in sand",
+      "myth": "When danger comes, a scared ostrich buries its head in the sand and hopes nobody sees it.",
+      "truth": "Ostriches never do this. They nest in shallow holes in the ground and dip their heads in to dig and tend the eggs, and a threatened bird may lie flat to blend in, which from a distance looks like a buried head.",
+      "sources": [
+        {
+          "name": "San Diego Zoo Wildlife Alliance",
+          "url": "https://animals.sandiegozoo.org/animals/ostrich"
+        },
+        {
+          "name": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/nature/article/animal-myths-busted"
+        },
+        {
+          "name": "McGill University Office for Science and Society",
+          "url": "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand"
+        },
+        {
+          "name": "BBC Wildlife (Discover Wildlife)",
+          "url": "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand"
         }
       ]
     }
