@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-08T01:48:22Z",
+ "updated": "2026-12-08T07:44:24Z",
  "items": [
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-08T07:31:00Z",
+   "title": "Far-right AfD seeks its first state premier in Germany's Saxony-Anhalt",
+   "why": "Saxony-Anhalt's state parliament votes on Tuesday, 8 December, on a new premier. The AfD's Ulrich Siegmund needs 42 of 83 votes; his party holds 39. The CDU, SPD and Greens back caretaker interior minister Tamara Zieschang. A simple majority is enough in a third round.",
+   "matters": "Germany's main parties refuse to work with the AfD; a win would give it its first state government.",
+   "sources": [
+    {
+     "name": "Reuters (via Cyprus Mail)",
+     "url": "https://cyprus-mail.com/2026/12/08/saxony-anhalt-vote-could-give-right-wing-extremist-afd-its-first-state-premier"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "developing": true,
+   "published": "2026-12-08T04:00:00Z",
+   "title": "Woolworths shuts online shopping in Australia after further cyber incident",
+   "why": "Australian supermarket group Woolworths paused online shopping and its Everyday Rewards programme on Tuesday after finding \"potential unauthorised activity\" on more systems. Days earlier it said a database of about 14 million customer records had been breached. Shopping in stores continues.",
+   "matters": "Woolworths says payment details and passwords were not affected; it is working with Australia's cyber security agencies.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/woolworths-shuts-online-shopping-rewards-services-after-further-cyber-incident-5072471"
+    },
+    {
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/australia/woolworths-shuts-down-online-services-and-rewards-program-days-after-major-cyber-incident-c-23268917"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-08T03:41:00Z",
+   "title": "Australia charges Sydney accountant with spying for China's intelligence agency",
+   "why": "Australian federal police arrested a 40-year-old Sydney accountant on Tuesday and charged him with foreign interference and supporting a foreign intelligence agency. Police allege he gathered information for China's Ministry of State Security, including hiring a private investigator to track a pro-democracy Hong Kong activist.",
+   "matters": "The charges carry maximum sentences of 20 and 15 years; China's embassy did not respond to requests for comment.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261208-australia-charges-man-over-allegedly-helping-chinese-spy-agency"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-07T23:47:00Z",
+   "title": "UK sets 26 May 2027 start for under-16 social media ban",
+   "why": "The UK government says under-16s will no longer be able to hold accounts on services such as TikTok, Instagram, YouTube and Snapchat from 26 May 2027. Platforms must use strict age checks or face fines of up to 10% of global turnover. Messaging, games and audio streaming are exempt.",
+   "matters": "The UK follows Australia, which banned under-16s from social media in December 2025; Ofcom will publish the final list on 7 May.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/uk-under-16-social-media-ban-2027"
+    }
+   ]
+  },
   {
    "section": "tech",
    "developing": true,
@@ -20,6 +106,27 @@
     {
      "name": "US SEC (Nvidia filing)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-07T21:00:00Z",
+   "title": "New York Times buys film fan site Letterboxd for $330 million",
+   "why": "The New York Times Company said on Monday it will buy Letterboxd, a film-logging and review platform based in Auckland, New Zealand, for $330 million in cash. Letterboxd has 35 million members and will keep running as a standalone service. The deal should close in early 2027.",
+   "matters": "It is the Times's biggest purchase since it bought the sports site The Athletic in 2022.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261208-new-york-times-acquires-letterboxd-for-330-million"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/media/new-york-company-acquire-letterboxd-rcna613269"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million/"
     }
    ]
   },
@@ -45,6 +152,27 @@
    ]
   },
   {
+   "section": "sport",
+   "published": "2026-12-07T19:00:00Z",
+   "title": "US jury convicts baseball pitcher Emmanuel Clase in pitch-rigging betting case",
+   "why": "A federal jury in Brooklyn, New York, on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty on all four counts of rigging pitches so gamblers could win bets. Teammate Luis Ortiz was convicted of money-laundering conspiracy and cleared of the other charges. Sentencing has not been scheduled.",
+   "matters": "Clase faces up to 65 years in prison; Major League Baseball could add its own bans.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/cleveland-guardians-pitcher-emmanuel-clase-found-guilty-rigging/story?id=138728717"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-07T18:00:00Z",
    "title": "Trump says shutdown would force US troop moves and end Ukraine aid",
@@ -61,6 +189,30 @@
     {
      "name": "The Tribune (ANI)",
      "url": "https://tribuneindia.com/news/usa-news/trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-to-ukraine-if-democrats-force-shutdown"
+    }
+   ],
+   "lead": true,
+   "developing": true
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-07T18:00:00Z",
+   "title": "Gaza authorities declare over 1,000 displacement camps disaster areas after storms",
+   "why": "Local authorities in Gaza say rain and wind in recent days flooded or damaged about 103,600 tents, affecting more than 220,000 people, and have declared over 1,000 displacement sites disaster areas. Israel's COGAT agency says it has let in more than 114,000 tents and 9,700 truckloads of winter supplies.",
+   "matters": "Most of Gaza's two million people live in tents or damaged buildings; aid groups warn of spreading disease.",
+   "sources": [
+    {
+     "name": "NBC News (Reuters)",
+     "url": "https://www.nbcnews.com/world/middle-east/torrential-rain-damages-100000-tents-worsening-conditions-gazas-displa-rcna613284"
+    },
+    {
+     "name": "The Guardian (via AOL)",
+     "url": "https://www.aol.co.uk/articles/severe-weather-gaza-damages-more-180721000.html"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/"
     }
    ]
   },
@@ -82,6 +234,27 @@
     {
      "name": "Trending Topics",
      "url": "https://www.trendingtopics.eu/meta-muse-europe-ai-training/"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-07T13:00:00Z",
+   "title": "Scientists map vast seaweed forest off Brazil's coast",
+   "why": "Brazilian researchers say they have mapped the world's largest known tropical marine forest, covering at least 14,500 sq km of seabed off southern Bahia and northern Espírito Santo states. It is mostly sargassum and other brown seaweed growing on rhodoliths. The study appeared in Current Biology.",
+   "matters": "The researchers say the forest stores carbon and is threatened by illegal fishing and seabed mining.",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest"
+    },
+    {
+     "name": "Exame",
+     "url": "https://exame.com/ciencia/maior-floresta-marinha-tropical-do-mundo-e-descoberta-no-brasil/"
+    },
+    {
+     "name": "bahia.ba",
+     "url": "https://bahia.ba/bahia/cientistas-mapeiam-maior-floresta-marinha-tropical-do-mundo-na-bahia/"
     }
    ]
   },
@@ -662,7 +835,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "developing": true,
    "changed": "Updated: parliament must vote on the new government by 14 December",
    "published": "2026-12-06T08:00:00Z",
@@ -681,50 +853,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-06T06:26:00Z",
-   "title": "Tornado injures at least 25 in Siloam Springs, Arkansas",
-   "why": "A tornado hit Siloam Springs, a city in north-western Arkansas in the US, shortly after midnight on Sunday, injuring at least 25 people and damaging or destroying more than 200 buildings, officials say. No deaths were reported. Governor Sarah Huckabee Sanders declared a state of emergency.",
-   "matters": "The US National Weather Service rated it EF3, with winds of 219 to 266 km/h (136 to 165 mph).",
-   "sources": [
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635"
-    },
-    {
-     "name": "Fox Weather",
-     "url": "https://www.foxweather.com/extreme-weather/video-arkansas-community-path-destruction-tornado-outbreak-south"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: Hamas confirmed the deaths; officials say six people died",
-   "published": "2026-12-06T06:15:00Z",
-   "title": "Hamas confirms its Gaza military chief was killed in Israeli strike",
-   "why": "Hamas confirmed on Sunday that Nafez Sbeih, head of its armed wing in Gaza, and three other commanders were killed in an Israeli strike on a Gaza City apartment building. Palestinian health officials say six people died, including two children. Israel's army says it took steps to limit civilian harm.",
-   "sources": [
-    {
-     "name": "Reuters (via The Spokesman-Review)",
-     "url": "https://www.spokesman.com/stories/2026/dec/06/israeli-military-kills-chief-of-hamas-armed-wing-i/"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/f26f524fe04f"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
     }
    ]
   },
