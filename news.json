@@ -1,27 +1,33 @@
 {
- "updated": "2026-12-08T07:44:24Z",
+ "updated": "2026-12-08T13:44:44Z",
  "items": [
   {
    "section": "world",
    "developing": true,
    "published": "2026-12-08T07:31:00Z",
-   "title": "Far-right AfD seeks its first state premier in Germany's Saxony-Anhalt",
-   "why": "Saxony-Anhalt's state parliament votes on Tuesday, 8 December, on a new premier. The AfD's Ulrich Siegmund needs 42 of 83 votes; his party holds 39. The CDU, SPD and Greens back caretaker interior minister Tamara Zieschang. A simple majority is enough in a third round.",
-   "matters": "Germany's main parties refuse to work with the AfD; a win would give it its first state government.",
+   "title": "Far-right AfD's Siegmund elected premier of Germany's Saxony-Anhalt",
+   "why": "Ulrich Siegmund of the Alternative for Germany (AfD) won 44 votes in a second secret ballot in Saxony-Anhalt's parliament on Tuesday, after falling one vote short in the first. It is the first far-right state government in Germany since the Second World War. Thousands protested in Magdeburg.",
+   "matters": "Chancellor Friedrich Merz called it a 'historic turning point'; Germany's main parties had refused to work with the AfD.",
    "sources": [
-    {
-     "name": "Reuters (via Cyprus Mail)",
-     "url": "https://cyprus-mail.com/2026/12/08/saxony-anhalt-vote-could-give-right-wing-extremist-afd-its-first-state-premier"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd"
-    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
+    },
+    {
+     "name": "RTÉ (Reuters)",
+     "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448"
     }
-   ]
+   ],
+   "lead": true,
+   "changed": "Updated: the AfD's Ulrich Siegmund was elected premier in a second-round vote"
   },
   {
    "section": "tech",
@@ -63,6 +69,27 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-08T00:30:00Z",
+   "title": "New York Times sues SpaceX's AI unit over training Grok",
+   "why": "The New York Times sued SpaceXSI, the AI arm of Elon Musk's SpaceX, in a San Francisco federal court on Monday. It says the Grok chatbot was trained on millions of its articles without permission and can repeat them word for word. It seeks billions of dollars.",
+   "matters": "It is one of a growing number of news publishers' lawsuits against AI companies; SpaceXSI had not commented.",
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/08/NYT-sues-SpaceXSI-over-copyright/5881796728809/"
+    },
+    {
+     "name": "The Telegraph (via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/york-times-sues-elon-musk-100016444.html"
     }
    ]
   },
@@ -131,6 +158,27 @@
    ]
   },
   {
+   "section": "curious",
+   "published": "2026-12-07T20:00:00Z",
+   "title": "Michael Jackson's Thriller jacket sells for $13.3 million in Abu Dhabi",
+   "why": "The red leather jacket Michael Jackson wore in the 1983 Thriller video sold for about $13.3 million at a Julien's Auctions sale in Abu Dhabi on Monday. The buyer was not named. The same jacket sold for $1.8 million in 2011.",
+   "matters": "Reports call it the most expensive music-video garment ever sold at auction.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/entertainment/michael-jacksons-thriller-jacket-sells-for-13-million-at-record-shattering-abu-dhabi-auction-1.500775072"
+    },
+    {
+     "name": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/08-Dec-2026/michael-jackson-s-iconic-thriller-jacket-sells-dollar-13-3m-smashing-auction-record"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+    }
+   ]
+  },
+  {
    "section": "sport",
    "published": "2026-12-07T19:30:00Z",
    "title": "South Africa complete 3-0 one-day series sweep of Bangladesh",
@@ -191,7 +239,6 @@
      "url": "https://tribuneindia.com/news/usa-news/trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-to-ukraine-if-democrats-force-shutdown"
     }
    ],
-   "lead": true,
    "developing": true
   },
   {
@@ -213,6 +260,26 @@
     {
      "name": "The National",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-07T15:24:00Z",
+   "title": "Nolan's The Odyssey leads Golden Globe nominations with nine",
+   "why": "Christopher Nolan's The Odyssey received nine Golden Globe nominations on Monday, including best drama and best actor for Matt Damon. Spain's La Bola Negra and Olivia Wilde's The Invite got seven each. Netflix's Beef leads television with five. The awards are on 10 January in Los Angeles.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
+    },
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/odyssey-leads-golden-globe-nominations-160325232.html"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440"
     }
    ]
   },
@@ -860,27 +927,23 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Iran says two more tankers hit mines on Sunday; UKMTO reported another tanker hit off the UAE.",
+   "changed": "Updated: Qatar says Iran hit one of its gas tankers; Iran reports another tanker hit a mine",
    "published": "2026-12-05T21:00:00Z",
-   "title": "Iran says more tankers hit mines near the Strait of Hormuz",
-   "why": "Iran's Revolutionary Guards and army said on Sunday that two more oil tankers hit mines and caught fire, a day after the Guards said five tankers burned. The UK's maritime agency, UKMTO, reported a tanker hit by a projectile off Khor Fakkan, UAE; all crew were safe.",
-   "matters": "Iran's claims have not been independently confirmed; the strait normally carries about a fifth of the world's oil.",
+   "title": "Qatar accuses Iran of striking its gas tanker near Hormuz",
+   "why": "Qatar's foreign ministry blamed Iran for a strike on the gas tanker Umm Slal in the Gulf on Monday, calling it a 'hostile act'. Owner Nakilat said an unidentified object hit the ship and no crew were hurt. Iran's navy said a separate tanker caught fire after hitting a mine.",
+   "matters": "Iran has not commented on the Qatari tanker; the strait normally carries about a fifth of the world's oil.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
     },
     {
-     "name": "GMA News (AFP)",
-     "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
     },
     {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/iran/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/qatar-condemns-iranian-attack-on-its-tanker-as-hostile-act/4151585"
     }
    ]
   },
@@ -935,23 +998,24 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-04T23:28:00Z",
-   "title": "Pakistan blames India for deadly attack on Reko Diq mine; India denies",
-   "why": "Officials say at least seven civilians, including an Australian and two South Africans, and a soldier were killed when militants stormed Barrick Mining's Reko Diq camp in Balochistan, Pakistan, on Saturday. Pakistan's interior minister blamed India's intelligence agency; India called this baseless.",
-   "matters": "A Baloch separatist group claimed the attack; Barrick has suspended all work at the copper and gold site.",
+   "title": "Pakistan strikes Afghanistan over Reko Diq mine attack; accounts of deaths differ",
+   "why": "Pakistan says overnight air strikes on Tuesday in Afghanistan's Nimroz province killed more than three dozen militants linked to last week's attack on the Reko Diq mine, which officials say killed eight people. Afghan officials say a security post was hit, killing three guards and wounding four.",
+   "matters": "Pakistan blames India and Afghanistan's Taliban for the mine attack; both deny it. Neither side's figures can be independently checked.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site"
     },
     {
      "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049629/pm-visits-australian-south-african-high-commissions-condoles-deaths-of-foreign-nationals-in-reko-diq-attack"
-    },
-    {
-     "name": "CP24 (Reuters)",
-     "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+     "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
     }
-   ]
+   ],
+   "changed": "Updated: Pakistan carried out air strikes in Afghanistan it links to the mine attack"
   },
   {
    "section": "sport",
@@ -997,6 +1061,29 @@
     {
      "name": "UPI",
      "url": "https://www.upi.com/Top_News/World-News/2026/12/07/lebanon-military-injured-hezbollah-protests/5661796665017"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-04T06:45:00Z",
+   "title": "Indonesia airlifts thousands from Papua's Wamena after deadly riots",
+   "why": "Indonesia's air force says it has flown 3,664 people out of Wamena, in Indonesia's Papua region, after riots last week. Police say at least 62 people died across Papua, 39 of them in Wamena. The unrest followed false rumours that Papuan students had been killed on Sulawesi island.",
+   "matters": "Police say over 11,000 people were displaced; rights groups are calling for an independent investigation.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336"
+    },
+    {
+     "name": "AP (via WSB-TV)",
+     "url": "https://www.wsbtv.com/news/world/death-toll-rises-62/LQGMX5XSW43MJMSZFF6UAE5ONE/"
     }
    ]
   }
