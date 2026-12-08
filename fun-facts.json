@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2008,6 +2008,32 @@
         {
           "name": "BBC Wildlife (Discover Wildlife)",
           "url": "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "category": "Records",
+      "emoji": "💡",
+      "title": "The bulb that has glowed since 1901",
+      "text": "A light bulb in a fire station in Livermore, California, has been glowing almost non-stop since 1901, and Guinness calls it the world’s longest-burning bulb. The hand-blown carbon bulb was made in the 1890s and now gives off a dim 4 watts. Fans can even watch it on a live webcam.",
+      "sources": [
+        {
+          "name": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/news/2025/2/on-the-bright-side-famous-light-bulb-still-shining-after-over-100-years-in-fire-station"
+        },
+        {
+          "name": "FireRescue1",
+          "url": "https://www.firerescue1.com/firefighting-history/worlds-longest-burning-light-bulb-reaches-123-year-mark-in-calif-firehouse"
+        },
+        {
+          "name": "Mental Floss",
+          "url": "https://www.mentalfloss.com/science/engineering/light-bulb-has-been-burning-1901"
+        },
+        {
+          "name": "ScienceAlert",
+          "url": "https://www.sciencealert.com/this-is-the-worlds-longest-burning-bulb-and-it-could-outlive-us-all"
         }
       ]
     }
