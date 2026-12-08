@@ -9594,5 +9594,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "079",
+    "published": "2026-12-10",
+    "title": "Verstappen’s record finale, a new telescope’s first look and Jeff Bezos backs Liverpool",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Sunday 6 December Max Verstappen won the last Formula 1 race of the season, the Abu Dhabi Grand Prix – a record sixth win there – even though Kimi Antonelli had already been crowned this year’s world champion.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Verstappen, who drives for Red Bull, overtook McLaren’s Oscar Piastri on the second-to-last lap and won by less than two seconds at the Yas Marina track in Abu Dhabi. No driver has won that race more often. Kimi Antonelli, who drives for Mercedes and had already wrapped up the 2026 title, finished third, while Verstappen ended the year second in the championship.",
+        "sources": [
+          [
+            "AFP (via France 24) · Tearful Verstappen ends season with record sixth win at Abu Dhabi",
+            "https://www.france24.com/en/live-news/20261206-tearful-verstappen-ends-season-with-record-sixth-win-at-abu-dhabi"
+          ],
+          [
+            "Reuters (via The Star) · Verstappen passes Piastri on penultimate lap to win in Abu Dhabi",
+            "https://www.thestar.com.my/sport/motorsport/2026/12/06/motor-racing-verstappen-passes-piastri-on-penultimate-lap-to-win-in-abu-dhabi"
+          ],
+          [
+            "Formula 1 · Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
+            "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+          ],
+          [
+            "Sky Sports · Max Verstappen wins thrilling 2026 Formula 1 season finale",
+            "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the deal, approved by English football’s regulators on Monday 7 December, that sells a big minority stake in Liverpool FC. Find their partners.",
+        "pairs": [
+          [
+            "Amit Bhatia",
+            "The British-Indian businessman who leads the group of investors buying the stake"
+          ],
+          [
+            "Jeff Bezos",
+            "The Amazon founder, who is putting money in through his investment fund"
+          ],
+          [
+            "Fenway Sports Group",
+            "The American owners, who keep majority control of the club"
+          ]
+        ],
+        "why": "The pairs are: Amit Bhatia – the businessman leading the group of investors; Jeff Bezos – the Amazon founder investing through his fund; Fenway Sports Group – the American owners who stay in charge. The group, called 1892 Holdings, is buying about 38% of Liverpool, a bit more than a third. Because that is a minority stake – less than half – Fenway Sports Group still owns most of the club and runs it. The deal was agreed in August and has now been approved by England’s new Independent Football Regulator and by the Premier League; reports value Liverpool at more than £5 billion.",
+        "sources": [
+          [
+            "AFP (via France 24) · Bezos consortium given green light over purchase of Liverpool stake",
+            "https://www.france24.com/en/live-news/20261207-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake"
+          ],
+          [
+            "Reuters (via The Star) · Bezos-backed minority investment in Liverpool receives regulatory approval",
+            "https://www.thestar.com.my/sport/football/2026/12/07/soccer-bezos-backed-minority-investment-in-liverpool-receives-regulatory-approval"
+          ],
+          [
+            "The Independent (via LiveScore) · Jeff Bezos consortium’s minority takeover of Liverpool approved by regulator",
+            "https://www.livescore.com/en/news/football/premier-league/jeff-bezos-consortiums-minority-takeover-of-liverpool-approved-by-regulator-the-independent/"
+          ],
+          [
+            "Liverpool FC · FSG announces strategic minority investment in Liverpool FC",
+            "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc?amp=1"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A maker of electric cars",
+          "A company that builds rockets and satellites",
+          "A price that the two sides could not agree on"
+        ],
+        "options": [
+          "Tesla buys a rocket company for a record price",
+          "Elon Musk’s Tesla and SpaceX call off talks about joining together",
+          "SpaceX starts making electric cars",
+          "Elon Musk sells his stake in Tesla"
+        ],
+        "correct": 1,
+        "why": "It was: Elon Musk’s two biggest companies, the electric-car maker Tesla and the rocket company SpaceX, called off talks about merging (joining into one company). On Monday 7 December both companies told US financial regulators that the special committees set up to judge the deal – small groups of board members set up to weigh the deal – could not agree on the terms, mainly on how much each company was worth. Musk leads both companies, which is why the plan got so much attention. Investors were disappointed, and Tesla’s shares fell by around a tenth that day.",
+        "sources": [
+          [
+            "CNBC · SpaceX and Tesla terminate merger talks",
+            "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+          ],
+          [
+            "Al Jazeera · Tesla-SpaceX merger fails to take off amid valuation roadblock",
+            "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+          ],
+          [
+            "ABC News · SpaceX and Tesla end merger discussions, SEC filings show",
+            "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Monday 7 December NASA showed the first pictures from its new Nancy Grace Roman Space Telescope. Put these in order, earliest first.",
+        "items": [
+          "NASA reveals Roman’s first images at a science meeting in San Francisco",
+          "NASA names its new telescope after the astronomer Nancy Grace Roman",
+          "The Hubble Space Telescope is launched",
+          "The Roman telescope blasts off on a SpaceX rocket"
+        ],
+        "correctOrder": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "why": "The right order is: Hubble is launched (1990), the new telescope is named after Nancy Grace Roman (May 2020), Roman blasts off (30 August 2026), and its first images are revealed (Monday 7 December 2026). Roman was NASA’s first chief astronomer and is known as the “mother of Hubble” because she helped get that famous telescope built. The telescope named after her sees a patch of sky at least 100 times bigger than Hubble does in one go, so it can map the sky far faster. Its first pictures include the crowded centre of our galaxy, the Milky Way, and the Orion Nebula, a cloud of gas and dust where new stars are born.",
+        "sources": [
+          [
+            "NASA · NASA’s Roman Space Telescope first images revealed",
+            "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+          ],
+          [
+            "Al Jazeera · NASA reveals breathtaking first images from Roman Space Telescope",
+            "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+          ],
+          [
+            "ABC News · NASA unveils 1st images from the new Roman Space Telescope",
+            "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
+          ],
+          [
+            "SpacePolicyOnline · NASA rejoices in first images from Roman Space Telescope",
+            "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
+          ],
+          [
+            "Space.com · NASA unveils stunning first images from Nancy Grace Roman Space Telescope",
+            "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+          ],
+          [
+            "NASA (2020) · NASA telescope named for “mother of Hubble” Nancy Grace Roman",
+            "https://www.nasa.gov/news-release/nasa-telescope-named-for-mother-of-hubble-nancy-grace-roman/"
+          ],
+          [
+            "Space.com (2020) · NASA renames WFIRST space telescope after astronomer Nancy Grace Roman",
+            "https://www.space.com/nasa-renames-wfirst-nancy-grace-roman-telescope.html"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Over the weekend of 4–6 December, one film sold the most cinema tickets in the USA and Canada for the third weekend in a row. Which was it?",
+        "options": [
+          "Focker-In-Law",
+          "Violent Night 2",
+          "The Hunger Games: Sunrise on the Reaping",
+          "Hexed"
+        ],
+        "correct": 2,
+        "why": "It was The Hunger Games: Sunrise on the Reaping. The film is a prequel – a story set years before the original Hunger Games films – and it took about $21 million in the USA and Canada that weekend, more than twice as much as the comedy Focker-In-Law in second place. The Christmas action film Violent Night 2 opened in third place, and Disney’s Hexed came fourth. The Hunger Games film has now taken more than $260 million in North America since it opened in November.",
+        "sources": [
+          [
+            "AFP (via France 24) · Hunger Games prequel tops N. America box office for third week running",
+            "https://www.france24.com/en/live-news/20261206-hunger-games-prequel-tops-n-america-box-office-for-third-week-running"
+          ],
+          [
+            "TheWrap · Hunger Games crosses $500 million worldwide on slow weekend for box office",
+            "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/"
+          ],
+          [
+            "Screen Rant · Domestic box office chart report: Hunger Games: Sunrise on the Reaping, Violent Night 2",
+            "https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-violent-night-2/"
+          ]
+        ]
+      }
+    ]
   }
 ]
