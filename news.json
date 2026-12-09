@@ -1,14 +1,61 @@
 {
- "updated": "2026-12-09T01:45:08Z",
+ "updated": "2026-12-09T07:41:55Z",
  "items": [
+  {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-09T02:59:00Z",
+   "title": "Dengue cases surge in Bangladesh as heat and rain persist",
+   "why": "Bangladesh's health directorate says at least 540 people have died of dengue this year and more than 188,000 have been treated in hospital. November alone brought over 44,000 cases, AFP reports, with heat and rain driving the rise.",
+   "matters": "Bangladesh's worst recorded dengue year was 2023, when more than 1,700 people died, bdnews24 reports.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-heat-rain-drive-surge-in-dengue-in-bangladesh"
+    },
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-538-one-more-dies-1625991"
+    },
+    {
+     "name": "Daily Waadaa",
+     "url": "https://www.dailywaadaa.com/health/2026/12/08/two-more-die-of-dengue-792-hospitalised-in-24-hours"
+    },
+    {
+     "name": "bdnews24",
+     "url": "https://bdnews24.com/health/b2pjcnjy2r"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-09T00:29:00Z",
+   "title": "US Senate fails to block Trump's nuclear deal with Saudi Arabia",
+   "why": "The US Senate voted 50-49 on Tuesday against a resolution to block a 30-year civilian nuclear agreement with Saudi Arabia. Three Republicans joined Democrats in backing the resolution. The deal is due to take effect on 14 December.",
+   "matters": "Critics say it lacks the strictest UN inspection rules and could one day let Saudi Arabia enrich uranium.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/senate-rejects-effort-block-trump-saudi-arabia-nuclear-deal-rcna613616"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
    "developing": true,
    "published": "2026-12-08T23:53:00Z",
    "title": "Afghanistan says it struck Pakistan in retaliation for Pakistani air raids",
-   "why": "Afghanistan's Taliban-run defence ministry said its forces hit a Pakistani intelligence site in Nushki, in Balochistan province, late on Tuesday, killing or wounding 24 personnel; this could not be independently verified. Pakistan says its raids a day earlier killed 37 militants linked to a deadly mine attack.",
-   "matters": "Pakistan had not responded to the Afghan claims; the neighbours have clashed repeatedly since October 2025.",
+   "why": "Afghanistan's Taliban-run defence ministry said its forces hit a Pakistani intelligence site in Nushki, in Balochistan province, late on Tuesday, killing or wounding 24 personnel. A local Pakistani official called this \"baseless\", saying a drone was brought down with no casualties. Pakistan says its earlier raids killed 37 militants.",
+   "matters": "Pakistan's military had not formally responded; the neighbours have clashed repeatedly since October 2025.",
    "sources": [
     {
      "name": "France 24 (AFP)",
@@ -21,6 +68,35 @@
     {
      "name": "Dawn",
      "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/pakistan/afghanistan-says-its-forces-carried-out-strikes-on-pakistan-at-least-24-killed-1.500776308"
+    }
+   ],
+   "changed": "Updated: a Pakistani official in Nushki rejected the Afghan casualty claims"
+  },
+  {
+   "section": "world",
+   "lead": true,
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-08T22:20:00Z",
+   "title": "Houthi strike hits Riyadh's Kingdom Tower, wounding 13, Saudi officials say",
+   "why": "A projectile hit the lower part of the 99-storey Kingdom Tower in Saudi Arabia's capital, Riyadh, early on Wednesday. Saudi civil defence says 13 people were hurt: seven Saudis and six foreign residents. Yemen's Houthis said they targeted the tower after warning people to leave.",
+   "matters": "Houthi attacks on Saudi cities have grown since a truce in Yemen's war collapsed in July.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-houthis-hit-saudi-landmark-after-warning"
+    },
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422"
     }
    ]
   },
@@ -45,6 +121,27 @@
     {
      "name": "Bundesliga.com",
      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-08T22:00:00Z",
+   "title": "US charges Chinese executive over Nvidia chips allegedly diverted to China",
+   "why": "US prosecutors on Tuesday charged Shuwei \"Sam\" Shao, a Chinese businessman they call a fugitive, with helping divert servers with Nvidia AI chips to China for Singapore-based Megaspeed. He joins a case filed in March over about $2.5 billion of Nvidia technology. Megaspeed denies wrongdoing.",
+   "matters": "US export rules bar the most advanced AI chips from China; Nvidia says it is cooperating and has not been charged.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716"
     }
    ]
   },
@@ -116,23 +213,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-08T16:49:00Z",
-   "title": "Lebanon's president refers Hezbollah explosives case to top security court",
-   "why": "President Joseph Aoun signed a decree on Tuesday sending the case of half a tonne of seized Hezbollah explosives to the Judicial Council, saying there was \"no going back\". A nationwide strike call circulated in Hezbollah's name; its media office later said it issued no such statement.",
-   "matters": "The government wants the state alone to hold weapons; Hezbollah says the explosives were meant for fighting Israel.",
+   "title": "Hezbollah supporters block Beirut roads over explosives case",
+   "why": "Hezbollah supporters blocked major Beirut roads, including the airport road, with burning tyres on Wednesday, after clashing with police near government headquarters on Tuesday night. The army says three soldiers were hurt when a car hit military vehicles. President Joseph Aoun has sent the explosives case to a top court.",
+   "matters": "The government wants the state alone to hold weapons; Hezbollah says the seized explosives were meant for fighting Israel.",
    "sources": [
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
+     "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-across-beirut-as-lebanon-president-vows-to-press-explosives-case-3015736"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261209/faa96be36cc14f48bfd4457b0f7e07a3/c.html"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669"
     }
-   ]
+   ],
+   "changed": "Updated: supporters blocked major Beirut roads, including the airport road"
   },
   {
    "section": "world",
@@ -178,6 +280,29 @@
   },
   {
    "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-08T12:00:00Z",
+   "title": "Indonesia airlifts over 3,600 people from riot-hit Papuan city of Wamena",
+   "why": "Indonesia's air force says it flew 3,664 people out of Wamena, in Highland Papua province, after riots across the region that reports say killed more than 60 people. Police say a false rumour that 18 Papuan students were killed fuelled the riots, and have arrested people for spreading it.",
+   "matters": "Rights groups, including Amnesty International Indonesia, are calling for an independent investigation.",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110"
+    },
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/fake-news-sparked-indonesian-papuas-231439526.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "developing": true,
    "published": "2026-12-08T07:31:00Z",
    "title": "Far-right AfD's Siegmund elected premier of Germany's Saxony-Anhalt",
@@ -201,7 +326,6 @@
      "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448"
     }
    ],
-   "lead": true,
    "changed": "Updated: the AfD's Ulrich Siegmund was elected premier in a second-round vote"
   },
   {
@@ -633,90 +757,6 @@
     {
      "name": "Space.com",
      "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-07T06:56:00Z",
-   "title": "UN appeals for $37 billion to help 148 million people in 2027",
-   "why": "The UN and partners launched their 2027 humanitarian appeal in Geneva on Monday, $4 billion more than this year, covering 41 countries. Gaza and the West Bank have the largest request, $4.6 billion. This year's appeal was only about 45% funded.",
-   "matters": "The UN says 31 million people in severe need got no help this year because of funding gaps and access limits.",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168943"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-07T05:00:00Z",
-   "title": "Japan's biggest stock market listing of 2026 pulled after cyberattack",
-   "why": "Tokyo-based HR software firm WHI Holdings, backed by Bain Capital and Singapore's GIC, withdrew its planned 15 December Tokyo listing on Monday. It was due to raise about 105 billion yen ($654 million) but says it must focus on a data breach in which over 2,000 files were downloaded.",
-   "matters": "Cybersecurity firm Trend Micro says Japan recorded more cyber incidents in the first nine months of 2026 than in all of 2025.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
-    },
-    {
-     "name": "Reuters (via AOL)",
-     "url": "https://www.aol.com/articles/exclusive-cyberattack-disrupts-bain-backed-004245000.html"
-    },
-    {
-     "name": "Investing.com (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/bain-gic-backed-whi-halts-052333113.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "changed": "Updated: the opera premiered on Monday to applause and some boos",
-   "published": "2026-12-07T02:45:00Z",
-   "title": "La Scala's Otello opens season to applause and some boos",
-   "why": "Verdi's Otello opened the season at Milan's La Scala opera house on Monday, 7 December, under new music director Myung-Whun Chung, who received an ovation. The audience applauded for about ten minutes, but the gallery booed tenor Brian Jagde and director Damiano Michieletto. Takings were a record €2.9 million.",
-   "sources": [
-    {
-     "name": "Adnkronos",
-     "url": "https://www.adnkronos.com/cronaca/prima-scala-otello-proteste-sindacati-piazza_2sks8iggFCdAGkVC5oGDdb"
-    },
-    {
-     "name": "Il Giorno",
-     "url": "https://www.ilgiorno.it/milano/cronaca/prima-scala-otello-teatro-diretta-ospiti-proteste-lgrw7bf4"
-    },
-    {
-     "name": "Sky TG24",
-     "url": "https://tg24.sky.it/spettacolo/video/2026/12/08/prima-alla-scala-applausi-e-qualche-fischio-per-otello-1146021"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-07T02:00:00Z",
-   "title": "China shows stealth jets and drones as its biggest air show opens",
-   "why": "China's biggest air show opened in Zhuhai, in Guangdong province, on Monday, with stealth fighters such as the J-35A, drones and a military humanoid robot. State planemaker COMAC announced orders for 210 of its C919 passenger jets from Chinese airlines and leasing firms.",
-   "matters": "The C919, a rival to Boeing's 737 and Airbus's A320, is not yet approved by US or European regulators.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261207-china-s-state-plane-maker-announces-deals-for-210-passenger-jets"
-    },
-    {
-     "name": "Dawn (Reuters)",
-     "url": "https://www.dawn.com/news/2049619/china-showcases-stealth-fighters-drones-at-biggest-air-show-as-us-officers-look-on"
-    },
-    {
-     "name": "FlightGlobal",
-     "url": "https://www.flightglobal.com/airframers/2026/12/comac-kicks-off-airshow-china-with-domestic-c919-commitments/"
     }
    ]
   },
