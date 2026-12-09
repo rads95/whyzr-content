@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-09T07:41:55Z",
+ "updated": "2026-12-09T13:43:30Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-09T10:55:00Z",
+   "title": "Spotify to cut about 400 jobs, with more cuts proposed for 2027",
+   "why": "Swedish music streaming company Spotify said on Wednesday it will cut about 400 jobs, around 5% of its staff, in a broad reorganisation. It proposed changes affecting about 250 more roles in 2027, including closing its Netherlands operations and shrinking its German team.",
+   "matters": "Spotify says the music industry is going through \"its biggest shift since piracy and the move to mobile\".",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-spotify-to-lay-off-400-employees-more-cuts-possible-in-2027"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/spotify-layoffs-400-jobs-netherlands-closure"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-09T09:59:00Z",
+   "title": "Trained elephants join hunt for tiger that escaped zoo in India",
+   "why": "Two trained elephants joined the search on Wednesday for T37, a male tiger that escaped its enclosure at Arignar Anna Zoological Park near Chennai, India, on Saturday. Officials say the injured tiger is hiding in dense vegetation inside the zoo grounds and have used drones, camera traps and cages.",
+   "matters": "Tamil Nadu's forest minister says there is \"no need for the public to panic\".",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-elephants-join-hunt-for-escaped-tiger-in-india"
+    },
+    {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/asia/t37-escaped-tiger-spotted-in-india-chennai-december-6-2026"
+    },
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/vandalur-zoo-release-footage-of-tiger-inside-rescue-centre-area-2011559"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-09T03:30:00Z",
+   "title": "Check-in system outage cancels over 100 flights in Japan and Hong Kong",
+   "why": "A failure in a passenger check-in system run by Spanish travel tech firm Amadeus disrupted flights in Japan and Hong Kong on Wednesday. Japan Airlines cancelled 116 domestic flights, affecting about 14,000 passengers. Hong Kong's Cathay Pacific checked passengers in by hand. Systems recovered after about four hours.",
+   "matters": "Japan Airlines says the outage came from system work by Amadeus; no cyberattack has been confirmed.",
+   "sources": [
+    {
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/asia/system-outage-disrupts-more-than-100-flights-in-japan-hong-kong-1.500776917"
+    },
+    {
+     "name": "SBS News (Korea)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885545"
+    },
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/world/system-outage-hits-flight-operations-in-japan-hong-kong-over-100-flights-cancelled-686266"
+    }
+   ]
+  },
   {
    "section": "health",
    "serious": true,
@@ -24,6 +87,27 @@
     {
      "name": "bdnews24",
      "url": "https://bdnews24.com/health/b2pjcnjy2r"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-09T01:00:00Z",
+   "title": "Samsung agrees to buy US cooling firm Modexus for $14.5 billion",
+   "why": "South Korea's Samsung Electronics said on Wednesday it will buy Modexus Solutions, a Wisconsin-based maker of cooling systems for AI data centres, for about $14.5 billion in cash. It is Samsung's largest acquisition, almost twice the $8 billion it paid for Harman in 2017. The deal should close in 2027.",
+   "matters": "Data centres running AI need large amounts of cooling, a fast-growing business for equipment makers.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-samsung-pays-14-5-billion-for-us-data-centre-cooling-specialist"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10964317"
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"
     }
    ]
   },
@@ -206,6 +290,27 @@
     {
      "name": "Eos (AGU)",
      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-08T17:00:00Z",
+   "title": "French PM forces social security budget section through without a vote",
+   "why": "French Prime Minister Sébastien Lecornu used Article 49.3 of the constitution on Tuesday to pass the revenue part of the 2027 social security budget without a vote in parliament. Left-wing parties, including France Unbowed and the Socialists, said they would file no-confidence motions.",
+   "matters": "If a no-confidence motion passes, the government falls; budget fights brought down two prime ministers in 2024 and 2025.",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261209/492c710b82064406871a37a7a64f621e/c.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions"
     }
    ]
   },
@@ -646,121 +751,6 @@
    ]
   },
   {
-   "section": "science",
-   "published": "2026-12-07T13:00:00Z",
-   "title": "Scientists map vast seaweed forest off Brazil's coast",
-   "why": "Brazilian researchers say they have mapped the world's largest known tropical marine forest, covering at least 14,500 sq km of seabed off southern Bahia and northern Espírito Santo states. It is mostly sargassum and other brown seaweed growing on rhodoliths. The study appeared in Current Biology.",
-   "matters": "The researchers say the forest stores carbon and is threatened by illegal fishing and seabed mining.",
-   "sources": [
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest"
-    },
-    {
-     "name": "Exame",
-     "url": "https://exame.com/ciencia/maior-floresta-marinha-tropical-do-mundo-e-descoberta-no-brasil/"
-    },
-    {
-     "name": "bahia.ba",
-     "url": "https://bahia.ba/bahia/cientistas-mapeiam-maior-floresta-marinha-tropical-do-mundo-na-bahia/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "changed": "Updated: Tesla shares closed down about 10%",
-   "published": "2026-12-07T11:59:00Z",
-   "title": "Tesla and SpaceX call off merger talks after failing to agree price",
-   "why": "Elon Musk's Tesla and SpaceX said on Monday they had ended talks on combining the two companies because they could not agree on terms, including valuation. Tesla shares closed down about 10%, and SpaceX shares fell about 3%.",
-   "matters": "A combined company would have joined Tesla's cars and robots with SpaceX's rockets, Starlink satellites and AI business.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-    },
-    {
-     "name": "Reuters (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-07T11:30:00Z",
-   "title": "Regulators approve Bezos-backed group's minority stake in Liverpool",
-   "why": "England's Independent Football Regulator, the Premier League and the Women's Super League have approved a consortium led by Amit Bhatia, and including Jeff Bezos, buying about 38% of Liverpool. Fenway Sports Group keeps majority control of the club.",
-   "matters": "Reports value the club at £5 billion or more.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261207-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake"
-    },
-    {
-     "name": "The Independent (via LiveScore)",
-     "url": "https://www.livescore.com/en/news/football/premier-league/jeff-bezos-consortiums-minority-takeover-of-liverpool-approved-by-regulator-the-independent/"
-    },
-    {
-     "name": "The Star (Reuters)",
-     "url": "https://www.thestar.com.my/sport/football/2026/12/07/soccer-bezos-backed-minority-investment-in-liverpool-receives-regulatory-approval"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-07T11:00:00Z",
-   "title": "Nigeria declares itself Ebola-free after 42 days without new cases",
-   "why": "Nigeria's health minister, Muhammad Ali Pate, declared the country Ebola-free on Monday in the capital, Abuja. Its only case this year, a woman who caught the Bundibugyo strain in Uganda, was evacuated to Switzerland in October and has recovered. All 62 contacts tested negative.",
-   "sources": [
-    {
-     "name": "AP (Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261207/nigeria-declares-ebola-free-after-42-days-with-no-new-infections"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-    },
-    {
-     "name": "Premium Times",
-     "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "changed": "Updated: NASA released the first images on Monday",
-   "published": "2026-12-07T09:00:00Z",
-   "title": "NASA releases first images from its Roman Space Telescope",
-   "why": "NASA showed the first images from the Nancy Grace Roman Space Telescope on Monday at a science meeting in San Francisco. They include a view of the Milky Way's centre with about 300 million stars, plus the Carina and Orion nebulae. Full science work starts next month.",
-   "matters": "Roman can map the sky about 1,000 times faster than Hubble, helping study dark energy and find planets around other stars.",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
-    },
-    {
-     "name": "SpacePolicyOnline",
-     "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
-    }
-   ]
-  },
-  {
    "section": "tech",
    "developing": true,
    "published": "2026-12-07T02:00:00Z",
@@ -786,31 +776,27 @@
    "section": "health",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the state says some people tested positive; two suspected deaths reported",
+   "changed": "Updated: officials say four people who died tested positive; over 400 contacts isolated",
    "published": "2026-12-06T12:00:00Z",
-   "title": "India's Telangana says some people tested positive for Nipah virus",
-   "why": "Telangana's government said on Monday that a few people in Jagtial district tested positive after drinking palm toddy. Officials report two deaths among suspected cases; samples are being retested. Toddy sales are halted, contacts are quarantined at home and India's health ministry has sent an outbreak team.",
+   "title": "Nipah virus outbreak kills four in India's Telangana; over 400 isolated",
+   "why": "Telangana's health commissioner said late on Tuesday that four people who died had tested positive for Nipah and two more patients are being treated, Reuters reports. More than 400 contacts are in home isolation. Officials suspect contaminated palm toddy drunk at a gathering in Jagtial district last month.",
    "matters": "Nipah has no approved vaccine or treatment, and WHO says it kills 40 to 75% of those infected.",
    "sources": [
     {
-     "name": "PTI (ThePrint)",
-     "url": "https://theprint.in/india/few-persons-test-positive-for-nipah-virus-in-telanganas-jagtial-district-state-govt/3120314/"
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths"
     },
     {
-     "name": "Siasat",
-     "url": "https://www.siasat.com/nipah-in-telangana-few-test-positive-govt-sets-up-six-committees-3595789/"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/india/nipah-virus-scare-in-telangana-four-dead-over-400-isolated-as-india-probes-toddy-link-1.500775573"
     },
     {
      "name": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-confirmed-in-two-deaths-in-telangana-health-dept-sends-samples-for-re-test-2011805"
     },
     {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/india/story/nipah-scare-in-telangana-two-dead-some-test-positive-govt-halts-toddy-sales-571750-2026-12-07"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
+     "name": "ThePrint",
+     "url": "https://theprint.in/india/few-persons-test-positive-for-nipah-virus-in-telanganas-jagtial-district-state-govt/3120314/"
     }
    ]
   },
@@ -864,23 +850,23 @@
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: parliament must vote on the new government by 14 December",
+   "changed": "Updated: the confidence vote is set for Thursday afternoon",
    "published": "2026-12-06T08:00:00Z",
-   "title": "Israel's Eisenkot forms minority government; Knesset vote due by 14 December",
-   "why": "Gadi Eisenkot, Israel's former army chief, told President Isaac Herzog on Sunday he had formed a government. His partners hold 47 of 120 seats, so he needs more votes for than against. Parliament must vote by 14 December; the ultra-Orthodox UTJ party is undecided.",
+   "title": "Israel's parliament to vote on Eisenkot's government on Thursday",
+   "why": "The Knesset speaker has set a confidence vote on Gadi Eisenkot's minority government for 2pm (12:00 GMT) on Thursday. His partners hold 47 of 120 seats, so he needs more votes for than against. The ultra-Orthodox UTJ party says it will vote against unless a coalition deal is signed first.",
    "matters": "If the vote passes, Benjamin Netanyahu's time as prime minister ends; until then he stays as caretaker.",
    "sources": [
     {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
      "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+     "url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/"
     },
     {
-     "name": "Ynet News",
+     "name": "Ynet",
      "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
     }
    ]
   },
@@ -928,29 +914,6 @@
     {
      "name": "El Diario (Ecuador)",
      "url": "https://www.eldiario.ec/ecuador/el-nino-deja-49-fallecidos-en-ecuador-tras-las-tragedias-de-manabi-y-santo-domingo-07122026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-05T12:00:00Z",
-   "title": "Death toll in attacks on villages in central Nigeria rises to 98",
-   "why": "At least 98 people were killed in attacks on villages in Barkin Ladi, in Nigeria's Plateau State, on Thursday and Friday, a local Berom youth group says; 11 are missing. The figure has not been independently confirmed. It is unclear who carried out the attacks.",
-   "matters": "Plateau's governor, Caleb Mutfwang, says attackers came from other states and has suspended political campaigning across the state.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
-    },
-    {
-     "name": "Vanguard (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612070186.html"
-    },
-    {
-     "name": "Premium Times",
-     "url": "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
     }
    ]
   }
