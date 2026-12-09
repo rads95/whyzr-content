@@ -9776,5 +9776,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "080",
+    "published": "2026-12-11",
+    "title": "A seaweed forest off Brazil, Nolan’s Odyssey leads the Globes and Djokovic’s record return",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Scientists in Brazil say they have mapped the largest tropical marine forest ever documented – not of trees, but of seaweed growing on the seabed off the country’s east coast – covering an area about 19 times the size of New York City.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. In a study published on Monday 7 December in the science journal Current Biology, researchers led by the Federal University of Rio de Janeiro described an underwater “forest” of brown seaweeds, mainly sargassum, covering at least 14,500 square kilometres of the Abrolhos Bank, a shallow area of sea between the states of Bahia and Espírito Santo. The seaweeds grow up to about a metre tall on rhodoliths – small rock-like balls built up over time by red algae. Big seaweed forests were known mostly from cold waters, while tropical ones had only been seen as small patches, so a continuous forest this size surprised scientists. The team spent nearly ten years mapping it, and it may be even bigger, because its northern edge has not been mapped yet.",
+        "sources": [
+          [
+            "AFP (via France 24) · Largest tropical marine forest documented off Brazil: study",
+            "https://www.france24.com/en/live-news/20261208-largest-tropical-marine-forest-documented-off-brazil-study"
+          ],
+          [
+            "Reuters (via Yahoo News) · Brazil scientists map world’s largest tropical marine forest off its coast",
+            "https://www.yahoo.com/news/science/articles/brazil-scientists-map-world-largest-130758252.html"
+          ],
+          [
+            "Agência Brasil (via Acessa) · Cientistas mapeiam maior floresta marinha tropical do mundo no Brasil",
+            "https://www.acessa.com/noticias/2026/12/345671-cientistas-mapeiam-maior-floresta-marinha-tropical-do-mundo-no-brasil.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from the Golden Globe nominations, announced on Monday 7 December. Find their partners.",
+        "pairs": [
+          [
+            "The Odyssey",
+            "Christopher Nolan’s film of the ancient Greek tale, which leads with nine nominations"
+          ],
+          [
+            "La Bola Negra",
+            "A Spanish drama with seven nominations, including best drama film"
+          ],
+          [
+            "Nikki Glaser",
+            "The host of the awards night on 10 January, back for a third year in a row"
+          ]
+        ],
+        "why": "The pairs are: The Odyssey – Christopher Nolan’s film, top with nine nominations; La Bola Negra – the Spanish drama with seven; Nikki Glaser – the host. The Golden Globes are among the first big film and TV awards of each season, so the nominations are watched as an early guide to the Oscars. The Odyssey, based on Homer’s ancient Greek poem about a hero’s long journey home, has nominations including best drama film, best director for Nolan and best actor in a drama for Matt Damon. La Bola Negra (“The Black Ball”), made by the Spanish directors Javier Ambrossi and Javier Calvo, is tied in second place with Olivia Wilde’s film The Invite. The winners will be announced on Sunday 10 January 2027.",
+        "sources": [
+          [
+            "CBS (Paramount Press Express) · Nominations announced for the 84th Annual Golden Globes",
+            "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes"
+          ],
+          [
+            "ABC News (Australia) · Christopher Nolan’s The Odyssey leads Golden Globes field with nine nominations",
+            "https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440"
+          ],
+          [
+            "AFP (via France 24) · History and music collide in ‘La Bola Negra’ Globes nomination",
+            "https://www.france24.com/en/live-news/20261209-history-and-music-collide-in-la-bola-negra-globes-nomination"
+          ],
+          [
+            "Yahoo Entertainment · Golden Globes 2027 nominations full list",
+            "https://www.yahoo.com/entertainment/movies/article/golden-globes-2027-nominations-full-list-the-odyssey-la-bola-negra-and-the-invite-lead-movie-nods-beef-picks-up-5-for-tv-152402114.html"
+          ],
+          [
+            "Greek Reporter · Christopher Nolan’s ‘The Odyssey’ leads Golden Globes with nine nominations",
+            "https://greekreporter.com/2026/12/07/christopher-nolan-the-odyssey-golden-globes/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A Serbian tennis star who has won this tournament ten times",
+          "Melbourne, Australia, next month",
+          "The number 22"
+        ],
+        "options": [
+          "Novak Djokovic wins his 22nd Grand Slam title",
+          "Novak Djokovic is set to play the Australian Open for a record 22nd time",
+          "Novak Djokovic retires after 22 years as a professional",
+          "Melbourne names a street after Novak Djokovic"
+        ],
+        "correct": 1,
+        "why": "It was: Novak Djokovic is set to play the Australian Open, the first of tennis’s four biggest tournaments of the year, for a record 22nd time. His name was on the list of players released this week for the tournament in Melbourne in January – no man has played in its main draw more often in the “Open era”, the time since 1968 when professional players were first allowed into the big tournaments. Djokovic, now 39, has won the Australian Open ten times, more than any other man, and he reached the final this year before losing to Carlos Alcaraz. The 22nd Grand Slam title is a wrong answer because he already has 24. Italy’s Jannik Sinner, the world number two, will miss the tournament after knee surgery.",
+        "sources": [
+          [
+            "AFP (via France 24) · Djokovic to make Open-era record 22nd Australian Open appearance",
+            "https://www.france24.com/en/live-news/20261209-djokovic-to-make-open-era-record-22nd-australian-open-appearance"
+          ],
+          [
+            "Australian Open · Australian Open 2027 entry lists revealed",
+            "https://ausopen.com/articles/news/australian-open-2027-entry-lists-revealed"
+          ],
+          [
+            "TNT Sports · Novak Djokovic and Emma Raducanu confirmed for 2027 Australian Open",
+            "https://www.tntsports.co.uk/tennis/australian-open/2027/novak-djokovic-emma-raducanu-confirmed-2027-serena-williams-nick-kyrgios-wildcards_sto23362858/story.shtml"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Monday 7 December The New York Times agreed to buy Letterboxd, an app where film fans log and review the films they watch. Put these in order, earliest first.",
+        "items": [
+          "The New York Times agrees to buy Letterboxd for $330 million",
+          "Letterboxd is founded in New Zealand",
+          "The New York Times buys the word game Wordle",
+          "Wordle first appears online and quickly becomes a craze"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: Letterboxd is founded (2011), Wordle appears online (October 2021), The New York Times buys Wordle (January 2022), and the Times agrees to buy Letterboxd (Monday 7 December 2026). The Times, one of the world’s best-known newspapers, has been buying popular websites and apps beyond the news, such as Wordle, to attract more subscribers. Letterboxd has about 35 million members and will stay a separate, free-to-use app run from Auckland, New Zealand. The deal, paid fully in cash, is the Times’ biggest purchase since it bought the sports website The Athletic in 2022.",
+        "sources": [
+          [
+            "AP (via Boston.com) · The New York Times plans to buy film review site Letterboxd for $330 million",
+            "https://www.boston.com/culture/media/2026/12/07/new-york-times-plans-buy-film-review-site-letterboxd-330-million/"
+          ],
+          [
+            "The Washington Post (via Anchorage Daily News) · New York Times will buy film website Letterboxd for $330 million",
+            "https://www.adn.com/nation-world/2026/12/07/new-york-times-will-buy-film-website-letterboxd-for-330-million/"
+          ],
+          [
+            "TechCrunch · The New York Times is acquiring Letterboxd for $330M",
+            "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+          ],
+          [
+            "AFP (via France 24) · New York Times acquires Letterboxd for $330 million",
+            "https://www.france24.com/en/live-news/20261208-new-york-times-acquires-letterboxd-for-330-million"
+          ],
+          [
+            "Fortune (2022) · The New York Times buys Wordle",
+            "https://fortune.com/2022/01/31/new-york-times-wordle-game-acquisition/"
+          ],
+          [
+            "NPR (via NHPR, 2022) · The New York Times buys Wordle",
+            "https://www.nhpr.org/2022-01-31/the-new-york-times-buys-wordle"
+          ],
+          [
+            "Engadget (2022) · Wordle gets bought by the New York Times",
+            "https://www.engadget.com/wordle-nyt-new-york-times-sale-215510156-215510216.html"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Tuesday 8 December scientists published the Arctic Report Card, a yearly health check of the far north. It said the Arctic tundra – the cold, treeless land around the North Pole – set a record in 2026. What record?",
+        "options": [
+          "It was the coldest it has been in a hundred years",
+          "It was the greenest ever measured, as more plants grow there",
+          "It had the deepest snow ever recorded",
+          "It had the most polar bears ever counted"
+        ],
+        "correct": 1,
+        "why": "It was the greenest ever measured. Satellites that have tracked the tundra for 27 years found more plant growth in the 2026 summer than ever before. Scientists link this to warming: the Arctic is heating up much faster than the world as a whole. The report also found that the winter sea ice reached its smallest peak on record for the second year running. This year the report was published with support from the American Geophysical Union, a scientists’ organisation, after the US government stopped backing it.",
+        "sources": [
+          [
+            "AFP (via France 24) · Greening Arctic signals climate alarm, says report cut by Trump",
+            "https://www.france24.com/en/live-news/20261208-greening-arctic-signals-climate-alarm-says-report-cut-by-trump"
+          ],
+          [
+            "Eos (American Geophysical Union) · The 2026 Arctic Report Card shows regional contrasts and grim milestones",
+            "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+          ],
+          [
+            "CIRES, University of Colorado Boulder · The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic",
+            "https://cires.colorado.edu/news/arctic-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic"
+          ]
+        ]
+      }
+    ]
   }
 ]
