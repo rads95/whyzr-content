@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-08T13:44:44Z",
+ "updated": "2026-12-09T01:45:08Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-08T23:53:00Z",
+   "title": "Afghanistan says it struck Pakistan in retaliation for Pakistani air raids",
+   "why": "Afghanistan's Taliban-run defence ministry said its forces hit a Pakistani intelligence site in Nushki, in Balochistan province, late on Tuesday, killing or wounding 24 personnel; this could not be independently verified. Pakistan says its raids a day earlier killed 37 militants linked to a deadly mine attack.",
+   "matters": "Pakistan had not responded to the Afghan claims; the neighbours have clashed repeatedly since October 2025.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-08T22:00:00Z",
+   "title": "Slavia Prague stun Bayern Munich 5-3 in the Champions League",
+   "why": "Czech champions Slavia Prague beat Bayern Munich 5-3 at Munich's Allianz Arena on Tuesday, with two goals each from David Jurásek and Oskar Kubiak. It was Slavia's first away win in the competition. Bayern were missing several injured players, including Harry Kane.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261208-bayern-stunned-by-slavia-in-champions-league-as-barca-beat-man-city-villa-hold-psg"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+    },
+    {
+     "name": "Bundesliga.com",
+     "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "serious": true,
+   "published": "2026-12-08T19:54:00Z",
+   "title": "Sin City and Batman comics creator Frank Miller dies aged 69",
+   "why": "American comic book writer and artist Frank Miller died on Sunday in a New York hospital, his family and company said on Tuesday. He reshaped Batman in The Dark Knight Returns, created Sin City and 300, and co-directed the 2005 Sin City film.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261208-sin-city-comic-book-giant-frank-miller-dies"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "published": "2026-12-08T18:00:00Z",
+   "title": "Sindarov beats Gukesh on his birthday to lead world chess final 7-5",
+   "why": "Uzbekistan's Javokhir Sindarov, who turned 21 on Tuesday, sacrificed his queen to beat defending champion Gukesh Dommaraju of India in game 12 in Geneva. He now needs only a draw from the last two games to win the world title.",
+   "matters": "Game 13 is on Thursday 10 December; Gukesh must win both remaining games to force a tiebreak.",
+   "sources": [
+    {
+     "name": "FIDE",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276"
+    },
+    {
+     "name": "Gazeta.uz",
+     "url": "https://www.gazeta.uz/en/2026/12/08/sindarov-gukesh-12/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-08T17:00:00Z",
+   "title": "Arctic report finds record-low winter sea ice and record-green tundra",
+   "why": "The 21st Arctic Report Card, released on Tuesday in San Francisco, found March sea ice was the smallest since satellite records began in 1979, and tundra greenness hit a record. Scientists published it independently after the US agency NOAA withdrew its support in August.",
+   "matters": "The report says the Arctic is warming far faster than the rest of the planet, affecting sea levels, fisheries and wildfires.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261208-greening-arctic-signals-climate-alarm-says-report-cut-by-trump"
+    },
+    {
+     "name": "NPR (via KPBS)",
+     "url": "https://www.kpbs.org/news/environment/2026/12/08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway"
+    },
+    {
+     "name": "Eos (AGU)",
+     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-08T16:49:00Z",
+   "title": "Lebanon's president refers Hezbollah explosives case to top security court",
+   "why": "President Joseph Aoun signed a decree on Tuesday sending the case of half a tonne of seized Hezbollah explosives to the Judicial Council, saying there was \"no going back\". A nationwide strike call circulated in Hezbollah's name; its media office later said it issued no such statement.",
+   "matters": "The government wants the state alone to hold weapons; Hezbollah says the explosives were meant for fighting Israel.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-08T14:00:00Z",
+   "title": "Nigeria's President Tinubu signs law letting states create police forces",
+   "why": "President Bola Tinubu signed a constitutional amendment in Abuja on Tuesday allowing Nigeria's 36 states to set up their own police services alongside the federal force. All 36 state assemblies had approved it. Further laws on funding, training and standards are needed before state forces can start.",
+   "matters": "The government says local forces will respond faster to armed groups; critics fear governors could use them against opponents.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence"
+    },
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/headlines/931084-tinubu-signs-constitutional-amendment-paving-way-for-state-police.html"
+    },
+    {
+     "name": "Voice of Nigeria",
+     "url": "https://von.gov.ng/president-tinubu-signs-state-police-bill-into-law/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-08T13:19:00Z",
+   "title": "Ocasio-Cortez to run for the US Senate seat Schumer is leaving",
+   "why": "New York congresswoman Alexandria Ocasio-Cortez said in a video on Tuesday that she will run in 2028 for the Senate seat held by Democratic leader Chuck Schumer, who announced on Sunday he will not seek re-election. She plans a formal campaign launch in the new year.",
+   "matters": "She had been widely seen as a possible 2028 presidential candidate; her choice reshapes the Democratic field.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news"
+    },
+    {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2049886/progressive-democrat-alexandria-ocasio-cortez-launches-bid-to-succeed-chuck-schumer-in-us-senate"
+    }
+   ]
+  },
   {
    "section": "world",
    "developing": true,
@@ -90,6 +265,27 @@
     {
      "name": "The Telegraph (via Yahoo)",
      "url": "https://www.yahoo.com/news/us/articles/york-times-sues-elon-musk-100016444.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-08T00:30:00Z",
+   "title": "Australian business conditions slump to weakest since 2009, NAB survey says",
+   "why": "Business conditions in National Australia Bank's monthly survey fell 9 points to -11 in November, the weakest reading since 2009 outside the pandemic, as profits dropped. Confidence fell to -19. NAB said \"signals are flashing that we may be entering an economic downturn\".",
+   "matters": "Australian interest rates are at an 18-year high of 4.85% after five rises this year.",
+   "sources": [
+    {
+     "name": "NAB",
+     "url": "https://www.nab.com.au/news/economy-markets/nab-monthly-business-survey--business-conditions-hit-new-low-in-"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds"
     }
    ]
   },
@@ -305,6 +501,27 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-07T13:44:00Z",
+   "title": "Mexico raises its minimum wage by 10.5% for 2027",
+   "why": "President Claudia Sheinbaum announced on Monday that Mexico's general minimum wage will rise 10.5% from 1 January, to 348.12 pesos a day, or about 10,589 pesos (roughly $534) a month. In the northern border zone it rises 5%.",
+   "matters": "The government says the minimum wage has risen 173% in real terms since 2018; some experts warn of higher prices.",
+   "sources": [
+    {
+     "name": "El Universal",
+     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-anuncia-aumento-al-salario-minimo-de-2027-destaca-incremento-de-105/"
+    },
+    {
+     "name": "Expansión",
+     "url": "https://politica.expansion.mx/mexico/2026/12/07/salario-minimo-2027-aumenta-10-5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027"
+    }
+   ]
+  },
+  {
    "section": "science",
    "published": "2026-12-07T13:00:00Z",
    "title": "Scientists map vast seaweed forest off Brazil's coast",
@@ -394,31 +611,6 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-07T10:00:00Z",
-   "title": "133 countries sign pledge to uphold the rules of war in Jordan",
-   "why": "Officials from 133 states adopted a declaration on protecting civilians and aid workers in war at a conference on Jordan's Dead Sea coast on Monday. The ICRC says signatories represent over 80% of the world's population. Israel and Myanmar were among those that did not sign.",
-   "matters": "UN chief António Guterres told the meeting the laws of war face a 'full-scale assault' that goes unpunished.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference"
-    },
-    {
-     "name": "Reuters (via Al-Monitor)",
-     "url": "https://www.al-monitor.com/originals/2026/12/more-100-states-sign-declaration-uphold-rules-war-amid-rising-global-violations"
-    },
-    {
-     "name": "ICRC",
-     "url": "https://www.icrc.org/en/statement/declaration-preserving-humanity-in-war"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168944"
-    }
-   ]
-  },
-  {
    "section": "science",
    "changed": "Updated: NASA released the first images on Monday",
    "published": "2026-12-07T09:00:00Z",
@@ -441,27 +633,6 @@
     {
      "name": "Space.com",
      "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-07T08:00:00Z",
-   "title": "French billionaire Vincent Bolloré goes on trial over alleged Togo bribery",
-   "why": "French media tycoon Vincent Bolloré, 74, went on trial in Paris on Monday, accused of bribing Togo's president, Faure Gnassingbé, in 2009–2011 to win port contracts in the capital, Lomé. He faces up to 10 years in prison if convicted. A man slapped him at the courthouse and was detained.",
-   "matters": "Togo's president is not on trial and has not been questioned, because he has head-of-state immunity.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261207-french-billionaire-on-trial-over-alleged-corruption-in-togo"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/07/vincent-bollore-in-paris-court-over-african-ports-corruption-case-in-togo-and-guinea"
     }
    ]
   },
@@ -572,257 +743,6 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-07T01:00:00Z",
-   "title": "Thai Prime Minister Anutin faces four-day no-confidence debate",
-   "why": "Thailand's opposition began a no-confidence debate on Monday against Prime Minister Anutin Charnvirakul and 17 ministers, accusing them of corruption and abuse of power, which the government denies. Members of parliament vote on each minister on Friday, 11 December.",
-   "matters": "The governing coalition holds 293 of 499 seats, so the government is expected to survive.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"
-    },
-    {
-     "name": "The Star",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/thai-pm-anutin-and-17-ministers-face-no-confidence-debate-from-dec-7"
-    },
-    {
-     "name": "The Nation Thailand",
-     "url": "https://nationthailand.com/news/politics/40074261"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-07T00:00:00Z",
-   "title": "World's top arms makers post record $766 billion in sales, SIPRI says",
-   "why": "The world's 100 biggest arms companies earned a record $766 billion from weapons and military services in 2025, up 7.7%, the Stockholm International Peace Research Institute (SIPRI) says. US military AI firms Anduril and Palantir joined the list for the first time, growing fastest.",
-   "matters": "SIPRI links the rise to the wars in Ukraine and the Middle East; European firms grew 13%.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261207-us-ai-giants-join-top-arms-makers-amid-record-sales-sipri"
-    },
-    {
-     "name": "SIPRI",
-     "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025"
-    },
-    {
-     "name": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/arms-makers-revenues-hit-record-766-billion-as-war-rearmament-and-ai-fuel-demand-sipri-says/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-07T00:00:00Z",
-   "title": "Malaysia sends about 1,450 more detained Myanmar nationals back home",
-   "why": "Malaysia began a second round of returns on Monday, putting about 1,450 Myanmar nationals held in immigration depots aboard Myanmar navy ships at Lumut naval base. The government says returns are voluntary; Human Rights Watch says some earlier returnees were not given a choice.",
-   "matters": "Myanmar has been in civil war since the 2021 military takeover; the UN and rights groups warn returnees may face danger.",
-   "sources": [
-    {
-     "name": "AFP (via France 24)",
-     "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round"
-    },
-    {
-     "name": "Reuters (via WTAQ)",
-     "url": "https://wtaq.com/2026/12/06/malaysia-sends-more-myanmar-nationals-home-as-rights-groups-question-deportations/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-06T22:00:00Z",
-   "title": "Judd Trump beats world champion Wu Yize to win UK Championship",
-   "why": "England's Judd Trump beat China's Wu Yize 10-6 in the UK Championship snooker final in York on Sunday, his third UK title after 2011 and 2024. Wu, the reigning world champion, is set to become world number one, AP and Sky Sports report.",
-   "sources": [
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/Sports/wireStory/judd-trump-wins-snookers-uk-championship-beating-world-138709560"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/more-sports/snooker/news/13620962/judd-trump-wins-third-uk-championship-title-as-he-holds-off-fightback-from-world-champion-wu-yize"
-    },
-    {
-     "name": "TNT Sports",
-     "url": "https://www.tntsports.co.uk/snooker/uk-championship/2026/uk-championship-final-live-judd-trump-and-wu-yize-chase-glory-in-50th-title-match-at-york-barbican_lci50032152/liveevent.shtml"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-06T21:00:00Z",
-   "title": "Palmeiras beat Grêmio 2-1 to win fifth Copa do Brasil",
-   "why": "Palmeiras won Brazil's national cup, the Copa do Brasil, on Sunday, beating Grêmio 2-1 in the capital, Brasília, in front of about 67,000 fans. Flaco López and Jhon Arias scored before half-time. It was the first single-match final in the competition's history.",
-   "matters": "It follows the São Paulo club's Copa Libertadores win, South America's top club title, last month.",
-   "sources": [
-    {
-     "name": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil"
-    },
-    {
-     "name": "CBF",
-     "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
-    },
-    {
-     "name": "Lance!",
-     "url": "https://www.lance.com.br/copa-do-brasil/ao-vivo-gremio-x-palmeiras-pela-final-da-copa-do-brasil.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-06T19:00:00Z",
-   "title": "Gambia's President Adama Barrow wins a third term",
-   "why": "Adama Barrow won the Gambia's presidential election with 39.3% of the vote, the electoral commission announced on Sunday. Ousainou Darboe of the United Democratic Party came second with 34.5%. About 69% of 1.15 million registered voters took part.",
-   "matters": "Barrow had promised a two-term limit, but constitutional reforms to bring one in failed in parliament in 2020 and 2025.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
-    },
-    {
-     "name": "Premium Times (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612070164.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-06T18:00:00Z",
-   "title": "Hunger Games prequel tops North American box office for third weekend",
-   "why": "\"The Hunger Games: Sunrise on the Reaping\" took about $22 million in the US and Canada this weekend, early estimates show, topping the chart for a third week. It has earned about $268 million there. \"Focker-In-Law\" was second with $9.1 million.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261206-hunger-games-prequel-tops-n-america-box-office-for-third-week-running"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/"
-    },
-    {
-     "name": "Screen Rant",
-     "url": "https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-violent-night-2/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-06T16:16:00Z",
-   "title": "Houthi drone hits Riyadh's Faisaliah Tower; Saudi officials report no injuries",
-   "why": "A drone hit the Faisaliah Tower, a landmark office and shopping tower in Saudi Arabia's capital, Riyadh, on Sunday, causing minor damage, Saudi civil defence says. Yemen's Houthis claimed the attack as a response to Saudi-led strikes on Sanaa. The coalition says it intercepted other drones.",
-   "matters": "It follows other Houthi attacks on Riyadh since fighting with the Saudi-backed Yemeni government resumed this year.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
-    },
-    {
-     "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-06T16:00:00Z",
-   "title": "Trump demands 'giant' rate cut days before an expected Fed rise",
-   "why": "US President Donald Trump called on Sunday for a \"giant\" interest rate cut. The Federal Reserve, led by Kevin Warsh, announces its decision on Wednesday, 9 December, and markets widely expect it to raise rates instead, with inflation well above its 2% target.",
-   "matters": "US interest rates affect borrowing costs, currencies and markets around the world.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
-    },
-    {
-     "name": "Semafor (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-calls-giant-rate-cut-223930241.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "serious": true,
-   "published": "2026-12-06T16:00:00Z",
-   "title": "10cc co-founder and music video pioneer Kevin Godley dies aged 81",
-   "why": "Kevin Godley, a founding member of the English band 10cc, died in Dublin on Saturday, 5 December, after a short illness, his friend and publicist Lynne Franks announced. He co-wrote hits including \"Rubber Bullets\" and later directed music videos for The Police and U2.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/entertainment/2026/1207/1601916-10cc-founding-member-kevin-godley-dies-aged-81/"
-    },
-    {
-     "name": "Classic Pop",
-     "url": "https://www.classicpopmag.com/news/kevin-godley-dies-aged-81/"
-    },
-    {
-     "name": "American Songwriter",
-     "url": "https://americansongwriter.com/10cc-founding-member-kevin-godley-who-went-on-to-direct-music-videos-for-paul-mccartney-and-u2-dead-at-81/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-06T15:00:00Z",
-   "title": "Verstappen wins F1 season finale in Abu Dhabi",
-   "why": "Max Verstappen of Red Bull won the Abu Dhabi Grand Prix on Sunday, his record sixth win at the Yas Marina circuit, finishing 1.672 seconds ahead of McLaren's Oscar Piastri. Mercedes' Kimi Antonelli, this year's world champion, was third.",
-   "matters": "It was Verstappen's last race with engineer Gianpiero Lambiase, who is moving to McLaren.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261206-tearful-verstappen-ends-season-with-record-sixth-win-at-abu-dhabi"
-    },
-    {
-     "name": "Formula 1",
-     "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-06T14:00:00Z",
-   "title": "Philippines protests to China after water cannon used on coast guard ship",
-   "why": "A Chinese coast guard vessel fired a water cannon at the Philippine ship BRP Teresa Magbanua on Saturday, over 100 nautical miles off Ilocos Norte province, Manila says. The Philippines filed a diplomatic protest on Sunday. China says its research ship was working in Chinese waters.",
-   "matters": "The encounter happened closer to the Philippine main islands than earlier clashes over disputed shoals and reefs.",
-   "sources": [
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/us-philippines-condemn-chinas-water-cannon-manila-coast-138711861"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1011763/china-blasts-water-cannon-at-brp-teresa-magbanua-off-ilocos-norte/story/"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/05/china-fires-water-cannon-at-philippine-coast-guard-ship/"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
@@ -882,13 +802,13 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-06T10:00:00Z",
-   "title": "WHO says fighting in eastern Congo is crippling Ebola response",
-   "why": "WHO chief Tedros Adhanom Ghebreyesus warned on Sunday that containing Ebola in the Democratic Republic of Congo will become \"nearly impossible\" if violence continues. Two drivers carrying supplies for the response were killed at a checkpoint. Government figures show more than 12,000 cases and 6,000 deaths.",
+   "title": "WHO warns Ebola cases will rise again as fighting hits eastern Congo",
+   "why": "WHO officials said on Monday that clashes in Congo's Ituri province, which blocked medical supplies for two weeks and shut 18 health facilities, will push Ebola cases up again. On Sunday WHO chief Tedros warned containment could become \"nearly impossible\". Official figures show over 12,000 cases and 6,000 deaths.",
    "matters": "It is Congo's worst Ebola outbreak, caused by the Bundibugyo strain, which has no approved vaccine or treatment.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
     },
     {
      "name": "Reuters (via KFGO)",
@@ -898,7 +818,8 @@
      "name": "The Brussels Times (Belga)",
      "url": "https://www.brusselstimes.com/news/2438383/ebola-outbreak-nearly-impossible-to-contain-in-dr-congo"
     }
-   ]
+   ],
+   "changed": "Updated: WHO now expects cases in Ituri province to rise again"
   },
   {
    "section": "world",
@@ -990,100 +911,6 @@
     {
      "name": "Premium Times",
      "url": "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-04T23:28:00Z",
-   "title": "Pakistan strikes Afghanistan over Reko Diq mine attack; accounts of deaths differ",
-   "why": "Pakistan says overnight air strikes on Tuesday in Afghanistan's Nimroz province killed more than three dozen militants linked to last week's attack on the Reko Diq mine, which officials say killed eight people. Afghan officials say a security post was hit, killing three guards and wounding four.",
-   "matters": "Pakistan blames India and Afghanistan's Taliban for the mine attack; both deny it. Neither side's figures can be independently checked.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
-    }
-   ],
-   "changed": "Updated: Pakistan carried out air strikes in Afghanistan it links to the mine attack"
-  },
-  {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: Gukesh won game 11 to cut the gap to one point",
-   "published": "2026-12-04T18:30:00Z",
-   "title": "Gukesh beats Sindarov to cut world chess final deficit to 6-5",
-   "why": "India's defending champion Gukesh Dommaraju won game 11 of the World Chess Championship in Geneva on Monday, beating Uzbekistan's Javokhir Sindarov in 68 moves with the black pieces. It was his first win of the match. Sindarov leads 6-5 with three games left; 7.5 points wins the title.",
-   "matters": "The match is open again, and Gukesh has the white pieces in two of the last three games.",
-   "sources": [
-    {
-     "name": "FIDE",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
-    },
-    {
-     "name": "The Peninsula",
-     "url": "https://thepeninsulaqatar.com/article/07/12/2026/gukesh-beats-sindarov-in-game-11-to-cut-world-championship-deficit-to-65"
-    },
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/sports/gukesh-beats-sindarov-for-the-first-time-in-world-championship-2026-at-geneva-enn26120800178"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: injuries rose to more than 115 as protests entered a seventh day",
-   "published": "2026-12-04T16:13:00Z",
-   "title": "Lebanon says over 115 soldiers and police hurt in Hezbollah protests",
-   "why": "Hezbollah supporters blocked roads across Beirut for a seventh day on Monday, including the airport road, which the army then reopened. Information Minister Paul Morcos says more than 115 soldiers and police have been injured. The government says it will not reverse its decisions.",
-   "matters": "The protests are over the government sending an explosives case against Hezbollah-linked suspects to Lebanon's highest criminal court.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/lebanon-government-stands-firm-as-hezbollah-supporters-block-roads-115-soldiers-injured-3015549"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/07/lebanon-military-injured-hezbollah-protests/5661796665017"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-04T06:45:00Z",
-   "title": "Indonesia airlifts thousands from Papua's Wamena after deadly riots",
-   "why": "Indonesia's air force says it has flown 3,664 people out of Wamena, in Indonesia's Papua region, after riots last week. Police say at least 62 people died across Papua, 39 of them in Wamena. The unrest followed false rumours that Papuan students had been killed on Sulawesi island.",
-   "matters": "Police say over 11,000 people were displaced; rights groups are calling for an independent investigation.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336"
-    },
-    {
-     "name": "AP (via WSB-TV)",
-     "url": "https://www.wsbtv.com/news/world/death-toll-rises-62/LQGMX5XSW43MJMSZFF6UAE5ONE/"
     }
    ]
   }
