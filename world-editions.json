@@ -9958,5 +9958,167 @@
         ]
       }
     ]
+  },
+  {
+    "id": "081",
+    "published": "2026-12-12",
+    "title": "Diana’s record-breaking dress, Mbappé’s night in London and a digital euro",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Switzerland gives its presidency to a new person every year – and on Wednesday 9 December its parliament chose Foreign Minister Ignazio Cassis to be the country’s president for 2027.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Switzerland is not run by one powerful leader but by a team of seven ministers called the Federal Council. Each year parliament picks one of the seven to be president for just one year, and the job usually passes in turn from one minister to the next. On Wednesday 9 December parliament chose Ignazio Cassis, the foreign minister, who won 155 of 201 votes and takes over on 1 January 2027. The role is mostly symbolic, and Cassis has done it once before, in 2022.",
+        "sources": [
+          [
+            "AFP (via France 24) · Cassis elected as Swiss president",
+            "https://www.france24.com/en/live-news/20261209-cassis-elected-as-swiss-president"
+          ],
+          [
+            "SWI swissinfo.ch · Ignazio Cassis elected as next Swiss president",
+            "https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"
+          ],
+          [
+            "Keystone-SDA (via Bluewin) · Cassis faces a presidential year marked by EU debates and national elections",
+            "https://www.bluewin.ch/en/news/cassis-faces-a-presidential-year-marked-by-eu-debates-and-national-elections-li.3704712"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three names from a big night of Champions League football on Wednesday 9 December. Find their partners.",
+        "pairs": [
+          [
+            "Real Madrid",
+            "Won 4-2 at Arsenal to become the first team sure of a place in the last 16"
+          ],
+          [
+            "Porto",
+            "Came from behind to beat Liverpool 2-1 at Anfield"
+          ],
+          [
+            "Kylian Mbappé",
+            "Scored twice, making it eight Champions League games in a row with a goal"
+          ]
+        ],
+        "why": "The pairs are: Real Madrid – won 4-2 at Arsenal and became the first team into the last 16; Porto – came from behind to win 2-1 at Liverpool; Kylian Mbappé – scored twice, his eighth Champions League game in a row with a goal. The Champions League is the top competition for Europe’s best club teams. Real Madrid were 3-1 up after only 19 minutes at Arsenal’s Emirates Stadium in London, with Mbappé scoring in the second minute and again in the 19th. They have now won all six of their games so far, which guarantees them a place among the last 16 teams. At Liverpool’s Anfield ground, Florian Wirtz put Liverpool ahead, but Porto scored twice, the winner coming just before the end.",
+        "sources": [
+          [
+            "AFP (via France 24) · Real Madrid down Arsenal to reach Champions League last 16, Liverpool beaten",
+            "https://www.france24.com/en/live-news/20261209-real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten"
+          ],
+          [
+            "Reuters (via bdnews24) · Mbappe double helps Real Madrid beat Arsenal and seal last-16 place",
+            "https://bdnews24.com/sport/eeaj4tiub7"
+          ],
+          [
+            "Al Jazeera · Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+            "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "Money that lives on your phone, issued by the European Central Bank",
+          "Meant to give Europeans an alternative to American payment firms such as Visa and Mastercard",
+          "A deal struck overnight in Brussels, with a test run planned for 2027"
+        ],
+        "options": [
+          "The euro is replaced by Bitcoin across Europe",
+          "EU lawmakers and governments agree the rules for a digital euro",
+          "Europe bans the use of cash in shops",
+          "Visa and Mastercard merge into one European company"
+        ],
+        "correct": 1,
+        "why": "It was: EU lawmakers and governments agreed the rules for a digital euro. In the early hours of Thursday 10 December, negotiators for the European Parliament and the EU’s member countries reached a deal on the law for this electronic version of the euro, which the European Central Bank would issue and people could use from a phone in shops, online or to pay each other. Basic use would be free, and there will be a limit on how much each person can hold, so that people do not empty their bank accounts into it. Cash is not being scrapped – the same deal says shops must, with few exceptions, keep accepting notes and coins. The deal still needs formal approval, and a test run is expected in 2027.",
+        "sources": [
+          [
+            "Reuters (via Yahoo Finance) · EU institutions agree on legal framework for digital euro",
+            "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html"
+          ],
+          [
+            "AFP (via France 24) · EU strikes deal on digital euro",
+            "https://www.france24.com/en/live-news/20261210-eu-strikes-deal-on-digital-euro"
+          ],
+          [
+            "ANSA · Accordo tra Parlamento Europeo e Consiglio Ue, ok all’euro digitale",
+            "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Wednesday 9 December Princess Diana’s famous “revenge dress” became the most expensive dress ever sold at auction. Put these in order, earliest first.",
+        "items": [
+          "Diana’s “revenge dress” sells in New York and sets a new world record",
+          "Marilyn Monroe sings “Happy Birthday, Mr President” to John F. Kennedy in a sparkly dress",
+          "Princess Diana wears a short black dress to a gala in London",
+          "Marilyn Monroe’s birthday dress sells for a record $4.8 million"
+        ],
+        "correctOrder": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "The right order is: Marilyn Monroe sings to President Kennedy (May 1962), Diana wears the black dress (June 1994), Monroe’s dress sells for a record $4.8 million (November 2016), and Diana’s dress breaks that record (Wednesday 9 December 2026). Diana wore the off-the-shoulder dress, by the designer Christina Stambolian, to a gala at London’s Serpentine Gallery on the same evening that Prince Charles, now King Charles, admitted on television that he had been unfaithful – which is why it became known as the “revenge dress”. At the Sotheby’s auction in New York the winning bid was about $5.8 million, about 19 times the top estimate, and an unnamed institution bought it. That beat the record set by Monroe’s dress as the most expensive dress ever sold at auction.",
+        "sources": [
+          [
+            "CNBC · Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe’s dress auction record",
+            "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
+          ],
+          [
+            "AFP (via ABC News Australia) · Diana’s ‘revenge dress’ sells for record at auction in New York",
+            "https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126"
+          ],
+          [
+            "New York Daily News (via Yahoo) · Princess Diana’s revenge dress auctions for record-breaking $5.8 million",
+            "https://www.yahoo.com/entertainment/celebrity/fashion/articles/princess-diana-revenge-dress-auctions-203100057.html"
+          ],
+          [
+            "AP (via PBS NewsHour, 2016) · Marilyn Monroe birthday dress fetches $4.8 million at auction",
+            "https://www.pbs.org/newshour/nation/marilyn-monroe-birthday-dress-fetches-4-8-million-auction"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Wednesday 9 December the US central bank, the Federal Reserve, made its last decision of the year on interest rates. President Trump had been loudly calling for lower rates. What did the Fed do?",
+        "options": [
+          "It cut rates to their lowest level in ten years",
+          "It kept rates exactly the same",
+          "It raised rates, for the second time this year",
+          "It handed the decision over to the White House"
+        ],
+        "correct": 2,
+        "why": "It raised rates, for the second time this year. The Federal Reserve (the “Fed”) sets the basic cost of borrowing money in the United States. It lifted its key rate by a quarter of a percentage point, to a range of 4 to 4.25 percent, after a first rise in September. Prices in the US have been rising by almost 4 percent a year, about double the Fed’s 2 percent target, and making borrowing dearer is the usual way to cool prices down. The Fed, now led by Kevin Warsh, decides independently of the government, and all its policymakers voted for the rise even though President Trump wanted cuts.",
+        "sources": [
+          [
+            "Al Jazeera · US Federal Reserve raises interest rates in final meeting of the year",
+            "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+          ],
+          [
+            "CNBC · 5 takeaways from the Fed rate hike and Kevin Warsh’s news conference",
+            "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+          ],
+          [
+            "Deseret News · Fed officials ignore Trump pleas, bump rates again in face of dogged inflation",
+            "https://www.deseret.com/business/2026/12/09/donald-trump-federal-reserve-interest-rates-increase-inflation-kevin-warsh/"
+          ]
+        ]
+      }
+    ]
   }
 ]
