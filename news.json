@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-10T07:41:36Z",
+ "updated": "2026-12-10T13:43:35Z",
  "items": [
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "published": "2026-12-10T10:00:00Z",
+   "title": "Israel's parliament votes today on Eisenkot government to replace Netanyahu",
+   "why": "Israel's 120-seat Knesset meets at 15:30 GMT on Thursday to vote on a government led by former army chief Gadi Eisenkot. He needs more votes for than against, not a majority. Caretaker prime minister Benjamin Netanyahu, Israel's longest-serving leader, has urged supporters to oppose it.",
+   "matters": "If it passes, Eisenkot and his ministers are expected to be sworn in shortly afterwards, ending Netanyahu's time in office.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-10T09:00:00Z",
+   "title": "Putin says taking all of Ukraine's Donetsk region is 'inevitable'",
+   "why": "At his annual year-end news conference in Moscow on Thursday, Russian President Vladimir Putin said Ukraine still holds about 8% of Donetsk, gave no timeline for ending the war, and said Russia would strengthen its forces in Kaliningrad. He also claimed Russia's tactical nuclear arsenal far exceeds NATO's.",
+   "matters": "Ukraine's President Zelensky has ruled out giving up the Donbas, and US-led peace talks remain stuck.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+    },
+    {
+     "name": "RTÉ (AFP/Reuters)",
+     "url": "https://www.rte.ie/news/world/2026/1210/1602432-vladimir-putin-speech/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-10T08:00:00Z",
+   "title": "South Korea's parliament impeaches its chief justice for the first time",
+   "why": "South Korea's National Assembly voted 169 to 4 on Thursday to impeach Supreme Court Chief Justice Jo Hee-de, with the opposition People Power Party boycotting the vote. The ruling Democratic Party accuses him of failing to protect judicial independence; Jo says the charges are unjust.",
+   "matters": "Jo is suspended while the Constitutional Court decides, within 180 days, whether to remove him.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"
+    },
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10966022"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/supreme-court-chief-justice-jo-heede-impeached-in-historic-first/13017697"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-10T07:00:00Z",
+   "title": "North Korea fires ballistic missiles for a second day running",
+   "why": "North Korea fired several short-range ballistic missiles from near Pyongyang towards the sea off its east coast on Thursday, South Korea's military says. At least one flew more than 900 km. Seoul held an emergency security meeting and urged the North to stop.",
+   "matters": "Analysts say the launches may be aimed at drawing attention before Trump meets China's Xi Jinping at the G20 in Miami.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261210-north-korea-fires-ballistic-missiles-for-second-straight-day-seoul"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+    },
+    {
+     "name": "NBC News (Reuters)",
+     "url": "https://www.nbcnews.com/world/asia/north-korea-fires-short-range-ballistic-missiles-second-straight-day-rcna613859"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-10T06:00:00Z",
+   "title": "November was first month on record over 2C above pre-industrial levels",
+   "why": "The EU's Copernicus climate service says November 2026 was 2.05C warmer than pre-industrial times, the warmest November on record. It says a record El Niño contributed. Scientists stress one month does not mean the Paris Agreement's long-term limits have been crossed.",
+   "matters": "Copernicus says there is a more than 70% chance 2026 will match or beat 2024 as the warmest year.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1210/1602380-global-temperatures/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-hottest-november-on-record-affects-one-billion-people"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-10T04:30:00Z",
@@ -172,7 +279,6 @@
   },
   {
    "section": "money",
-   "lead": true,
    "published": "2026-12-09T19:00:00Z",
    "title": "US Federal Reserve raises interest rates despite Trump's calls for cuts",
    "why": "The US Federal Reserve raised its main interest rate by a quarter point to 4-4.25% on Wednesday, its second rise this year. All 12 voting members backed it. The Fed says inflation \"remains elevated\", and most officials expect at least two more rises in 2027.",
@@ -596,22 +702,23 @@
    "developing": true,
    "published": "2026-12-08T22:20:00Z",
    "title": "Houthi strike hits Riyadh's Kingdom Tower, wounding 13, Saudi officials say",
-   "why": "A projectile hit the lower part of the 99-storey Kingdom Tower in Saudi Arabia's capital, Riyadh, early on Wednesday. Saudi civil defence says 13 people were hurt: seven Saudis and six foreign residents. Yemen's Houthis said they targeted the tower after warning people to leave.",
+   "why": "A projectile hit the 99-storey Kingdom Tower in Saudi Arabia's capital, Riyadh, on Wednesday, wounding 13 people, Saudi civil defence says. Yemen's government says 133 air strikes then hit Houthi targets in Sanaa within 24 hours; the Houthis say Saudi forces carried out 68 strikes across nine provinces.",
    "matters": "Houthi attacks on Saudi cities have grown since a truce in Yemen's war collapsed in July.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261209-houthis-hit-saudi-landmark-after-warning"
     },
     {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
-    },
-    {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422"
     }
-   ]
+   ],
+   "changed": "Updated: Saudi-led air strikes on Yemen's capital, Sanaa, have intensified"
   },
   {
    "section": "sport",
@@ -747,28 +854,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-08T16:49:00Z",
-   "title": "Hezbollah supporters block Beirut roads over explosives case",
-   "why": "Hezbollah supporters blocked major Beirut roads, including the airport road, with burning tyres on Wednesday, after clashing with police near government headquarters on Tuesday night. The army says three soldiers were hurt when a car hit military vehicles. President Joseph Aoun has sent the explosives case to a top court.",
+   "title": "Hezbollah protests force Lebanon to postpone cabinet meeting",
+   "why": "Hezbollah supporters blocked roads near government headquarters in Beirut on Thursday, forcing Prime Minister Nawaf Salam to postpone a cabinet session, AFP reports. They oppose sending an explosives case to Lebanon's top court. AFP says 115 security personnel have been hurt in ten days of protests.",
    "matters": "The government wants the state alone to hold weapons; Hezbollah says the seized explosives were meant for fighting Israel.",
    "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
     },
     {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-across-beirut-as-lebanon-president-vows-to-press-explosives-case-3015736"
-    },
-    {
      "name": "Xinhua",
      "url": "https://english.news.cn/20261209/faa96be36cc14f48bfd4457b0f7e07a3/c.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
     }
    ],
-   "changed": "Updated: supporters blocked major Beirut roads, including the airport road"
+   "changed": "Updated: Thursday's protests forced the cabinet meeting to be postponed"
   },
   {
    "section": "world",
@@ -788,27 +895,6 @@
     {
      "name": "Voice of Nigeria",
      "url": "https://von.gov.ng/president-tinubu-signs-state-police-bill-into-law/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-08T13:19:00Z",
-   "title": "Ocasio-Cortez to run for the US Senate seat Schumer is leaving",
-   "why": "New York congresswoman Alexandria Ocasio-Cortez said in a video on Tuesday that she will run in 2028 for the Senate seat held by Democratic leader Chuck Schumer, who announced on Sunday he will not seek re-election. She plans a formal campaign launch in the new year.",
-   "matters": "She had been widely seen as a possible 2028 presidential candidate; her choice reshapes the Democratic field.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news"
-    },
-    {
-     "name": "Dawn (Reuters)",
-     "url": "https://www.dawn.com/news/2049886/progressive-democrat-alexandria-ocasio-cortez-launches-bid-to-succeed-chuck-schumer-in-us-senate"
     }
    ]
   },
@@ -879,100 +965,6 @@
    "developing": true,
    "matters": "Trump has said a shutdown would mean moving US troops from Asia, Europe and Africa and ending aid to Ukraine.",
    "changed": "Updated: the House passed a stopgap bill; the Senate has yet to act"
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the death toll rose to five; 692 people are isolated or quarantined",
-   "published": "2026-12-06T12:00:00Z",
-   "title": "Nipah virus outbreak kills five in India's Telangana; hundreds isolated",
-   "why": "Telangana's first statewide health bulletin on Wednesday listed five Nipah deaths, three in Jagtial district and two in Karimnagar, with one patient being treated. 294 people are isolated in hospital and 398 are quarantined at home. Officials suspect contaminated palm toddy drunk at a gathering last month.",
-   "matters": "Nipah has no approved vaccine or treatment, and WHO says it kills 40 to 75% of those infected.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
-    },
-    {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/nipah-death-toll-rises-to-five"
-    },
-    {
-     "name": "Nation Press (IANS)",
-     "url": "https://www.nationpress.com/national/nipah-kills-5-in-telangana-294-isolated"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-06T12:00:00Z",
-   "title": "Dozens reported killed in fighting for Somalia's southwestern city of Baidoa",
-   "why": "Government troops and fighters loyal to Abdiaziz Laftagareen, a former regional president, fought in Baidoa on Sunday and Monday. Residents told Reuters at least 40 were killed; an army officer told AP nearly 80 soldiers died. The defence ministry says more than 100 militants were killed.",
-   "matters": "Baidoa is a major aid hub sheltering hundreds of thousands of people displaced by conflict and drought.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
-    },
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/80-soldiers-killed-somalia-clashes-enter-day-138721030"
-    },
-    {
-     "name": "Reuters (via Arab News)",
-     "url": "https://www.arabnews.com/middle-east/fighting-in-southern-somali-city-of-baidoa-kills-at-least-40-residents-say-3015520"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-06T10:00:00Z",
-   "title": "WHO seeks six-month truce in eastern Congo to fight Ebola",
-   "why": "WHO chief Tedros Adhanom Ghebreyesus on Wednesday asked the UN Security Council to demand truces of at least six months in eastern DR Congo. He said Ebola is still spreading in the four provinces with fighting. The UN reports over 12,700 confirmed cases and 6,300 deaths since May.",
-   "matters": "Tedros says insecurity, not money or vaccines, is the biggest obstacle; WHO has verified 119 attacks on health workers and facilities.",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168970"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
-    },
-    {
-     "name": "AP (via CTV News)",
-     "url": "https://www.ctvnews.ca/health/article/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/"
-    }
-   ],
-   "changed": "Updated: the WHO chief asked the UN Security Council for a six-month truce"
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: UTJ signed a coalition deal; the vote is now set for 5:30pm",
-   "published": "2026-12-06T08:00:00Z",
-   "title": "Eisenkot signs deal with ultra-Orthodox party before Israel's confidence vote",
-   "why": "Gadi Eisenkot's Yashar party signed a coalition deal on Wednesday with the ultra-Orthodox United Torah Judaism (UTJ), which had threatened to vote against him. The Knesset votes on his government at 5:30pm (15:30 GMT) on Thursday. Two UTJ members did not sign, Israeli media report.",
-   "matters": "If the vote passes, Benjamin Netanyahu's time as prime minister ends; until then he stays as caretaker.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-israeli-parliament-to-vote-thursday-on-eisenkot-govt-to-end-netanyahu-reign"
-    }
-   ]
   }
  ]
 }
