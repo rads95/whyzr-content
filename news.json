@@ -1,6 +1,269 @@
 {
- "updated": "2026-12-09T13:43:30Z",
+ "updated": "2026-12-10T01:47:06Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-09T22:00:00Z",
+   "title": "Mbappé scores twice as Real Madrid beat Arsenal 4-2 in London",
+   "why": "Kylian Mbappé scored twice, and Yan Diomande and Jude Bellingham added goals, as Real Madrid won 4-2 at Arsenal's Emirates Stadium in the Champions League on Wednesday. Real top the league phase with six wins from six; Arsenal dropped to ninth.",
+   "matters": "Only the top eight go straight to the last 16; Arsenal have two league games left.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-mbapp%C3%A9-sparkles-as-real-destroy-arsenal-in-champions-league"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-09T20:30:00Z",
+   "title": "Drone attack in Colombia kills one; president says he was the target",
+   "why": "Colombian President Abelardo de la Espriella said a drone was aimed at his helicopter as he landed in Pasto, in southern Nariño, on Wednesday. It missed and crashed a few blocks away, killing a woman and critically injuring another person. Citing early reports, he blamed a FARC dissident group.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://infobae.com/colombia/2026/12/09/presidente-abelardo-de-la-espriella-denuncio-un-atentado-con-dron-a-su-llegada-en-helicoptero-a-pasto-no-me-van-a-atemorizar"
+    },
+    {
+     "name": "Semana",
+     "url": "https://semana.com/nacion/articulo/de-la-espriella-confirma-intento-de-atentado-en-su-contra-en-pasto-nos-enviaron-un-dron-que-no-impacto/202656"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-09T19:45:00Z",
+   "title": "French Auschwitz survivor Ginette Kolinka dies aged 101",
+   "why": "Ginette Kolinka, one of France's best-known Holocaust survivors, has died aged 101, President Emmanuel Macron announced on Wednesday. Deported to Auschwitz-Birkenau in 1944, where her father and 12-year-old brother were killed, she spent more than 20 years telling schoolchildren her story.",
+   "matters": "Her message to young people was a warning against hatred, which she called the first step towards Auschwitz.",
+   "sources": [
+    {
+     "name": "AP (via OPB)",
+     "url": "https://www.opb.org/article/2026/12/09/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "lead": true,
+   "published": "2026-12-09T19:00:00Z",
+   "title": "US Federal Reserve raises interest rates despite Trump's calls for cuts",
+   "why": "The US Federal Reserve raised its main interest rate by a quarter point to 4-4.25% on Wednesday, its second rise this year. All 12 voting members backed it. The Fed says inflation \"remains elevated\", and most officials expect at least two more rises in 2027.",
+   "matters": "US rates affect borrowing costs and markets worldwide; President Trump says rates should be lowered, not raised.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-09T17:00:00Z",
+   "title": "Dengue cases up 40% in Andean countries despite fall across the Americas",
+   "why": "The Pan American Health Organization said on Wednesday that dengue cases in the Andean region are up about 40% on last year, with big rises in Peru and Ecuador. Across the Americas, 2.1 million suspected cases are down 52%, with 767 deaths reported.",
+   "matters": "With the warm season and a strong El Niño ahead, PAHO's director says \"we have to prepare for the worst\".",
+   "sources": [
+    {
+     "name": "PAHO",
+     "url": "https://www.paho.org/en/news/9-12-2026-paho-warns-dengue-risk-persists-despite-decline-cases-urges-preparedness-potential"
+    },
+    {
+     "name": "Reuters (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/science/articles/dengue-cases-surge-andes-el-211421979.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-09T16:15:00Z",
+   "title": "Princess Diana's 'revenge dress' sells for record $7.2 million",
+   "why": "The black silk dress Princess Diana wore in June 1994, on the night Prince Charles admitted infidelity in a TV interview, sold at Sotheby's in New York on Wednesday for $5.8 million, or about $7.2 million with fees. It had been estimated at $150,000 to $300,000.",
+   "matters": "Sotheby's calls it a world auction record for any fashion garment; the buyer is an unnamed institution.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-diana-s-revenge-dress-up-for-auction-in-new-york"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million"
+    },
+    {
+     "name": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/article/princess-dianas-revenge-dress-sells-for-58-million-at-auction-163110061.html"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-09T15:30:00Z",
+   "title": "Denmark's Christian Eriksen retires from football at 34",
+   "why": "Christian Eriksen, who suffered a cardiac arrest on the pitch at Euro 2020 and collapsed again in June, announced his retirement on Wednesday in an Instagram video. He said it was \"entirely my own decision\". He retires as Denmark's most-capped men's player, with 151 caps.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-denmark-s-eriksen-who-suffered-cardiac-arrest-on-pitch-retires"
+    },
+    {
+     "name": "Irish Examiner",
+     "url": "https://www.irishexaminer.com/sport/soccer/arid-41948383.html"
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/christian-eriksen-retires-six-months-155603508.html"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-09T15:30:00Z",
+   "title": "EU proposes ending caged hen farming and the killing of male chicks",
+   "why": "The European Commission proposed on Wednesday to ban cages for laying hens and other poultry, giving farmers 12 years to comply, and to end the culling of newly hatched male chicks. It also asked fur farmers to close voluntarily. Parliament and member states must still approve.",
+   "matters": "Over 143 million EU laying hens are still caged, AFP reports; animal welfare groups say 12 years is too long.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-eu-to-ban-cage-farming-for-hens-culling-of-chicks"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
+    },
+    {
+     "name": "Eunews",
+     "url": "https://www.eunews.it/en/2026/12/09/an-end-to-cages-and-a-ban-on-fur-by-2033-the-eu-commissions-breakthrough-on-animal-welfare/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-09T15:00:00Z",
+   "title": "US Supreme Court revives privacy case under 1988 video-rental law",
+   "why": "The US Supreme Court ruled 9-0 on Wednesday that a subscriber to a Paramount-owned sports newsletter can sue under the 1988 Video Privacy Protection Act. He says the 247Sports site shared his video-viewing data with Facebook without consent. Paramount can still raise other defences.",
+   "matters": "The ruling could affect websites and advertisers that share viewers' data through tracking tools.",
+   "sources": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/09/supreme-court-revives-lawsuit-over-video-privacy-law/7321796854547"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-top-us-court-applies-1980s-video-rental-privacy-law-to-digital-age"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-09T14:00:00Z",
+   "title": "Volkswagen offers staff up to €50,000 extra to leave quickly",
+   "why": "German carmaker Volkswagen said on Wednesday it will pay a \"sprint bonus\" of up to €50,000 before tax to non-production staff who agree to leave by 28 February 2027, falling to €25,000 after that. It plans to book €3.5 billion in job-cut costs this year.",
+   "matters": "VW is cutting costs in Germany amid Chinese competition, high energy costs and the shift to electric cars.",
+   "sources": [
+    {
+     "name": "Volkswagen Group",
+     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-volkswagen-offers-50-000-euro-bonuses-to-step-up-layoffs"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-09T13:00:00Z",
+   "title": "Storm kills at least 11 in Paraguay, cutting power across capital",
+   "why": "A violent overnight storm hit Paraguay's capital, Asunción, and nearby regions, killing at least 11 people, the fire service says. About 80% of homes in the Asunción area lost power and over 800,000 people lost drinking water. President Pedro Alliana declared a 30-day emergency.",
+   "matters": "Forecasters expect more rain this week, linked to a strong El Niño weather pattern.",
+   "sources": [
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-09-at-least-11-dead-and-widespread-power-outages-after-storms-in-paraguay/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-violent-storm-with-powerful-winds-kills-11-in-paraguay"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-09T12:50:00Z",
+   "title": "Ukrainian strike on Russian port city of Taganrog kills eight, governor says",
+   "why": "A Ukrainian missile and drone attack on Taganrog in southern Russia on Wednesday killed eight people and injured at least 77, regional governor Yuri Slyusar said. He said apartment buildings, part of a college and a factory were damaged. Ukraine has not commented.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261209-ukrainian-air-strike-hits-russian-port-city-of-taganrog-local-governor-says"
+    },
+    {
+     "name": "Reuters (via Yahoo News)",
+     "url": "https://uk.news.yahoo.com/eight-killed-ukrainian-attack-russias-175443366.html"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-09T10:55:00Z",
@@ -24,6 +287,26 @@
   },
   {
    "section": "curious",
+   "published": "2026-12-09T10:00:00Z",
+   "title": "Squirrel leaping at a young owl wins Comedy Wildlife Photo Awards",
+   "why": "US photographer Kevin Lohman won the 2026 Nikon Comedy Wildlife Awards with \"Are You Kidding Me!\", showing a squirrel lunging at a young great horned owl in a park in Santa Cruz, California. The contest drew more than 10,000 entries from 112 countries.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818"
+    },
+    {
+     "name": "Digital Camera World",
+     "url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/are-you-kidding-me-says-owl-as-small-but-mighty-squirrel-lunges-toward-it-the-photo-is-now-the-winner-of-the-nikon-comedy-wildlife-awards-2026"
+    },
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/nikon-comedy-photography-wilflife-awards-2026-5HjdpD6_2/"
+    }
+   ]
+  },
+  {
+   "section": "curious",
    "published": "2026-12-09T09:59:00Z",
    "title": "Trained elephants join hunt for tiger that escaped zoo in India",
    "why": "Two trained elephants joined the search on Wednesday for T37, a male tiger that escaped its enclosure at Arignar Anna Zoological Park near Chennai, India, on Saturday. Officials say the injured tiger is hiding in dense vegetation inside the zoo grounds and have used drones, camera traps and cages.",
@@ -40,6 +323,27 @@
     {
      "name": "Deccan Chronicle",
      "url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/vandalur-zoo-release-footage-of-tiger-inside-rescue-centre-area-2011559"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-09T08:00:00Z",
+   "title": "Iran shuts government offices nationwide to save fuel amid gas shortages",
+   "why": "Iran closed government offices and public facilities on Wednesday, declaring a public holiday to save fuel, and moved schools and universities online. Government spokeswoman Fatemeh Mohajerani also cited the spread of flu. Officials warn of daily gas shortfalls of 250 to 300 million cubic metres.",
+   "matters": "US officials credit American sanctions and a naval blockade; Iranian officials have also pointed to war damage.",
+   "sources": [
+    {
+     "name": "RTÉ (AFP/Reuters)",
+     "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
     }
    ]
   },
@@ -162,7 +466,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "serious": true,
    "developing": true,
    "published": "2026-12-08T22:20:00Z",
@@ -477,326 +780,49 @@
    ]
   },
   {
-   "section": "tech",
-   "published": "2026-12-08T00:30:00Z",
-   "title": "New York Times sues SpaceX's AI unit over training Grok",
-   "why": "The New York Times sued SpaceXSI, the AI arm of Elon Musk's SpaceX, in a San Francisco federal court on Monday. It says the Grok chatbot was trained on millions of its articles without permission and can repeat them word for word. It seeks billions of dollars.",
-   "matters": "It is one of a growing number of news publishers' lawsuits against AI companies; SpaceXSI had not commented.",
-   "sources": [
-    {
-     "name": "Reuters (via Investing.com)",
-     "url": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/US/2026/12/08/NYT-sues-SpaceXSI-over-copyright/5881796728809/"
-    },
-    {
-     "name": "The Telegraph (via Yahoo)",
-     "url": "https://www.yahoo.com/news/us/articles/york-times-sues-elon-musk-100016444.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-08T00:30:00Z",
-   "title": "Australian business conditions slump to weakest since 2009, NAB survey says",
-   "why": "Business conditions in National Australia Bank's monthly survey fell 9 points to -11 in November, the weakest reading since 2009 outside the pandemic, as profits dropped. Confidence fell to -19. NAB said \"signals are flashing that we may be entering an economic downturn\".",
-   "matters": "Australian interest rates are at an 18-year high of 4.85% after five rises this year.",
-   "sources": [
-    {
-     "name": "NAB",
-     "url": "https://www.nab.com.au/news/economy-markets/nab-monthly-business-survey--business-conditions-hit-new-low-in-"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-07T23:47:00Z",
-   "title": "UK sets 26 May 2027 start for under-16 social media ban",
-   "why": "The UK government says under-16s will no longer be able to hold accounts on services such as TikTok, Instagram, YouTube and Snapchat from 26 May 2027. Platforms must use strict age checks or face fines of up to 10% of global turnover. Messaging, games and audio streaming are exempt.",
-   "matters": "The UK follows Australia, which banned under-16s from social media in December 2025; Ofcom will publish the final list on 7 May.",
+   "section": "world",
+   "published": "2026-12-07T18:00:00Z",
+   "title": "US House passes stopgap funding bill as shutdown deadline nears",
+   "why": "The US House of Representatives voted 344-74 on Wednesday to keep the government funded until 19 March. The Senate must still act before funding runs out at the end of Friday; a separate Senate Republican package failed a procedural vote, 45-50.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/uk-under-16-social-media-ban-2027"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "developing": true,
-   "published": "2026-12-07T21:52:00Z",
-   "title": "Nvidia shares fall again after delayed filing flags control weaknesses",
-   "why": "Nvidia shares fell 5.7% on Monday, dragging chip stocks down, after the US chipmaker delayed its quarterly report. In a filing, it said its financial controls had 'material weaknesses' linked to a board inquiry into chief executive Jensen Huang's undisclosed relationships.",
-   "matters": "Nvidia says it plans to file the delayed report within the five-day extension; the US chip stock index fell almost 4%.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
-    },
-    {
-     "name": "City AM",
-     "url": "https://cityam.com/nvidia-shares-slide-as-huang-scandal-delays-quarterly-financial-filing"
-    },
-    {
-     "name": "US SEC (Nvidia filing)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-07T21:00:00Z",
-   "title": "New York Times buys film fan site Letterboxd for $330 million",
-   "why": "The New York Times Company said on Monday it will buy Letterboxd, a film-logging and review platform based in Auckland, New Zealand, for $330 million in cash. Letterboxd has 35 million members and will keep running as a standalone service. The deal should close in early 2027.",
-   "matters": "It is the Times's biggest purchase since it bought the sports site The Athletic in 2022.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261208-new-york-times-acquires-letterboxd-for-330-million"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
     },
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/media/new-york-company-acquire-letterboxd-rcna613269"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-letterboxd-acquisition-330-million/"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-07T20:00:00Z",
-   "title": "Michael Jackson's Thriller jacket sells for $13.3 million in Abu Dhabi",
-   "why": "The red leather jacket Michael Jackson wore in the 1983 Thriller video sold for about $13.3 million at a Julien's Auctions sale in Abu Dhabi on Monday. The buyer was not named. The same jacket sold for $1.8 million in 2011.",
-   "matters": "Reports call it the most expensive music-video garment ever sold at auction.",
-   "sources": [
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/michael-jacksons-thriller-jacket-sells-for-13-million-at-record-shattering-abu-dhabi-auction-1.500775072"
-    },
-    {
-     "name": "The Nation (Pakistan)",
-     "url": "https://www.nation.com.pk/08-Dec-2026/michael-jackson-s-iconic-thriller-jacket-sells-dollar-13-3m-smashing-auction-record"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-07T19:30:00Z",
-   "title": "South Africa complete 3-0 one-day series sweep of Bangladesh",
-   "why": "South Africa beat Bangladesh by three wickets at Newlands in Cape Town on Monday, chasing 272 with 12 balls left for a 3-0 one-day international series win. Sinethemba Qeshile made 90 and Tristan Stubbs 56, after Mohammad Naim's maiden century for Bangladesh.",
-   "matters": "It was the highest successful run chase at Newlands, Reuters reports.",
-   "sources": [
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/sport/2026-12-07-qeshile-stubbs-steer-south-africa-to-odi-series-sweep-against-bangladesh/"
-    },
-    {
-     "name": "SuperSport",
-     "url": "https://supersport.com/cricket/news/14671969-15ea-48df-9368-a4ea9d134f54/proteas-seal-bangladesh-whitewash-in-thriller"
-    },
-    {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/sports/cricket/south-africa-vs-bangladesh-3rd-odi-live-score-cricket-proteas-scorecard-wickets-updates-commentary"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-07T19:00:00Z",
-   "title": "US jury convicts baseball pitcher Emmanuel Clase in pitch-rigging betting case",
-   "why": "A federal jury in Brooklyn, New York, on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty on all four counts of rigging pitches so gamblers could win bets. Teammate Luis Ortiz was convicted of money-laundering conspiracy and cleared of the other charges. Sentencing has not been scheduled.",
-   "matters": "Clase faces up to 65 years in prison; Major League Baseball could add its own bans.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/cleveland-guardians-pitcher-emmanuel-clase-found-guilty-rigging/story?id=138728717"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-07T18:00:00Z",
-   "title": "Trump says shutdown would force US troop moves and end Ukraine aid",
-   "why": "US President Donald Trump wrote on Monday that if Democrats force a government shutdown, troops would be moved from Asia, Europe and Africa, and foreign aid, including to Ukraine, would stop. Federal funding runs out on Friday, 11 December. Democrats reportedly want limits on Iran war spending.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://tribuneindia.com/news/usa-news/trump-threatens-to-pull-us-troops-from-asia-europe-africa-halt-foreign-aid-including-to-ukraine-if-democrats-force-shutdown"
+     "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
     }
    ],
-   "developing": true
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-07T18:00:00Z",
-   "title": "Gaza authorities declare over 1,000 displacement camps disaster areas after storms",
-   "why": "Local authorities in Gaza say rain and wind in recent days flooded or damaged about 103,600 tents, affecting more than 220,000 people, and have declared over 1,000 displacement sites disaster areas. Israel's COGAT agency says it has let in more than 114,000 tents and 9,700 truckloads of winter supplies.",
-   "matters": "Most of Gaza's two million people live in tents or damaged buildings; aid groups warn of spreading disease.",
-   "sources": [
-    {
-     "name": "NBC News (Reuters)",
-     "url": "https://www.nbcnews.com/world/middle-east/torrential-rain-damages-100000-tents-worsening-conditions-gazas-displa-rcna613284"
-    },
-    {
-     "name": "The Guardian (via AOL)",
-     "url": "https://www.aol.co.uk/articles/severe-weather-gaza-damages-more-180721000.html"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gaza-displacement-camps-declared-disaster-zones-after-repeated-flooding/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-07T15:24:00Z",
-   "title": "Nolan's The Odyssey leads Golden Globe nominations with nine",
-   "why": "Christopher Nolan's The Odyssey received nine Golden Globe nominations on Monday, including best drama and best actor for Matt Damon. Spain's La Bola Negra and Olivia Wilde's The Invite got seven each. Netflix's Beef leads television with five. The awards are on 10 January in Los Angeles.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/culture/20261207-the-odyssey-the-invite-and-la-bola-negra-dominate-golden-globes-nominations"
-    },
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/odyssey-leads-golden-globe-nominations-160325232.html"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-08/golden-globes-nominees-announced-the-odyssey/107462440"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-07T15:00:00Z",
-   "title": "Meta launches its Muse AI agent across the European Union",
-   "why": "Meta made its Muse personal AI agent available to adults across the EU on Monday, two weeks after its UK launch. Muse can send emails, book travel and fill in forms; it is free, with paid plans for heavier use.",
-   "matters": "Meta says chats are kept away from its advertising systems; users can choose whether chats help train its AI.",
-   "sources": [
-    {
-     "name": "Reuters (via Euronext)",
-     "url": "https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch"
-    },
-    {
-     "name": "Trending Topics",
-     "url": "https://www.trendingtopics.eu/meta-muse-europe-ai-training/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-07T13:44:00Z",
-   "title": "Mexico raises its minimum wage by 10.5% for 2027",
-   "why": "President Claudia Sheinbaum announced on Monday that Mexico's general minimum wage will rise 10.5% from 1 January, to 348.12 pesos a day, or about 10,589 pesos (roughly $534) a month. In the northern border zone it rises 5%.",
-   "matters": "The government says the minimum wage has risen 173% in real terms since 2018; some experts warn of higher prices.",
-   "sources": [
-    {
-     "name": "El Universal",
-     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-anuncia-aumento-al-salario-minimo-de-2027-destaca-incremento-de-105/"
-    },
-    {
-     "name": "Expansión",
-     "url": "https://politica.expansion.mx/mexico/2026/12/07/salario-minimo-2027-aumenta-10-5"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027"
-    }
-   ]
-  },
-  {
-   "section": "tech",
    "developing": true,
-   "published": "2026-12-07T02:00:00Z",
-   "title": "Cyberattack halts LG Energy Solution battery plants worldwide",
-   "why": "South Korean battery maker LG Energy Solution stopped production at all 15 of its factories worldwide after detecting a cyberattack early on Sunday, 6 December. By Monday afternoon, seven plants had restarted after system checks; the rest will reopen in stages, the company says.",
-   "matters": "The company supplies batteries to carmakers including Tesla, General Motors and Hyundai; South Korea's science ministry is investigating.",
-   "sources": [
-    {
-     "name": "AP (via KSL)",
-     "url": "https://www.ksl.com/article/51650257/south-korean-battery-maker-lg-energy-solution-halts-global-production-following-a-cyberattack"
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
-    }
-   ]
+   "matters": "Trump has said a shutdown would mean moving US troops from Asia, Europe and Africa and ending aid to Ukraine.",
+   "changed": "Updated: the House passed a stopgap bill; the Senate has yet to act"
   },
   {
    "section": "health",
    "serious": true,
    "developing": true,
-   "changed": "Updated: officials say four people who died tested positive; over 400 contacts isolated",
+   "changed": "Updated: the death toll rose to five; 692 people are isolated or quarantined",
    "published": "2026-12-06T12:00:00Z",
-   "title": "Nipah virus outbreak kills four in India's Telangana; over 400 isolated",
-   "why": "Telangana's health commissioner said late on Tuesday that four people who died had tested positive for Nipah and two more patients are being treated, Reuters reports. More than 400 contacts are in home isolation. Officials suspect contaminated palm toddy drunk at a gathering in Jagtial district last month.",
+   "title": "Nipah virus outbreak kills five in India's Telangana; hundreds isolated",
+   "why": "Telangana's first statewide health bulletin on Wednesday listed five Nipah deaths, three in Jagtial district and two in Karimnagar, with one patient being treated. 294 people are isolated in hospital and 398 are quarantined at home. Officials suspect contaminated palm toddy drunk at a gathering last month.",
    "matters": "Nipah has no approved vaccine or treatment, and WHO says it kills 40 to 75% of those infected.",
    "sources": [
     {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
     },
     {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/asia/india/nipah-virus-scare-in-telangana-four-dead-over-400-isolated-as-india-probes-toddy-link-1.500775573"
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/nipah-death-toll-rises-to-five"
     },
     {
-     "name": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-confirmed-in-two-deaths-in-telangana-health-dept-sends-samples-for-re-test-2011805"
-    },
-    {
-     "name": "ThePrint",
-     "url": "https://theprint.in/india/few-persons-test-positive-for-nipah-virus-in-telanganas-jagtial-district-state-govt/3120314/"
+     "name": "Nation Press (IANS)",
+     "url": "https://www.nationpress.com/national/nipah-kills-5-in-telangana-294-isolated"
     }
    ]
   },
@@ -850,70 +876,23 @@
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: the confidence vote is set for Thursday afternoon",
+   "changed": "Updated: UTJ signed a coalition deal; the vote is now set for 5:30pm",
    "published": "2026-12-06T08:00:00Z",
-   "title": "Israel's parliament to vote on Eisenkot's government on Thursday",
-   "why": "The Knesset speaker has set a confidence vote on Gadi Eisenkot's minority government for 2pm (12:00 GMT) on Thursday. His partners hold 47 of 120 seats, so he needs more votes for than against. The ultra-Orthodox UTJ party says it will vote against unless a coalition deal is signed first.",
+   "title": "Eisenkot signs deal with ultra-Orthodox party before Israel's confidence vote",
+   "why": "Gadi Eisenkot's Yashar party signed a coalition deal on Wednesday with the ultra-Orthodox United Torah Judaism (UTJ), which had threatened to vote against him. The Knesset votes on his government at 5:30pm (15:30 GMT) on Thursday. Two UTJ members did not sign, Israeli media report.",
    "matters": "If the vote passes, Benjamin Netanyahu's time as prime minister ends; until then he stays as caretaker.",
    "sources": [
     {
-     "name": "Al Jazeera (Reuters)",
+     "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
     },
     {
      "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/"
+     "url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/"
     },
     {
-     "name": "Ynet",
-     "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Qatar says Iran hit one of its gas tankers; Iran reports another tanker hit a mine",
-   "published": "2026-12-05T21:00:00Z",
-   "title": "Qatar accuses Iran of striking its gas tanker near Hormuz",
-   "why": "Qatar's foreign ministry blamed Iran for a strike on the gas tanker Umm Slal in the Gulf on Monday, calling it a 'hostile act'. Owner Nakilat said an unidentified object hit the ship and no crew were hurt. Iran's navy said a separate tanker caught fire after hitting a mine.",
-   "matters": "Iran has not commented on the Qatari tanker; the strait normally carries about a fifth of the world's oil.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/middle-east/qatar-condemns-iranian-attack-on-its-tanker-as-hostile-act/4151585"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the national death toll since August rose to at least 46",
-   "published": "2026-12-05T15:00:00Z",
-   "title": "El Niño rains in Ecuador have killed at least 46, officials say",
-   "why": "Ecuador's risk management agency says at least 46 people have died in El Niño rains since late August, with almost 179,000 affected. Five children died in a landslide in Santo Domingo province on Saturday. In San Vicente, Manabí, the provincial prefect says 10 to 12 people may be missing.",
-   "sources": [
-    {
-     "name": "El Litoral",
-     "url": "https://www.ellitoral.com/internacionales/ecuador-elnino-manabi-sngr-sanvicente-leonardoorlando-inundaciones-teleamazonas_0_ZESx8CDkAA.html"
-    },
-    {
-     "name": "Primicias",
-     "url": "https://www.primicias.ec/sociedad/elnino-ecuador-lluvias-emergencias-inundaciones-afectados-sanvicente-manabi-6diciembre-138757/"
-    },
-    {
-     "name": "El Diario (Ecuador)",
-     "url": "https://www.eldiario.ec/ecuador/el-nino-deja-49-fallecidos-en-ecuador-tras-las-tragedias-de-manabi-y-santo-domingo-07122026/"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261209-israeli-parliament-to-vote-thursday-on-eisenkot-govt-to-end-netanyahu-reign"
     }
    ]
   }
