@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2060,6 +2060,32 @@
         {
           "name": "IEEE Spectrum",
           "url": "https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "tale",
+      "emoji": "🐐",
+      "title": "Kaldi and the dancing goats",
+      "story": "An Ethiopian goatherd called Kaldi saw his goats prancing about after eating red berries from a bush. He took the berries to a monastery, where a monk threw them on the fire in disgust. Then the smell of roasting beans won everyone over, and coffee was born.",
+      "origin": "Historians treat Kaldi as a legend: there are no records of him. The first solid evidence of coffee drinking comes from 15th-century Yemen, where Sufi worshippers drank it to stay alert through long night prayers.",
+      "sources": [
+        {
+          "name": "Chowhound",
+          "url": "https://chowhound.com/1523840/mythology-origin-first-cup-coffee-history"
+        },
+        {
+          "name": "TheCollector",
+          "url": "https://www.thecollector.com/history-of-coffee-surprising-facts/"
+        },
+        {
+          "name": "Mental Floss",
+          "url": "https://www.mentalfloss.com/article/58901/who-discovered-coffee"
+        },
+        {
+          "name": "National Coffee Association (About Coffee)",
+          "url": "https://www.aboutcoffee.org/origins/history-of-coffee/"
         }
       ]
     }
