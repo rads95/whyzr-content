@@ -10120,5 +10120,167 @@
         ]
       }
     ]
+  },
+  {
+    "id": "082",
+    "published": "2026-12-13",
+    "title": "A church bigger than the White House, GTA VI’s big night and a G20 at a golf club",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Venus, the planet next to Earth, is today hot enough to melt lead – but a study published this week suggests it may once have been mild enough to be friendly to life, though only for a short time near its very beginning.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Scientists from MIT and Harvard in the USA ran 50,000 computer simulations of young Venus, published in the journal Nature Astronomy. They found that if Venus ever had mild, Earth-like conditions, they probably lasted at most about 300 million years – less than a tenth of the planet’s life so far. The reason is a chain reaction: a life-friendly atmosphere would have made Venus spin faster, faster spinning thinned the bright clouds that shaded it, and the planet then overheated into the scorching place it is today.",
+        "sources": [
+          [
+            "Reuters (via The Standard, Hong Kong) · Unlike on Earth, habitable conditions on Venus may have been brief",
+            "https://www.thestandard.com.hk/world/article/350893/Unlike-on-Earth-habitable-conditions-on-Venus-may-have-been-brief"
+          ],
+          [
+            "Gizmodo · Venus may once have been habitable – scientists have a surprising new theory for what cut it short",
+            "https://gizmodo.com/venus-may-once-have-been-habitable-scientists-have-a-surprising-new-theory-for-what-cut-it-short-2000849697"
+          ],
+          [
+            "Sci.News · Venus was probably never habitable for long, new study suggests",
+            "https://www.sci.news/space/venus-habitability-15245.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Three winners from The Game Awards, the biggest yearly prize night for video games, held in Los Angeles on Thursday 10 December. Find their partners.",
+        "pairs": [
+          [
+            "Grand Theft Auto VI",
+            "Game of the Year"
+          ],
+          [
+            "The Legend of Zelda: Ocarina of Time",
+            "Best Art Direction – the one prize GTA VI was up for but did not win"
+          ],
+          [
+            "iShowSpeed",
+            "Content Creator of the Year"
+          ]
+        ],
+        "why": "The pairs are: Grand Theft Auto VI – Game of the Year; The Legend of Zelda: Ocarina of Time – Best Art Direction; iShowSpeed – Content Creator of the Year. Grand Theft Auto VI, the long-awaited crime adventure from Rockstar Games that came out a few weeks ago, was the night’s big winner. It won almost every category it was nominated in, missing out only on Best Art Direction, which went to Nintendo’s new version of the classic Zelda game. iShowSpeed is a hugely popular online live-streamer.",
+        "sources": [
+          [
+            "AFP (via France 24) · Megahit ‘Grand Theft Auto VI’ wins Game of the Year at Game Awards",
+            "https://www.france24.com/en/live-news/20261211-megahit-grand-theft-auto-vi-wins-game-of-the-year-at-game-awards"
+          ],
+          [
+            "Video Games Chronicle · The Game Awards 2026: complete list of winners as GTA 6 wins Game of the Year",
+            "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+          ],
+          [
+            "Gematsu · The Game Awards 2026 winners announced",
+            "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A building thought to be bigger than the White House",
+          "Buried under sand near the banks of the River Nile for centuries",
+          "Polish and Sudanese archaeologists have finally reached its original floor"
+        ],
+        "options": [
+          "A new pyramid is found under the streets of Cairo",
+          "Archaeologists uncover one of the biggest medieval churches in Africa, in Sudan",
+          "A Roman fort is discovered in the middle of the Sahara",
+          "An ancient palace is rebuilt stone by stone in Ethiopia"
+        ],
+        "correct": 1,
+        "why": "It was: archaeologists are uncovering one of the biggest medieval churches in Africa, at Old Dongola in northern Sudan. The Great Church of Jesus, about 47 metres wide and 57 metres long, belonged to Makuria, a Christian kingdom that ruled along the Nile in the Middle Ages. It was first spotted in 2021, and a Polish-Sudanese team led by Artur Obłuski has now dug down to the original floor, where worshippers once walked; the team leader says it is larger than the White House. Only a small part has been dug out so far.",
+        "sources": [
+          [
+            "AP (via Arab News Pakistan) · A hidden cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
+            "https://www.arabnews.pk/middle-east/hidden-cathedral-floor-emerges-in-sudan-revealing-one-of-the-biggest-medieval-churches-3007222"
+          ],
+          [
+            "AFP (via France 24) · Huge medieval church unearthed in Sudan after centuries",
+            "https://www.france24.com/en/live-news/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries"
+          ],
+          [
+            "Archaeology Magazine · Archaeologists uncover original floor of Nubia’s largest medieval cathedral",
+            "https://archaeology.org/news/2026/11/09/archaeologists-uncover-original-floor-of-nubias-largest-medieval-cathedral/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Friday 11 December the teams found out their opponents for the 2027 Women’s World Cup in Brazil. Put these moments in the tournament’s history in order, earliest first.",
+        "items": [
+          "Spain win their first Women’s World Cup, beating England in Sydney, Australia",
+          "The United States win the very first Women’s World Cup",
+          "The draw for the first Women’s World Cup in South America is held in Rio de Janeiro",
+          "The United States win their fourth title, still a record"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: the USA win the first Women’s World Cup (1991, in China), the USA win their record fourth title (2019), Spain win their first title (2023), and the draw for Brazil 2027 (Friday 11 December 2026). The Women’s World Cup, football’s biggest tournament for national women’s teams, is held every four years. Spain are the current champions after beating England 1-0 in the 2023 final. The next tournament runs from 24 June to 25 July 2027 in eight Brazilian cities, the first time it has come to South America.",
+        "sources": [
+          [
+            "Al Jazeera · What you need to know about the Women’s World Cup draw in Brazil",
+            "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming"
+          ],
+          [
+            "AFP (via France 24) · Women’s teams discover rivals in Brazil’s 2027 World Cup",
+            "https://www.france24.com/en/live-news/20261211-women-s-teams-discover-rivals-in-brazil-s-2027-world-cup"
+          ],
+          [
+            "The Analyst (Opta) · Women’s World Cup winners: past champions",
+            "https://theanalyst.com/articles/womens-world-cup-winners-past-champions"
+          ],
+          [
+            "NBC Chicago · Women’s World Cup: list of winners",
+            "https://www.nbcchicago.com/news/sports/womens-world-cup/womens-world-cup-list-of-winners/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Monday 14 and Tuesday 15 December the leaders of the G20, a group of the world’s biggest economies, meet in the United States, which holds the group’s rotating chair this year. Where is the summit being held?",
+        "options": [
+          "At the White House in Washington",
+          "At the United Nations headquarters in New York",
+          "At a golf resort near Miami owned by President Trump’s family business",
+          "On board an aircraft carrier off California"
+        ],
+        "correct": 2,
+        "why": "It is at a golf resort near Miami owned by President Trump’s family business. The summit takes place at Trump National Doral, a golf club in Doral, near Miami in Florida. The US took over the G20’s rotating chair in December 2025, so this year it hosts the summit. The G20 brings together most of the world’s largest economies; its leaders first met as a group in 2008, during the global financial crisis.",
+        "sources": [
+          [
+            "AFP (via France 24) · Weakened Trump seeks to bedazzle G20 at his golf club",
+            "https://www.france24.com/en/live-news/20261211-weakened-trump-seeks-to-bedazzle-g20-at-his-golf-club"
+          ],
+          [
+            "Chicago Council on Global Affairs · G20 leaders are headed to Miami: what to expect from the 2026 summit",
+            "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+          ],
+          [
+            "City of Doral (official) · Doral at the center of G20",
+            "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+          ]
+        ]
+      }
+    ]
   }
 ]
