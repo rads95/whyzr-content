@@ -1,14 +1,102 @@
 {
- "updated": "2026-12-10T13:43:35Z",
+ "updated": "2026-12-11T01:42:13Z",
  "items": [
+  {
+   "section": "culture",
+   "serious": true,
+   "published": "2026-12-10T23:00:00Z",
+   "title": "'American Pie' singer-songwriter Don McLean dies aged 81",
+   "why": "Don McLean, who wrote 'American Pie' and 'Vincent', died on Thursday at a hospital in Palm Springs, California. His brand manager said the cause was cardiac arrest brought on by complications of heart disease.",
+   "matters": "'American Pie', released in 1971, became one of the best-known songs in American pop music.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261210-bye-bye-american-pie-singer-don-mclean-has-died"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-10T22:00:00Z",
+   "title": "US House votes again to direct Trump to end Iran war",
+   "why": "The House of Representatives voted 213 to 208 on Thursday for a resolution directing President Trump to withdraw US forces from hostilities with Iran unless Congress authorises them. Four Republicans joined Democrats. The White House says such resolutions are unconstitutional.",
+   "matters": "It is the fourth House vote against the roughly nine-month war, though it is unlikely to change policy on its own.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261210-us-house-demands-end-to-iran-war-in-fresh-rebuke-to-trump"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/74228921b1ff"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-10T20:41:00Z",
+   "title": "Guggenheim Abu Dhabi opens to the public after nearly 20 years",
+   "why": "The Frank Gehry-designed museum on Saadiyat Island in Abu Dhabi, United Arab Emirates, opens to visitors on Friday, 11 December, after Crown Prince Sheikh Khaled bin Mohamed inaugurated it on Tuesday. Its collection includes about 500 artists from 80 countries.",
+   "matters": "It is the largest Guggenheim museum and a major part of the Gulf's push to become a global arts centre.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261210-abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/uae/2026/12/08/guggenheim-abu-dhabi-officially-opened-by-sheikh-khaled/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi/sheikh-khaled-officially-opens-guggenheim-abu-dhabi-museum-1.500776157"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-10T12:00:00Z",
+   "title": "Navi Pillay receives Nobel Peace Prize in Oslo as Israel stays away",
+   "why": "South African jurist Navi Pillay, 85, accepted the Nobel Peace Prize in Norway's capital, Oslo, on Thursday. She defended the UN inquiry she chaired, which found Israel committed genocide in Gaza. Israel, which rejects the finding, declined to attend.",
+   "matters": "The prize puts a spotlight on international courts and law at a time when powerful governments are challenging them.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/navi-pillay-stands-gaza-genocide-finding-she-receives-nobel-peace-prize"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261210-navi-pillay-to-receive-nobel-peace-prize-at-ceremony-snubbed-by-israel"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
-   "developing": true,
    "published": "2026-12-10T10:00:00Z",
-   "title": "Israel's parliament votes today on Eisenkot government to replace Netanyahu",
-   "why": "Israel's 120-seat Knesset meets at 15:30 GMT on Thursday to vote on a government led by former army chief Gadi Eisenkot. He needs more votes for than against, not a majority. Caretaker prime minister Benjamin Netanyahu, Israel's longest-serving leader, has urged supporters to oppose it.",
-   "matters": "If it passes, Eisenkot and his ministers are expected to be sworn in shortly afterwards, ending Netanyahu's time in office.",
+   "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+   "why": "Israel's parliament, the Knesset, approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, and he was sworn in straight away. Benjamin Netanyahu, Israel's longest-serving prime minister, moved into opposition and said the new government was based on \"lies\".",
+   "matters": "Israel has a new leader for the first time since 2022, which could shift its approach to Gaza and Iran.",
    "sources": [
     {
      "name": "France 24",
@@ -16,11 +104,34 @@
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112"
+    }
+   ],
+   "changed": "Updated: Eisenkot won the vote and was sworn in"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-10T10:00:00Z",
+   "title": "Storms and cold kill several people in Gaza, including a baby",
+   "why": "At least four people died in storm-related incidents in Gaza on Thursday, medics and local authorities said, and an 11-day-old baby died of hypothermia. More than 120,000 tents have been flooded or damaged, affecting over 220,000 displaced people.",
+   "matters": "Around 1.4 million people in Gaza live in tents through the winter, aid groups and local officials say.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
     },
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331"
+     "url": "https://www.nbcnews.com/world/gaza/infant-dies-hypothermia-gaza-storms-flood-tents-wreck-buildings-rcna613906"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1210/1602450-gaza-flooding/"
     }
    ]
   },
@@ -371,6 +482,27 @@
    ]
   },
   {
+   "section": "science",
+   "published": "2026-12-09T16:00:00Z",
+   "title": "Ethiopian site shows early humans butchered an elephant 2.6 million years ago",
+   "why": "Researchers writing in the journal Nature describe an elephant carcass, more than 500 stone tools and cut marks at Ali Toyta 2 in Ethiopia's Afar region. It is the oldest known elephant butchery, about 820,000 years older than the previous record from Tanzania.",
+   "matters": "It suggests our early relatives were using their first stone tools to get at the meat of very large animals.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.yahoo.com/news/science/articles/heres-human-forerunners-butchered-elephant-160252388.html"
+    },
+    {
+     "name": "Max Planck Society",
+     "url": "https://www.mpg.de/27108397/the-oldest-known-elephant-butchery-event"
+    },
+    {
+     "name": "National Geographic",
+     "url": "https://www.nationalgeographic.com/history/article/oldest-elephant-butchery-site"
+    }
+   ]
+  },
+  {
    "section": "sport",
    "published": "2026-12-09T15:30:00Z",
    "title": "Denmark's Christian Eriksen retires from football at 34",
@@ -627,48 +759,6 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-09T01:00:00Z",
-   "title": "Samsung agrees to buy US cooling firm Modexus for $14.5 billion",
-   "why": "South Korea's Samsung Electronics said on Wednesday it will buy Modexus Solutions, a Wisconsin-based maker of cooling systems for AI data centres, for about $14.5 billion in cash. It is Samsung's largest acquisition, almost twice the $8 billion it paid for Harman in 2017. The deal should close in 2027.",
-   "matters": "Data centres running AI need large amounts of cooling, a fast-growing business for equipment makers.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-samsung-pays-14-5-billion-for-us-data-centre-cooling-specialist"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10964317"
-    },
-    {
-     "name": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-09T00:29:00Z",
-   "title": "US Senate fails to block Trump's nuclear deal with Saudi Arabia",
-   "why": "The US Senate voted 50-49 on Tuesday against a resolution to block a 30-year civilian nuclear agreement with Saudi Arabia. Three Republicans joined Democrats in backing the resolution. The deal is due to take effect on 14 December.",
-   "matters": "Critics say it lacks the strictest UN inspection rules and could one day let Saudi Arabia enrich uranium.",
-   "sources": [
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/senate-rejects-effort-block-trump-saudi-arabia-nuclear-deal-rcna613616"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -722,133 +812,25 @@
   },
   {
    "section": "sport",
-   "published": "2026-12-08T22:00:00Z",
-   "title": "Slavia Prague stun Bayern Munich 5-3 in the Champions League",
-   "why": "Czech champions Slavia Prague beat Bayern Munich 5-3 at Munich's Allianz Arena on Tuesday, with two goals each from David Jurásek and Oskar Kubiak. It was Slavia's first away win in the competition. Bayern were missing several injured players, including Harry Kane.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261208-bayern-stunned-by-slavia-in-champions-league-as-barca-beat-man-city-villa-hold-psg"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
-    },
-    {
-     "name": "Bundesliga.com",
-     "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-08T22:00:00Z",
-   "title": "US charges Chinese executive over Nvidia chips allegedly diverted to China",
-   "why": "US prosecutors on Tuesday charged Shuwei \"Sam\" Shao, a Chinese businessman they call a fugitive, with helping divert servers with Nvidia AI chips to China for Singapore-based Megaspeed. He joins a case filed in March over about $2.5 billion of Nvidia technology. Megaspeed denies wrongdoing.",
-   "matters": "US export rules bar the most advanced AI chips from China; Nvidia says it is cooperating and has not been charged.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "serious": true,
-   "published": "2026-12-08T19:54:00Z",
-   "title": "Sin City and Batman comics creator Frank Miller dies aged 69",
-   "why": "American comic book writer and artist Frank Miller died on Sunday in a New York hospital, his family and company said on Tuesday. He reshaped Batman in The Dark Knight Returns, created Sin City and 300, and co-directed the 2005 Sin City film.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261208-sin-city-comic-book-giant-frank-miller-dies"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "developing": true,
    "published": "2026-12-08T18:00:00Z",
-   "title": "Sindarov beats Gukesh on his birthday to lead world chess final 7-5",
-   "why": "Uzbekistan's Javokhir Sindarov, who turned 21 on Tuesday, sacrificed his queen to beat defending champion Gukesh Dommaraju of India in game 12 in Geneva. He now needs only a draw from the last two games to win the world title.",
-   "matters": "Game 13 is on Thursday 10 December; Gukesh must win both remaining games to force a tiebreak.",
+   "title": "Uzbekistan's Javokhir Sindarov becomes world chess champion at 21",
+   "why": "Sindarov drew game 13 against India's Gukesh Dommaraju in Geneva on Thursday, winning the 14-game match 7.5 to 5.5 with a game to spare. He had turned 21 two days earlier, winning game 12 on his birthday.",
+   "matters": "Sindarov is the 19th undisputed world champion and the first from Uzbekistan.",
    "sources": [
     {
      "name": "FIDE",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-09/sindarov-gukesh-world-chess-championship-game-12/107478276"
-    },
-    {
-     "name": "Gazeta.uz",
-     "url": "https://www.gazeta.uz/en/2026/12/08/sindarov-gukesh-12/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-08T17:00:00Z",
-   "title": "Arctic report finds record-low winter sea ice and record-green tundra",
-   "why": "The 21st Arctic Report Card, released on Tuesday in San Francisco, found March sea ice was the smallest since satellite records began in 1979, and tundra greenness hit a record. Scientists published it independently after the US agency NOAA withdrew its support in August.",
-   "matters": "The report says the Arctic is warming far faster than the rest of the planet, affecting sea levels, fisheries and wildfires.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261208-greening-arctic-signals-climate-alarm-says-report-cut-by-trump"
-    },
-    {
-     "name": "NPR (via KPBS)",
-     "url": "https://www.kpbs.org/news/environment/2026/12/08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway"
-    },
-    {
-     "name": "Eos (AGU)",
-     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-08T17:00:00Z",
-   "title": "French PM forces social security budget section through without a vote",
-   "why": "French Prime Minister Sébastien Lecornu used Article 49.3 of the constitution on Tuesday to pass the revenue part of the 2027 social security budget without a vote in parliament. Left-wing parties, including France Unbowed and the Socialists, said they would file no-confidence motions.",
-   "matters": "If a no-confidence motion passes, the government falls; budget fights brought down two prime ministers in 2024 and 2025.",
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261209/492c710b82064406871a37a7a64f621e/c.html"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+     "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions"
+     "url": "https://www.france24.com/en/live-news/20261210-uzbekistan-s-sindarov-wins-world-chess-championship"
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/sports/others/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13-latest-updates"
     }
-   ]
+   ],
+   "changed": "Updated: Sindarov clinched the title with a draw in game 13"
   },
   {
    "section": "world",
@@ -876,27 +858,6 @@
     }
    ],
    "changed": "Updated: Thursday's protests forced the cabinet meeting to be postponed"
-  },
-  {
-   "section": "world",
-   "published": "2026-12-08T14:00:00Z",
-   "title": "Nigeria's President Tinubu signs law letting states create police forces",
-   "why": "President Bola Tinubu signed a constitutional amendment in Abuja on Tuesday allowing Nigeria's 36 states to set up their own police services alongside the federal force. All 36 state assemblies had approved it. Further laws on funding, training and standards are needed before state forces can start.",
-   "matters": "The government says local forces will respond faster to armed groups; critics fear governors could use them against opponents.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence"
-    },
-    {
-     "name": "Premium Times",
-     "url": "https://www.premiumtimesng.com/news/headlines/931084-tinubu-signs-constitutional-amendment-paving-way-for-state-police.html"
-    },
-    {
-     "name": "Voice of Nigeria",
-     "url": "https://von.gov.ng/president-tinubu-signs-state-police-bill-into-law/"
-    }
-   ]
   },
   {
    "section": "world",
