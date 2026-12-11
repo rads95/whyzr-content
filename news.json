@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-11T07:41:44Z",
+ "updated": "2026-12-11T13:41:47Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-11T06:00:00Z",
+   "title": "Researcher says flaws exposed passport data in six countries' immigration systems",
+   "why": "US security researcher Eaton Zveare says flaws in online immigration systems of Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka let him see passport and visa records, including those of Sam Altman, Bill Gates and Prince Harry. He says the flaws are now fixed. Britain says it is investigating.",
+   "matters": "It shows how weak security in government websites can expose travellers' most sensitive documents.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-hacker-says-posted-documents-of-royals-world-leaders-in-immigration-breach"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+    },
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/international/sam-altman-bill-gates-among-millions-affected-by-immigration-data-breach-265802"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-11T04:30:00Z",
+   "title": "Grand Theft Auto VI named Game of the Year at Game Awards",
+   "why": "Rockstar's Grand Theft Auto VI was named Game of the Year at The Game Awards in Los Angeles on Thursday, three weeks after its release. It won every category it was nominated in except art direction, which went to The Legend of Zelda: Ocarina of Time.",
+   "matters": "AFP reports the game earned nearly $3.8 billion in its first 24 hours, an entertainment industry record.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-megahit-grand-theft-auto-vi-wins-game-of-the-year-at-game-awards"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+    },
+    {
+     "name": "GamingBible",
+     "url": "https://www.gamingbible.com/news/gta-6-game-of-the-year-481742-20261211"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-11T03:10:00Z",
+   "title": "Punch, the baby monkey who went viral with a toy orangutan, dies",
+   "why": "Punch, a one-year-old Japanese macaque at Ichikawa City Zoo near Tokyo, died on Friday while being treated for a suspected intestinal infection, the zoo and city mayor said. Rejected by his mother, he won fans worldwide by clinging to a stuffed orange orangutan.",
+   "matters": "The city plans a farewell gathering; the exact cause of death is still being investigated.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/viral-baby-monkey-punch-who-won-hearts-worldwide-dies-in-japan-1.500779967"
+    },
+    {
+     "name": "ABC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/punch-monkey-dies-japan-zoo-104500289.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-11T03:00:00Z",
+   "title": "Russian strikes hit Kyiv bridge and power sites, killing several people",
+   "why": "Russian missiles and drones struck Kyiv, Dnipro and other regions overnight into Friday, Ukrainian officials say, damaging Kyiv's Southern Bridge and power facilities. Reuters reports six deaths in three regions; Al Jazeera, citing officials, puts Friday's toll at at least 16, including a car bomb in Kyiv.",
+   "matters": "Zelensky says Russia wants to make cities unliveable in freezing weather; Russia says it targets bridges used to move weapons.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+    },
+    {
+     "name": "Reuters (via Cyprus Mail)",
+     "url": "https://cyprus-mail.com/2026/12/11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure"
+    }
+   ]
+  },
   {
    "section": "culture",
    "serious": true,
@@ -47,9 +132,9 @@
   {
    "section": "money",
    "published": "2026-12-10T21:00:00Z",
-   "title": "Dow falls nearly 1,600 points after US rate rise and inflation data",
-   "why": "US shares fell sharply on Thursday: the Dow dropped about 3.1%, the S&P 500 2.9% and the Nasdaq 3%. Inflation stayed at 3.7% in November, a day after the Federal Reserve raised rates and signalled two more rises in 2027.",
-   "matters": "Reports also cite worries about how AI data centres will be paid for, after one project was paused over financing.",
+   "title": "Shares slide worldwide after US rate rise and AI funding worries",
+   "why": "The Dow fell about 3.1% on Thursday after the Federal Reserve raised rates and inflation stayed at 3.7%. On Friday South Korea's Kospi closed down 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 3.8%, with chipmakers SK Hynix, Samsung and TSMC among the biggest fallers.",
+   "matters": "Investors are questioning how costly AI data centres will be paid for as borrowing gets more expensive.",
    "sources": [
     {
      "name": "CNBC",
@@ -62,8 +147,17 @@
     {
      "name": "CNN (via Local News 8)",
      "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/10/dow-tumbles-almost-1600-points-as-rate-hike-reality-collides-with-ai-worries/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
     }
-   ]
+   ],
+   "changed": "Updated: Asian markets fell sharply on Friday"
   },
   {
    "section": "culture",
@@ -83,6 +177,27 @@
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/uae/abu-dhabi/sheikh-khaled-officially-opens-guggenheim-abu-dhabi-museum-1.500776157"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-10T19:30:00Z",
+   "title": "Rare Cyclone Kaani hits the Maldives, first such storm in generations",
+   "why": "Cyclone Kaani made landfall in the central Maldives early on Friday with gusts of up to about 130 km/h, causing flooding and cancelled flights. President Mohamed Muizzu declared a national disaster and thousands were moved to safer ground. Officials reported no immediate casualties.",
+   "matters": "Most Maldives islands sit under a metre above sea level; reports call it the first cyclone there in nearly 150 years.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-rare-twin-cyclone-phenomenon-batters-maldives"
+    },
+    {
+     "name": "Maldives Independent",
+     "url": "https://maldivesindependent.com/environment/cyclone-kaani-what-to-expect-on-friday-and-how-to-prepare-545b"
+    },
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/earth/twin-cyclones-churn-equator-kaani-bertrand/"
     }
    ]
   },
@@ -158,7 +273,7 @@
    "lead": true,
    "published": "2026-12-10T10:00:00Z",
    "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
-   "why": "Israel's parliament, the Knesset, approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, and he was sworn in straight away. Benjamin Netanyahu, Israel's longest-serving prime minister, moved into opposition and said the new government was based on \"lies\".",
+   "why": "Israel's parliament approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, ending Benjamin Netanyahu's rule. Eisenkot, a former army chief, has pledged to restore Israel's global standing. Netanyahu, now opposition leader, called the government \"dangerous\" and urged supporters to protest in Tel Aviv on Saturday.",
    "matters": "Israel has a new leader for the first time since 2022, which could shift its approach to Gaza and Iran.",
    "sources": [
     {
@@ -172,9 +287,17 @@
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112"
+    },
+    {
+     "name": "Al Jazeera (follow-up)",
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-new-israel-pm-eisenkot-vows-to-turn-page-as-netanyahu-urges-rallies"
     }
    ],
-   "changed": "Updated: Eisenkot won the vote and was sworn in"
+   "changed": "Updated: Netanyahu has called supporters to a protest on Saturday"
   },
   {
    "section": "world",
@@ -698,132 +821,6 @@
     {
      "name": "Daily Maverick (Reuters)",
      "url": "https://www.dailymaverick.co.za/article/2026-12-08-at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-09T13:00:00Z",
-   "title": "Storm kills at least 11 in Paraguay, cutting power across capital",
-   "why": "A violent overnight storm hit Paraguay's capital, Asunción, and nearby regions, killing at least 11 people, the fire service says. About 80% of homes in the Asunción area lost power and over 800,000 people lost drinking water. President Pedro Alliana declared a 30-day emergency.",
-   "matters": "Forecasters expect more rain this week, linked to a strong El Niño weather pattern.",
-   "sources": [
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-09-at-least-11-dead-and-widespread-power-outages-after-storms-in-paraguay/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-violent-storm-with-powerful-winds-kills-11-in-paraguay"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-09T12:50:00Z",
-   "title": "Ukrainian strike on Russian port city of Taganrog kills eight, governor says",
-   "why": "A Ukrainian missile and drone attack on Taganrog in southern Russia on Wednesday killed eight people and injured at least 77, regional governor Yuri Slyusar said. He said apartment buildings, part of a college and a factory were damaged. Ukraine has not commented.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261209-ukrainian-air-strike-hits-russian-port-city-of-taganrog-local-governor-says"
-    },
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://uk.news.yahoo.com/eight-killed-ukrainian-attack-russias-175443366.html"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-09T10:55:00Z",
-   "title": "Spotify to cut about 400 jobs, with more cuts proposed for 2027",
-   "why": "Swedish music streaming company Spotify said on Wednesday it will cut about 400 jobs, around 5% of its staff, in a broad reorganisation. It proposed changes affecting about 250 more roles in 2027, including closing its Netherlands operations and shrinking its German team.",
-   "matters": "Spotify says the music industry is going through \"its biggest shift since piracy and the move to mobile\".",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-spotify-to-lay-off-400-employees-more-cuts-possible-in-2027"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/spotify-layoffs-400-jobs-netherlands-closure"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-09T10:00:00Z",
-   "title": "Squirrel leaping at a young owl wins Comedy Wildlife Photo Awards",
-   "why": "US photographer Kevin Lohman won the 2026 Nikon Comedy Wildlife Awards with \"Are You Kidding Me!\", showing a squirrel lunging at a young great horned owl in a park in Santa Cruz, California. The contest drew more than 10,000 entries from 112 countries.",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818"
-    },
-    {
-     "name": "Digital Camera World",
-     "url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/are-you-kidding-me-says-owl-as-small-but-mighty-squirrel-lunges-toward-it-the-photo-is-now-the-winner-of-the-nikon-comedy-wildlife-awards-2026"
-    },
-    {
-     "name": "LBC",
-     "url": "https://www.lbc.co.uk/article/nikon-comedy-photography-wilflife-awards-2026-5HjdpD6_2/"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-09T09:59:00Z",
-   "title": "Trained elephants join hunt for tiger that escaped zoo in India",
-   "why": "Two trained elephants joined the search on Wednesday for T37, a male tiger that escaped its enclosure at Arignar Anna Zoological Park near Chennai, India, on Saturday. Officials say the injured tiger is hiding in dense vegetation inside the zoo grounds and have used drones, camera traps and cages.",
-   "matters": "Tamil Nadu's forest minister says there is \"no need for the public to panic\".",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-elephants-join-hunt-for-escaped-tiger-in-india"
-    },
-    {
-     "name": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/asia/t37-escaped-tiger-spotted-in-india-chennai-december-6-2026"
-    },
-    {
-     "name": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/vandalur-zoo-release-footage-of-tiger-inside-rescue-centre-area-2011559"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-09T08:00:00Z",
-   "title": "Iran shuts government offices nationwide to save fuel amid gas shortages",
-   "why": "Iran closed government offices and public facilities on Wednesday, declaring a public holiday to save fuel, and moved schools and universities online. Government spokeswoman Fatemeh Mohajerani also cited the spread of flu. Officials warn of daily gas shortfalls of 250 to 300 million cubic metres.",
-   "matters": "US officials credit American sanctions and a naval blockade; Iranian officials have also pointed to war damage.",
-   "sources": [
-    {
-     "name": "RTÉ (AFP/Reuters)",
-     "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
     }
    ]
   },
