@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2086,6 +2086,28 @@
         {
           "name": "National Coffee Association (About Coffee)",
           "url": "https://www.aboutcoffee.org/origins/history-of-coffee/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "category": "Weird but true",
+      "emoji": "🦈",
+      "title": "Sharks are older than trees",
+      "text": "Sharks were cruising the seas long before the first tree grew. Shark-like scales date back about 450 million years, while the oldest known tree, Archaeopteris, appeared around 385 million years ago. Today’s sharks are younger, though: the oldest living group showed up about 195 million years ago.",
+      "sources": [
+        {
+          "name": "Natural History Museum, London",
+          "url": "https://www.nhm.ac.uk/discover/shark-evolution-a-450-million-year-timeline.html"
+        },
+        {
+          "name": "EarthDate (Bureau of Economic Geology, University of Texas at Austin)",
+          "url": "https://www.earthdate.org/files/000/003/914/EarthDate_377_C.pdf"
+        },
+        {
+          "name": "BBC Wildlife (Discover Wildlife)",
+          "url": "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees"
         }
       ]
     }
