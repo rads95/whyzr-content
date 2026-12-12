@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-11T13:41:47Z",
+ "updated": "2026-12-12T01:43:37Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-11T21:00:00Z",
+   "title": "Modi visits Canada seeking trade deal as Sikh groups protest",
+   "why": "India's Prime Minister Narendra Modi arrived in Canada on Friday, the first such bilateral visit in over a decade, and meets Prime Minister Mark Carney in Ottawa on Saturday to finalise a trade deal. Sikh protesters in Toronto demanded accountability for the 2023 killing of activist Hardeep Singh Nijjar.",
+   "matters": "Canada had linked Indian agents to Nijjar's killing; India denies it. Both sides now aim to double trade by 2030.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-modi-lands-in-canada-as-critics-accuse-carney-of-appeasement"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
+    },
+    {
+     "name": "CP24",
+     "url": "https://www.cp24.com/news/canada/2026/12/09/pm-carney-will-not-attend-modi-rally-on-friday-source/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-11T20:30:00Z",
+   "title": "Gunman kills one at Milwaukee Islamic centre before being shot dead",
+   "why": "A 19-year-old gunman wearing body armour with a swastika opened fire outside the Islamic Dawah Center in Milwaukee, in the US state of Wisconsin, on Friday, killing one person and wounding another, police say. An armed bystander shot him and he died in hospital.",
+   "matters": "Police called it a targeted attack on the Muslim community; the FBI is assisting.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1211/1602659-milwaukee-shooting-islamic-center/"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "published": "2026-12-11T20:25:00Z",
+   "title": "Russia and Ukraine back holiday ceasefires and a large prisoner swap",
+   "why": "US President Donald Trump said on Friday that Vladimir Putin agreed to ceasefires from 31 December to 2 January and 6 to 8 January, and the Kremlin confirmed them. Volodymyr Zelensky said Ukraine supports the plan. A 24 to 26 December truce is still being discussed.",
+   "matters": "Both sides also agreed to exchange 3,404 prisoners, 1,702 each, possibly on 15 and 16 December, the Kremlin says.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-trump-says-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-11T19:00:00Z",
+   "title": "Netflix wins US rights to the 2030 and 2034 men's World Cups",
+   "why": "Netflix has won the US broadcast rights to the 2030 and 2034 men's football World Cups, according to reports from AFP, CNBC and others, for about $3.5 billion to $4 billion. Fox, which held the rights for the last three tournaments, says FIFA told it it would not keep them.",
+   "matters": "US viewers would watch the World Cup only by streaming for the first time. FIFA and Netflix have not confirmed the deal.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-netflix-wins-us-broadcasting-rights-for-world-cup"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/sport/soccer/2026/1211/1602657-netflix-wins-rights-for-next-two-mens-world-cups-in-us/"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-11T19:00:00Z",
+   "title": "Women's World Cup draw: holders Spain face Australia, USA get Sweden",
+   "why": "The draw for the 2027 Women's World Cup took place in Rio de Janeiro on Friday. Champions Spain are in a group with Australia, Malawi and Argentina; the USA face Sweden, Ireland and the Philippines. Hosts Brazil open against New Zealand. The tournament runs from 24 June to 25 July.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/sport/soccer/2026/1211/1602639-ireland-drawn-with-usa-and-sweden-for-2027-world-cup/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-11T15:00:00Z",
+   "title": "Somali military helicopter crash kills all 13 people on board",
+   "why": "A Somali army helicopter crashed in the Bay region of southern Somalia on Friday while returning to the capital, Mogadishu, from Baidoa, killing all 13 people aboard, the defence ministry says. The ministry blamed an engine malfunction. It had delivered military supplies to Baidoa, scene of recent fighting.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261212/65d393e510d94f048c4bde70653d8cfd/c.html"
+    },
+    {
+     "name": "AeroTime",
+     "url": "https://www.aerotime.aero/articles/somalia-bell-412-helicopter-crash-baidoa"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-11T10:00:00Z",
+   "title": "Ethel Caterham, the world's oldest person, dies aged 117",
+   "why": "Briton Ethel Caterham died peacefully in her sleep at her care home in Surrey, England, on 10 December, aged 117 years and 111 days, LongeviQuest says. She was the longest-lived British person on record and the tenth-oldest person ever verified.",
+   "matters": "The title passes to Naomi Whitehead, 116, of Pennsylvania, the first American to hold it in a decade, AFP reports.",
+   "sources": [
+    {
+     "name": "LongeviQuest",
+     "url": "https://longeviquest.com/2026/12/worlds-oldest-person-ethel-caterham-dies-at-117/"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/uk/2026/1211/1602658-worlds-oldest-person-dies/"
+    },
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-11T06:00:00Z",
@@ -67,18 +216,24 @@
   {
    "section": "world",
    "serious": true,
+   "developing": true,
+   "changed": "Updated: strikes on two buses in Zaporizhzhia killed at least 25 people",
    "published": "2026-12-11T03:00:00Z",
-   "title": "Russian strikes hit Kyiv bridge and power sites, killing several people",
-   "why": "Russian missiles and drones struck Kyiv, Dnipro and other regions overnight into Friday, Ukrainian officials say, damaging Kyiv's Southern Bridge and power facilities. Reuters reports six deaths in three regions; Al Jazeera, citing officials, puts Friday's toll at at least 16, including a car bomb in Kyiv.",
-   "matters": "Zelensky says Russia wants to make cities unliveable in freezing weather; Russia says it targets bridges used to move weapons.",
+   "title": "Russian strikes kill dozens across Ukraine, including 25 on two buses",
+   "why": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, Ukrainian officials say, after overnight attacks hit Kyiv's Southern Bridge and power sites. A car bomb in Kyiv killed four, including a brigadier general; Ukraine's SBU blames Russia. Russia has not commented on the bus strikes.",
+   "matters": "The attacks came hours before the Kremlin and the White House announced short holiday ceasefires.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261211-ukraine-says-russia-behind-car-blast-that-killed-military-officials-in-kyiv"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-    },
-    {
-     "name": "Reuters (via Cyprus Mail)",
-     "url": "https://cyprus-mail.com/2026/12/11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
     },
     {
      "name": "Meduza",
@@ -131,6 +286,7 @@
   },
   {
    "section": "money",
+   "changed": "Updated: Asian markets fell sharply on Friday",
    "published": "2026-12-10T21:00:00Z",
    "title": "Shares slide worldwide after US rate rise and AI funding worries",
    "why": "The Dow fell about 3.1% on Thursday after the Federal Reserve raised rates and inflation stayed at 3.7%. On Friday South Korea's Kospi closed down 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 3.8%, with chipmakers SK Hynix, Samsung and TSMC among the biggest fallers.",
@@ -156,8 +312,7 @@
      "name": "Korea JoongAng Daily",
      "url": "https://koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
     }
-   ],
-   "changed": "Updated: Asian markets fell sharply on Friday"
+   ]
   },
   {
    "section": "culture",
@@ -270,7 +425,7 @@
   },
   {
    "section": "world",
-   "lead": true,
+   "changed": "Updated: Netanyahu has called supporters to a protest on Saturday",
    "published": "2026-12-10T10:00:00Z",
    "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
    "why": "Israel's parliament approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, ending Benjamin Netanyahu's rule. Eisenkot, a former army chief, has pledged to restore Israel's global standing. Netanyahu, now opposition leader, called the government \"dangerous\" and urged supporters to protest in Tel Aviv on Saturday.",
@@ -296,8 +451,7 @@
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261211-new-israel-pm-eisenkot-vows-to-turn-page-as-netanyahu-urges-rallies"
     }
-   ],
-   "changed": "Updated: Netanyahu has called supporters to a protest on Saturday"
+   ]
   },
   {
    "section": "world",
@@ -426,147 +580,22 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-10T01:22:00Z",
-   "title": "EU agrees law for a digital euro, with a cap on holdings",
-   "why": "EU governments and the European Parliament have agreed the legal framework for a digital euro, kept in a digital wallet. Basic use will be free. European Central Bank chief Christine Lagarde says holdings will be capped at about €3,000 per person. The texts still need formal approval.",
-   "matters": "The EU wants to rely less on US payment firms such as Visa and Mastercard; a pilot is planned for 2027.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261210-eu-strikes-deal-on-digital-euro"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://ca.investing.com/news/stock-market-news/eu-reaches-deal-on-digital-euro-with-3000-holding-cap-93CH-5005909"
-    },
-    {
-     "name": "LaPresse",
-     "url": "https://uk.lapresse.it/economy-en/2026/12/10/eu-agreement-between-european-parliament-and-european-council-green-light-for-digital-euro/"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-10T00:05:00Z",
-   "title": "UK Met Office says 2027 very likely to be world's hottest year",
-   "why": "Britain's Met Office forecasts global temperatures in 2027 will average about 1.7°C above pre-industrial (1850-1900) levels, very likely the hottest year on record. It says the strongest El Niño ever recorded is adding heat on top of warming from greenhouse gases.",
-   "matters": "The Paris Agreement aims to limit long-term warming to 1.5°C; 2026 is likely to end near that level.",
-   "sources": [
-    {
-     "name": "Met Office",
-     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261210-2027-very-likely-to-be-hottest-on-record-uk-weather-agency"
-    },
-    {
-     "name": "Oxford Mail (via Yahoo News)",
-     "url": "https://uk.news.yahoo.com/met-office-almost-certain-2027-000100286.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-09T22:13:00Z",
-   "title": "Nvidia cuts Jensen Huang's salary to $1, warns of export penalties",
-   "why": "US chipmaker Nvidia cut chief executive Jensen Huang's base salary to $1, with no bonuses or new shares until 2028, filings showed on Wednesday. He also gave up unvested shares worth about $189 million. Nvidia said penalties over US export rules on chips to China are \"reasonably possible\".",
-   "matters": "Nvidia's chips power much of the world's AI; Huang resigned in November over conduct breaches and was reinstated two weeks later.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-09T22:00:00Z",
-   "title": "Mbappé scores twice as Real Madrid beat Arsenal 4-2 in London",
-   "why": "Kylian Mbappé scored twice, and Yan Diomande and Jude Bellingham added goals, as Real Madrid won 4-2 at Arsenal's Emirates Stadium in the Champions League on Wednesday. Real top the league phase with six wins from six; Arsenal dropped to ninth.",
-   "matters": "Only the top eight go straight to the last 16; Arsenal have two league games left.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-mbapp%C3%A9-sparkles-as-real-destroy-arsenal-in-champions-league"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-09T20:30:00Z",
-   "title": "Drone attack in Colombia kills one; president says he was the target",
-   "why": "Colombian President Abelardo de la Espriella said a drone was aimed at his helicopter as he landed in Pasto, in southern Nariño, on Wednesday. It missed and crashed a few blocks away, killing a woman and critically injuring another person. Citing early reports, he blamed a FARC dissident group.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://infobae.com/colombia/2026/12/09/presidente-abelardo-de-la-espriella-denuncio-un-atentado-con-dron-a-su-llegada-en-helicoptero-a-pasto-no-me-van-a-atemorizar"
-    },
-    {
-     "name": "Semana",
-     "url": "https://semana.com/nacion/articulo/de-la-espriella-confirma-intento-de-atentado-en-su-contra-en-pasto-nos-enviaron-un-dron-que-no-impacto/202656"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-09T20:00:00Z",
-   "title": "US calls for 90-day ceasefire in Sudan's war",
-   "why": "US Secretary of State Marco Rubio called on Wednesday for a humanitarian ceasefire of at least 90 days in Sudan, so aid can reach civilians. He called the war between the army and the Rapid Support Forces \"a proxy war\" between countries backing each side. Neither side has publicly responded.",
-   "matters": "Rubio called Sudan \"probably the single worst humanitarian crisis in the world\"; about 13 million people have been displaced, UN estimates say.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/us-pressing-for-90-day-humanitarian-ceasefire-in-sudan-says-rubio/4153692"
-    },
-    {
-     "name": "Voice of Nigeria",
-     "url": "https://von.gov.ng/us-secretary-of-state-calls-for-90-day-sudan-ceasefire/"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
+   "developing": true,
+   "changed": "Updated: confirmed cases have passed 13,000, with over 80 new cases in a day",
    "published": "2026-12-09T20:00:00Z",
-   "title": "WHO asks UN for six-month truce in Congo to fight Ebola",
-   "why": "World Health Organization chief Tedros Adhanom Ghebreyesus asked the UN Security Council on Wednesday to demand truces of at least six months in eastern Democratic Republic of Congo. He said insecurity is the biggest obstacle. Figures given to the council show over 12,700 confirmed cases and over 6,300 deaths.",
-   "matters": "The WHO says transmission has stopped in provinces without fighting but continues in the four where conflict persists.",
+   "title": "Congo Ebola cases pass 13,000 as WHO seeks six-month truce",
+   "why": "Congolese health authorities report 13,037 confirmed Ebola cases and 6,495 deaths since May, UN News said on Friday. WHO chief Tedros Adhanom Ghebreyesus has asked the UN Security Council to demand truces of at least six months in eastern Democratic Republic of Congo, saying insecurity is the biggest obstacle.",
+   "matters": "The WHO says transmission has stopped in provinces without fighting but continues where conflict persists.",
    "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168991"
+    },
     {
      "name": "Arab News (AP)",
      "url": "https://www.arabnews.com/world/who-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo-3015875"
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168970"
     },
     {
      "name": "WHO",
@@ -581,399 +610,30 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-09T19:45:00Z",
-   "title": "French Auschwitz survivor Ginette Kolinka dies aged 101",
-   "why": "Ginette Kolinka, one of France's best-known Holocaust survivors, has died aged 101, President Emmanuel Macron announced on Wednesday. Deported to Auschwitz-Birkenau in 1944, where her father and 12-year-old brother were killed, she spent more than 20 years telling schoolchildren her story.",
-   "matters": "Her message to young people was a warning against hatred, which she called the first step towards Auschwitz.",
-   "sources": [
-    {
-     "name": "AP (via OPB)",
-     "url": "https://www.opb.org/article/2026/12/09/ginette-kolinka-frances-most-prominent-remaining-survivor-of-auschwitz-dies-at-101/"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-09T19:00:00Z",
-   "title": "US Federal Reserve raises interest rates despite Trump's calls for cuts",
-   "why": "The US Federal Reserve raised its main interest rate by a quarter point to 4-4.25% on Wednesday, its second rise this year. All 12 voting members backed it. The Fed says inflation \"remains elevated\", and most officials expect at least two more rises in 2027.",
-   "matters": "US rates affect borrowing costs and markets worldwide; President Trump says rates should be lowered, not raised.",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-09T18:00:00Z",
-   "title": "Iraq bans video game Grand Theft Auto VI over 'harmful' content",
-   "why": "Iraq's media regulator, the Communications and Media Commission, banned Grand Theft Auto VI on Wednesday, citing violence and material that \"violates public morals\". Businesses selling it face fines of 30 million dinars (about $20,000) per violation, Iraqi News reports. The game came out on 19 November.",
-   "matters": "Publisher Rockstar Games says the game took $3.79 billion in retail sales on its first day.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi"
-    },
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/media/iraq-bans-grand-theft-auto-vi-over-harmful-content-3015806"
-    },
-    {
-     "name": "Iraqi News",
-     "url": "https://www.iraqinews.com/iraq/iraq-imposes-ban-on-gta-6/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-09T17:00:00Z",
-   "title": "Dengue cases up 40% in Andean countries despite fall across the Americas",
-   "why": "The Pan American Health Organization said on Wednesday that dengue cases in the Andean region are up about 40% on last year, with big rises in Peru and Ecuador. Across the Americas, 2.1 million suspected cases are down 52%, with 767 deaths reported.",
-   "matters": "With the warm season and a strong El Niño ahead, PAHO's director says \"we have to prepare for the worst\".",
-   "sources": [
-    {
-     "name": "PAHO",
-     "url": "https://www.paho.org/en/news/9-12-2026-paho-warns-dengue-risk-persists-despite-decline-cases-urges-preparedness-potential"
-    },
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/science/articles/dengue-cases-surge-andes-el-211421979.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-09T16:15:00Z",
-   "title": "Princess Diana's 'revenge dress' sells for record $7.2 million",
-   "why": "The black silk dress Princess Diana wore in June 1994, on the night Prince Charles admitted infidelity in a TV interview, sold at Sotheby's in New York on Wednesday for $5.8 million, or about $7.2 million with fees. It had been estimated at $150,000 to $300,000.",
-   "matters": "Sotheby's calls it a world auction record for any fashion garment; the buyer is an unnamed institution.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-diana-s-revenge-dress-up-for-auction-in-new-york"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million"
-    },
-    {
-     "name": "Yahoo Entertainment",
-     "url": "https://www.yahoo.com/entertainment/celebrity/article/princess-dianas-revenge-dress-sells-for-58-million-at-auction-163110061.html"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-10/diana-revenge-dress-record-auction/107482126"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-09T16:00:00Z",
-   "title": "Ethiopian site shows early humans butchered an elephant 2.6 million years ago",
-   "why": "Researchers writing in the journal Nature describe an elephant carcass, more than 500 stone tools and cut marks at Ali Toyta 2 in Ethiopia's Afar region. It is the oldest known elephant butchery, about 820,000 years older than the previous record from Tanzania.",
-   "matters": "It suggests our early relatives were using their first stone tools to get at the meat of very large animals.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.yahoo.com/news/science/articles/heres-human-forerunners-butchered-elephant-160252388.html"
-    },
-    {
-     "name": "Max Planck Society",
-     "url": "https://www.mpg.de/27108397/the-oldest-known-elephant-butchery-event"
-    },
-    {
-     "name": "National Geographic",
-     "url": "https://www.nationalgeographic.com/history/article/oldest-elephant-butchery-site"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-09T15:30:00Z",
-   "title": "Denmark's Christian Eriksen retires from football at 34",
-   "why": "Christian Eriksen, who suffered a cardiac arrest on the pitch at Euro 2020 and collapsed again in June, announced his retirement on Wednesday in an Instagram video. He said it was \"entirely my own decision\". He retires as Denmark's most-capped men's player, with 151 caps.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-denmark-s-eriksen-who-suffered-cardiac-arrest-on-pitch-retires"
-    },
-    {
-     "name": "Irish Examiner",
-     "url": "https://www.irishexaminer.com/sport/soccer/arid-41948383.html"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/soccer/articles/christian-eriksen-retires-six-months-155603508.html"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-09T15:30:00Z",
-   "title": "EU proposes ending caged hen farming and the killing of male chicks",
-   "why": "The European Commission proposed on Wednesday to ban cages for laying hens and other poultry, giving farmers 12 years to comply, and to end the culling of newly hatched male chicks. It also asked fur farmers to close voluntarily. Parliament and member states must still approve.",
-   "matters": "Over 143 million EU laying hens are still caged, AFP reports; animal welfare groups say 12 years is too long.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-eu-to-ban-cage-farming-for-hens-culling-of-chicks"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
-    },
-    {
-     "name": "Eunews",
-     "url": "https://www.eunews.it/en/2026/12/09/an-end-to-cages-and-a-ban-on-fur-by-2033-the-eu-commissions-breakthrough-on-animal-welfare/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-09T15:00:00Z",
-   "title": "US Supreme Court revives privacy case under 1988 video-rental law",
-   "why": "The US Supreme Court ruled 9-0 on Wednesday that a subscriber to a Paramount-owned sports newsletter can sue under the 1988 Video Privacy Protection Act. He says the 247Sports site shared his video-viewing data with Facebook without consent. Paramount can still raise other defences.",
-   "matters": "The ruling could affect websites and advertisers that share viewers' data through tracking tools.",
-   "sources": [
-    {
-     "name": "SCOTUSblog",
-     "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/US/2026/12/09/supreme-court-revives-lawsuit-over-video-privacy-law/7321796854547"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-top-us-court-applies-1980s-video-rental-privacy-law-to-digital-age"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-09T14:00:00Z",
-   "title": "Volkswagen offers staff up to €50,000 extra to leave quickly",
-   "why": "German carmaker Volkswagen said on Wednesday it will pay a \"sprint bonus\" of up to €50,000 before tax to non-production staff who agree to leave by 28 February 2027, falling to €25,000 after that. It plans to book €3.5 billion in job-cut costs this year.",
-   "matters": "VW is cutting costs in Germany amid Chinese competition, high energy costs and the shift to electric cars.",
-   "sources": [
-    {
-     "name": "Volkswagen Group",
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-volkswagen-offers-50-000-euro-bonuses-to-step-up-layoffs"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
    "developing": true,
-   "published": "2026-12-09T14:00:00Z",
-   "title": "Nipah virus outbreak kills five in India's Telangana state",
-   "why": "Five people with confirmed Nipah virus have died in Jagtial and Karimnagar districts of southern India's Telangana state, a state health bulletin says. Two more suspected deaths are unconfirmed. Officials say 692 people are being monitored, 294 of them isolated in hospital.",
-   "matters": "Nipah, spread by fruit bats, has no approved vaccine; officials suspect contaminated palm toddy, a fermented drink.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
-    },
-    {
-     "name": "Down To Earth",
-     "url": "https://www.downtoearth.org.in/amp/story/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance"
-    },
-    {
-     "name": "The Hans India",
-     "url": "https://www.thehansindia.com/news/cities/karimnagar/nipah-scare-in-jagtial-and-karimnagar-five-dead-398-in-home-quarantine-294-in-hospital-isolation-1149891"
-    },
-    {
-     "name": "Daily Maverick (Reuters)",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-08-at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-08T23:53:00Z",
-   "title": "Afghanistan says it struck Pakistan in retaliation for Pakistani air raids",
-   "why": "Afghanistan's Taliban-run defence ministry said its forces hit a Pakistani intelligence site in Nushki, in Balochistan province, late on Tuesday, killing or wounding 24 personnel. A local Pakistani official called this \"baseless\", saying a drone was brought down with no casualties. Pakistan says its earlier raids killed 37 militants.",
-   "matters": "Pakistan's military had not formally responded; the neighbours have clashed repeatedly since October 2025.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
-    },
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/asia/pakistan/afghanistan-says-its-forces-carried-out-strikes-on-pakistan-at-least-24-killed-1.500776308"
-    }
-   ],
-   "changed": "Updated: a Pakistani official in Nushki rejected the Afghan casualty claims"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
+   "changed": "Updated: two more missiles were fired at Riyadh and the crown prince will miss the G20",
    "published": "2026-12-08T22:20:00Z",
-   "title": "Houthi strike hits Riyadh's Kingdom Tower, wounding 13, Saudi officials say",
-   "why": "A projectile hit the 99-storey Kingdom Tower in Saudi Arabia's capital, Riyadh, on Wednesday, wounding 13 people, Saudi civil defence says. Yemen's government says 133 air strikes then hit Houthi targets in Sanaa within 24 hours; the Houthis say Saudi forces carried out 68 strikes across nine provinces.",
-   "matters": "Houthi attacks on Saudi cities have grown since a truce in Yemen's war collapsed in July.",
+   "title": "Saudi-led coalition says it shot down two Houthi missiles fired at Riyadh",
+   "why": "The Saudi-led coalition says its air defences intercepted two Houthi ballistic missiles fired at Saudi Arabia's capital, Riyadh, early on Saturday, after the Houthis issued evacuation warnings for Riyadh and Jeddah. A Houthi strike hit Riyadh's Kingdom Tower on Wednesday, wounding 13, Saudi civil defence said.",
+   "matters": "Saudi Crown Prince Mohammed bin Salman will skip next week's G20 summit in Miami because of the attacks.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-houthis-hit-saudi-landmark-after-warning"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/"
     },
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422"
     }
-   ],
-   "changed": "Updated: Saudi-led air strikes on Yemen's capital, Sanaa, have intensified"
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "published": "2026-12-08T16:49:00Z",
-   "title": "Hezbollah protests force Lebanon to postpone cabinet meeting",
-   "why": "Hezbollah supporters blocked roads near government headquarters in Beirut on Thursday, forcing Prime Minister Nawaf Salam to postpone a cabinet session, AFP reports. They oppose sending an explosives case to Lebanon's top court. AFP says 115 security personnel have been hurt in ten days of protests.",
-   "matters": "The government wants the state alone to hold weapons; Hezbollah says the seized explosives were meant for fighting Israel.",
-   "sources": [
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261209/faa96be36cc14f48bfd4457b0f7e07a3/c.html"
-    }
-   ],
-   "changed": "Updated: Thursday's protests forced the cabinet meeting to be postponed"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-08T12:00:00Z",
-   "title": "Indonesia airlifts over 3,600 people from riot-hit Papuan city of Wamena",
-   "why": "Indonesia's air force says it flew 3,664 people out of Wamena, in Highland Papua province, after riots across the region that reports say killed more than 60 people. Police say a false rumour that 18 Papuan students were killed fuelled the riots, and have arrested people for spreading it.",
-   "matters": "Rights groups, including Amnesty International Indonesia, are calling for an independent investigation.",
-   "sources": [
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
-    },
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110"
-    },
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/fake-news-sparked-indonesian-papuas-231439526.html"
-    }
    ]
-  },
-  {
-   "section": "tech",
-   "developing": true,
-   "published": "2026-12-08T04:00:00Z",
-   "title": "Woolworths shuts online shopping in Australia after further cyber incident",
-   "why": "Australian supermarket group Woolworths paused online shopping and its Everyday Rewards programme on Tuesday after finding \"potential unauthorised activity\" on more systems. Days earlier it said a database of about 14 million customer records had been breached. Shopping in stores continues.",
-   "matters": "Woolworths says payment details and passwords were not affected; it is working with Australia's cyber security agencies.",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/stock-market-news/woolworths-shuts-online-shopping-rewards-services-after-further-cyber-incident-5072471"
-    },
-    {
-     "name": "The Nightly",
-     "url": "https://thenightly.com.au/australia/woolworths-shuts-down-online-services-and-rewards-program-days-after-major-cyber-incident-c-23268917"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-07T18:00:00Z",
-   "title": "US Senate to vote on stopgap bill as shutdown deadline arrives",
-   "why": "US government funding runs out at the end of Friday. Senate Majority Leader John Thune says the Senate will vote on Friday on the House-passed bill, approved 344-74, which would fund most of the government until 19 March. Democrats blocked a broader Senate package on Wednesday.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
-    },
-    {
-     "name": "Government Executive",
-     "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
-    }
-   ],
-   "developing": true,
-   "matters": "Trump has said a shutdown would mean moving US troops from Asia, Europe and Africa and ending aid to Ukraine.",
-   "changed": "Updated: the Senate is due to vote on Friday, the day funding expires"
   }
  ]
 }
