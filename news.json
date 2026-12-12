@@ -1,14 +1,35 @@
 {
- "updated": "2026-12-12T07:43:06Z",
+ "updated": "2026-12-12T13:41:12Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-12T10:00:00Z",
+   "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nine years",
+   "why": "Carles Puigdemont flew from Brussels to Barcelona on Saturday, after Spain's Supreme Court applied an amnesty law in November and shelved the case against him. He fled to Belgium in 2017 after Catalonia's failed independence bid. He says he will set out a new independence plan on 17 December.",
+   "matters": "The conservative PP and far-right Vox, now negotiating to form Spain's government, have pledged to repeal the amnesty.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/europe/2026/1212/1602676-puigdemont-spain/"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
    "developing": true,
    "published": "2026-12-12T02:30:00Z",
-   "title": "Blast at Serbian explosives factory near Belgrade injures about 300",
-   "why": "Explosions tore through the Prva Iskra explosives plant in Baric, a suburb south-west of Serbia's capital, Belgrade, at about 3:30am on Saturday. A Belgrade doctor told state broadcaster RTS that about 300 people were treated. No deaths have been confirmed, though officials say they fear some.",
-   "matters": "Baric's residents have been evacuated as firefighters try to keep the fire away from stored explosives.",
+   "title": "Blast at Serbian explosives factory near Belgrade kills at least seven",
+   "why": "Explosions destroyed much of Baric, a town south-west of Serbia's capital, Belgrade, after a blast at the Prva Iskra plant at about 3:30am on Saturday. Belgrade police say at least seven people died, including a firefighter, and about 1,300 were injured. Some outlets report higher figures.",
+   "matters": "Baric has been evacuated and prosecutors are investigating the cause; the defence minister says sabotage is not ruled out.",
    "sources": [
     {
      "name": "France 24",
@@ -21,8 +42,14 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
     }
-   ]
+   ],
+   "lead": true,
+   "changed": "Updated: police say at least seven people died and about 1,300 were injured"
   },
   {
    "section": "world",
@@ -111,7 +138,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "developing": true,
    "published": "2026-12-11T20:25:00Z",
    "title": "Russia and Ukraine back holiday ceasefires and a large prisoner swap",
@@ -128,9 +154,10 @@
     },
     {
      "name": "RTÉ",
-     "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
+     "url": "https://www.rte.ie/news/2026/1212/1602680-trump-invited-to-ukraine-to-see-what-they-really-think/"
     }
-   ]
+   ],
+   "changed": "Updated: Zelensky invited Trump to visit Ukraine and backed the plan"
   },
   {
    "section": "money",
@@ -191,6 +218,26 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-11T17:00:00Z",
+   "title": "EU envoys agree new Russia sanctions, including limits on Russian athletes",
+   "why": "EU ambassadors agreed a 22nd package of sanctions on Russia on Friday. It bars athletes representing Russia from EU events, lists more \"shadow fleet\" ships, bans visas for Russian fighters and extends sanctions for 36 months. Foreign ministers are due to approve it on 14 December.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
     }
    ]
   },
@@ -524,146 +571,6 @@
     {
      "name": "Gray DC (via WEAU)",
      "url": "https://www.weau.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T12:00:00Z",
-   "title": "Navi Pillay receives Nobel Peace Prize in Oslo as Israel stays away",
-   "why": "South African jurist Navi Pillay, 85, accepted the Nobel Peace Prize in Norway's capital, Oslo, on Thursday. She defended the UN inquiry she chaired, which found Israel committed genocide in Gaza. Israel, which rejects the finding, declined to attend.",
-   "matters": "The prize puts a spotlight on international courts and law at a time when powerful governments are challenging them.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
-    },
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/news/navi-pillay-stands-gaza-genocide-finding-she-receives-nobel-peace-prize"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261210-navi-pillay-to-receive-nobel-peace-prize-at-ceremony-snubbed-by-israel"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T12:00:00Z",
-   "title": "UK suspends visitor visas for Eritreans in dispute over deportations",
-   "why": "Britain stopped issuing visitor visas to Eritrean nationals on Thursday, covering holidays, family visits and business trips. The Home Office says Eritrea has refused to take back deported citizens since March. It calls this the first such ban on an entire country. Work and study visas are not affected.",
-   "matters": "Eritreans are the most common nationality among people crossing the English Channel to the UK in small boats.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/10/halts-visas-eritreans/5581796922798/"
-    },
-    {
-     "name": "GBC Ghana",
-     "url": "https://www.gbcghanaonline.com/world/visitor-visa-ban/2026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: Netanyahu has called supporters to a protest on Saturday",
-   "published": "2026-12-10T10:00:00Z",
-   "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
-   "why": "Israel's parliament approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, ending Benjamin Netanyahu's rule. Eisenkot, a former army chief, has pledged to restore Israel's global standing. Netanyahu, now opposition leader, called the government \"dangerous\" and urged supporters to protest in Tel Aviv on Saturday.",
-   "matters": "Israel has a new leader for the first time since 2022, which could shift its approach to Gaza and Iran.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112"
-    },
-    {
-     "name": "Al Jazeera (follow-up)",
-     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261211-new-israel-pm-eisenkot-vows-to-turn-page-as-netanyahu-urges-rallies"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-10T10:00:00Z",
-   "title": "Storms and cold kill several people in Gaza, including a baby",
-   "why": "At least four people died in storm-related incidents in Gaza on Thursday, medics and local authorities said, and an 11-day-old baby died of hypothermia. More than 120,000 tents have been flooded or damaged, affecting over 220,000 displaced people.",
-   "matters": "Around 1.4 million people in Gaza live in tents through the winter, aid groups and local officials say.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/gaza/infant-dies-hypothermia-gaza-storms-flood-tents-wreck-buildings-rcna613906"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1210/1602450-gaza-flooding/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T09:00:00Z",
-   "title": "Putin says taking all of Ukraine's Donetsk region is 'inevitable'",
-   "why": "At his annual year-end news conference in Moscow on Thursday, Russian President Vladimir Putin said Ukraine still holds about 8% of Donetsk, gave no timeline for ending the war, and said Russia would strengthen its forces in Kaliningrad. He also claimed Russia's tactical nuclear arsenal far exceeds NATO's.",
-   "matters": "Ukraine's President Zelensky has ruled out giving up the Donbas, and US-led peace talks remain stuck.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
-    },
-    {
-     "name": "RTÉ (AFP/Reuters)",
-     "url": "https://www.rte.ie/news/world/2026/1210/1602432-vladimir-putin-speech/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T08:00:00Z",
-   "title": "South Korea's parliament impeaches its chief justice for the first time",
-   "why": "South Korea's National Assembly voted 169 to 4 on Thursday to impeach Supreme Court Chief Justice Jo Hee-de, with the opposition People Power Party boycotting the vote. The ruling Democratic Party accuses him of failing to protect judicial independence; Jo says the charges are unjust.",
-   "matters": "Jo is suspended while the Constitutional Court decides, within 180 days, whether to remove him.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"
-    },
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10966022"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/supreme-court-chief-justice-jo-heede-impeached-in-historic-first/13017697"
     }
    ]
   },
