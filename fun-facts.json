@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2108,6 +2108,32 @@
         {
           "name": "BBC Wildlife (Discover Wildlife)",
           "url": "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "category": "Animals",
+      "emoji": "🦉",
+      "title": "Why owls turn their heads",
+      "text": "Owls can’t roll their eyes: their eyes are fixed in place and can’t move in their sockets like ours. So to look around, an owl turns its whole head instead, as far as about 270 degrees. That’s how it can seem to stare at you over its own shoulder.",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees"
+        },
+        {
+          "name": "University of Illinois College of Veterinary Medicine",
+          "url": "https://vetmed.illinois.edu/vetmed-wildlife-blog/owl-oddities/"
+        },
+        {
+          "name": "Audubon Magazine",
+          "url": "https://www.audubon.org/magazine/why-do-owls-bob-their-heads"
+        },
+        {
+          "name": "Ask Dr. Universe (Washington State University)",
+          "url": "https://askdruniverse.wsu.edu/2018/11/30/3388/"
         }
       ]
     }
