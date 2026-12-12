@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-12T01:43:37Z",
+ "updated": "2026-12-12T07:43:06Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-12T02:30:00Z",
+   "title": "Blast at Serbian explosives factory near Belgrade injures about 300",
+   "why": "Explosions tore through the Prva Iskra explosives plant in Baric, a suburb south-west of Serbia's capital, Belgrade, at about 3:30am on Saturday. A Belgrade doctor told state broadcaster RTS that about 300 people were treated. No deaths have been confirmed, though officials say they fear some.",
+   "matters": "Baric's residents have been evacuated as firefighters try to keep the fire away from stored explosives.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-12T02:00:00Z",
+   "title": "US Congress passes funding bill to avoid a Christmas government shutdown",
+   "why": "The US Senate voted 82 to 14 late on Friday to fund most federal agencies until 19 March, hours before a midnight deadline. The House passed the bill on Wednesday. It leaves out Democratic limits on military operations against Iran and extra Pentagon money.",
+   "matters": "President Trump is expected to sign it, so any lapse in government services should be brief.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/us/2026/1212/1602667-congress-bill/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-12T01:30:00Z",
+   "title": "Anthony Joshua beats Tyson Fury on points in Cardiff",
+   "why": "Anthony Joshua beat fellow Briton Tyson Fury by majority decision at the Principality Stadium in Cardiff, Wales, early on Saturday, winning the vacant WBA heavyweight title. The judges scored it 116-112, 116-112 and 114-114 before a sold-out crowd of 74,074.",
+   "matters": "It makes Joshua a three-time world champion, though many fans booed a fight full of clinching.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261212-joshua-beats-fury-in-deflating-battle-of-britain"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-11T21:00:00Z",
@@ -109,6 +174,27 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-11T18:30:00Z",
+   "title": "Ryanair says data breach at payment firm exposed 500,000 customers' details",
+   "why": "Ryanair says a breach at Apexx, a London-based payment provider it uses, exposed the names, contact details and booking references of about 500,000 customers. The airline says no payment details were taken and its own systems were not affected. Apexx has stopped processing Ryanair payments.",
+   "matters": "Affected passengers may receive convincing scam emails or calls that quote their real booking details.",
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "published": "2026-12-11T15:00:00Z",
@@ -130,6 +216,27 @@
    ]
   },
   {
+   "section": "science",
+   "published": "2026-12-11T14:00:00Z",
+   "title": "Egypt finds the true burial chamber inside King Sahure's 4,500-year-old pyramid",
+   "why": "An Egyptian-German team linked to Germany's University of Würzburg has found the original burial chamber of King Sahure inside his pyramid at Abusir, south of Cairo, Egypt's antiquities ministry said on Friday. A room long thought to be the tomb was an antechamber. Fragments of a basalt sarcophagus were found.",
+   "matters": "It corrects a layout accepted since the 1800s; the chamber had been looted in ancient times.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/egypt-discovers-king-sahure-s-burial-chamber-dating-back-over-4-500-years/4156203"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261212/22c5820b6f9942f6928e3f2d57ce9ba8/c.html"
+    },
+    {
+     "name": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/egypt-discovers-4500-year-old-burial-chamber-of-pharaoh-king-sahure/"
+    }
+   ]
+  },
+  {
    "section": "curious",
    "published": "2026-12-11T10:00:00Z",
    "title": "Ethel Caterham, the world's oldest person, dies aged 117",
@@ -147,6 +254,49 @@
     {
      "name": "Free Malaysia Today (AFP)",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-11T09:00:00Z",
+   "title": "Indonesia swears in Agriculture Minister Amran Sulaiman as vice president",
+   "why": "Andi Amran Sulaiman was sworn in as Indonesia's vice president in Jakarta on Friday after his rival, Sugiono, withdrew. Parliament's assembly chose him by consensus. The post had been empty since Gibran Rakabuming Raka resigned on 12 November amid a dispute over his school diploma.",
+   "matters": "He serves until 2029, filling a gap at the top of the world's fourth most populous country.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp"
+    },
+    {
+     "name": "Antara",
+     "url": "https://en.antaranews.com/news/449411/andi-amran-sulaiman-sworn-in-as-new-vp"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-11T08:00:00Z",
+   "title": "Taliban bar women from Afghanistan's polio vaccination drive, workers say",
+   "why": "Afghanistan's Taliban authorities have removed women from the polio vaccination programme ahead of a new campaign, health workers told AFP and KabulNow. The WHO says stricter enforcement of limits on women's work has \"serious implications\". Afghanistan has recorded 50 polio cases this year, up from 21 in 2025.",
+   "matters": "Women vaccinators can enter homes that unrelated men often cannot, so fewer children may be reached.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk"
+    },
+    {
+     "name": "KabulNow",
+     "url": "https://kabulnow.com/2026/12/who-warns-taliban-ban-on-female-vaccinators-threatens-polio-campaign-in-afghanistan/"
+    },
+    {
+     "name": "Afghanistan International",
+     "url": "https://afintl.com/202612071262"
     }
    ]
   },
@@ -514,68 +664,6 @@
     {
      "name": "Korea JoongAng Daily",
      "url": "https://www.koreajoongangdaily.com/korea/supreme-court-chief-justice-jo-heede-impeached-in-historic-first/13017697"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T07:00:00Z",
-   "title": "North Korea fires ballistic missiles for a second day running",
-   "why": "North Korea fired several short-range ballistic missiles from near Pyongyang towards the sea off its east coast on Thursday, South Korea's military says. At least one flew more than 900 km. Seoul held an emergency security meeting and urged the North to stop.",
-   "matters": "Analysts say the launches may be aimed at drawing attention before Trump meets China's Xi Jinping at the G20 in Miami.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261210-north-korea-fires-ballistic-missiles-for-second-straight-day-seoul"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
-    },
-    {
-     "name": "NBC News (Reuters)",
-     "url": "https://www.nbcnews.com/world/asia/north-korea-fires-short-range-ballistic-missiles-second-straight-day-rcna613859"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-10T06:00:00Z",
-   "title": "November was first month on record over 2C above pre-industrial levels",
-   "why": "The EU's Copernicus climate service says November 2026 was 2.05C warmer than pre-industrial times, the warmest November on record. It says a record El Niño contributed. Scientists stress one month does not mean the Paris Agreement's long-term limits have been crossed.",
-   "matters": "Copernicus says there is a more than 70% chance 2026 will match or beat 2024 as the warmest year.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1210/1602380-global-temperatures/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261209-hottest-november-on-record-affects-one-billion-people"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-10T04:30:00Z",
-   "title": "Starc equals Anderson's record for first-over Test wickets in Perth",
-   "why": "Australia's Mitchell Starc dismissed New Zealand opener Tom Latham in the first over of their innings on day two of the first Test in Perth on Thursday. It was his 29th first-over Test wicket, level with England's James Anderson. Debutant Jack Clayton made 144 as Australia scored 379.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261210-clayton-out-for-144-cummins-gets-ovation-as-australia-make-379"
-    },
-    {
-     "name": "CricTracker",
-     "url": "https://www.crictracker.com/cricket-news/mitchell-starc-draws-level-with-james-anderson-in-elite-first-over-test-wickets-list/"
-    },
-    {
-     "name": "cricket.com.au",
-     "url": "https://www.cricket.com.au/videos/4621478/done-it-again-mitchell-starc-incredible-first-over-record-grows-perth-test-australia-new-zealand-tom-latham"
     }
    ]
   },
