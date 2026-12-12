@@ -10282,5 +10282,163 @@
         ]
       }
     ]
+  },
+  {
+    "id": "083",
+    "published": "2026-12-14",
+    "title": "A new chess king from Uzbekistan, Napoleon’s sword sold and a grab from a mini-moon",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "China has sold more than 10 million vehicles to other countries so far this year – the first time its exports have ever passed that mark in a single year.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. On Thursday 10 December the China Association of Automobile Manufacturers, the country’s car industry group, said China exported more than 10 million vehicles from January to November – a record, and the first time its exports have topped 10 million in a year. Most of them were passenger cars, and electric and hybrid models have helped Chinese carmakers win more buyers abroad. Car makers are also selling more overseas because sales inside China have been falling.",
+        "sources": [
+          [
+            "AFP (via The Standard, Hong Kong) · China annual vehicle exports top 10 million for first time: industry group",
+            "https://www.thestandard.com.hk/china/article/351036/China-annual-vehicle-exports-top-10-million-for-first-time-industry-group"
+          ],
+          [
+            "AP (via WCAX) · China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million",
+            "https://www.wcax.com/2026/12/10/china-passenger-car-exports-soar-nearly-43-november-total-vehicle-exports-surpass-10-million/"
+          ],
+          [
+            "China News Service (ECNS) · China’s auto exports exceed 10 million units for the first time",
+            "https://www.ecns.cn/cns-wire/2026-12-10/detail-ihfnvnhe3783009.shtml"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Chess has a new world champion, crowned on Thursday 10 December. Find the partners.",
+        "pairs": [
+          [
+            "Javokhir Sindarov",
+            "The new world champion, the first ever from Uzbekistan"
+          ],
+          [
+            "Gukesh Dommaraju",
+            "The Indian champion who lost his title"
+          ],
+          [
+            "Geneva",
+            "The Swiss city where the match was played"
+          ]
+        ],
+        "why": "The pairs are: Javokhir Sindarov – the new world champion from Uzbekistan; Gukesh Dommaraju – the Indian player who lost the title; Geneva – the Swiss city where the match was played. Sindarov, aged 21, won the match by 7.5 points to 5.5 (a win is worth one point and a draw half a point each), sealing the title with a draw in game 13. He is the first player from Uzbekistan to become world chess champion.",
+        "sources": [
+          [
+            "Euronews · Uzbekistan’s Javokhir Sindarov dethrones Gukesh as world chess champion",
+            "https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion"
+          ],
+          [
+            "Reuters (via Devdiscourse) · Chess-Uzbekistan’s Sindarov beats Gukesh to win world title",
+            "https://www.devdiscourse.com/article/international/4019666-chess-uzbekistans-sindarov-beats-gukesh-to-win-world-title"
+          ],
+          [
+            "Keystone-SDA (via blue News, Switzerland) · Sindarov is the new world chess champion",
+            "https://www.bluewin.ch/en/sport/sindarov-is-the-new-world-chess-champion-li.3706747"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A Chinese spacecraft called Tianwen-2",
+          "A small space rock that circles the Sun alongside Earth, nicknamed a “mini-moon”",
+          "Only Japan and the United States had managed this before"
+        ],
+        "options": [
+          "China lands the first person on the Moon’s far side",
+          "China becomes the third country to collect a sample from an asteroid",
+          "China builds a new space station around Mars",
+          "China spots a new moon circling Jupiter"
+        ],
+        "correct": 1,
+        "why": "It was: China became the third country to collect a sample from an asteroid. On Saturday 5 December its Tianwen-2 probe briefly touched an asteroid called Kamoʻoalewa and gathered material from its surface. Kamoʻoalewa is a “quasi-satellite”: it travels round the Sun on a path so close to Earth’s that it seems to loop around us, which is why it is called a mini-moon. Only Japan and the USA had done this before. The probe is due to send its sample back to Earth in 2027.",
+        "sources": [
+          [
+            "CNN (via KEYT) · Video shows China’s Tianwen-2 spacecraft successfully grabbing sample from an asteroid",
+            "https://keyt.com/news/national-world/cnn-other/2026/12/08/video-shows-chinas-tianwen-2-spacecraft-successfully-grabbing-sample-from-an-asteroid/"
+          ],
+          [
+            "Reuters and Anadolu (via Dawn) · China’s Tianwen-2 probe collects asteroid samples",
+            "https://dawn.com/news/2049223"
+          ],
+          [
+            "The Planetary Society · Tianwen-2 has collected a sample from the asteroid Kamoʻoalewa",
+            "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Thursday 10 December a sword carried by Napoleon was sold at auction in Paris. Put these moments in the sword’s story in order, earliest first.",
+        "items": [
+          "The sword is sold at Sotheby’s in Paris for about 3.2 million euros",
+          "Napoleon carries the sword at the Battle of Marengo in northern Italy",
+          "The sword is sold at auction for about 4.8 million euros",
+          "Napoleon crowns himself emperor of France in Notre-Dame Cathedral"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: the Battle of Marengo (1800), Napoleon crowned emperor (1804), the sword’s first sale at auction (2007), and this week’s sale at Sotheby’s (Thursday 10 December 2026). At Marengo, Napoleon’s French army beat Austrian forces in a battle that helped cement his power; four years later he crowned himself emperor. The curved sabre sold this week for about 3.2 million euros including fees – roughly a third less than in 2007. France made it a protected historic monument in 1978, so the new owner can take it abroad only for short trips, with permission.",
+        "sources": [
+          [
+            "Euronews · Napoleon’s battlefield sword sells for €3.15 million at Paris auction",
+            "https://www.euronews.com/2026/12/10/napoleons-sword-from-the-battle-of-marengo-goes-under-the-hammer-in-paris"
+          ],
+          [
+            "AP (via FOX 5 Atlanta) · Napoleon’s sword from the battle that cemented his power sells for $3.4 million",
+            "https://www.fox5atlanta.com/news/napoleon-sword-battle-auction"
+          ],
+          [
+            "Belga (via The Brussels Times) · Sword borne by Napoleon sells for €3.2 million",
+            "https://www.brusselstimes.com/2444987/sword-borne-by-napoleon-sells-for-e3-2-million"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Every December the American magazine TIME names its “Person of the Year”: the person it thinks most influenced the year’s news. Who did it choose for 2026, on Thursday 10 December?",
+        "options": [
+          "A pop star who broke streaming records",
+          "The head of an artificial intelligence (AI) company",
+          "A footballer who won the World Cup",
+          "The leader of a European country"
+        ],
+        "correct": 1,
+        "why": "It was the head of an AI company: Dario Amodei, the boss of Anthropic, which makes the AI system Claude. The title is not a prize or a seal of approval: TIME picks the person it thinks most influenced the year’s news, and for 2026 it chose a leader in AI, one of the year’s biggest stories.",
+        "sources": [
+          [
+            "Euronews · TIME names Anthropic CEO Dario Amodei as 2026’s Person of the Year",
+            "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
+          ],
+          [
+            "Reuters (via Devdiscourse) · Anthropic CEO Dario Amodei named Time’s ‘Person of the Year’",
+            "https://www.devdiscourse.com/article/international/4019475-anthropic-ceo-dario-amodei-named-times-person-of-the-year"
+          ],
+          [
+            "NBC New York · TIME Person of the Year 2026: Dario Amodei, Anthropic CEO",
+            "https://www.nbcnewyork.com/news/national-international/time-person-of-the-year-2026-dario-amodei-anthropic-ceo/6583348/"
+          ]
+        ]
+      }
+    ]
   }
 ]
