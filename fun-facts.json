@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2134,6 +2134,28 @@
         {
           "name": "Ask Dr. Universe (Washington State University)",
           "url": "https://askdruniverse.wsu.edu/2018/11/30/3388/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "folklore",
+      "emoji": "🐂",
+      "title": "Bulls hate the colour red",
+      "myth": "A matador waves a red cape because the colour red makes bulls furious.",
+      "truth": "Bulls see fewer colours than we do, so red is nothing special to them. Tests show it is the waving of the cape that makes them charge, whatever its colour.",
+      "sources": [
+        {
+          "name": "How It Works magazine",
+          "url": "https://www.howitworksdaily.com/?p=4422"
+        },
+        {
+          "name": "Snopes (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/fact-check-commonly-believed-color-020000975.html"
+        },
+        {
+          "name": "Ripley’s Believe It or Not!",
+          "url": "https://www.ripleys.com/stories/bulls-seeing-red"
         }
       ]
     }
