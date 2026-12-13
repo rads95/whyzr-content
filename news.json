@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-12T13:41:12Z",
+ "updated": "2026-12-13T01:42:17Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-12T14:50:00Z",
+   "title": "Belgium's government collapses as Prime Minister Bart De Wever resigns",
+   "why": "Belgian Prime Minister Bart De Wever resigned on Saturday after his five-party coalition failed to agree how to cut €10 billion from the deficit by 2029. The royal palace says King Philippe accepted and asked the government to stay on as caretaker.",
+   "matters": "It is unclear whether Belgium, one of the EU's most indebted countries, will need a new election.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-12T12:00:00Z",
+   "title": "UK's nuclear fusion research agency hit by a cyber attack",
+   "why": "The UK Atomic Energy Authority, based in Culham, Oxfordshire, says it found a breach this week and shut some Microsoft services, including staff email. It says the incident is contained and its sites remain safe. The National Cyber Security Centre is helping.",
+   "matters": "It is the latest in a run of cyber attacks on British public bodies and companies; the cause has not been disclosed.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+    },
+    {
+     "name": "The Guardian (via AOL)",
+     "url": "https://www.aol.co.uk/articles/uk-nuclear-agency-forced-suspend-162955000.html"
+    },
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/britain-nuclear-agency-hit-by-cyber-breach-5HjdpLN_2/"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-12T10:00:00Z",
@@ -27,17 +69,13 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-12T02:30:00Z",
-   "title": "Blast at Serbian explosives factory near Belgrade kills at least seven",
-   "why": "Explosions destroyed much of Baric, a town south-west of Serbia's capital, Belgrade, after a blast at the Prva Iskra plant at about 3:30am on Saturday. Belgrade police say at least seven people died, including a firefighter, and about 1,300 were injured. Some outlets report higher figures.",
-   "matters": "Baric has been evacuated and prosecutors are investigating the cause; the defence minister says sabotage is not ruled out.",
+   "title": "Blasts at Serbian explosives factory near Belgrade kill at least 11",
+   "why": "Explosions destroyed much of Baric, a town south-west of Serbia's capital, Belgrade, after a blast at the Prva Iskra plant at about 3am on Saturday. Acting Prime Minister Djuro Macut says 11 people died, including a firefighter and a police officer, and 1,772 sought hospital treatment.",
+   "matters": "Serbia is holding three days of national mourning from Sunday; investigators say the cause is unknown and sabotage is not ruled out.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261212-hundreds-injured-evacuations-ordered-after-blasts-near-belgrade"
     },
     {
      "name": "Al Jazeera",
@@ -46,31 +84,40 @@
     {
      "name": "RTÉ",
      "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680"
     }
    ],
    "lead": true,
-   "changed": "Updated: police say at least seven people died and about 1,300 were injured"
+   "changed": "Updated: the death toll rose to 11 and more than 1,700 people were treated"
   },
   {
    "section": "world",
    "published": "2026-12-12T02:00:00Z",
-   "title": "US Congress passes funding bill to avoid a Christmas government shutdown",
-   "why": "The US Senate voted 82 to 14 late on Friday to fund most federal agencies until 19 March, hours before a midnight deadline. The House passed the bill on Wednesday. It leaves out Democratic limits on military operations against Iran and extra Pentagon money.",
-   "matters": "President Trump is expected to sign it, so any lapse in government services should be brief.",
+   "title": "Trump signs funding bill, avoiding a Christmas government shutdown",
+   "why": "US President Donald Trump signed a stopgap bill on Saturday that funds most federal agencies until 19 March. The Senate passed it 82 to 14 on Friday, hours before the deadline. It leaves out Democratic limits on military operations against Iran.",
+   "matters": "Democrats will control both houses of Congress in January, setting up another spending fight before the March deadline.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/us/2026/1212/1602667-congress-bill/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
     }
-   ]
+   ],
+   "changed": "Updated: Trump signed the bill, so there is no shutdown"
   },
   {
    "section": "sport",
@@ -96,23 +143,28 @@
   {
    "section": "world",
    "published": "2026-12-11T21:00:00Z",
-   "title": "Modi visits Canada seeking trade deal as Sikh groups protest",
-   "why": "India's Prime Minister Narendra Modi arrived in Canada on Friday, the first such bilateral visit in over a decade, and meets Prime Minister Mark Carney in Ottawa on Saturday to finalise a trade deal. Sikh protesters in Toronto demanded accountability for the 2023 killing of activist Hardeep Singh Nijjar.",
-   "matters": "Canada had linked Indian agents to Nijjar's killing; India denies it. Both sides now aim to double trade by 2030.",
+   "title": "Canada and India agree trade deal cutting tariffs on most goods",
+   "why": "Canada's Prime Minister Mark Carney said on Saturday, while hosting India's Narendra Modi in Ottawa, that the two countries had concluded talks to cut or remove tariffs on over 95% of their trade. They aim to more than double trade to CA$70 billion by 2030.",
+   "matters": "It follows a rift over the 2023 killing of Sikh activist Hardeep Singh Nijjar, which Canada linked to India; India denies it.",
    "sources": [
     {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1212/1602729-canada-india-deal/"
+    },
+    {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261211-modi-lands-in-canada-as-critics-accuse-carney-of-appeasement"
+     "url": "https://www.france24.com/en/live-news/20261212-india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm"
+    },
+    {
+     "name": "WHEC (AP)",
+     "url": "https://www.whec.com/ap-top-news/canada-and-india-reach-free-trade-deal-as-modi-echoes-carneys-davos-message/"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
-    },
-    {
-     "name": "CP24",
-     "url": "https://www.cp24.com/news/canada/2026/12/09/pm-carney-will-not-attend-modi-rally-on-friday-source/"
     }
-   ]
+   ],
+   "changed": "Updated: the leaders announced a concluded trade deal"
   },
   {
    "section": "world",
@@ -439,142 +491,6 @@
    ]
   },
   {
-   "section": "culture",
-   "serious": true,
-   "published": "2026-12-10T23:00:00Z",
-   "title": "'American Pie' singer-songwriter Don McLean dies aged 81",
-   "why": "Don McLean, who wrote 'American Pie' and 'Vincent', died on Thursday at a hospital in Palm Springs, California. His brand manager said the cause was cardiac arrest brought on by complications of heart disease.",
-   "matters": "'American Pie', released in 1971, became one of the best-known songs in American pop music.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261210-bye-bye-american-pie-singer-don-mclean-has-died"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-10T22:00:00Z",
-   "title": "US House votes again to direct Trump to end Iran war",
-   "why": "The House of Representatives voted 213 to 208 on Thursday for a resolution directing President Trump to withdraw US forces from hostilities with Iran unless Congress authorises them. Four Republicans joined Democrats. The White House says such resolutions are unconstitutional.",
-   "matters": "It is the fourth House vote against the roughly nine-month war, though it is unlikely to change policy on its own.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261210-us-house-demands-end-to-iran-war-in-fresh-rebuke-to-trump"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/74228921b1ff"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "changed": "Updated: Asian markets fell sharply on Friday",
-   "published": "2026-12-10T21:00:00Z",
-   "title": "Shares slide worldwide after US rate rise and AI funding worries",
-   "why": "The Dow fell about 3.1% on Thursday after the Federal Reserve raised rates and inflation stayed at 3.7%. On Friday South Korea's Kospi closed down 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 3.8%, with chipmakers SK Hynix, Samsung and TSMC among the biggest fallers.",
-   "matters": "Investors are questioning how costly AI data centres will be paid for as borrowing gets more expensive.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
-    },
-    {
-     "name": "CNN (via Local News 8)",
-     "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/10/dow-tumbles-almost-1600-points-as-rate-hike-reality-collides-with-ai-worries/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://koreajoongangdaily.com/business/black-friday-hits-kospi-as-ai-funding-fears-deepen-rate-worries-mount/13019248"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-10T20:41:00Z",
-   "title": "Guggenheim Abu Dhabi opens to the public after nearly 20 years",
-   "why": "The Frank Gehry-designed museum on Saadiyat Island in Abu Dhabi, United Arab Emirates, opens to visitors on Friday, 11 December, after Crown Prince Sheikh Khaled bin Mohamed inaugurated it on Tuesday. Its collection includes about 500 artists from 80 countries.",
-   "matters": "It is the largest Guggenheim museum and a major part of the Gulf's push to become a global arts centre.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261210-abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/uae/2026/12/08/guggenheim-abu-dhabi-officially-opened-by-sheikh-khaled/"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/abu-dhabi/sheikh-khaled-officially-opens-guggenheim-abu-dhabi-museum-1.500776157"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-10T19:30:00Z",
-   "title": "Rare Cyclone Kaani hits the Maldives, first such storm in generations",
-   "why": "Cyclone Kaani made landfall in the central Maldives early on Friday with gusts of up to about 130 km/h, causing flooding and cancelled flights. President Mohamed Muizzu declared a national disaster and thousands were moved to safer ground. Officials reported no immediate casualties.",
-   "matters": "Most Maldives islands sit under a metre above sea level; reports call it the first cyclone there in nearly 150 years.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261211-rare-twin-cyclone-phenomenon-batters-maldives"
-    },
-    {
-     "name": "Maldives Independent",
-     "url": "https://maldivesindependent.com/environment/cyclone-kaani-what-to-expect-on-friday-and-how-to-prepare-545b"
-    },
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/earth/twin-cyclones-churn-equator-kaani-bertrand/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-10T15:30:00Z",
-   "title": "Trump says the US will extend its trade truce with China",
-   "why": "US President Donald Trump said on Thursday the US will extend its trade truce with China, due to expire on 10 January. He gave no length, and China has not said whether it agrees. He meets Xi Jinping at the G20 summit in Miami next week.",
-   "matters": "The truce limits tariffs between the world's two largest economies and eased Chinese curbs on rare earth supplies.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting"
-    },
-    {
-     "name": "Gray DC (via WEAU)",
-     "url": "https://www.weau.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
@@ -599,34 +515,6 @@
     {
      "name": "RFI (via allAfrica)",
      "url": "https://allafrica.com/stories/202612110032.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: two more missiles were fired at Riyadh and the crown prince will miss the G20",
-   "published": "2026-12-08T22:20:00Z",
-   "title": "Saudi-led coalition says it shot down two Houthi missiles fired at Riyadh",
-   "why": "The Saudi-led coalition says its air defences intercepted two Houthi ballistic missiles fired at Saudi Arabia's capital, Riyadh, early on Saturday, after the Houthis issued evacuation warnings for Riyadh and Jeddah. A Houthi strike hit Riyadh's Kingdom Tower on Wednesday, wounding 13, Saudi civil defence said.",
-   "matters": "Saudi Crown Prince Mohammed bin Salman will skip next week's G20 summit in Miami because of the attacks.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422"
     }
    ]
   }
