@@ -1,6 +1,217 @@
 {
- "updated": "2026-12-13T13:42:37Z",
+ "updated": "2026-12-14T01:48:38Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-13T22:39:00Z",
+   "title": "Cyber attack has cost Woolworths about A$180 million in sales",
+   "why": "Australian supermarket group Woolworths told the stock exchange on Monday that a cyber incident cut sales by about A$180 million between 8 and 13 December. Online shopping remains shut with no date for its return, and shelves are short in parts of Queensland, Adelaide and Melbourne.",
+   "matters": "The company warns of further losses, and its shares fell about 3% on Monday.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+     "name": "Capital Brief",
+     "url": "https://www.capitalbrief.com/briefing/woolworths-flags-180m-sales-hit-from-cyber-incident-b019ee82-5456-4de8-813c-aea8c04869f6/"
+    },
+    {
+     "name": "Inside Retail",
+     "url": "https://insideretail.com.au/business/cyberattack-costs-woolworths-180m-but-everyday-rewards-resume-202612"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-13T22:00:00Z",
+   "title": "Nithya Raman sworn in as mayor of Los Angeles",
+   "why": "Nithya Raman, a democratic socialist, was sworn in on Sunday as the 44th mayor of Los Angeles after beating fellow Democrat Karen Bass in November. She is the first South Asian woman to lead the city. \"Inside City Hall, we have too often failed,\" she said.",
+   "matters": "The two largest US cities, New York and Los Angeles, are now led by democratic socialists.",
+   "sources": [
+    {
+     "name": "France 24 (AP)",
+     "url": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/nithya-raman-sworn-in-as-los-angeles-mayor-after-naming-7-women-to-top-posts/4157735"
+    },
+    {
+     "name": "CBS News Los Angeles",
+     "url": "https://www.cbsnews.com/losangeles/news/nithya-raman-sworn-in-los-angeles-mayor/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-13T21:28:00Z",
+   "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+   "why": "Paul Martin, Canada's prime minister from 2003 to 2006, has died aged 88, his sons announced on Sunday. As finance minister in the 1990s he turned a large deficit into a surplus, and he helped found the G20 in 1999. No cause was given.",
+   "matters": "His death comes as G20 leaders meet in Florida; Prime Minister Mark Carney praised his \"extraordinary legacy of public service\".",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+    },
+    {
+     "name": "CTV News (Canadian Press)",
+     "url": "https://www.ctvnews.ca/montreal/article/cp-newsalert-paul-martin-former-liberal-prime-minister-has-died/"
+    },
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/former-canadian-prime-minister-paul-215601435.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-13T21:00:00Z",
+   "title": "Aston Martin F1 team ends deal with drone maker after staff departures",
+   "why": "The Aston Martin Formula One team said on Sunday it had ended its partnership with Ondas \"with immediate effect\", 25 days into a three-and-a-half-year deal. The Guardian reported that staff left after being asked to promote the US firm, which has a contract to build attack drones for Israel's military.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/uk/2026/12/13/aston-martin-end-deal-with-israeli-drone-maker-ondas-after-backlash-from-f1-team-staff/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/sports/aston-martin-f1-staff-leave-over-partnership-with-israeli-drone-maker-report/4157378"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-13T19:00:00Z",
+   "title": "Australia marks one year since the Bondi Beach Hanukkah attack",
+   "why": "Australians held a dawn tribute, lowered flags and planned a national minute of silence on Monday, a year after gunmen attacked a Hanukkah event at Bondi Beach in Sydney, killing 16 people. Acting Prime Minister Richard Marles said the country must \"stamp out\" antisemitism.",
+   "matters": "A royal commission on antisemitism and social cohesion is due to report this week.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-13T16:00:00Z",
+   "title": "Bottom club Crystal Palace beat Manchester United 2-1",
+   "why": "Jean-Philippe Mateta scored twice for Crystal Palace at Selhurst Park on Sunday before Bryan Mbeumo pulled one back late for Manchester United. Both clubs now have 11 points; Palace stay bottom of the Premier League and United are second from bottom on goal difference.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/sport/soccer/2026/1213/1602735-palace-hold-on-to-leave-united-second-from-bottom/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/sports/manchester-united-suffer-2-1-defeat-at-crystal-palace/4157714"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-13T15:00:00Z",
+   "title": "Peru declares national health emergency as dengue deaths soar",
+   "why": "Peru's government declared a 90-day nationwide health emergency on Sunday as dengue, leptospirosis and measles spread during El Niño heat and rain. The health ministry recorded 193 dengue deaths this year to 10 December, against 56 a year earlier, AFP reports. Northern regions are worst hit.",
+   "matters": "The emergency speeds up hospital purchases and hiring, with intensive care beds close to full in several regions.",
+   "sources": [
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261212-peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+    },
+    {
+     "name": "La República",
+     "url": "https://larepublica.pe/sociedad/2026/12/06/dengue-supera-los-140-mil-casos-y-176-muertes-en-peru-lluvias-por-el-nino-agravan-el-riesgo-de-contagio-566700"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-13T15:00:00Z",
+   "title": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
+   "why": "American actor Lee Majors died peacefully on Saturday aged 87, his wife Faith said. He played the bionic astronaut Steve Austin in The Six Million Dollar Man in the 1970s and stuntman Colt Seavers in The Fall Guy in the 1980s. No cause was given.",
+   "sources": [
+    {
+     "name": "ABC Australia (AP)",
+     "url": "https://www.abc.net.au/news/2026-12-14/lee-majors-six-million-dollar-man-dies-aged-87/107495308"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1213/1602762-the-fall-guy-star-lee-majors-dies-aged-87/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/life/the-six-million-dollar-man-star-lee-majors-dies-at-87/4157509"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-13T12:30:00Z",
+   "title": "Dozens feared trapped after coal mine explosion in eastern India",
+   "why": "An explosion on Sunday evening at the Chinakuri No. 3 colliery near Asansol, in India's West Bengal state, killed one worker, officials say. About 48 are feared trapped and a few have been rescued, according to Indian news agencies. Officials suspect a methane blast.",
+   "matters": "Rescuers are working in difficult conditions underground, and the figures may change.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine"
+    },
+    {
+     "name": "Deccan Chronicle (PTI)",
+     "url": "https://www.deccanchronicle.com/nation/one-killed-48-feared-trapped-in-west-bengal-mine-blast-2013655"
+    },
+    {
+     "name": "Asianet Newsable (ANI)",
+     "url": "https://newsable.asianetnews.com/india/rescue-teams-race-against-time-after-fatal-explosion-at-kulti-colliery-articleshow-rw98tzh"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-13T12:00:00Z",
+   "title": "Iran says five tankers hit mines in Hormuz; US denies it",
+   "why": "Iran's Revolutionary Guards said on Sunday that five tankers struck sea mines in the Strait of Hormuz, saying they broke Iran's transit rules. US Central Command called the claim false, saying no ships have hit mines in the recognised shipping lanes. No vessel has been named.",
+   "matters": "The strait is a key route for the world's oil, and shipping through it is already restricted by the war.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-13T11:00:00Z",
@@ -40,6 +251,27 @@
     {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/middle-east/israels-eisenkot-to-seek-cabinet-approval-for-state-inquiry-into-october-2023-events/4157394"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-13T09:00:00Z",
+   "title": "Somalia relaunches its national airline after 35 years",
+   "why": "Somali Airlines returned on Sunday with a ceremony at Mogadishu's airport attended by President Hassan Sheikh Mohamud. The carrier, grounded since the government collapsed in 1991, starts with leased planes on regional and domestic routes, beginning with a flight to Nairobi in Kenya.",
+   "matters": "Officials present it as a sign of Somalia's recovery after decades of conflict.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies"
+    },
+    {
+     "name": "Dawan Africa",
+     "url": "https://www.dawan.africa/news/somali-airlines-flies-to-nairobi-on-first-flight-since-relaunch"
+    },
+    {
+     "name": "Air Data News",
+     "url": "https://www.airdatanews.com/somalia-revives-national-airline-after-35-years-with-three-leased-aircraft/"
     }
    ]
   },
@@ -109,29 +341,26 @@
   },
   {
    "section": "world",
+   "lead": true,
+   "changed": "Updated: leaders have arrived and Trump urged respect for Putin",
    "published": "2026-12-13T02:30:00Z",
-   "title": "World leaders head to Florida for G20 summit hosted by Trump",
-   "why": "G20 leaders meet on Monday and Tuesday at Donald Trump's Doral golf resort near Miami. Trump says Vladimir Putin will join by video, with Russia's foreign minister attending. Ukraine was not invited; Volodymyr Zelensky urged leaders to remember \"who the aggressor really is\". Trump plans a dinner with Xi Jinping.",
-   "matters": "Trade, AI and the wars in Ukraine and Iran are on the agenda of the world's largest economies.",
+   "title": "G20 leaders gather in Florida as Trump urges respect for Putin",
+   "why": "Leaders including Xi Jinping, Narendra Modi and Emmanuel Macron arrived on Sunday for the G20 summit at Donald Trump's Doral resort near Miami, on Monday and Tuesday. Trump said he was sure leaders would be \"respectful\" to Vladimir Putin, who joins by video. Ukraine was not invited.",
+   "matters": "Trade, AI and energy top an agenda for economies producing about 85% of world output; Britain says it will challenge Russia.",
    "sources": [
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261213-trump-to-host-g20-xi-dinner-at-his-golf-club"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1213/1602747-g20-ukraine-russia/"
+     "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
     },
     {
      "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/asia-pacific/chinas-xi-departs-for-miami-to-attend-g20-leaders-summit/4157184"
+     "url": "https://www.aa.com.tr/en/world/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us/4157692"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
     }
-   ],
-   "changed": "Updated: Zelensky criticised Ukraine's exclusion from the summit"
+   ]
   },
   {
    "section": "curious",
@@ -243,6 +472,26 @@
    ]
   },
   {
+   "section": "curious",
+   "published": "2026-12-12T17:25:00Z",
+   "title": "116-year-old American woman becomes the world's oldest person",
+   "why": "Naomi Whitehead of Pennsylvania, born in Georgia in September 1910, is now the world's oldest living person, the age-research group LongeviQuest says. She takes the title after Ethel Caterham of England died on Thursday aged 117. She is the first North American to hold it in a decade.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117"
+    },
+    {
+     "name": "NPR (via KPBS)",
+     "url": "https://www.kpbs.org/news/national/2026/12/13/a-116-year-old-pennsylvania-woman-has-been-named-the-worlds-oldest-person"
+    },
+    {
+     "name": "Bernama",
+     "url": "https://bernama.com/en/world/news.php?id=2647661"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-12T15:00:00Z",
    "title": "Tens of thousands protest across Germany after AfD takes a state",
@@ -327,36 +576,58 @@
    ]
   },
   {
+   "section": "climate",
+   "developing": true,
+   "published": "2026-12-12T06:00:00Z",
+   "title": "Heatwave grips eastern Australia, with temperatures above 40C",
+   "why": "A multi-day heatwave covers every Australian state and territory except Tasmania, the Bureau of Meteorology says. South Australia reached 46C on Saturday, and parts of western Sydney were forecast to near 40C on Monday. Severe storms are forecast before a cooler change later in the week.",
+   "matters": "The bureau calls heatwaves Australia's deadliest natural hazard, especially for older people, babies and the sick.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238"
+    },
+    {
+     "name": "Yahoo News Australia",
+     "url": "https://au.news.yahoo.com/aussies-expect-reprieve-heat-224401980.html"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/temperatures-to-soar-above-40c-as-australia-braces-for-another-heatwave/jy6eebe6q"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "developing": true,
+   "changed": "Updated: the death toll rose to 14 and organised crime prosecutors are investigating",
    "published": "2026-12-12T02:30:00Z",
-   "title": "Blasts at Serbian explosives factory near Belgrade kill at least 13",
-   "why": "Explosions destroyed much of Baric, a town south-west of Serbia's capital, Belgrade, after a blast at the Prva Iskra plant early on Saturday. Rescuers found two more bodies on Sunday, taking the toll to 13, officials say. About 1,800 people were injured.",
-   "matters": "Serbia is in three days of mourning; the defence minister says sabotage cannot be ruled out, and the cause is unknown.",
+   "title": "Blasts at Serbian explosives factory near Belgrade kill at least 14",
+   "why": "Explosions at the Prva Iskra plant early on Saturday destroyed much of Baric, a town south-west of Serbia's capital, Belgrade. Officials say another body was found on Sunday, taking the toll to 14, and more than 1,700 people were hurt. About 240 remain in hospital.",
+   "matters": "Organised crime prosecutors have taken over the case; the cause is unknown and the military says it has no sign of sabotage.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+     "name": "RTÉ (Reuters)",
+     "url": "https://www.rte.ie/news/europe/2026/1213/1602733-serbia-explosion/"
     },
     {
      "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/serbian-factory-blasts-death-toll-rises-to-13-officials-confirm/4157395"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/europe/2026/1213/1602733-serbia-explosion/"
+     "url": "https://www.aa.com.tr/en/europe/death-toll-in-serbia-from-blast-at-ammunition-factory-rises-to-14/4157740"
     },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror"
     }
-   ],
-   "lead": true,
-   "changed": "Updated: the death toll rose to 13 after two more bodies were found"
+   ]
   },
   {
    "section": "world",
+   "changed": "Updated: Trump signed the bill, so there is no shutdown",
    "published": "2026-12-12T02:00:00Z",
    "title": "Trump signs funding bill, avoiding a Christmas government shutdown",
    "why": "US President Donald Trump signed a stopgap bill on Saturday that funds most federal agencies until 19 March. The Senate passed it 82 to 14 on Friday, hours before the deadline. It leaves out Democratic limits on military operations against Iran.",
@@ -378,81 +649,12 @@
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
     }
-   ],
-   "changed": "Updated: Trump signed the bill, so there is no shutdown"
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-12T01:30:00Z",
-   "title": "Anthony Joshua beats Tyson Fury on points in Cardiff",
-   "why": "Anthony Joshua beat fellow Briton Tyson Fury by majority decision at the Principality Stadium in Cardiff, Wales, early on Saturday, winning the vacant WBA heavyweight title. The judges scored it 116-112, 116-112 and 114-114 before a sold-out crowd of 74,074.",
-   "matters": "It makes Joshua a three-time world champion, though many fans booed a fight full of clinching.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261212-joshua-beats-fury-in-deflating-battle-of-britain"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-11T21:00:00Z",
-   "title": "Canada and India agree trade deal cutting tariffs on most goods",
-   "why": "Canada's Prime Minister Mark Carney said on Saturday, while hosting India's Narendra Modi in Ottawa, that the two countries had concluded talks to cut or remove tariffs on over 95% of their trade. They aim to more than double trade to CA$70 billion by 2030.",
-   "matters": "It follows a rift over the 2023 killing of Sikh activist Hardeep Singh Nijjar, which Canada linked to India; India denies it.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1212/1602729-canada-india-deal/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261212-india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm"
-    },
-    {
-     "name": "WHEC (AP)",
-     "url": "https://www.whec.com/ap-top-news/canada-and-india-reach-free-trade-deal-as-modi-echoes-carneys-davos-message/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
-    }
-   ],
-   "changed": "Updated: the leaders announced a concluded trade deal"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-11T20:30:00Z",
-   "title": "Gunman kills one at Milwaukee Islamic centre before being shot dead",
-   "why": "A 19-year-old gunman wearing body armour with a swastika opened fire outside the Islamic Dawah Center in Milwaukee, in the US state of Wisconsin, on Friday, killing one person and wounding another, police say. An armed bystander shot him and he died in hospital.",
-   "matters": "Police called it a targeted attack on the Muslim community; the FBI is assisting.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1211/1602659-milwaukee-shooting-islamic-center/"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316"
-    }
    ]
   },
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: Zelensky invited Trump to visit Ukraine and backed the plan",
    "published": "2026-12-11T20:25:00Z",
    "title": "Russia and Ukraine back holiday ceasefires and a large prisoner swap",
    "why": "US President Donald Trump said on Friday that Vladimir Putin agreed to ceasefires from 31 December to 2 January and 6 to 8 January, and the Kremlin confirmed them. Volodymyr Zelensky said Ukraine supports the plan. A 24 to 26 December truce is still being discussed.",
@@ -469,110 +671,6 @@
     {
      "name": "RTÉ",
      "url": "https://www.rte.ie/news/2026/1212/1602680-trump-invited-to-ukraine-to-see-what-they-really-think/"
-    }
-   ],
-   "changed": "Updated: Zelensky invited Trump to visit Ukraine and backed the plan"
-  },
-  {
-   "section": "money",
-   "published": "2026-12-11T19:00:00Z",
-   "title": "Netflix wins US rights to the 2030 and 2034 men's World Cups",
-   "why": "Netflix has won the US broadcast rights to the 2030 and 2034 men's football World Cups, according to reports from AFP, CNBC and others, for about $3.5 billion to $4 billion. Fox, which held the rights for the last three tournaments, says FIFA told it it would not keep them.",
-   "matters": "US viewers would watch the World Cup only by streaming for the first time. FIFA and Netflix have not confirmed the deal.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261211-netflix-wins-us-broadcasting-rights-for-world-cup"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1211/1602657-netflix-wins-rights-for-next-two-mens-world-cups-in-us/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-11T19:00:00Z",
-   "title": "Women's World Cup draw: holders Spain face Australia, USA get Sweden",
-   "why": "The draw for the 2027 Women's World Cup took place in Rio de Janeiro on Friday. Champions Spain are in a group with Australia, Malawi and Argentina; the USA face Sweden, Ireland and the Philippines. Hosts Brazil open against New Zealand. The tournament runs from 24 June to 25 July.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1211/1602639-ireland-drawn-with-usa-and-sweden-for-2027-world-cup/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-11T18:30:00Z",
-   "title": "Ryanair says data breach at payment firm exposed 500,000 customers' details",
-   "why": "Ryanair says a breach at Apexx, a London-based payment provider it uses, exposed the names, contact details and booking references of about 500,000 customers. The airline says no payment details were taken and its own systems were not affected. Apexx has stopped processing Ryanair payments.",
-   "matters": "Affected passengers may receive convincing scam emails or calls that quote their real booking details.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"
-    },
-    {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-11T17:00:00Z",
-   "title": "EU envoys agree new Russia sanctions, including limits on Russian athletes",
-   "why": "EU ambassadors agreed a 22nd package of sanctions on Russia on Friday. It bars athletes representing Russia from EU events, lists more \"shadow fleet\" ships, bans visas for Russian fighters and extends sanctions for 36 months. Foreign ministers are due to approve it on 14 December.",
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-11T15:00:00Z",
-   "title": "Somali military helicopter crash kills all 13 people on board",
-   "why": "A Somali army helicopter crashed in the Bay region of southern Somalia on Friday while returning to the capital, Mogadishu, from Baidoa, killing all 13 people aboard, the defence ministry says. The ministry blamed an engine malfunction. It had delivered military supplies to Baidoa, scene of recent fighting.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261212/65d393e510d94f048c4bde70653d8cfd/c.html"
-    },
-    {
-     "name": "AeroTime",
-     "url": "https://www.aerotime.aero/articles/somalia-bell-412-helicopter-crash-baidoa"
     }
    ]
   },
@@ -605,34 +703,6 @@
     {
      "name": "RTÉ (13 Dec)",
      "url": "https://www.rte.ie/news/world/2026/1213/1602747-g20-ukraine-russia/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: confirmed cases have passed 13,000, with over 80 new cases in a day",
-   "published": "2026-12-09T20:00:00Z",
-   "title": "Congo Ebola cases pass 13,000 as WHO seeks six-month truce",
-   "why": "Congolese health authorities report 13,037 confirmed Ebola cases and 6,495 deaths since May, UN News said on Friday. WHO chief Tedros Adhanom Ghebreyesus has asked the UN Security Council to demand truces of at least six months in eastern Democratic Republic of Congo, saying insecurity is the biggest obstacle.",
-   "matters": "The WHO says transmission has stopped in provinces without fighting but continues where conflict persists.",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168991"
-    },
-    {
-     "name": "Arab News (AP)",
-     "url": "https://www.arabnews.com/world/who-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo-3015875"
-    },
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
-    },
-    {
-     "name": "RFI (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612110032.html"
     }
    ]
   }
