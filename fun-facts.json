@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2156,6 +2156,28 @@
         {
           "name": "Ripley’s Believe It or Not!",
           "url": "https://www.ripleys.com/stories/bulls-seeing-red"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🥕",
+      "title": "Carrots weren’t always orange",
+      "text": "Wild carrots are white, and the first farmed carrots, grown in Central Asia, were purple or yellow. Orange carrots only show up in Europe around the 1500s, in German and Spanish paintings. Farmers liked them so much that by the 1600s they had pushed the purple ones aside.",
+      "sources": [
+        {
+          "name": "UC Davis – Carrot genome paints colorful picture of domestication",
+          "url": "https://www.ucdavis.edu/news/carrot-genome-paints-picture-domestication-could-help-improve-crops"
+        },
+        {
+          "name": "Washington State University – Ask Dr. Universe: Why are carrots orange?",
+          "url": "https://askdruniverse.wsu.edu/2020/04/17/why-are-carrots-orange/"
+        },
+        {
+          "name": "Chronica Horticulturae (ISHS), via Purdue University – Carrot: History and Iconography",
+          "url": "https://www.hort.purdue.edu/NEWCROP/pdfs/ch5102-carrot.pdf"
         }
       ]
     }
