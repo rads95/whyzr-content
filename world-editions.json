@@ -10598,5 +10598,163 @@
         ]
       }
     ]
+  },
+  {
+    "id": "085",
+    "published": "2026-12-16",
+    "title": "A pope picks his first cardinals, a new mayor for Los Angeles and shooting stars from an asteroid",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "The Geminid meteor shower, which filled the night sky with shooting stars on 13–14 December, is made of dust and grit from an asteroid – not from a comet, like most meteor showers.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. Shooting stars are tiny bits of space dust that burn up as they hit Earth’s air, and most meteor showers come from the dusty trail left behind by a comet, an icy ball that partly melts near the Sun. The Geminids are unusual: NASA and the Royal Observatory Greenwich say their dust comes from a rocky asteroid called 3200 Phaethon. The shower peaked on the night of Sunday 13 into Monday 14 December, with a thin Moon that set early, so skies were dark. It is called the Geminids because the shooting stars seem to fly out from the constellation Gemini, the Twins.",
+        "sources": [
+          [
+            "NASA · Dark skies, dazzling streaks: your guide to the 2026 Geminids",
+            "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+          ],
+          [
+            "Euronews · Geminid meteor shower to light up Europe’s December 2026 skies",
+            "https://www.euronews.com/2026/12/13/geminid-meteor-shower-to-light-up-europes-december-2026-skies-with-easy-evening-views"
+          ],
+          [
+            "Royal Museums Greenwich · Geminid meteor shower: when and where to see it",
+            "https://www.rmg.co.uk/discover/explore/geminid-meteor-shower-when-and-where-see-it-uk"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "Barcelona won 6-0 away from home in Spain’s top football league, La Liga, on Saturday 12 December. Find the partners.",
+        "pairs": [
+          [
+            "Barcelona",
+            "The league leaders, who scored six goals"
+          ],
+          [
+            "Málaga",
+            "The bottom club, still without a league win this season"
+          ],
+          [
+            "Real Madrid",
+            "In second place, 11 points behind after Saturday’s game"
+          ]
+        ],
+        "why": "The pairs are: Barcelona – the league leaders, who won 6-0; Málaga – the home team, bottom of the table and still waiting for their first league win of the season; Real Madrid – Barcelona’s great rivals, in second place and 11 points behind once the game was over. The match was played at Málaga’s stadium, La Rosaleda, in southern Spain. The six goals came from four different Barcelona players, and it was the team’s tenth win in a row in all competitions. Real Madrid still had their own game to play the next day, so the gap could shrink.",
+        "sources": [
+          [
+            "Al Jazeera · Barcelona put six goals past winless Malaga to extend La Liga lead",
+            "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead"
+          ],
+          [
+            "France 24 (AFP) · La Liga leaders Barcelona hammer Malaga, Betis held",
+            "https://www.france24.com/en/live-news/20261212-la-liga-leaders-barcelona-hammer-malaga-betis-held"
+          ],
+          [
+            "Anadolu Agency · Barcelona thrash Malaga 6-0 to extend La Liga lead to 11 points",
+            "https://www.aa.com.tr/en/sports/barcelona-thrash-malaga-6-0-to-extend-la-liga-lead-to-11-points/4157131"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A city council member who was born in India and trained as a city planner",
+          "She beat the sitting mayor, Karen Bass, in November’s election",
+          "Her city is home to Hollywood and will host the 2028 Olympic Games"
+        ],
+        "options": [
+          "A new governor took charge of California",
+          "Nithya Raman was sworn in as mayor of Los Angeles",
+          "A film studio chose a new boss in Hollywood",
+          "The 2028 Olympics got a new organiser"
+        ],
+        "correct": 1,
+        "why": "It was: Nithya Raman was sworn in as mayor of Los Angeles, the second-biggest city in the USA, on Sunday 13 December. She is the city’s 44th mayor and the first South Asian woman to lead it. Raman, who was born in India, had been a member of the city council and beat the mayor at the time, her fellow Democrat Karen Bass, in November. She calls herself a democratic socialist, as does Zohran Mamdani, the mayor of New York, so the two largest US cities are now led by politicians from that wing of the Democratic Party.",
+        "sources": [
+          [
+            "France 24 (AP) · Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+            "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor"
+          ],
+          [
+            "CBS News Los Angeles · Nithya Raman sworn in as Los Angeles mayor",
+            "https://www.cbsnews.com/losangeles/news/nithya-raman-sworn-in-los-angeles-mayor/"
+          ],
+          [
+            "Anadolu Agency · Nithya Raman sworn in as Los Angeles mayor after naming 7 women to top posts",
+            "https://www.aa.com.tr/en/americas/nithya-raman-sworn-in-as-los-angeles-mayor-after-naming-7-women-to-top-posts/4157735"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Sunday 13 December Pope Leo XIV named his first new cardinals – the senior churchmen who advise the pope and one day choose the next one. Put these moments in order, earliest first.",
+        "items": [
+          "Pope Leo names seven new cardinals, including the archbishops of New York, Paris and Westminster",
+          "Cardinals meeting in the Sistine Chapel elect Leo, the first pope from the United States",
+          "The seven are made cardinals at a ceremony in Rome called a consistory",
+          "Asked when he will name new cardinals, the pope says he will “eventually get around to that”"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Leo’s election (8 May 2025), his remark about getting around to it (November 2026), the announcement of the seven names (Sunday 13 December 2026), and the ceremony that makes them cardinals (22 February 2027). Leo waited more than a year to choose new cardinals, and in that time several older ones turned 80 and lost the right to vote for a future pope. He read out the seven names after his weekly Sunday blessing from a window above St Peter’s Square. They come from the USA, France, England, Italy, Croatia, Angola and Ethiopia, and all are under 80, so they will be able to vote.",
+        "sources": [
+          [
+            "CBS News (AP) · Pope Leo XIV announces 7 new cardinals, including an American",
+            "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/"
+          ],
+          [
+            "France 24 · Pope Leo announces his first new cardinals, including Paris archbishop",
+            "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
+          ],
+          [
+            "Catholic Herald · Pope Leo to create his first cardinals in February",
+            "https://thecatholicherald.com/article/pope-leo-to-create-his-first-cardinals-in-february"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Saturday 12 December Belgium’s prime minister, Bart De Wever, resigned and his five-party government fell apart. What could the parties not agree on?",
+        "options": [
+          "Which language schools should teach",
+          "How to cut the country’s spending and borrowing",
+          "Whether to leave the European Union",
+          "Who should be the next king"
+        ],
+        "correct": 1,
+        "why": "It was: how to cut the country’s spending and borrowing. The five parties in De Wever’s government had argued for more than a year over the budget – the plan for how the state raises and spends money – and in particular how to shrink the deficit (the gap between what the government spends and what it collects in taxes) by 10 billion euros by 2029. Belgium is one of the most indebted countries in the European Union. King Philippe accepted the resignation and asked the government to stay on as a “caretaker”, running things day to day until a new government is found; it is not yet clear whether there will be a new election.",
+        "sources": [
+          [
+            "France 24 · Belgium government collapses as PM resigns after budget talks fail",
+            "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+          ],
+          [
+            "Euronews · Belgian government collapses as king accepts PM Bart De Wever’s resignation",
+            "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
+          ],
+          [
+            "ABC News (Australia) · Belgium prime minister resigns over budget deadlock",
+            "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
+          ]
+        ]
+      }
+    ]
   }
 ]
