@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15T01:46:06Z",
+ "updated": "2026-12-15T07:43:54Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-15T01:15:00Z",
+   "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+   "why": "In a televised address on Monday, President Abelardo de la Espriella formally ended relations with both countries, citing human rights abuses. Their diplomats have 24 hours from official notice to leave. \"This decision is not against the peoples of Cuba and Nicaragua; it is against the tyrants,\" he said.",
+   "matters": "It marks a sharp turn in Colombia's foreign policy; Cuba hosted the talks behind its 2016 peace deal with the FARC.",
+   "sources": [
+    {
+     "name": "El Tiempo",
+     "url": "https://www.eltiempo.com/politica/gobierno/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-da-24-horas-a-sus-equipos-para-salir-del-pais-esta-decision-va-contra-los-tiranos-3609364"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+    },
+    {
+     "name": "TRT World (Anadolu)",
+     "url": "https://www.trtworld.com/article/b46926ae431d"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-14T23:30:00Z",
@@ -169,6 +190,27 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-14T18:00:00Z",
+   "title": "OpenAI launches Skydive, which lets people run a computer by voice",
+   "why": "OpenAI's new Skydive tool, launched on Monday in the ChatGPT app for Mac, watches the screen and clicks, types and moves between apps when users speak or type requests. It is first available to some paying subscribers, but not yet in the EU, UK or Switzerland.",
+   "matters": "OpenAI says it could make computers easier to use for people who struggle with a keyboard or mouse.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+   ]
+  },
+  {
    "section": "money",
    "published": "2026-12-14T16:00:00Z",
    "title": "New euro banknotes will show birds and rivers",
@@ -190,6 +232,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-14T14:30:00Z",
+   "title": "EU sanctions Iranian cyber unit over attacks on supermarket fridges",
+   "why": "EU foreign ministers on Monday imposed asset freezes and travel bans on three Revolutionary Guards officers and their Shahid Kaveh cyber unit. France blames the unit for October hacks that switched off cooling at hundreds of French supermarkets, spoiling food and causing at least 15 fires, the EU says.",
+   "matters": "It shows how cyber attacks on everyday systems such as shop fridges are becoming part of international conflicts.",
+   "sources": [
+    {
+     "name": "AP (via Anchorage Daily News)",
+     "url": "https://www.adn.com/nation-world/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
+    },
+    {
+     "name": "Reuters (via Jerusalem Post)",
+     "url": "https://jpost.com/middle-east/iran-news/article-918143"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+    }
+   ]
+  },
+  {
    "section": "culture",
    "published": "2026-12-14T12:45:00Z",
    "title": "Ticket to see Leonardo's Last Supper in Milan rises to 25 euros",
@@ -207,6 +270,27 @@
     {
      "name": "Il Giorno",
      "url": "https://www.ilgiorno.it/milano/cultura/cenacolo-vinciano-gwhb5n28"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-14T07:00:00Z",
+   "title": "BP agrees to sell UK North Sea business for up to $3.6bn",
+   "why": "BP will sell its four producing North Sea fields, including Clair and Glen Lyon, to UK firm Serica Energy: about $2.45bn up front and up to $1.15bn more later. About 1,000 staff are expected to move to Serica. The deal should complete by the end of 2027.",
+   "matters": "It ends more than 60 years of BP producing oil and gas in British waters.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836"
     }
    ]
   },
@@ -562,10 +646,14 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-13T12:30:00Z",
-   "title": "Dozens trapped after coal mine explosion in eastern India",
-   "why": "Two workers died after a blast on Sunday evening at the Chinakuri No. 3 colliery near Asansol, in India's West Bengal state, officials say. Estimates of those still trapped range from about 48 to 53. Carbon monoxide and damaged ventilation are slowing rescuers, with national disaster teams helping.",
+   "title": "About 50 miners still trapped after blast in eastern India",
+   "why": "Officials give differing figures after Sunday's explosion at the Chinakuri No. 3 colliery near Asansol, West Bengal: one or two workers dead and between 51 and 57 still trapped. By midday on Tuesday rescuers were about halfway to them, officials said. Five rescuers were hurt.",
    "matters": "Rescuers are working in difficult conditions underground, and the figures may change.",
    "sources": [
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
@@ -583,18 +671,26 @@
      "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
     }
    ],
-   "changed": "Updated: officials say two workers have died; toxic gas is slowing rescuers"
+   "changed": "Updated: rescuers are about halfway to the trapped miners; police arrested two mine operator staff"
   },
   {
    "section": "world",
    "published": "2026-12-13T12:00:00Z",
-   "title": "Iran says five tankers hit mines in Hormuz; US denies it",
-   "why": "Iran's Revolutionary Guards said on Sunday that five tankers struck sea mines in the Strait of Hormuz, saying they broke Iran's transit rules. US Central Command called the claim false, saying no ships have hit mines in the recognised shipping lanes. No vessel has been named.",
+   "title": "Qatari gas tanker damaged in Hormuz as Iran claims mine strikes",
+   "why": "Qatar's Nakilat says its gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday; no crew were hurt. On Sunday Iran's Revolutionary Guards said five tankers had hit mines there, which US Central Command called false.",
    "matters": "The strait is a key route for the world's oil, and shipping through it is already restricted by the war.",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
+    },
+    {
+     "name": "The Peninsula",
+     "url": "https://thepeninsulaqatar.com/article/15/12/2026/nakilat-lng-carrier-al-kharsaah-struck-by-unidentified-object-in-arabian-gulf"
+    },
+    {
+     "name": "Express Tribune (Anadolu)",
+     "url": "https://tribune.com.pk/story/2645671/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
     },
     {
      "name": "Middle East Eye",
@@ -604,7 +700,9 @@
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
     }
-   ]
+   ],
+   "changed": "Updated: a Qatari gas tanker was damaged in the strait on Monday",
+   "developing": true
   },
   {
    "section": "world",
@@ -630,8 +728,8 @@
   {
    "section": "world",
    "published": "2026-12-13T10:00:00Z",
-   "title": "Israel's new government to set up inquiry into 7 October attack",
-   "why": "Prime Minister Gadi Eisenkot says his cabinet will approve a state commission of inquiry on Monday into the Hamas-led attack of 7 October 2023. Its members would be chosen by the Supreme Court president. The previous government under Benjamin Netanyahu had refused such an inquiry.",
+   "title": "Israel's new government sets up inquiry into 7 October attack",
+   "why": "Prime Minister Gadi Eisenkot's government announced a state commission of inquiry on Monday into the Hamas-led attack of 7 October 2023. Supreme Court President Yitzhak Amit will appoint its five members. The previous government under Benjamin Netanyahu had refused such an inquiry.",
    "matters": "Victims' families have long demanded an independent inquiry; it would examine a decade of decisions before the attack and the war since.",
    "sources": [
     {
@@ -645,8 +743,13 @@
     {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/middle-east/israels-eisenkot-to-seek-cabinet-approval-for-state-inquiry-into-october-2023-events/4157394"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
     }
-   ]
+   ],
+   "changed": "Updated: the government announced the commission on Monday"
   },
   {
    "section": "money",
@@ -666,49 +769,6 @@
     {
      "name": "Air Data News",
      "url": "https://www.airdatanews.com/somalia-revives-national-airline-after-35-years-with-three-leased-aircraft/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-13T07:30:00Z",
-   "title": "Australia hold on for a draw in first Test against New Zealand",
-   "why": "Australia batted out the final day in Perth on Sunday to draw the first Test, finishing on 307 for six. Alex Carey made an unbeaten 60 and captain Pat Cummins faced 151 balls for 16. New Zealand had led by 101 after the first innings.",
-   "matters": "It denied New Zealand a first Test win in Australia since 2011; the second Test starts in Adelaide on Thursday.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261213-australia-stretch-lead-to-159-on-day-five-against-new-zealand"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/sport/3189032/black-caps-first-test-ends-in-draw-as-australian-batters-survive-final-day"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-13T06:00:00Z",
-   "title": "Nigerian opposition party says candidate Atiku Abubakar survived gun attack",
-   "why": "Nigeria's African Democratic Congress says gunmen fired on presidential candidate Atiku Abubakar's convoy in Port Harcourt, Rivers State, on Saturday, and two supporters were killed. Rivers police say they received no report and found nothing to support the claim. Abubakar went ahead with his rally.",
-   "matters": "Nigeria, Africa's most populous country, holds a presidential election on 16 January.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
-    },
-    {
-     "name": "Peoples Gazette",
-     "url": "https://gazettengr.com/no-report-of-attempted-assassination-on-atiku-received-rivers-police-say/"
-    },
-    {
-     "name": "ICIR",
-     "url": "https://www.icirnigeria.org/no-evidence-of-assassination-attempt-on-atiku-in-rivers-police/"
     }
    ]
   },
