@@ -10756,5 +10756,183 @@
         ]
       }
     ]
+  },
+  {
+    "id": "086",
+    "published": "2026-12-17",
+    "title": "A pharaoh’s hidden burial room, Ferrari’s boss walks away and a UN prize for David Bowie",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Italy won football’s Under-17 World Cup for the first time on Sunday 13 December, beating Spain 3-1 in the final in Qatar.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, this is true. The Under-17 World Cup is FIFA’s world championship for teenage players aged 17 and under, and this year’s tournament was held in Qatar. Italy beat Spain 3-1 in the final on Sunday 13 December at the Ahmad bin Ali Stadium in Al Rayyan, near Doha. It was the first time Italy had ever won this tournament, while Spain lost in the final for the fifth time.",
+        "sources": [
+          [
+            "The Daily Guardian (Reuters) · Soccer: Italy beat Spain to claim first U17 World Cup title",
+            "https://thedailyguardian.com/world/soccer-italy-beat-spain-to-claim-first-u17-world-cup-title-783387/"
+          ],
+          [
+            "Wanted in Rome · Italy defeats Spain to clinch first U-17 World Cup",
+            "https://www.wantedinrome.com/news/italy-defeats-spain-to-clinch-first-u-17-world-cup.html"
+          ],
+          [
+            "Africa Soccer · Italy turn early chaos into maiden U-17 World Cup triumph over Spain",
+            "https://africasoccer.com/italy-turn-early-chaos-into-maiden-u-17-world-cup-triumph-over-spain/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Monday 14 December Fred Vasseur quit as team principal – the boss – of Ferrari’s Formula One team. Find the partners.",
+        "pairs": [
+          [
+            "Fred Vasseur",
+            "The team boss who resigned, saying it was for personal reasons"
+          ],
+          [
+            "Benedetto Vigna",
+            "Ferrari’s chief executive, who will run the team until a new boss is found"
+          ],
+          [
+            "Ferrari",
+            "The famous Italian team, which has not won a Formula One title since 2008"
+          ],
+          [
+            "Second place",
+            "Where Ferrari finished in the 2026 team championship"
+          ]
+        ],
+        "why": "The pairs are: Fred Vasseur – the team boss who resigned; Benedetto Vigna – Ferrari’s chief executive, now in charge for the time being; Ferrari – the team that has not won a title since 2008; second place – where Ferrari finished among the teams in 2026. Vasseur, who is French, had run the team for four seasons since taking over from Mattia Binotto in 2023, and he left with immediate effect. Ferrari is the most famous team in Formula One, but its last drivers’ title was won by Kimi Räikkönen in 2007 and its last team title came a year later. Ferrari says it will pick a new boss before the 2027 season starts.",
+        "sources": [
+          [
+            "Al Jazeera (Reuters) · Fred Vasseur resigns as Ferrari Formula One team principal",
+            "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal"
+          ],
+          [
+            "TSN · Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+            "https://www.tsn.ca/motorsports/article/vasseur-quits-as-ferrari-f1-boss-after-season-of-struggles-for-hamilton-leclerc-n1-50778323/"
+          ],
+          [
+            "The Race · Vasseur resigns as Ferrari team principal",
+            "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/"
+          ],
+          [
+            "PlanetF1 · Fred Vasseur quits Ferrari as interim replacement announced",
+            "https://www.planetf1.com/news/fred-vasseur-quits-ferrari"
+          ],
+          [
+            "Motorsport Week · Fred Vasseur quits as Ferrari Team Principal",
+            "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A king of ancient Egypt who ruled about 4,500 years ago",
+          "A team of Egyptian and German archaeologists, and pieces of a stone coffin made of basalt",
+          "The room that explorers long thought was his burial room turned out to be only an entrance hall leading to it"
+        ],
+        "options": [
+          "A pharaoh’s real burial room was found inside his pyramid",
+          "A mummy was flown from Egypt to a museum in Germany",
+          "The Great Sphinx was given back its missing nose",
+          "A lost city was found under the sands of the Sahara"
+        ],
+        "correct": 0,
+        "why": "It was: archaeologists found the real burial room of a pharaoh inside his pyramid. Egypt announced on Friday 11 December that a joint Egyptian-German team had found the original burial chamber of King Sahure, who ruled about 4,500 years ago, inside his pyramid at Abusir, south of Cairo. For a long time experts thought another room was his burial chamber, but the new digging showed it was only an antechamber – an entrance room – leading west to the real one. Inside were large pieces of the king’s stone coffin, called a sarcophagus, made of a dark rock called basalt; the damage shows that robbers broke in thousands of years ago.",
+        "sources": [
+          [
+            "The Peninsula (Xinhua) · Egypt uncovers 4,500-year-old burial chamber of King Sahure",
+            "http://thepeninsulaqatar.com/article/12/12/2026/egypt-uncovers-4500-year-old-burial-chamber-of-king-sahure"
+          ],
+          [
+            "Türkiye Today · Egypt uncovers 4,500-year-old burial chamber of King Sahure inside his pyramid",
+            "https://www.turkiyetoday.com/culture/egypt-uncovers-4500-year-old-burial-chamber-of-king-sahure-inside-his-pyramid-3234361"
+          ],
+          [
+            "SEE News · King Sahure’s original burial chamber discovered in Abusir pyramid",
+            "https://see.news/king-sahures-original-burial-chamber-discovered-in-abusir-pyramid"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "The United Nations said this week that it will give David Bowie, the British pop star who died in 2016, its first ever Global Limelight Award. Put these moments in order, earliest first.",
+        "items": [
+          "Bowie performs at Live Aid, the giant concert raising money for people facing famine in Ethiopia",
+          "The UN presents the award at an event in New York on what would have been Bowie’s 80th birthday",
+          "David Bowie is born",
+          "Bowie dies, two days after his 69th birthday"
+        ],
+        "correctOrder": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "why": "The right order is: Bowie is born (8 January 1947), he performs at Live Aid (1985), he dies (January 2016), and the UN presents its award (8 January 2027, his 80th birthday). The Global Limelight Award is a new prize from the UN for artists whose influence crosses borders and inspires people around the world. The UN praised Bowie’s creativity and individuality, and pointed to moments when he used his fame to help others, such as at Live Aid. The ceremony will be held at a special event in New York.",
+        "sources": [
+          [
+            "Euronews · David Bowie to be honoured by United Nations on 80th birthday",
+            "https://www.euronews.com/2026/12/14/un-der-pressure-david-bowie-to-be-honoured-by-united-nations-on-80th-birthday"
+          ],
+          [
+            "The Irish News (PA) · David Bowie to be posthumously honoured by United Nations on 80th birthday",
+            "https://www.irishnews.com/entertainment/david-bowie-to-be-posthumously-honoured-by-united-nations-on-80th-birthday-IV5B6XF6YJNBFDPE6NRMOHOHQM/"
+          ],
+          [
+            "Hot Press · David Bowie to be honoured with UN’s inaugural Global Limelight Award",
+            "https://www.hotpress.com/music/david-bowie-to-be-honoured-with-uns-inaugural-global-limelight-award-on-what-would-have-been-his-80th-birthday-23173220"
+          ],
+          [
+            "Yahoo Entertainment (Cover Media) · David Bowie to posthumously receive United Nations honour",
+            "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/david-bowie-posthumously-receive-united-170112366.html"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Monday 14 December, at the G20 summit near Miami, US President Donald Trump and Vietnam’s President To Lam signed a trade deal. What did Vietnam agree to do?",
+        "options": [
+          "Remove its tariffs on almost all American goods",
+          "Stop selling clothes and shoes to the USA",
+          "Start using the US dollar as its money",
+          "Close its ports to ships from China"
+        ],
+        "correct": 0,
+        "why": "It was: remove its tariffs on almost all American goods. A tariff is a tax a country charges on goods brought in from abroad, so dropping tariffs makes American products cheaper to sell in Vietnam. Vietnam also promised to remove other barriers to American products, and alongside the deal a Vietnamese airline is buying around 20 big Boeing passenger jets made in the USA. Some details of the deal still have to be finished before it fully takes effect.",
+        "sources": [
+          [
+            "Yahoo Finance (Reuters) · Trump, Vietnamese President Lam sign trade agreement",
+            "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html"
+          ],
+          [
+            "Yahoo News Singapore (AFP) · Trump signs trade agreement with Vietnam",
+            "https://sg.news.yahoo.com/trump-signs-trade-agreement-vietnam-212619560.html"
+          ],
+          [
+            "Anchorage Daily News (AP) · U.S. signs trade deal with Vietnam that includes Boeing planes, end to nearly all tariffs on American goods",
+            "https://www.adn.com/nation-world/2026/12/14/us-signs-trade-deal-with-vietnam-that-includes-boeing-planes-end-to-nearly-all-tariffs-on-american-goods/"
+          ],
+          [
+            "CNBC · Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+            "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+          ]
+        ]
+      }
+    ]
   }
 ]
