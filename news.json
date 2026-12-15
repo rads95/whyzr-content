@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-15T07:43:54Z",
+ "updated": "2026-12-15T13:44:35Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-15T11:30:00Z",
+   "title": "EU countries back Tesla's assisted driving system across the bloc",
+   "why": "A qualified majority of EU member states voted on Tuesday to allow Tesla's assisted driving software, which steers, brakes and navigates while the driver supervises, a European Commission spokesperson said. About a dozen EU countries already allowed it. Formal approval by the Commission is expected in January.",
+   "matters": "Tesla says rollout begins once the Commission publishes approval; drivers must stay ready to take over.",
+   "sources": [
+    {
+     "name": "RTÉ (Reuters)",
+     "url": "https://www.rte.ie/news/business/2026/1215/1602984-teslas-assisted-driving-system-wins-eu-wide-approval/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-tesla-gets-eu-approval-for-assisted-driving"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-15T10:30:00Z",
+   "title": "German far-right state leader announces \"remigration\" office",
+   "why": "Ulrich Siegmund of the Alternative for Germany (AfD), premier of the eastern state of Saxony-Anhalt, told the state parliament on Tuesday he would set up an office to coordinate \"remigration\", a term the far right uses for removing migrants. He promised faster deportations and work for asylum seekers.",
+   "matters": "He is Germany's first far-right state leader since the Nazi era; immigration law is largely set nationally and by the EU.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/2026/1215/1602973-germany-afd/"
+    },
+    {
+     "name": "Reuters (via KFGO)",
+     "url": "https://kfgo.com/2026/12/15/new-german-far-right-state-premier-to-push-anti-migrant-agenda-in-first-100-days/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-15T09:00:00Z",
+   "title": "Russia and Ukraine begin the largest prisoner swap of the war",
+   "why": "Russia and Ukraine began exchanging prisoners of war through Belarus on Tuesday, in a two-day swap that Donald Trump says involves 1,702 people from each side. Belarusian state media call it the largest exchange of the war. It was agreed at talks in Abu Dhabi in November.",
+   "matters": "It comes ahead of holiday ceasefires both sides have agreed to observe over Christmas and New Year.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/eurasia/russia-ukraine-launch-largest-ever-prisoner-exchange-involving-1-702-servicemen-from-each-side/4159811"
+    },
+    {
+     "name": "RTÉ (AFP/Reuters)",
+     "url": "https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-15T01:15:00Z",
@@ -106,6 +169,27 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-14T22:00:00Z",
+   "title": "Senegal's president enacts 2027 budget by decree to unlock IMF loan",
+   "why": "President Bassirou Diomaye Faye brought Senegal's 2027 budget into force on Monday without a vote in parliament, which had not adopted it for two months, his office said. The IMF says the budget is needed to finalise a $2.2bn loan programme.",
+   "matters": "The majority party, led by Speaker Ousmane Sonko, opposes the IMF conditions; public debt was about 132% of GDP in 2024.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout"
+    },
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/15/senegal-president-enforces-2027-budget-by-decree-amid-imf-bailout-talks/"
+    },
+    {
+     "name": "Voice of Nigeria",
+     "url": "https://von.gov.ng/senegal-bypasses-parliament-in-2027-budget-approval/"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-14T21:00:00Z",
    "title": "US judge throws out latest criminal case against ex-FBI chief James Comey",
@@ -123,6 +207,27 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-14T21:00:00Z",
+   "title": "Elena Rybakina named WTA Player of the Year for the first time",
+   "why": "Kazakhstan's Elena Rybakina won the WTA's 2026 Player of the Year award on Monday with more than 70% of the media vote. She won four titles, including the Australian Open and US Open, and finished the year as world number one.",
+   "matters": "China's Zheng Qinwen was named Comeback Player and Ukraine's Marta Kostyuk Most Improved Player.",
+   "sources": [
+    {
+     "name": "WTA",
+     "url": "https://www.wtatennis.com/news/4623261/wta-tour-2026-player-awards-rybakina-siniakova-townsend-kostyuk-zheng-chwalinska"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/sports/elena-rybakina-named-wta-player-of-year-for-1st-time/4159712"
+    },
+    {
+     "name": "BusinessWorld (Reuters)",
+     "url": "https://bworldonline.com/sports/2026/12/15/801332/rybakina-named-wta-player-of-the-year-after-two-grand-slam-triumphs-kostyuk-most-improved-player/"
     }
    ]
   },
@@ -446,6 +551,7 @@
   {
    "section": "world",
    "serious": true,
+   "changed": "Updated: the death toll rose to 62 and the search has largely ended",
    "published": "2026-12-13T21:13:00Z",
    "title": "Earthquake in China's Gansu province kills at least 62 people",
    "why": "A magnitude 5.8 earthquake struck Huining County in Gansu, north-west China, at 5:13am local time on Monday, China's earthquake agency says. Xinhua reports at least 62 deaths, 60 in Gansu and two in neighbouring Ningxia, and 129 injured. More than 900 rescuers were sent.",
@@ -471,8 +577,7 @@
      "name": "UPI",
      "url": "https://www.yahoo.com/news/world/articles/earthquake-strikes-northwestern-china-killing-030741598.html"
     }
-   ],
-   "changed": "Updated: the death toll rose to 62 and the search has largely ended"
+   ]
   },
   {
    "section": "sport",
@@ -623,40 +728,24 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-13T14:00:00Z",
-   "title": "Drone attack kills six soldiers in north-eastern Colombia, army says",
-   "why": "Explosive-laden drones struck an army platoon in Ábrego, in the Catatumbo region near Venezuela, killing six soldiers and wounding four, the army said on Sunday. Officials have not named those responsible; Colombian media say the ELN guerrillas are suspected. President Abelardo de la Espriella vowed to pursue them.",
+   "developing": true,
+   "changed": "Updated: five workers have been brought out, two of whom died; rescuers report extreme heat",
+   "published": "2026-12-13T12:30:00Z",
+   "title": "More than 50 miners still trapped after blast in eastern India",
+   "why": "Officials say 50 to 57 workers are still trapped after Sunday's methane explosion at the Chinakuri No. 3 colliery near Asansol, West Bengal. A state minister says five have been brought out, two of whom died. Rescuers say heat and toxic gas limit shifts underground to two hours.",
+   "matters": "Two people from the private firm running the mine have been arrested, the state's chief minister says.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+    },
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261213-six-soldiers-killed-in-drone-attack-in-colombia-army"
+     "url": "https://www.france24.com/en/live-news/20261215-india-rescuers-face-unbearable-heat-in-race-to-save-trapped-miners"
     },
-    {
-     "name": "El Tiempo",
-     "url": "https://www.eltiempo.com/justicia/atribuyen-al-eln-ataque-que-dejo-seis-militares-muertos-en-norte-de-santander-3609014"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/13/ataque-con-drones-explosivos-en-abrego-norte-de-santander-dejaron-seis-militares-muertos-y-otros-cuatro-resultaron-gravemente-heridos-autoridades-indagan-sobre-los-responsables/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-13T12:30:00Z",
-   "title": "About 50 miners still trapped after blast in eastern India",
-   "why": "Officials give differing figures after Sunday's explosion at the Chinakuri No. 3 colliery near Asansol, West Bengal: one or two workers dead and between 51 and 57 still trapped. By midday on Tuesday rescuers were about halfway to them, officials said. Five rescuers were hurt.",
-   "matters": "Rescuers are working in difficult conditions underground, and the figures may change.",
-   "sources": [
     {
      "name": "The Federal",
      "url": "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
     },
     {
      "name": "ABC Australia",
@@ -670,11 +759,12 @@
      "name": "Outlook India",
      "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
     }
-   ],
-   "changed": "Updated: rescuers are about halfway to the trapped miners; police arrested two mine operator staff"
+   ]
   },
   {
    "section": "world",
+   "developing": true,
+   "changed": "Updated: a Qatari gas tanker was damaged in the strait on Monday",
    "published": "2026-12-13T12:00:00Z",
    "title": "Qatari gas tanker damaged in Hormuz as Iran claims mine strikes",
    "why": "Qatar's Nakilat says its gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday; no crew were hurt. On Sunday Iran's Revolutionary Guards said five tankers had hit mines there, which US Central Command called false.",
@@ -700,101 +790,35 @@
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
     }
-   ],
-   "changed": "Updated: a Qatari gas tanker was damaged in the strait on Monday",
-   "developing": true
-  },
-  {
-   "section": "world",
-   "published": "2026-12-13T11:00:00Z",
-   "title": "Pope Leo names his first seven cardinals, including New York's archbishop",
-   "why": "Pope Leo XIV announced seven new cardinals on Sunday, including the archbishops of New York, Paris and Westminster, and church leaders in Angola, Ethiopia, Croatia and the Vatican. They will be installed on 22 February. All are under 80, so could vote for a future pope.",
-   "matters": "Cardinals choose the next pope, so each pope's picks shape the Catholic Church's future leadership.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
-    },
-    {
-     "name": "CBS News (AP)",
-     "url": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/"
-    },
-    {
-     "name": "Catholic Herald",
-     "url": "https://thecatholicherald.com/article/pope-leo-to-create-his-first-cardinals-in-february"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-13T10:00:00Z",
-   "title": "Israel's new government sets up inquiry into 7 October attack",
-   "why": "Prime Minister Gadi Eisenkot's government announced a state commission of inquiry on Monday into the Hamas-led attack of 7 October 2023. Supreme Court President Yitzhak Amit will appoint its five members. The previous government under Benjamin Netanyahu had refused such an inquiry.",
-   "matters": "Victims' families have long demanded an independent inquiry; it would examine a decade of decisions before the attack and the war since.",
-   "sources": [
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israels-eisenkot-to-seek-cabinet-approval-for-state-inquiry-into-october-2023-events/4157394"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
-    }
-   ],
-   "changed": "Updated: the government announced the commission on Monday"
-  },
-  {
-   "section": "money",
-   "published": "2026-12-13T09:00:00Z",
-   "title": "Somalia relaunches its national airline after 35 years",
-   "why": "Somali Airlines returned on Sunday with a ceremony at Mogadishu's airport attended by President Hassan Sheikh Mohamud. The carrier, grounded since the government collapsed in 1991, starts with leased planes on regional and domestic routes, beginning with a flight to Nairobi in Kenya.",
-   "matters": "Officials present it as a sign of Somalia's recovery after decades of conflict.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies"
-    },
-    {
-     "name": "Dawan Africa",
-     "url": "https://www.dawan.africa/news/somali-airlines-flies-to-nairobi-on-first-flight-since-relaunch"
-    },
-    {
-     "name": "Air Data News",
-     "url": "https://www.airdatanews.com/somalia-revives-national-airline-after-35-years-with-three-leased-aircraft/"
-    }
    ]
   },
   {
    "section": "world",
    "lead": true,
-   "changed": "Updated: Putin addressed the summit and European leaders challenged him",
+   "developing": true,
+   "changed": "Updated: the summit enters its final day, with AI risks and a Trump-Xi dinner in focus",
    "published": "2026-12-13T02:30:00Z",
-   "title": "Europeans confront Putin at G20 summit in Florida as talks continue",
-   "why": "Speaking by video on Monday, Vladimir Putin told the G20 at Donald Trump's Doral resort that Russia's war was not an invasion. Leaders including France's Emmanuel Macron and Britain's Andy Burnham urged him to end it. Trump said \"it takes two to tango\". He meets Xi Jinping on Tuesday.",
-   "matters": "Trump also signed trade deals with India and Vietnam; Ukraine's foreign minister called Putin's remarks \"an absurd stream of lies\".",
+   "title": "G20 enters final day in Florida, with Trump to host Xi",
+   "why": "On the last day of the G20 summit near Miami, leaders turn to the risks of artificial intelligence before Donald Trump hosts Xi Jinping for dinner. On Monday, Vladimir Putin told the summit by video that Russia's war was not an invasion; European leaders urged him to end it.",
+   "matters": "Leaders are split on trade, AI rules and Ukraine; Finland's president warned of \"an AI catastrophe in one form or another\".",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
+    },
+    {
+     "name": "ABC Australia (AP)",
+     "url": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+     "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870"
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/live-blog/g20-summit-enters-final-day-in-miami/7381"
     }
-   ],
-   "developing": true
+   ]
   },
   {
    "section": "climate",
@@ -843,29 +867,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Russia confirmed a third truce, over 24 to 26 December",
-   "published": "2026-12-11T20:25:00Z",
-   "title": "Russia and Ukraine agree three holiday ceasefires, including Western Christmas",
-   "why": "Russia's defence ministry said on Monday it will halt strikes on 24 to 26 December, as well as 31 December to 2 January and 6 to 8 January, if Ukraine does the same. Volodymyr Zelensky said Ukraine would observe the truces. Military details are still being worked out.",
-   "matters": "A large prisoner exchange is also being prepared; Zelensky says he expects it \"soon\".",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261211-trump-says-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap"
     }
    ]
   }
