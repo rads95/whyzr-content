@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2178,6 +2178,28 @@
         {
           "name": "Chronica Horticulturae (ISHS), via Purdue University – Carrot: History and Iconography",
           "url": "https://www.hort.purdue.edu/NEWCROP/pdfs/ch5102-carrot.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "category": "Everyday",
+      "emoji": "🎬",
+      "title": "The Hollywood sign was an advert",
+      "text": "The world’s most famous sign started life in 1923 as a $21,000 billboard reading “HOLLYWOODLAND”, selling homes in a new housing development. It was only in 1949 that the city dropped the “LAND”, leaving the name we know today.",
+      "sources": [
+        {
+          "name": "History.com",
+          "url": "https://www.history.com/articles/90-years-later-8-things-you-may-not-know-about-the-hollywood-sign"
+        },
+        {
+          "name": "USC Dornsife",
+          "url": "https://dornsife.usc.edu/news/?p=4487"
+        },
+        {
+          "name": "Los Angeles Conservancy",
+          "url": "https://www.laconservancy.org/learn/historic-places/the-hollywood-sign/"
         }
       ]
     }
