@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-15T13:44:35Z",
+ "updated": "2026-12-16T01:47:16Z",
  "items": [
+  {
+   "section": "culture",
+   "published": "2026-12-16T00:00:00Z",
+   "title": "Thailand holds royal cremation for Queen Mother Sirikit in Bangkok",
+   "why": "King Vajiralongkorn leads Wednesday's ceremonies at Sanam Luang, the royal cremation ground beside Bangkok's Grand Palace, for his mother, who died in October 2025 aged 93. Processions begin at 7am local time, with cremation rites later in the day. Dignitaries from 15 countries are due to attend.",
+   "matters": "The five days of rites end on 19 December, when her relics and ashes are enshrined.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-thailand-bids-grand-farewell-to-late-queen-mother-sirikit"
+    },
+    {
+     "name": "The Nation Thailand",
+     "url": "https://www.nationthailand.com/news/general/40074653"
+    },
+    {
+     "name": "Royal cremation official site",
+     "url": "https://www.queensirikit.th/en/calendar/16"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-15T22:00:00Z",
+   "title": "Manchester City beat 10-man Bradford 5-0 to reach League Cup semi-finals",
+   "why": "League One side Bradford lost Matthew Pennington to a red card in the seventh minute at the Etihad Stadium on Tuesday. Nico O'Reilly, Rico Lewis, Rayan Aït-Nouri and Rayan Cherki scored for City, along with an own goal. The other quarter-finals are played later this week.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-man-city-thrash-bradford-to-reach-league-cup-semi-finals"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/sport/soccer/2026/1215/1602934-manchester-city-ease-past-10-man-bradford-to-make-semis/"
+    },
+    {
+     "name": "beIN Sports",
+     "url": "https://www.beinsports.com/en-mena/football/league-cup/articles-video/man-city-thrash-bradford-to-reach-carabao-cup-semi-finals-2026-12-15"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-15T19:00:00Z",
+   "title": "Russian missile strike on Kyiv kills at least seven people",
+   "why": "Russian missiles struck Ukraine's capital, Kyiv, on Tuesday evening, killing at least seven people and injuring 10, including four children, Mayor Vitali Klitschko said. Meduza reports four of the dead were at a bus stop. One more person was killed in a strike on Dnipro.",
+   "matters": "It came hours after Volodymyr Zelensky told Reuters he would step aside if Russia agreed to stop the war.",
+   "sources": [
+    {
+     "name": "Reuters (via WTAQ)",
+     "url": "https://wtaq.com/2026/12/15/kyiv-mayor-says-four-killed-three-injured-in-russian-attack-on-capital/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-15T18:00:00Z",
+   "title": "US border agent charged with murder over Minneapolis shooting of nurse",
+   "why": "Prosecutors in Minnesota's Hennepin County on Tuesday charged a US Border Patrol agent with two counts of second-degree murder over the fatal shooting of an intensive care nurse in Minneapolis in January, during a federal immigration operation. A nationwide arrest warrant has been issued.",
+   "matters": "The US Justice Department says the case falls under federal jurisdiction; local prosecutors accuse federal officials of obstructing their inquiry.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781"
+    },
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-15T17:00:00Z",
+   "title": "US approves first blood test that screens for many cancers at once",
+   "why": "The US Food and Drug Administration on Tuesday approved Grail's Galleri test for adults aged 50 and over. It looks for signs of dozens of cancer types in DNA fragments in the blood. In studies it caught about one in three cancers diagnosed within a year, NBC reports.",
+   "matters": "It is meant to add to routine screenings, not replace them, and there is no evidence yet that it saves lives.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-us-approves-a-blood-test-that-spots-early-signs-of-cancers"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/health/cancer/fda-approves-cancer-blood-test-rcna614764"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-15T17:00:00Z",
+   "title": "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
+   "why": "Anthropic, OpenAI and Meta said on Tuesday that Moscow-based SKALA Technologies used their tools to recruit poor job-seekers in countries such as Zimbabwe, DR Congo and Ecuador with false promises of non-combat jobs. Anthropic believes at least 15 men were lured to Russia.",
+   "matters": "It is the first time the three companies have jointly exposed such an operation.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-ai-labs-take-down-russian-military-recruiting-scam"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93057"
+    },
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/ai-giants-russian-company-used-180700977.html"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-15T16:00:00Z",
+   "title": "Nolan's The Odyssey leads Oscar shortlists with seven mentions",
+   "why": "The Academy published shortlists in 12 categories on Tuesday. Christopher Nolan's The Odyssey appears in seven, ahead of the Spanish drama La Bola Negra, Digger and Dune: Part Three with five each. Nominations will be announced on 21 January and the ceremony is on 14 March.",
+   "matters": "China's entry made the international feature shortlist, its first in that category since 2003, AFP reports.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-the-odyssey-dominates-oscars-shortlists"
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/awards/oscar-shortlists-2027-the-odyssey-la-bola-negra-dune-digger/"
+    },
+    {
+     "name": "Academy of Motion Picture Arts and Sciences",
+     "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-15T16:00:00Z",
+   "title": "Lionel Messi named MLS Most Valuable Player for a record third time",
+   "why": "Inter Miami's Lionel Messi became the first player to win Major League Soccer's MVP award three times, and three years in a row, the league said on Tuesday. He took about 79% of the vote after leading the league with 26 goals this season.",
+   "sources": [
+    {
+     "name": "MLS",
+     "url": "https://www.mlssoccer.com/news/inter-miami-lionel-messi-wins-historic-third-landon-donovan-mls-mvp-award"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-messi-named-mls-most-valuable-player-for-third-time"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/mls/news/3664288/messi-wins-historic-3-rd-straight-mls-mvp-award"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-15T15:00:00Z",
+   "title": "European Space Agency members fund first steps towards a crewed spacecraft",
+   "why": "Meeting in Rome on Tuesday, European Space Agency member states unanimously agreed to redirect €260m from projects the US dropped, including €100m for studies on a European capsule to carry astronauts, Reuters reports. ESA aims to fly Europeans from European soil by 2036.",
+   "matters": "The full programme could cost about €10bn over a decade; bigger funding decisions come in 2028.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/europe/2026/1215/1602928-eu-space-programme/"
+    },
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/15/europe-bids-to-end-dependence-on-us-for-space-flight/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-15T12:00:00Z",
+   "title": "EU proposes banning algorithms from firing or disciplining workers",
+   "why": "The European Commission's Quality Jobs Act, unveiled on Tuesday, says only a person can decide to dismiss or discipline a worker. Staff could ask for an explanation of major AI-assisted decisions and a human review. It also sets a right to ignore work messages outside working hours.",
+   "matters": "About 48 million EU workers face \"intensive algorithmic management\"; MEPs and governments must still approve the plan.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says"
+    },
+    {
+     "name": "European Commission",
+     "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-15T11:30:00Z",
@@ -46,10 +256,14 @@
   {
    "section": "world",
    "published": "2026-12-15T09:00:00Z",
-   "title": "Russia and Ukraine begin the largest prisoner swap of the war",
-   "why": "Russia and Ukraine began exchanging prisoners of war through Belarus on Tuesday, in a two-day swap that Donald Trump says involves 1,702 people from each side. Belarusian state media call it the largest exchange of the war. It was agreed at talks in Abu Dhabi in November.",
+   "title": "Russia and Ukraine each free 500 prisoners in largest swap of war",
+   "why": "Russia and Ukraine each freed 500 prisoners of war on Tuesday, both sides said, in the first part of an exchange through Belarus that Donald Trump says will involve 1,702 people from each side. Belarusian state media call it the largest swap of the war.",
    "matters": "It comes ahead of holiday ceasefires both sides have agreed to observe over Christmas and New Year.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+    },
     {
      "name": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/eurasia/russia-ukraine-launch-largest-ever-prisoner-exchange-involving-1-702-servicemen-from-each-side/4159811"
@@ -62,7 +276,8 @@
      "name": "The Irish Times",
      "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/"
     }
-   ]
+   ],
+   "changed": "Updated: 500 prisoners from each side were freed on the first day"
   },
   {
    "section": "world",
@@ -380,6 +595,27 @@
   },
   {
    "section": "money",
+   "published": "2026-12-14T09:00:00Z",
+   "title": "India opens its first commercial-scale rare-earth magnet factory",
+   "why": "Midwest Energy's 2.5bn-rupee plant near Hyderabad, opened on Monday by Heavy Industries Minister H.D. Kumaraswamy, can make 500 tonnes of rare-earth permanent magnets a year. India currently imports all such magnets. Production is expected to start next year, Al Jazeera reports.",
+   "matters": "About 90% of India's supply comes from China, whose export curbs disrupted Indian car production last year.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters"
+    },
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/india/midwest-energy-opens-rs-250-cr-hyderabad-magnet-plant-as-india-chases-rare-earth-self-reliance/3126948/"
+    },
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/business/market-compass/midwest-opens-rs-250-crre-magnet-plant-in-hyderabad-1151679"
+    }
+   ]
+  },
+  {
+   "section": "money",
    "published": "2026-12-14T07:00:00Z",
    "title": "BP agrees to sell UK North Sea business for up to $3.6bn",
    "why": "BP will sell its four producing North Sea fields, including Clair and Glen Lyon, to UK firm Serica Energy: about $2.45bn up front and up to $1.15bn more later. About 1,000 staff are expected to move to Serica. The deal should complete by the end of 2027.",
@@ -445,350 +681,59 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-14T02:00:00Z",
-   "title": "Iran says it struck US drone centre at Kuwaiti air base",
-   "why": "Iran's Revolutionary Guards said on Monday they hit a centre guiding US drones at Kuwait's Ali Al Salem air base, Iranian state media reported. Kuwait's army said its air defences were intercepting hostile drones. Kuwait's foreign ministry called the attacks a \"dangerous escalation\". No casualties have been reported.",
-   "matters": "It is the first known strike on Kuwait in weeks, as the conflict between Iran and the US spreads across the Gulf.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
-    },
-    {
-     "name": "AP",
-     "url": "https://www.ksat.com/news/2026/12/14/iran-claims-a-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/gulf/kuwait/kuwaits-air-defences-repel-drone-attacks-1.500782636"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-14T02:00:00Z",
-   "title": "Microsoft cloud outage forces India's IndiGo to cancel hundreds of flights",
-   "why": "A fault in Microsoft's Azure cloud storage, which began at about 17:30 UTC on Sunday, disrupted services in several regions for about 11 hours. India's largest airline, IndiGo, cancelled more than 250 flights on Monday. Microsoft says it was not a cyber attack and customer data is not at risk.",
-   "matters": "It shows how one fault at a big cloud provider can strand thousands of travellers.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
-    },
-    {
-     "name": "The Nation Thailand",
-     "url": "https://www.nationthailand.com/business/tech/40074613"
-    },
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/india/services-restored-teams-focused-on-resolving-any-residual-impact-microsoft-updates-on-azure-outage"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-13T22:39:00Z",
-   "title": "Cyber attack has cost Woolworths about A$180 million in sales",
-   "why": "Australian supermarket group Woolworths told the stock exchange on Monday that a cyber incident cut sales by about A$180 million between 8 and 13 December. Online shopping remains shut with no date for its return, and shelves are short in parts of Queensland, Adelaide and Melbourne.",
-   "matters": "The company warns of further losses, and its shares fell about 3% on Monday.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
-    },
-    {
-     "name": "Capital Brief",
-     "url": "https://www.capitalbrief.com/briefing/woolworths-flags-180m-sales-hit-from-cyber-incident-b019ee82-5456-4de8-813c-aea8c04869f6/"
-    },
-    {
-     "name": "Inside Retail",
-     "url": "https://insideretail.com.au/business/cyberattack-costs-woolworths-180m-but-everyday-rewards-resume-202612"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-13T22:00:00Z",
-   "title": "Nithya Raman sworn in as mayor of Los Angeles",
-   "why": "Nithya Raman, a democratic socialist, was sworn in on Sunday as the 44th mayor of Los Angeles after beating fellow Democrat Karen Bass in November. She is the first South Asian woman to lead the city. \"Inside City Hall, we have too often failed,\" she said.",
-   "matters": "The two largest US cities, New York and Los Angeles, are now led by democratic socialists.",
-   "sources": [
-    {
-     "name": "France 24 (AP)",
-     "url": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/nithya-raman-sworn-in-as-los-angeles-mayor-after-naming-7-women-to-top-posts/4157735"
-    },
-    {
-     "name": "CBS News Los Angeles",
-     "url": "https://www.cbsnews.com/losangeles/news/nithya-raman-sworn-in-los-angeles-mayor/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-13T21:28:00Z",
-   "title": "Former Canadian Prime Minister Paul Martin dies at 88",
-   "why": "Paul Martin, Canada's prime minister from 2003 to 2006, has died aged 88, his sons announced on Sunday. As finance minister in the 1990s he turned a large deficit into a surplus, and he helped found the G20 in 1999. No cause was given.",
-   "matters": "His death comes as G20 leaders meet in Florida; Prime Minister Mark Carney praised his \"extraordinary legacy of public service\".",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
-    },
-    {
-     "name": "CTV News (Canadian Press)",
-     "url": "https://www.ctvnews.ca/montreal/article/cp-newsalert-paul-martin-former-liberal-prime-minister-has-died/"
-    },
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/articles/former-canadian-prime-minister-paul-215601435.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: the death toll rose to 62 and the search has largely ended",
-   "published": "2026-12-13T21:13:00Z",
-   "title": "Earthquake in China's Gansu province kills at least 62 people",
-   "why": "A magnitude 5.8 earthquake struck Huining County in Gansu, north-west China, at 5:13am local time on Monday, China's earthquake agency says. Xinhua reports at least 62 deaths, 60 in Gansu and two in neighbouring Ningxia, and 129 injured. More than 900 rescuers were sent.",
-   "matters": "Xinhua says search and rescue work had \"basically concluded\" by Monday afternoon; attention turns to relief.",
-   "sources": [
-    {
-     "name": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/asia/2026/1214/1602793-china-earthquake/"
-    },
-    {
-     "name": "People's Daily",
-     "url": "https://en.people.cn/n3/2026/1214/c90000-20528995.html"
-    },
-    {
-     "name": "APA",
-     "url": "https://en.apa.az/asia/death-toll-rises-to-61-in-58-magnitude-quake-in-northwest-china-121-injured-updated-541984"
-    },
-    {
-     "name": "The Tribune (PTI)",
-     "url": "https://www.tribuneindia.com/news/world/61-killed-as-5-8-magnitude-earthquake-jolts-chinas-gansu-province/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.yahoo.com/news/world/articles/earthquake-strikes-northwestern-china-killing-030741598.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-13T21:00:00Z",
-   "title": "Aston Martin F1 team ends deal with drone maker after staff departures",
-   "why": "The Aston Martin Formula One team said on Sunday it had ended its partnership with Ondas \"with immediate effect\", 25 days into a three-and-a-half-year deal. The Guardian reported that staff left after being asked to promote the US firm, which has a contract to build attack drones for Israel's military.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656"
-    },
-    {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/world/uk/2026/12/13/aston-martin-end-deal-with-israeli-drone-maker-ondas-after-backlash-from-f1-team-staff/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/sports/aston-martin-f1-staff-leave-over-partnership-with-israeli-drone-maker-report/4157378"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-13T19:00:00Z",
-   "title": "Australia marks one year since the Bondi Beach Hanukkah attack",
-   "why": "Australians held a dawn tribute, lowered flags and planned a national minute of silence on Monday, a year after gunmen attacked a Hanukkah event at Bondi Beach in Sydney, killing 16 people. Acting Prime Minister Richard Marles said the country must \"stamp out\" antisemitism.",
-   "matters": "A royal commission on antisemitism and social cohesion is due to report this week.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-13T18:00:00Z",
-   "title": "Unvaccinated teenager's death is Ohio's first from measles in decades",
-   "why": "A 17-year-old from Wayne County, Ohio, who was not vaccinated, has died of measles complications, the state health department said. Ohio has recorded 495 cases this year, its most since 1990, with 50 people taken to hospital.",
-   "matters": "US cases this year are the highest since 1991, CBS reports, citing the CDC; officials urge vaccination.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/"
-    },
-    {
-     "name": "WOSU (NPR)",
-     "url": "https://www.wosu.org/2026-12-13/17-year-old-is-ohios-first-measles-related-death-in-decades"
-    },
-    {
-     "name": "News 5 Cleveland",
-     "url": "https://www.news5cleveland.com/news/local-news/odh-wayne-county-teens-measles-associated-death-marks-ohios-first-in-decades"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-13T16:00:00Z",
-   "title": "Bottom club Crystal Palace beat Manchester United 2-1",
-   "why": "Jean-Philippe Mateta scored twice for Crystal Palace at Selhurst Park on Sunday before Bryan Mbeumo pulled one back late for Manchester United. Both clubs now have 11 points; Palace stay bottom of the Premier League and United are second from bottom on goal difference.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1213/1602735-palace-hold-on-to-leave-united-second-from-bottom/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/sports/manchester-united-suffer-2-1-defeat-at-crystal-palace/4157714"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-13T16:00:00Z",
-   "title": "Arsenal beat Bournemouth 4-1 to go six points clear",
-   "why": "Martin Odegaard scored twice as Arsenal beat Bournemouth at the Emirates Stadium in London on Sunday. Kai Havertz and Bruno Guimarães also scored, with James Hill replying. The win ended a six-game winless run and put Arsenal six points ahead of Manchester City in the Premier League.",
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261213-odegaard-bags-brace-as-arsenal-crush-bournemouth-to-end-winless-run"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1213/1602736-arsenal-back-in-the-groove-after-thumping-bournemouth/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-13T15:00:00Z",
-   "title": "Peru declares national health emergency as dengue deaths soar",
-   "why": "Peru's government declared a 90-day nationwide health emergency on Sunday as dengue, leptospirosis and measles spread during El Niño heat and rain. The health ministry recorded 193 dengue deaths this year to 10 December, against 56 a year earlier, AFP reports. Northern regions are worst hit.",
-   "matters": "The emergency speeds up hospital purchases and hiring, with intensive care beds close to full in several regions.",
-   "sources": [
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261212-peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
-    },
-    {
-     "name": "La República",
-     "url": "https://larepublica.pe/sociedad/2026/12/06/dengue-supera-los-140-mil-casos-y-176-muertes-en-peru-lluvias-por-el-nino-agravan-el-riesgo-de-contagio-566700"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-13T15:00:00Z",
-   "title": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
-   "why": "American actor Lee Majors died peacefully on Saturday aged 87, his wife Faith said. He played the bionic astronaut Steve Austin in The Six Million Dollar Man in the 1970s and stuntman Colt Seavers in The Fall Guy in the 1980s. No cause was given.",
-   "sources": [
-    {
-     "name": "ABC Australia (AP)",
-     "url": "https://www.abc.net.au/news/2026-12-14/lee-majors-six-million-dollar-man-dies-aged-87/107495308"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/entertainment/2026/1213/1602762-the-fall-guy-star-lee-majors-dies-aged-87/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/life/the-six-million-dollar-man-star-lee-majors-dies-at-87/4157509"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
    "developing": true,
-   "changed": "Updated: five workers have been brought out, two of whom died; rescuers report extreme heat",
+   "changed": "Updated: rescuers have restored air to 27 of the mine's 32 levels but have no contact with the miners",
    "published": "2026-12-13T12:30:00Z",
    "title": "More than 50 miners still trapped after blast in eastern India",
-   "why": "Officials say 50 to 57 workers are still trapped after Sunday's methane explosion at the Chinakuri No. 3 colliery near Asansol, West Bengal. A state minister says five have been brought out, two of whom died. Rescuers say heat and toxic gas limit shifts underground to two hours.",
-   "matters": "Two people from the private firm running the mine have been arrested, the state's chief minister says.",
+   "why": "Officials say 51 to 57 workers are still trapped after Sunday's explosion at the Chinakuri colliery near Asansol, West Bengal, and one or two have died. Rescuers have restored ventilation down to the 27th of 32 levels but have made no contact with the miners, Reuters reports.",
+   "matters": "Rescuers report carbon monoxide levels far above safe limits, slowing progress.",
    "sources": [
+    {
+     "name": "The Irish Times (Reuters)",
+     "url": "https://irishtimes.com/world/asia-pacific/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast"
+    },
+    {
+     "name": "AP (via OPB)",
+     "url": "https://www.opb.org/article/2026/12/15/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast/"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-india-rescuers-face-unbearable-heat-in-race-to-save-trapped-miners"
-    },
-    {
-     "name": "The Federal",
-     "url": "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196"
-    },
-    {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602"
-    },
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/india/bengal-coal-mine-blast-53-workers-remain-trapped-toxic-gas-hamper-rescue-operations/"
-    },
-    {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/national/asansol-coal-mine-explosion-chinakuri-colliery-ecl-workers-injured-trapped-west-bengal-rescue"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: a Qatari gas tanker was damaged in the strait on Monday",
+   "changed": "Updated: Iran says its forces have been ordered to start breaking the US naval blockade",
    "published": "2026-12-13T12:00:00Z",
-   "title": "Qatari gas tanker damaged in Hormuz as Iran claims mine strikes",
-   "why": "Qatar's Nakilat says its gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday; no crew were hurt. On Sunday Iran's Revolutionary Guards said five tankers had hit mines there, which US Central Command called false.",
-   "matters": "The strait is a key route for the world's oil, and shipping through it is already restricted by the war.",
+   "title": "Iran says it has ordered forces to break the US naval blockade",
+   "why": "Iran's security chief Mohsen Rezaei said on Tuesday that forces had orders to start breaking the US blockade of Iranian ports, including striking US warships that come too close. On Monday a Qatari gas carrier was hit by an unidentified object in the Strait of Hormuz.",
+   "matters": "Iran says several tankers have hit mines in the strait; US Central Command calls those claims false.",
    "sources": [
     {
-     "name": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
     },
     {
      "name": "The Peninsula",
      "url": "https://thepeninsulaqatar.com/article/15/12/2026/nakilat-lng-carrier-al-kharsaah-struck-by-unidentified-object-in-arabian-gulf"
     },
     {
-     "name": "Express Tribune (Anadolu)",
-     "url": "https://tribune.com.pk/story/2645671/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
-    },
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
     }
    ]
   },
@@ -796,27 +741,27 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: the summit enters its final day, with AI risks and a Trump-Xi dinner in focus",
+   "changed": "Updated: the summit ended with a declaration that leaves out Ukraine and climate change",
    "published": "2026-12-13T02:30:00Z",
-   "title": "G20 enters final day in Florida, with Trump to host Xi",
-   "why": "On the last day of the G20 summit near Miami, leaders turn to the risks of artificial intelligence before Donald Trump hosts Xi Jinping for dinner. On Monday, Vladimir Putin told the summit by video that Russia's war was not an invasion; European leaders urged him to end it.",
-   "matters": "Leaders are split on trade, AI rules and Ukraine; Finland's president warned of \"an AI catastrophe in one form or another\".",
+   "title": "G20 summit ends with a declaration that leaves out Ukraine",
+   "why": "The G20 summit hosted by Donald Trump in Florida ended on Tuesday with a \"Doral Declaration\" backed by every member except Brazil. It does not mention Russia's war in Ukraine or climate change, but calls for free shipping through the Strait of Hormuz. Trump then hosted Xi Jinping for dinner.",
+   "matters": "France's Emmanuel Macron said he regretted the omission of Ukraine; the UK takes over the G20 for 2027.",
    "sources": [
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
     },
     {
-     "name": "ABC Australia (AP)",
-     "url": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion"
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
     },
     {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/live-blog/g20-summit-enters-final-day-in-miami/7381"
+     "name": "The Irish Times (Guardian)",
+     "url": "https://www.irishtimes.com/world/us/2026/12/15/trump-scrambles-to-get-g20-summit-back-on-track-after-lavrov-controversy/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
     }
    ]
   },
@@ -825,12 +770,12 @@
    "developing": true,
    "published": "2026-12-12T06:00:00Z",
    "title": "Heatwave grips eastern Australia, with temperatures above 40C",
-   "why": "A multi-day heatwave covers every Australian state and territory except Tasmania, the Bureau of Meteorology says. South Australia reached 46C on Saturday, and parts of western Sydney were forecast to near 40C on Monday. Severe storms are forecast before a cooler change later in the week.",
+   "why": "A multi-day heatwave has covered every Australian state and territory except Tasmania, the Bureau of Meteorology says. Birdsville in outback Queensland reached 47.4C on Sunday. Severe heatwave warnings remain for south-east Queensland, where a cool change is due late on Wednesday.",
    "matters": "The bureau calls heatwaves Australia's deadliest natural hazard, especially for older people, babies and the sick.",
    "sources": [
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238"
+     "url": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
     },
     {
      "name": "Yahoo News Australia",
@@ -840,35 +785,8 @@
      "name": "SBS News",
      "url": "https://www.sbs.com.au/news/article/temperatures-to-soar-above-40c-as-australia-braces-for-another-heatwave/jy6eebe6q"
     }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the death toll rose to 14 and organised crime prosecutors are investigating",
-   "published": "2026-12-12T02:30:00Z",
-   "title": "Blasts at Serbian explosives factory near Belgrade kill at least 14",
-   "why": "Explosions at the Prva Iskra plant early on Saturday destroyed much of Baric, a town south-west of Serbia's capital, Belgrade. Officials say another body was found on Sunday, taking the toll to 14, and more than 1,700 people were hurt. About 240 remain in hospital.",
-   "matters": "Organised crime prosecutors have taken over the case; the cause is unknown and the military says it has no sign of sabotage.",
-   "sources": [
-    {
-     "name": "RTÉ (Reuters)",
-     "url": "https://www.rte.ie/news/europe/2026/1213/1602733-serbia-explosion/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/death-toll-in-serbia-from-blast-at-ammunition-factory-rises-to-14/4157740"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror"
-    }
-   ]
+   ],
+   "changed": "Updated: Queensland's heat peaks on Wednesday before a cool change"
   }
  ]
 }
