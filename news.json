@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T07:43:34Z",
+ "updated": "2026-12-16T13:43:48Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-16T08:00:00Z",
+   "title": "Israel's prime minister vows crackdown after protesters attack Arab drivers",
+   "why": "Protesters opposed to Prime Minister Gadi Eisenkot's new government blocked roads at the entrance to Jerusalem on Tuesday night and attacked motorists they identified as Arab, police and Israeli media say. Police arrested four people. Eisenkot called the events racist and said they crossed a red line.",
+   "matters": "Eisenkot's government relies on Arab-led parties; Benjamin Netanyahu's Likud party has called another protest in Tel Aviv on Saturday.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/israeli-pm-eisenkot-vows-crackdown-102347876.html"
+    },
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/israeli-pm-vows-crackdown-on-racist-anti-arab-protests"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-16T05:00:00Z",
@@ -147,6 +169,27 @@
     {
      "name": "beIN Sports",
      "url": "https://www.beinsports.com/en-mena/football/league-cup/articles-video/man-city-thrash-bradford-to-reach-carabao-cup-semi-finals-2026-12-15"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-15T19:15:00Z",
+   "title": "Igor Dodik becomes prime minister of Bosnia's Serb-run Republika Srpska",
+   "why": "The Republika Srpska parliament elected Igor Dodik prime minister on Tuesday, with 54 of 84 members in favour, making him the entity's youngest-ever premier. He is the son of nationalist leader Milorad Dodik, whom a Bosnian court barred from public office in 2025.",
+   "matters": "He says his government will push to close the international High Representative's office, which oversees Bosnia's peace agreement.",
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster"
+    },
+    {
+     "name": "European Western Balkans",
+     "url": "https://europeanwesternbalkans.com/2026/12/16/igor-dodik-announces-shift-in-relations-with-the-eu/"
+    },
+    {
+     "name": "B92 (Tanjug)",
+     "url": "https://www.b92.net/info/region/293893/formirana-vlada-republike-srpske/vest"
     }
    ]
   },
@@ -362,6 +405,27 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-15T12:00:00Z",
+   "title": "UK regulator abandons £9.1bn car finance compensation scheme",
+   "why": "The Financial Conduct Authority said on Tuesday it would stop defending legal challenges to its scheme for drivers mis-sold car loans, after finding errors in the data used to calculate payouts. About 12.1 million agreements were eligible, with an average payout of £829.",
+   "matters": "Lenders will now handle complaints one by one from mid-February; the regulator says a new scheme is \"very unlikely\".",
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1215/1602962-uk-watchdog-scraps-l9-1-billion-motor-finance-scheme/"
+    },
+    {
+     "name": "MoneySavingExpert",
+     "url": "https://www.moneysavingexpert.com/news/2026/12/car-finance-scheme-scrapped-martin-lewis/"
+    },
+    {
+     "name": "Times & Star (PA)",
+     "url": "https://www.timesandstar.co.uk/news/national/26819157.car-finance-compensation-scheme-dropped-drivers-await-payouts/"
+    }
+   ]
+  },
+  {
    "section": "tech",
    "published": "2026-12-15T11:30:00Z",
    "title": "EU countries back Tesla's assisted driving system across the bloc",
@@ -405,14 +469,43 @@
   },
   {
    "section": "world",
+   "published": "2026-12-15T10:00:00Z",
+   "title": "Tribal protesters storm state parliament in India's Chhattisgarh",
+   "why": "Hundreds of protesters from the Sarva Adivasi Samaj, an alliance of tribal groups, broke into the state assembly in Nava Raipur on Tuesday after lawmakers were evacuated, damaging windows and furniture. They want a 32% quota for tribal people restored and stronger land rights.",
+   "matters": "The state has set up a ministerial committee on the demands; the opposition Congress party wants the chief minister to resign.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament"
+    },
+    {
+     "name": "The Wire",
+     "url": "https://m.thewire.in/article/politics/ucc-quota-land-rights-tribal-protesters-storm-chhattisgarh-assembly-congress-asks-cm-sai-to-quit"
+    },
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/states/east/chhattisgarh/tribal-protesters-enter-chhattisgarh-assembly-vandalise-cms-chamber-in-raipur-266286"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "published": "2026-12-15T09:00:00Z",
-   "title": "Russia and Ukraine each free 500 prisoners in largest swap of war",
-   "why": "Russia and Ukraine each freed 500 prisoners of war on Tuesday, both sides said, in the first part of an exchange through Belarus that Donald Trump says will involve 1,702 people from each side. Belarusian state media call it the largest swap of the war.",
+   "title": "Russia and Ukraine swap about 3,400 prisoners in largest exchange of war",
+   "why": "Russia and Ukraine exchanged prisoners of war through Belarus on Tuesday and Wednesday in a swap that US envoy Jared Kushner says involves 3,404 people, half from each side. Kushner and Steve Witkoff attended the second day. Volodymyr Zelensky says some freed prisoners are seriously ill or wounded.",
    "matters": "It comes ahead of holiday ceasefires both sides have agreed to observe over Christmas and New Year.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
     },
     {
      "name": "Anadolu Agency",
@@ -421,13 +514,30 @@
     {
      "name": "RTÉ (AFP/Reuters)",
      "url": "https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/"
-    },
-    {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/"
     }
    ],
-   "changed": "Updated: 500 prisoners from each side were freed on the first day"
+   "changed": "Updated: the second day of the swap took place, bringing the total to about 3,400"
+  },
+  {
+   "section": "money",
+   "published": "2026-12-15T02:00:00Z",
+   "title": "China's economy slows in November as investment falls further",
+   "why": "Official figures released on Tuesday show China's retail sales grew just 0.5% from a year earlier in November and factory output 4.6%, both below forecasts. Fixed-asset investment fell 8.9% in the first 11 months of the year, and property investment fell 22.1%.",
+   "matters": "Weak spending in the world's second-largest economy cuts demand for goods and raw materials from other countries.",
+   "sources": [
+    {
+     "name": "National Bureau of Statistics of China",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1215/1602943-november-china-retail-industrial-figures-miss-forecasts/"
+    }
+   ]
   },
   {
    "section": "world",
@@ -723,48 +833,6 @@
    ]
   },
   {
-   "section": "culture",
-   "published": "2026-12-14T12:45:00Z",
-   "title": "Ticket to see Leonardo's Last Supper in Milan rises to 25 euros",
-   "why": "From 1 January the full price to see Leonardo da Vinci's Last Supper will rise from 15 to 25 euros, museum director Angelo Crespi said on Monday. The refectory housing it has been renovated, with new lighting, and more visitors will be allowed per slot.",
-   "matters": "Crespi says visitors from abroad should pay more so that free entry for local people can grow.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261214-price-to-see-leonardo-da-vinci-s-last-supper-hiked-after-renovation"
-    },
-    {
-     "name": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/il-biglietto-del-cenacolo-passa-da-15-a-25-euro-ci-allineiamo-allestero_ac7d1bb4-2592-48f9-a8b0-1e49683b3406.html"
-    },
-    {
-     "name": "Il Giorno",
-     "url": "https://www.ilgiorno.it/milano/cultura/cenacolo-vinciano-gwhb5n28"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-14T09:00:00Z",
-   "title": "India opens its first commercial-scale rare-earth magnet factory",
-   "why": "Midwest Energy's 2.5bn-rupee plant near Hyderabad, opened on Monday by Heavy Industries Minister H.D. Kumaraswamy, can make 500 tonnes of rare-earth permanent magnets a year. India currently imports all such magnets. Production is expected to start next year, Al Jazeera reports.",
-   "matters": "About 90% of India's supply comes from China, whose export curbs disrupted Indian car production last year.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters"
-    },
-    {
-     "name": "ThePrint",
-     "url": "https://theprint.in/india/midwest-energy-opens-rs-250-cr-hyderabad-magnet-plant-as-india-chases-rare-earth-self-reliance/3126948/"
-    },
-    {
-     "name": "The Hans India",
-     "url": "https://www.thehansindia.com/business/market-compass/midwest-opens-rs-250-crre-magnet-plant-in-hyderabad-1151679"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -795,31 +863,31 @@
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: Iran says its forces have been ordered to start breaking the US naval blockade",
+   "changed": "Updated: an Iranian army official threatened \"preemptive operations\" against US ships",
    "published": "2026-12-13T12:00:00Z",
    "title": "Iran says it has ordered forces to break the US naval blockade",
-   "why": "Iran's security chief Mohsen Rezaei said on Tuesday that forces had orders to start breaking the US blockade of Iranian ports, including striking US warships that come too close. On Monday a Qatari gas carrier was hit by an unidentified object in the Strait of Hormuz.",
-   "matters": "Iran says several tankers have hit mines in the strait; US Central Command calls those claims false.",
+   "why": "Iran's security chief Mohsen Rezaei says forces have orders to break the US blockade of Iranian ports and strike US warships that come too close. On Wednesday Ahmadreza Pourdastan, an Iranian army official, warned that \"preemptive operations against US vessels\" may take place soon.",
+   "matters": "Donald Trump says the US may \"go offensive\" against Iran; US Central Command disputes Iranian claims that tankers hit mines.",
    "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
     },
     {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+     "name": "IBTimes",
+     "url": "https://www.ibtimes.com/iran-threatens-us-vessels-strait-hormuz-3810937"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-918364"
+    },
+    {
+     "name": "Reuters (via US News)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-13/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran"
     },
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
-    },
-    {
-     "name": "The Peninsula",
-     "url": "https://thepeninsulaqatar.com/article/15/12/2026/nakilat-lng-carrier-al-kharsaah-struck-by-unidentified-object-in-arabian-gulf"
-    },
-    {
-     "name": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
     }
    ],
    "lead": true
