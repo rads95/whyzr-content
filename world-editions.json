@@ -10934,5 +10934,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "087",
+    "published": "2026-12-18",
+    "title": "Europe plans its own astronaut ship, Dionne Warwick takes a final bow and Doctor Doom hits cinemas",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Instagram, Facebook and WhatsApp stopped working properly for many people on the night of Sunday 13 to Monday 14 December, and Meta, the company that owns them, said hackers had attacked its systems.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 1,
+        "why": "No, that is made up. The outage really did happen, but Meta said clearly that it was NOT a cyberattack (an attack by hackers). Its spokesperson, Andy Stone, said “a technical issue in an internal system” had disrupted some of its services. Tens of thousands of users logged problems on Downdetector, a website where people report when apps go down. Everything was working again by Monday morning, US time.",
+        "sources": [
+          [
+            "CNBC · Meta outage disrupts Instagram, Facebook and WhatsApp",
+            "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+          ],
+          [
+            "NBC New York · Meta outage affecting Instagram, Facebook and WhatsApp resolved",
+            "https://www.nbcnewyork.com/news/national-international/meta-outage-instagram-facebook/6584712/"
+          ],
+          [
+            "Al Jazeera · Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+            "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Monday 14 December, at the G20 summit in Florida, the USA and India signed a first-stage trade deal. Find the partners.",
+        "pairs": [
+          [
+            "Narendra Modi",
+            "India’s prime minister, who stood beside Donald Trump at the signing"
+          ],
+          [
+            "$500 billion",
+            "The value of American goods India says it intends to buy over five years"
+          ],
+          [
+            "Doral, Florida",
+            "The place near Miami where the G20 summit was held and the deal was signed"
+          ],
+          [
+            "Interim",
+            "The word for a deal that is only a first step – the final text still has to be signed"
+          ]
+        ],
+        "why": "The pairs are: Narendra Modi – India’s prime minister, who stood beside Donald Trump; $500 billion – what India intends to spend on American goods over five years; Doral, Florida – where the G20 summit took place and the deal was signed; interim – a first-step deal, with the final text still to come. Relations between the two countries had been strained by President Trump’s tariffs, which are taxes on goods brought in from abroad. In this deal India agreed to cut or remove its own tariffs on many American products, while saying it had protected sensitive farm products such as dairy and poultry. The deal only takes effect once the final text is signed and approved in India, which officials expect to take a couple of months.",
+        "sources": [
+          [
+            "News4JAX (AP) · India and the US ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
+            "https://www.news4jax.com/business/2026/12/15/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs/"
+          ],
+          [
+            "Al Jazeera · US and India announce trade deal at G20 summit",
+            "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+          ],
+          [
+            "Al Jazeera · India to buy $500bn of US goods under trade deal: How did they get here?",
+            "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
+          ],
+          [
+            "Forbes India · India, US announce interim trade deal",
+            "https://www.forbesindia.com/business/geopolitics/india-us-announce-interim-trade-deal-article/3001623"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A star-studded world premiere at an arena in Los Angeles on Monday 14 December",
+          "Robert Downey Jr., famous for playing Iron Man, is back in the same film series – but this time as the villain",
+          "It reaches cinemas this week, opening in the USA on Friday 18 December"
+        ],
+        "options": [
+          "Avengers: Doomsday, the new Marvel superhero film, had its world premiere",
+          "A new actor was announced as the next James Bond",
+          "Hollywood’s Oscars ceremony was moved to December",
+          "Disney opened a new theme park in Los Angeles"
+        ],
+        "correct": 0,
+        "why": "It was the world premiere of Avengers: Doomsday, the new Marvel superhero film. It was held on Monday 14 December at the Intuit Dome arena in the Los Angeles area, with many of the film’s stars on the carpet. Robert Downey Jr. played the hero Tony Stark, also called Iron Man, in earlier Marvel films; in this one he returns as Doctor Doom, the film’s villain. The film is directed by the brothers Anthony and Joe Russo and opens in US cinemas on Friday 18 December.",
+        "sources": [
+          [
+            "Yahoo Entertainment (Variety) · Avengers: Doomsday Premiere Photos: Robert Downey Jr. and Chris Evans",
+            "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-premiere-photos-robert-013129760.html"
+          ],
+          [
+            "Yahoo Entertainment (The Big Lead) · Robert Downey Jr. announces Doctor Doom’s orders for fans before Avengers: Doomsday",
+            "https://www.yahoo.com/entertainment/movies/articles/robert-downey-jr-announces-doctor-120449127.html"
+          ],
+          [
+            "WDW News Today · ‘Avengers: Doomsday’ premieres in Los Angeles",
+            "https://wdwnt.com/2026/12/avengers-doomsday-premieres-in-los-angeles-marvel-pays-tribute-to-patrick-stewart/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Monday 14 December the American soul singer Dionne Warwick, who had just turned 86, said she is retiring from live shows. Put these moments from her career in order, earliest first.",
+        "items": [
+          "She records “That’s What Friends Are For” with Elton John, Stevie Wonder and Gladys Knight",
+          "She announces on social media that she is retiring from live shows",
+          "She first starts singing on stage",
+          "“Then Came You”, recorded with the group the Spinners, becomes a number one hit in the USA"
+        ],
+        "correctOrder": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "why": "The right order is: she starts singing on stage (around 1960 – she says it has been “close to 66 years”), “Then Came You” becomes a US number one (1974), she records “That’s What Friends Are For” with Elton John, Stevie Wonder and Gladys Knight (1985), and she announces her retirement (14 December 2026). Warwick posted the news on Instagram two days after her 86th birthday, saying “my feet are getting a little tired.” She had already cancelled some shows this year because of pain in her leg and foot. She says she will still appear on stage now and then, but only to present an award to someone.",
+        "sources": [
+          [
+            "Euronews · Soul legend Dionne Warwick announces retirement at 86 years old",
+            "https://www.euronews.com/2026/12/15/soul-legend-dionne-warwick-announces-retirement-at-86-years-old-my-feet-are-getting-a-litt"
+          ],
+          [
+            "MusicRadar · “My feet are getting a little tired”: Dionne Warwick, 86, is retiring from live performance",
+            "https://www.musicradar.com/artists/singers-songwriters/my-feet-are-getting-a-little-tired-dionne-warwick-86-is-retiring-from-live-performance"
+          ],
+          [
+            "KIRO 7 (Cox Media Group) · Dionne Warwick announces retirement from performing",
+            "https://www.kiro7.com/news/trending/dionne-warwick-announces-retirement-performing/SOKUBBYPGBCCPBSO4E3PTCYRMQ/"
+          ],
+          [
+            "Yahoo Entertainment (Asbury Park Press) · Dionne Warwick says goodbye to the stage",
+            "https://www.yahoo.com/entertainment/music/concerts/articles/dionne-warwick-says-goodbye-stage-164330802.html"
+          ],
+          [
+            "Yahoo Entertainment (NewsNation) · Dionne Warwick announces retirement: ‘My feet are getting a little tired’",
+            "https://www.yahoo.com/entertainment/music/articles/dionne-warwick-announces-retirement-feet-151324003.html"
+          ],
+          [
+            "ABC7 New York · Dionne Warwick announces retirement from live performances after 66 years",
+            "https://abc7ny.com/story/dionne-warwick-announces-retirement-live-performances-66-years/20165053/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Tuesday 15 December ministers from the member countries of the European Space Agency (ESA) met in Rome. What did they agree to start preparing?",
+        "options": [
+          "Europe’s own spacecraft to carry its astronauts into space",
+          "A permanent base on Mars by 2030",
+          "A replacement for the Hubble Space Telescope",
+          "Moving ESA’s headquarters from Paris to Rome"
+        ],
+        "correct": 0,
+        "why": "It was: Europe’s own spacecraft to carry its astronauts into space. Europe has never launched its own astronauts – they have always flown on other countries’ spacecraft. The ministers agreed to move about 260 million euros from existing budgets, including money to start studying and preparing a European crew spacecraft; ESA’s chief, Josef Aschbacher, called it “a historic decision”. A first European crewed flight could happen by around 2036, and the big decisions on the full, much more expensive programme will be made at ESA’s next major meeting in 2028.",
+        "sources": [
+          [
+            "ESA · ESA Member States make historic decision for Europe’s future in space exploration",
+            "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+          ],
+          [
+            "Yahoo News UK (Reuters) · Europe backs plan to boost autonomy, develop crewed spacecraft",
+            "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html"
+          ],
+          [
+            "SpacePolicyOnline · ESA Makes “Historic Decision” For Future Spaceflight",
+            "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+          ],
+          [
+            "TRT World · Europe commits first funding to independent space programme to reduce US reliance",
+            "https://trtworld.com/article/967f4c2fb5f9"
+          ]
+        ]
+      }
+    ]
   }
 ]
