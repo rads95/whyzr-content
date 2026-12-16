@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-16T01:47:16Z",
+ "updated": "2026-12-16T07:43:34Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-16T05:00:00Z",
+   "title": "Woolworths online shopping stays shut until new year after huge hack",
+   "why": "Australia's biggest grocer says its online shopping, closed since 8 December after hackers reached a database of 14 million customers, will return only in stages in the new year. Bunnings, Australia Post and National Australia Bank have also reported cyber attacks.",
+   "matters": "Woolworths says sales fell by about A$180m; Prime Minister Anthony Albanese says AI-enabled attacks show the need for AI guardrails.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261216-australia-s-woolworths-says-online-shopping-down-until-2027-after-hack"
+    },
+    {
+     "name": "Inside Retail",
+     "url": "https://insideretail.com.au/digital/woolworths-wont-reopen-its-e-commerce-sites-until-next-year-202612"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-16T03:30:00Z",
+   "title": "Gunmen kill 10 civilians on Pakistan's coastal highway in Balochistan",
+   "why": "Attackers opened fire on civilians on the Coastal Highway near Pasni, in Balochistan's Gwadar district, on Tuesday, killing 10 and wounding three, Pakistan's military says. It says one soldier and six attackers were also killed.",
+   "matters": "The Balochistan Liberation Front says it attacked security sites in Pasni; the government blames groups it says India backs, which India denies.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    },
+    {
+     "name": "Arab News Pakistan",
+     "url": "https://www.arabnews.pk/node/3010120/pakistan"
+    },
+    {
+     "name": "DT Next (PTI)",
+     "url": "https://www.dtnext.in/news/world/10-civilians-six-terrorists-killed-in-attack-in-pakistans-balochistan"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-16T03:00:00Z",
+   "title": "Three Salvadoran soldiers killed fighting gangs in Haiti",
+   "why": "El Salvador's army said on Tuesday that three of its soldiers were killed and two wounded in clashes with gangs in Haiti. President Nayib Bukele sent more than 2,500 troops there in late October; they are fighting gangs alongside Haitian forces near Port-au-Prince.",
+   "matters": "The UN says at least 297 people were killed in Carrefour, near the capital, from 2 to 10 December.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
+    },
+    {
+     "name": "The Rio Times",
+     "url": "https://www.riotimesonline.com/three-salvadoran-soldiers-die-haiti-gang-clash-2026/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-16T01:00:00Z",
+   "title": "Cuba to pardon 709 prisoners before Christmas after Vatican contacts",
+   "why": "Cuba's government said on Tuesday it will pardon 709 prisoners before Christmas, a decision it communicated to the Vatican and Pope Leo XIV, state media report. It is the third release this year, after about 50 in March and more than 2,000 in April.",
+   "matters": "Officials have not said who will be freed or whether people jailed for political reasons are included.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican"
+    },
+    {
+     "name": "NBC 6 Miami",
+     "url": "https://www.nbcmiami.com/news/local/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas-following-contacts-with-the-vatican/3901178/"
+    },
+    {
+     "name": "El Tiempo (EFE)",
+     "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
+    }
+   ]
+  },
   {
    "section": "culture",
    "published": "2026-12-16T00:00:00Z",
@@ -19,6 +105,28 @@
     {
      "name": "Royal cremation official site",
      "url": "https://www.queensirikit.th/en/calendar/16"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-16T00:00:00Z",
+   "title": "Man charged with manslaughter over New Zealand's 2010 Pike River mine disaster",
+   "why": "New Zealand police say a man arrested overseas on Tuesday faces 29 manslaughter charges, one for each miner killed by methane explosions at the Pike River mine in November 2010. His name is suppressed by the court, and extradition proceedings are under way.",
+   "matters": "He is the first person criminally charged over the disaster; families who campaigned for 16 years welcomed the news.",
+   "sources": [
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/crime-and-justice/3231933/man-faces-29-manslaughter-charges-over-pike-river-disaster"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster"
     }
    ]
   },
@@ -129,6 +237,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-15T17:00:00Z",
+   "title": "Iraq's prime minister orders three Kataib Hezbollah-linked brigades to disband",
+   "why": "Prime Minister Ali al-Zaidi on Tuesday ordered the 45th, 46th and 47th brigades of the state-backed Popular Mobilisation Forces, linked to the Iran-backed Kataib Hezbollah, to disband. Fighters have 72 hours to report to designated camps and must hand over weapons and buildings.",
+   "matters": "Kataib Hezbollah says the order breaks an agreement with Iraq's ruling Shia coalition, but has urged its fighters to show restraint.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+    },
+    {
+     "name": "Shafaq News",
+     "url": "https://www.shafaq.com/en/Iraq/Al-Zaidi-dissolves-Al-Jazeera-Operations-Command-and-Kataib-Hezbollah-brigades"
+    },
+    {
+     "name": "Rudaw",
+     "url": "https://www.rudaw.net/english/categories/iraq/1080620/zaidi-orders-dissolution-of-kata-ib-hezbollah-linked-pmf-command-brigades-state-media"
+    }
+   ]
+  },
+  {
    "section": "culture",
    "published": "2026-12-15T16:00:00Z",
    "title": "Nolan's The Odyssey leads Oscar shortlists with seven mentions",
@@ -187,6 +316,27 @@
     {
      "name": "The Irish Times",
      "url": "https://www.irishtimes.com/world/europe/2026/12/15/europe-bids-to-end-dependence-on-us-for-space-flight/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-15T13:40:00Z",
+   "title": "Spain's former interior minister jailed for 12 years over spying operation",
+   "why": "Spain's High Court on Tuesday sentenced Jorge Fernández Díaz, interior minister under Mariano Rajoy, and his deputy Francisco Martínez to 12 years and three months. It found they used police to spy on the People's Party's former treasurer, Luis Bárcenas, in the \"Kitchen\" operation.",
+   "matters": "Both men say they will appeal; the People's Party has suspended Fernández Díaz's membership until the ruling is final.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case"
+    },
+    {
+     "name": "3Cat",
+     "url": "https://www.3cat.cat/3catinfo/cas-kitchen-lexministre-del-pp-jorge-fernandez-diaz-i-el-seu-numero-2-condemnats-a-12-anys-de-preso/noticia/3445474/"
+    },
+    {
+     "name": "El Liberal",
+     "url": "https://www.elliberal.cat/2026/12/15/sentencia-operacion-kitchen-condena-fernandez-diaz-villarejo/"
     }
    ]
   },
@@ -615,94 +765,30 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-14T07:00:00Z",
-   "title": "BP agrees to sell UK North Sea business for up to $3.6bn",
-   "why": "BP will sell its four producing North Sea fields, including Clair and Glen Lyon, to UK firm Serica Energy: about $2.45bn up front and up to $1.15bn more later. About 1,000 staff are expected to move to Serica. The deal should complete by the end of 2027.",
-   "matters": "It ends more than 60 years of BP producing oil and gas in British waters.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-14T05:00:00Z",
-   "title": "Gunmen kill at least 13 people at a gathering in south-west Colombia",
-   "why": "Armed men opened fire on a gathering at a home in Yarumales, in Cauca's Padilla municipality, around midnight on Sunday, killing at least 13 people, officials say. Colombian media report up to 15 deaths. President Abelardo de la Espriella ordered an urgent investigation.",
-   "matters": "No group has claimed it; investigators are looking at a FARC dissident faction and a local gang.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.yahoo.com/news/world/articles/colombia-reels-deadly-weekend-violence-152947778.html"
-    },
-    {
-     "name": "El Tiempo",
-     "url": "https://www.eltiempo.com/colombia/cali/masacre-en-padilla-cauca-el-asesinato-de-un-conductor-detonante-de-la-tragedia-que-involucra-a-banda-los-chamizos-y-al-frente-dagoberto-ramos-3609320"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-14T03:30:00Z",
-   "title": "Instagram, Facebook and WhatsApp hit by hours-long outage",
-   "why": "Meta's apps failed for users around the world for several hours early on Monday, UTC, with tens of thousands of reports on Downdetector. Meta blamed \"a technical issue in an internal system\" and said: \"This was not a cyber attack.\"",
-   "matters": "It came as Microsoft's Azure cloud also suffered an outage, disrupting flights in India.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1214/1602796-social-media-outages/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: rescuers have restored air to 27 of the mine's 32 levels but have no contact with the miners",
+   "changed": "Updated: the confirmed death toll has risen to 18, with 40 workers still missing",
    "published": "2026-12-13T12:30:00Z",
-   "title": "More than 50 miners still trapped after blast in eastern India",
-   "why": "Officials say 51 to 57 workers are still trapped after Sunday's explosion at the Chinakuri colliery near Asansol, West Bengal, and one or two have died. Rescuers have restored ventilation down to the 27th of 32 levels but have made no contact with the miners, Reuters reports.",
-   "matters": "Rescuers report carbon monoxide levels far above safe limits, slowing progress.",
+   "title": "Death toll in eastern India coal mine blast rises to 18",
+   "why": "Eastern Coalfields, the state-run owner of the Chinakuri No. 3 mine near Asansol, West Bengal, says 18 deaths are now confirmed after 10 more bodies were found on Wednesday. It says 58 workers were underground at Sunday's blast, leaving 40 unaccounted for.",
+   "matters": "Rescuers say hopes of finding survivors are slim; the state's chief minister says two people from the private mine operator were arrested.",
    "sources": [
     {
-     "name": "The Irish Times (Reuters)",
-     "url": "https://irishtimes.com/world/asia-pacific/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast"
-    },
-    {
-     "name": "AP (via OPB)",
-     "url": "https://www.opb.org/article/2026/12/15/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast/"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261216-india-coal-mine-blast-toll-rises-to-18-authorities"
+    },
+    {
+     "name": "The Tribune (PTI)",
+     "url": "https://www.tribuneindia.com/news/india/3-more-bodies-found-as-toll-in-bengals-chinakuri-mine-blast-rises-to-8"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602"
+     "url": "https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440"
     }
    ]
   },
@@ -735,58 +821,8 @@
      "name": "Khaleej Times",
      "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
     }
-   ]
-  },
-  {
-   "section": "world",
-   "lead": true,
-   "developing": true,
-   "changed": "Updated: the summit ended with a declaration that leaves out Ukraine and climate change",
-   "published": "2026-12-13T02:30:00Z",
-   "title": "G20 summit ends with a declaration that leaves out Ukraine",
-   "why": "The G20 summit hosted by Donald Trump in Florida ended on Tuesday with a \"Doral Declaration\" backed by every member except Brazil. It does not mention Russia's war in Ukraine or climate change, but calls for free shipping through the Strait of Hormuz. Trump then hosted Xi Jinping for dinner.",
-   "matters": "France's Emmanuel Macron said he regretted the omission of Ukraine; the UK takes over the G20 for 2027.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
-    },
-    {
-     "name": "The Irish Times (Guardian)",
-     "url": "https://www.irishtimes.com/world/us/2026/12/15/trump-scrambles-to-get-g20-summit-back-on-track-after-lavrov-controversy/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "developing": true,
-   "published": "2026-12-12T06:00:00Z",
-   "title": "Heatwave grips eastern Australia, with temperatures above 40C",
-   "why": "A multi-day heatwave has covered every Australian state and territory except Tasmania, the Bureau of Meteorology says. Birdsville in outback Queensland reached 47.4C on Sunday. Severe heatwave warnings remain for south-east Queensland, where a cool change is due late on Wednesday.",
-   "matters": "The bureau calls heatwaves Australia's deadliest natural hazard, especially for older people, babies and the sick.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886"
-    },
-    {
-     "name": "Yahoo News Australia",
-     "url": "https://au.news.yahoo.com/aussies-expect-reprieve-heat-224401980.html"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/temperatures-to-soar-above-40c-as-australia-braces-for-another-heatwave/jy6eebe6q"
-    }
    ],
-   "changed": "Updated: Queensland's heat peaks on Wednesday before a cool change"
+   "lead": true
   }
  ]
 }
