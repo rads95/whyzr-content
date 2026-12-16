@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2200,6 +2200,36 @@
         {
           "name": "Los Angeles Conservancy",
           "url": "https://www.laconservancy.org/learn/historic-places/the-hollywood-sign/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "tale",
+      "emoji": "🍎",
+      "title": "Newton and the falling apple",
+      "story": "In 1666, with plague closing Cambridge, young Isaac Newton went home to Lincolnshire. Watching an apple drop in the garden, he wondered why it always fell straight down, and the idea of gravity was born. Popular versions add that it bonked him on the head.",
+      "origin": "Newton himself told the story to his friend William Stukeley over tea under some apple trees in 1726. Stukeley wrote it down in his 1752 memoir of Newton, now held by the Royal Society. His account mentions a falling apple, but no bump on the head.",
+      "sources": [
+        {
+          "name": "Linda Hall Library – Scientist of the Day",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-4/"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/blog/observations/whats-the-real-story-with-newton-and-the-apple-see-for-yourself/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/id/wbna34944738"
+        },
+        {
+          "name": "Nature (Nature Network blog)",
+          "url": "https://blogs.nature.com/blog/newtons_apples_the_truth/"
+        },
+        {
+          "name": "Physics World",
+          "url": "https://physicsworld.com/a/newtons-apple-the-birth-of-a/"
         }
       ]
     }
