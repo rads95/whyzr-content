@@ -1,6 +1,299 @@
 {
- "updated": "2026-12-17T01:46:43Z",
+ "updated": "2026-12-17T07:50:14Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-17T06:30:00Z",
+   "title": "Russian strikes on Ukraine's Zaporizhzhia kill one and injure 23",
+   "why": "Overnight Russian strikes on the south-eastern Ukrainian city of Zaporizhzhia killed one person and injured 23, including two children, Ukrainian officials say. A five-storey block of flats was damaged. Russia's defence ministry says it hit two bridges used to move weapons.",
+   "sources": [
+    {
+     "name": "Reuters (via Daily Maverick)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-17-more-than-20-injured-as-russian-strikes-batter-southeastern-ukraine/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://ukrinform.net/rubric-ato/4196152-air-defenses-neutralize-105-drones-used-by-russia-to-attack-ukraine-overnight.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-17T05:30:00Z",
+   "title": "Philippine Senate votes on removing Vice-President Sara Duterte",
+   "why": "The Philippine Senate, sitting as an impeachment court in Manila, began voting on Thursday on whether to convict Vice-President Sara Duterte. At least 14 of 20 eligible senators must find her guilty. The one remaining charge concerns her declarations of assets and business interests.",
+   "matters": "A guilty verdict would remove her from office; senators may also bar her from future public posts.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261217-philippine-vp-duterte-faces-impeachment-trial-verdict"
+    },
+    {
+     "name": "Inquirer",
+     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/17/2577460/senate-court-rules-14-votes-needed-convict-sara-duterte"
+    },
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-17T04:53:00Z",
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "why": "US President Donald Trump vetoed a bill late on Wednesday requiring the release of more Justice Department files on the late sex offender Jeffrey Epstein. The bill had passed the House 419 to 4 and the Senate unanimously. Trump called it unconstitutional.",
+   "matters": "Representative Thomas Massie says the House will vote on Thursday on overriding the veto, which needs two-thirds in both chambers.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-17T04:40:00Z",
+   "title": "France's last giant pandas, twins born at Beauval zoo, leave for China",
+   "why": "Twin female giant pandas Yuandudu and Huanlili, born in 2021 at ZooParc de Beauval in central France, left the zoo before dawn on Thursday for a flight to the Chengdu panda base in China. Beauval says a new pair of pandas will arrive from China in early 2027.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-panda-twins-leave-france-for-china"
+    },
+    {
+     "name": "ZooParc de Beauval",
+     "url": "https://actus.zoobeauval.com/en/yuandudu-and-huanlili-will-return-to-china-on-17-december-the-pandas-story-continues-at-beauval/"
+    },
+    {
+     "name": "France 3 (franceinfo)",
+     "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/loir-cher/les-deux-derniers-pandas-heberges-en-france-partent-en-chine-c-est-evidemment-un-pincement-au-c-ur-reagit-le-directeur-de-beauval-3434214.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-17T03:22:00Z",
+   "title": "Argentina's Congress suspends presidential primaries for the 2027 election",
+   "why": "Argentina's Chamber of Deputies approved an electoral reform on Wednesday by 139 votes to 113, suspending the mandatory primaries, known as PASO, for 2027 only. The Senate passed it in November. The reform also bars candidates whose convictions have been upheld on appeal.",
+   "matters": "Critics say dropping the primaries helps President Javier Milei's re-election bid; the government says it saves public money.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
+    },
+    {
+     "name": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/"
+    },
+    {
+     "name": "Parlamentario",
+     "url": "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "developing": true,
+   "published": "2026-12-17T02:37:00Z",
+   "title": "New Zealand past 230 for four on opening day in Adelaide Test",
+   "why": "Openers Tom Latham (82) and Devon Conway (61) put on 134 after New Zealand won the toss in the second Test against Australia. Mitchell Starc took two wickets; late on day one New Zealand were 236 for four.",
+   "matters": "The first Test in Perth was drawn, and both sides are missing several injured fast bowlers.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-conway-latham-steer-nz-to-71-0-at-lunch-in-second-australia-test"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"
+    },
+    {
+     "name": "cricket.com.au",
+     "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-17T01:46:00Z",
+   "title": "Australia extradites former US Marine pilot Daniel Duggan to the US",
+   "why": "Former US Marine Corps pilot Daniel Duggan has been extradited from Australia to the United States, his wife said on Thursday. US prosecutors accuse him of illegally training Chinese military pilots. He faces four charges, including breaking arms export rules, and denies wrongdoing.",
+   "matters": "He had been held in Australia since his arrest in 2022 while fighting extradition.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261217-former-us-marines-pilot-daniel-duggan-extradited-from-australia-to-us"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-16T23:01:00Z",
+   "title": "Scientists warn three-quarters of key coral reefs face severe bleaching risk",
+   "why": "A forecast by the University of Cape Town's Climate Risk Lab and the Barcelona Supercomputing Center says about three-quarters of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle face severe bleaching risk by May 2027. It is not yet peer reviewed.",
+   "matters": "The authors say human-caused warming, more than El Niño, is the main driver; reefs support hundreds of millions of coastal people.",
+   "sources": [
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/great-barrier-reef-bleaching-crisis/fknp5hl2k"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-16T21:50:00Z",
+   "title": "Lyon finish top of Women's Champions League league phase unbeaten",
+   "why": "OL Lyonnes beat Sweden's BK Häcken 2-0 in France on Wednesday despite playing most of the match with ten players after Melchie Dumornay was sent off. Lyon ended the league phase with 16 points, two ahead of Bayern Munich and Chelsea, without conceding a goal in six games.",
+   "matters": "Finishing first gives Lyon the top seeding for the quarter-finals in March.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261216-lyon-snatch-top-spot-in-women-s-champions-league"
+    },
+    {
+     "name": "UEFA",
+     "url": "https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-women-s-champions-league-matchday-6-highlights-and-r/"
+    },
+    {
+     "name": "Eurosport",
+     "url": "https://www.eurosport.fr/football/ligue-des-champions-feminine/2026-2027/ligue-des-champions-i-carton-plein-pour-lol-lyonnes-le-psg-et-le-paris-fc_sto23365363/story.shtml"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-16T21:30:00Z",
+   "title": "Liverpool beat Bournemouth 4-2 to reach League Cup semi-finals",
+   "why": "Young players starred as Liverpool won their quarter-final at Anfield in England on Wednesday. Victor Muñoz scored twice, with goals from James McConnell, 22, and Trey Nyoni; Bafodé Diakité and Amine Adli replied for Bournemouth. Liverpool join Manchester City and Crystal Palace in the last four.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261216-liverpool-s-kids-shine-as-reds-reach-league-cup-semis"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final"
+    },
+    {
+     "name": "Liverpool FC",
+     "url": "https://www.liverpoolfc.com/news/who-was-liverpool-player-of-the-match-against-bournemouth"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "developing": true,
+   "published": "2026-12-16T20:42:00Z",
+   "title": "US Commerce Secretary Lutnick faces Senate questions over Nvidia chips in China",
+   "why": "Howard Lutnick is due before the US Senate Banking Committee on Thursday at 14:00 GMT. Senators from both parties say they will ask how advanced Nvidia chips reached China. Lutnick denies failing to enforce export controls. New York's attorney general is separately investigating Nvidia, AP reports.",
+   "matters": "US rules limit which advanced AI chips can be sold to China; the case concerns how they are enforced.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261217-us-commerce-chief-lutnick-faces-senate-grilling-over-nvidia-scandal"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-16T20:37:00Z",
+   "title": "French top court refuses to refer Marine Le Pen's constitutional challenge",
+   "why": "France's highest appeals court, the Court of Cassation, said on Wednesday it would not send Marine Le Pen's constitutional questions to the Constitutional Council. She is challenging her conviction for misusing EU funds. She denies wrongdoing. Her appeal will be heard on 4 March 2027.",
+   "matters": "A ruling is expected shortly before the April 2027 presidential election's first round, in which she hopes to stand.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+    },
+    {
+     "name": "ICI",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/marine-le-pen-la-cour-de-cassation-refuse-de-transmettre-sa-qpc-son-pourvoi-examine-le-4-mars-7258090"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "serious": true,
+   "published": "2026-12-16T19:12:00Z",
+   "title": "Brazil's Indigenous leader Chief Raoni buried in his Amazon village",
+   "why": "Raoni Metuktire, the Kayapó chief who campaigned for decades against Amazon deforestation, was buried on Wednesday in Piaraçu village in Brazil's Mato Grosso state. He died on Monday, aged about 94, while receiving cancer care, AP and AFP report. President Lula declared three days of national mourning.",
+   "matters": "He was one of the best-known voices worldwide for protecting the Amazon rainforest and Indigenous land rights.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral"
+    },
+    {
+     "name": "AP (via myMotherLode)",
+     "url": "https://mymotherlode.com/news/latin/11395754/indigenous-leader-raoni-laid-to-rest-in-brazilian-amazon-village.html"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://cnnbrasil.com.br/nacional/centro-oeste/mt/cacique-raoni-e-enterrado-no-mato-grosso-apos-dois-dias-de-cerimonias"
+    },
+    {
+     "name": "O Tempo (Agência Brasil)",
+     "url": "https://otempo.com.br/brasil/2026/12/16/cacique-raoni-e-sepultado-na-terra-indigena-capoto-jarina-apos-quase-dois-dias-de-cerimonias"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-16T19:00:00Z",
@@ -88,22 +381,23 @@
   {
    "section": "world",
    "serious": true,
+   "changed": "Updated: the UN says all four peacekeepers killed were from Nepal",
    "published": "2026-12-16T16:00:00Z",
-   "title": "Four UN peacekeepers killed when Israeli shell hits post in Syria",
-   "why": "Four UN peacekeepers were killed and 12 wounded on Wednesday when an Israeli artillery shell hit a UN post in the Israeli-occupied area of southern Syria, the UN says. The UN says the dead included Nepalese soldiers. Israel's military says the shell \"inadvertently\" struck the post.",
-   "matters": "Israel's prime minister ordered an investigation; Syria called the strike a grave breach of international law.",
+   "title": "Four Nepalese UN peacekeepers killed when Israeli shell hits post in Syria",
+   "why": "Four Nepalese UN peacekeepers were killed and at least 10 wounded early on Wednesday when Israeli artillery fire hit their post in the Golan buffer zone in southern Syria, the UN says. Israel's military says the shell \"inadvertently\" struck the post.",
+   "matters": "Nepal's foreign minister called it a grave violation of international law and wants inquiries by the UN and Israel.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
+     "name": "CNN (via KESQ)",
+     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/16/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+     "name": "The Kathmandu Post",
+     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
     },
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/"
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/four-nepalese-un-peacekeepers-killed-israeli-artillery-strike-syria-1635486"
     }
    ]
   },
@@ -125,6 +419,72 @@
     {
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-16T15:56:00Z",
+   "title": "Police recover $200 million of stolen Nvidia chips in California",
+   "why": "Police in Southern California say they recovered Nvidia computer chips worth an estimated $200 million from two stolen truck trailers, after stopping one fleeing on a freeway in Ontario, east of Los Angeles. Two men have been arrested; police describe a 'sophisticated criminal syndicate' and say the investigation continues.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers"
+    },
+    {
+     "name": "AP (via PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/nation/police-pursuing-a-fleeing-tractor-trailer-discover-an-estimated-200-million-in-stolen-nvidia-chips"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-16T15:36:00Z",
+   "title": "EU and India sign free trade deal after two decades of talks",
+   "why": "The European Union and India signed their free trade agreement in Brussels, Belgium, on Wednesday 16 December. The EU says India will cut or remove tariffs on almost 97% of European goods, saving EU firms around €4 billion a year. The European Parliament must still approve it.",
+   "matters": "Together the two sides form a market of about two billion people, around a quarter of the world's population.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
+    },
+    {
+     "name": "Prothom Alo (AFP)",
+     "url": "https://en.prothomalo.com/international/a84gyc7w9q"
+    },
+    {
+     "name": "DD India",
+     "url": "https://ddindia.co.in/2026/12/india-european-union-sign-landmark-free-trade-agreement-in-presence-of-pm-modi/"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-16T15:34:00Z",
+   "title": "Meta adds break reminders for US teens on Instagram and Facebook",
+   "why": "Meta began prompting US users aged 13 to 17 to take a break after 15 minutes of continuous use, with more prompts at 60 and 90 minutes a day. Parents can also require a time-ordered feed. A two-hour daily limit and overnight block follow in February.",
+   "matters": "The changes come from an agreement with US state attorneys general and apply only in participating US states.",
+   "sources": [
+    {
+     "name": "Meta",
+     "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261216-facebook-instagram-roll-out-features-aimed-at-limiting-teen-use"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
     }
    ]
   },
@@ -276,6 +636,27 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-16T07:30:00Z",
+   "title": "Indonesia raises interest rates for fifth time this year to support rupiah",
+   "why": "Bank Indonesia raised its benchmark rate by 0.25 percentage points to 6.25% on 16 December, its fifth rise in 2026. The central bank says it wants to steady the rupiah, which hit record lows against the US dollar, and keep 2027 inflation on target.",
+   "matters": "Higher rates make borrowing dearer for Indonesian households and firms, while a weak rupiah raises import prices.",
+   "sources": [
+    {
+     "name": "Bank Indonesia",
+     "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
    "section": "tech",
    "published": "2026-12-16T05:00:00Z",
    "title": "Woolworths online shopping stays shut until new year after huge hack",
@@ -293,6 +674,27 @@
     {
      "name": "Inside Retail",
      "url": "https://insideretail.com.au/digital/woolworths-wont-reopen-its-e-commerce-sites-until-next-year-202612"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-16T04:50:00Z",
+   "title": "South Korea to phase out its 60 large coal plants by 2040",
+   "why": "South Korea's climate and energy ministry released a roadmap on 16 December to retire all 60 operating large coal-fired units by 2040. Up to nine may be kept as emergency reserves. Coal produced 31.1% of the country's electricity in 2025, according to the think tank Ember.",
+   "matters": "Power demand is expected to rise with planned chip plants and AI data centres, which the government plans to meet with gas.",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261216/korea-to-phase-out-60-coal-power-units-by-2040"
+    },
+    {
+     "name": "Korea Herald (Yonhap)",
+     "url": "https://www.koreaherald.com/article/10971392"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261217-south-korea-says-to-phase-out-60-coal-powered-stations-by-2040-1"
     }
    ]
   },
@@ -793,23 +1195,23 @@
    "changed": "Updated: the second day of the swap took place, bringing the total to about 3,400"
   },
   {
-   "section": "money",
-   "published": "2026-12-15T02:00:00Z",
-   "title": "China's economy slows in November as investment falls further",
-   "why": "Official figures released on Tuesday show China's retail sales grew just 0.5% from a year earlier in November and factory output 4.6%, both below forecasts. Fixed-asset investment fell 8.9% in the first 11 months of the year, and property investment fell 22.1%.",
-   "matters": "Weak spending in the world's second-largest economy cuts demand for goods and raw materials from other countries.",
+   "section": "tech",
+   "published": "2026-12-15T09:00:00Z",
+   "title": "South Korea launches free state-backed AI assistants for all citizens",
+   "why": "South Korea's science ministry opened 'AI for All' on 15 December: free AI agents from SK Telecom, KT and Kakao, used by phone call, text, KakaoTalk or TV. They can book train tickets and help with public services. A public trial runs until 30 December.",
+   "matters": "No app is needed: people can reach some services just by making a phone call or sending a text.",
    "sources": [
     {
-     "name": "National Bureau of Statistics of China",
-     "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+     "name": "Korea Herald",
+     "url": "https://koreaherald.com/article/10968849"
     },
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/business/2026/1215/1602943-november-china-retail-industrial-figures-miss-forecasts/"
+     "name": "Korea Times",
+     "url": "https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use"
     }
    ]
   },
@@ -843,35 +1245,31 @@
   },
   {
    "section": "world",
+   "lead": true,
    "developing": true,
-   "changed": "Updated: an Iranian army official threatened \"preemptive operations\" against US ships",
+   "changed": "Updated: Iran says four tankers are on fire in Hormuz; oil prices rose",
    "published": "2026-12-13T12:00:00Z",
-   "title": "Iran says it has ordered forces to break the US naval blockade",
-   "why": "Iran's security chief Mohsen Rezaei says forces have orders to break the US blockade of Iranian ports and strike US warships that come too close. On Wednesday Ahmadreza Pourdastan, an Iranian army official, warned that \"preemptive operations against US vessels\" may take place soon.",
-   "matters": "Donald Trump says the US may \"go offensive\" against Iran; US Central Command disputes Iranian claims that tankers hit mines.",
+   "title": "Iran says four tankers on fire in Hormuz amid US blockade standoff",
+   "why": "Iran's Revolutionary Guards said on Wednesday that four oil tankers were on fire in the Strait of Hormuz and announced a \"new phase of management\" of the waterway; Reuters could not verify this. An army official also warned of pre-emptive strikes on US ships enforcing the blockade.",
+   "matters": "Oil prices rose, with Brent crude near $88 on Thursday, as drone attacks also hit tankers near Iraq's port of Basra.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
-    },
-    {
-     "name": "IBTimes",
-     "url": "https://www.ibtimes.com/iran-threatens-us-vessels-strait-hormuz-3810937"
-    },
-    {
-     "name": "The Jerusalem Post",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-918364"
-    },
-    {
-     "name": "Reuters (via US News)",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-13/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
     },
     {
      "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+    },
+    {
+     "name": "Reuters (via The Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
     }
-   ],
-   "lead": true
+   ]
   }
  ]
 }
