@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2230,6 +2230,32 @@
         {
           "name": "Physics World",
           "url": "https://physicsworld.com/a/newtons-apple-the-birth-of-a/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "category": "Records",
+      "emoji": "🐢",
+      "title": "The tortoise born around 1832",
+      "text": "Jonathan, a giant tortoise from the Seychelles, arrived on the island of St Helena in 1882 already fully grown. That makes him about 194 years old, and Guinness World Records calls him the world’s oldest living land animal. He still roams the lawns of the governor’s house.",
+      "sources": [
+        {
+          "name": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal"
+        },
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/the-worlds-oldest-living-land-animal-a-tortoise-named-jonathan-turns-191-180983392/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/10/08/jonathan-the-tortoise-the-worlds-oldest-living-land-animal"
+        },
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/160108-jonathan-giant-tortoises-animals-science-seychelles-diet"
         }
       ]
     }
