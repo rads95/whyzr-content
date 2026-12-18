@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-17T13:42:22Z",
+ "updated": "2026-12-18T01:44:12Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-17T22:30:00Z",
+   "title": "Australian inquiry makes 74 recommendations after Bondi Hanukkah attack",
+   "why": "Australia's Royal Commission on Antisemitism and Social Cohesion published its final report on Friday. Commissioner Virginia Bell found the December 2025 attack at Bondi Beach in Sydney, which killed 15 people, could not reasonably have been prevented, but said the gunman should have been refused a gun licence.",
+   "matters": "Prime Minister Anthony Albanese says the government supports all the recommendations in principle, including armed rapid-response police units.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"
+    },
+    {
+     "name": "Capital Brief",
+     "url": "https://www.capitalbrief.com/briefing/more-police-would-not-have-stopped-bondi-terror-royal-commission-8d64555f-9f1f-4db4-92f8-714952fa50a0/"
+    },
+    {
+     "name": "The Nightly",
+     "url": "https://thenightly.com.au/australia/bondi-terror-attack-antisemitism-royal-commission-key-findings-recommendations-c-23315734"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-17T21:45:00Z",
+   "title": "Everton beat Fleetwood 4-0 to complete League Cup semi-final line-up",
+   "why": "Everton won their quarter-final away at League Two side Fleetwood Town in England on Thursday. James Tarkowski scored first, Thierno Barry added two and Tyrique George a late fourth. Fleetwood had knocked out Arsenal in an earlier round.",
+   "matters": "Everton face holders Manchester City, and Liverpool play Crystal Palace, in January's two-legged semi-finals.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-everton-crush-arsenal-giant-killers-fleetwood-to-reach-league-cup-semi-finals"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/sport/soccer/2026/1217/1603207-everton-end-fleetwood-fairytale-to-reach-last-four/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-17T16:00:00Z",
+   "title": "Kremlin says holiday truces with Ukraine will include the Black Sea",
+   "why": "Kremlin spokesman Dmitry Peskov said on Thursday that the Christmas and New Year ceasefires will also cover the Black Sea, provided Ukraine does not strike there. Hours earlier he had said they would not. Ukraine has said it is ready to observe the truces.",
+   "matters": "Attacks on ships and ports this year have disrupted grain and oil exports from both countries.",
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+    },
+    {
+     "name": "UA.NEWS",
+     "url": "https://ua.news/en/war-vs-rf/kreml-pogodivsia-poshiriti-novorichne-peremiria-na-chorne-more"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-17T12:00:00Z",
+   "title": "Bank of England unexpectedly holds interest rates at 4%",
+   "why": "The Bank of England's rate-setting committee voted 5 to 4 on Thursday to keep its main interest rate at 4%, with four members wanting a rise to 4.25%. Investors had expected an increase. UK inflation was 3.6% in November.",
+   "matters": "The Bank says a rise as soon as February is possible, which would affect UK mortgage and loan costs.",
+   "sources": [
+    {
+     "name": "Bank of England",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1217/1603213-bank-of-england-interest-rates/"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://au.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-4840841"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-17T11:00:00Z",
@@ -68,25 +153,25 @@
   {
    "section": "world",
    "serious": true,
-   "developing": true,
    "published": "2026-12-17T04:53:00Z",
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
-   "why": "US President Donald Trump vetoed a bill late on Wednesday requiring the release of more Justice Department files on the late sex offender Jeffrey Epstein. The bill had passed the House 419 to 4 and the Senate unanimously. Trump called it unconstitutional.",
-   "matters": "Representative Thomas Massie says the House will vote on Thursday on overriding the veto, which needs two-thirds in both chambers.",
+   "title": "Congress overrides Trump's veto, making Epstein files bill law",
+   "why": "The US House voted 415 to 5 and the Senate 98 to 1 on Thursday to override President Donald Trump's veto. The new law lets Epstein survivors, state attorneys general and members of Congress sue the Justice Department over withheld files.",
+   "matters": "It is the first override of a Trump veto this term; Attorney General Todd Blanche says parts will be fought in court.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
     },
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
     }
-   ]
+   ],
+   "changed": "Updated: Congress overrode the veto and the bill is now law"
   },
   {
    "section": "curious",
@@ -175,6 +260,27 @@
   },
   {
    "section": "climate",
+   "serious": true,
+   "published": "2026-12-16T23:30:00Z",
+   "title": "Landslide kills at least 13 people in Peru's Andes",
+   "why": "Mud and rock buried homes in Ascensión district, in Peru's Huancavelica region, on Wednesday evening after heavy rain, Peru's civil defence institute Indeci says. At least 13 people died, at least 10 were injured and four are missing. At least 23 homes were destroyed.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-mudslide-kills-at-least-13-in-peruvian-andes"
+    },
+    {
+     "name": "Gestión",
+     "url": "https://gestion.pe/peru/huancavelica-deslizamiento-de-cerro-deja-fallecidos-y-sepulta-mas-de-20-viviendas-noticia/"
+    },
+    {
+     "name": "Canal N",
+     "url": "https://canaln.pe/actualidad/huancavelica-deslizamiento-deja-13-fallecidos-12-heridos-y-4-desaparecidos-segun-indeci-n496922"
+    }
+   ]
+  },
+  {
+   "section": "climate",
    "published": "2026-12-16T23:01:00Z",
    "title": "Scientists warn three-quarters of key coral reefs face severe bleaching risk",
    "why": "A forecast by the University of Cape Town's Climate Risk Lab and the Barcelona Supercomputing Center says about three-quarters of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle face severe bleaching risk by May 2027. It is not yet peer reviewed.",
@@ -237,29 +343,25 @@
   },
   {
    "section": "tech",
-   "developing": true,
    "published": "2026-12-16T20:42:00Z",
-   "title": "US Commerce Secretary Lutnick faces Senate questions over Nvidia chips in China",
-   "why": "Howard Lutnick is due before the US Senate Banking Committee on Thursday at 14:00 GMT. Senators from both parties say they will ask how advanced Nvidia chips reached China. Lutnick denies failing to enforce export controls. New York's attorney general is separately investigating Nvidia, AP reports.",
-   "matters": "US rules limit which advanced AI chips can be sold to China; the case concerns how they are enforced.",
+   "title": "Lutnick tells senators other officials led Nvidia chip export decisions",
+   "why": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that the Treasury and trade officials led export-control policy, and that he did not decide to keep Singapore's Megaspeed off a US blacklist. He said he expected charges in the chip smuggling case soon.",
+   "matters": "Senators from both parties criticised him and Democrat Andy Kim called for his resignation; the White House says Trump backs him.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261217-us-commerce-chief-lutnick-faces-senate-grilling-over-nvidia-scandal"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
-    },
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair"
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
     }
-   ]
+   ],
+   "changed": "Updated: what Lutnick told the Senate hearing"
   },
   {
    "section": "world",
@@ -381,23 +483,24 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-16T17:26:00Z",
-   "title": "Iran says four tankers on fire in Hormuz as oil prices rise",
-   "why": "Iran's Revolutionary Guards said on Wednesday that four oil tankers were on fire in the Strait of Hormuz, two after hitting mines; Reuters could not verify this. Drones also hit tankers near Iraq's port of Basra. Brent crude rose to about $88.57 a barrel on Thursday.",
-   "matters": "An Iranian military official warned of pre-emptive strikes on US ships enforcing the blockade of Iranian ports.",
+   "title": "Iran hits at least eight tankers in one day, a wartime record",
+   "why": "Maritime security sources told Reuters that Iran hit at least eight oil tankers across the Gulf region in 24 hours, the most in one day since the war began. Iran's Revolutionary Guards say two tankers hit mines in Hormuz. Brent crude rose 4% on Thursday to $89.66.",
+   "matters": "Iran says ships need its permission to use the strait; the US says the main shipping routes there are clear of mines.",
    "sources": [
     {
-     "name": "Reuters (via The Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+     "name": "Reuters (via Asharq Al-Awsat)",
+     "url": "https://english.aawsat.com/world/5353770-iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-phase"
     }
-   ]
+   ],
+   "changed": "Updated: at least eight tankers hit in a day; oil prices up 4%"
   },
   {
    "section": "money",
@@ -802,323 +905,6 @@
     {
      "name": "The Rio Times",
      "url": "https://www.riotimesonline.com/three-salvadoran-soldiers-die-haiti-gang-clash-2026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-16T01:00:00Z",
-   "title": "Cuba to pardon 709 prisoners before Christmas after Vatican contacts",
-   "why": "Cuba's government said on Tuesday it will pardon 709 prisoners before Christmas, a decision it communicated to the Vatican and Pope Leo XIV, state media report. It is the third release this year, after about 50 in March and more than 2,000 in April.",
-   "matters": "Officials have not said who will be freed or whether people jailed for political reasons are included.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican"
-    },
-    {
-     "name": "NBC 6 Miami",
-     "url": "https://www.nbcmiami.com/news/local/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas-following-contacts-with-the-vatican/3901178/"
-    },
-    {
-     "name": "El Tiempo (EFE)",
-     "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-16T00:00:00Z",
-   "title": "Thailand holds royal cremation for Queen Mother Sirikit in Bangkok",
-   "why": "King Vajiralongkorn leads Wednesday's ceremonies at Sanam Luang, the royal cremation ground beside Bangkok's Grand Palace, for his mother, who died in October 2025 aged 93. Processions begin at 7am local time, with cremation rites later in the day. Dignitaries from 15 countries are due to attend.",
-   "matters": "The five days of rites end on 19 December, when her relics and ashes are enshrined.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-thailand-bids-grand-farewell-to-late-queen-mother-sirikit"
-    },
-    {
-     "name": "The Nation Thailand",
-     "url": "https://www.nationthailand.com/news/general/40074653"
-    },
-    {
-     "name": "Royal cremation official site",
-     "url": "https://www.queensirikit.th/en/calendar/16"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-16T00:00:00Z",
-   "title": "Man charged with manslaughter over New Zealand's 2010 Pike River mine disaster",
-   "why": "New Zealand police say a man arrested overseas on Tuesday faces 29 manslaughter charges, one for each miner killed by methane explosions at the Pike River mine in November 2010. His name is suppressed by the court, and extradition proceedings are under way.",
-   "matters": "He is the first person criminally charged over the disaster; families who campaigned for 16 years welcomed the news.",
-   "sources": [
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/crime-and-justice/3231933/man-faces-29-manslaughter-charges-over-pike-river-disaster"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-15T22:00:00Z",
-   "title": "Manchester City beat 10-man Bradford 5-0 to reach League Cup semi-finals",
-   "why": "League One side Bradford lost Matthew Pennington to a red card in the seventh minute at the Etihad Stadium on Tuesday. Nico O'Reilly, Rico Lewis, Rayan Aït-Nouri and Rayan Cherki scored for City, along with an own goal. The other quarter-finals are played later this week.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-man-city-thrash-bradford-to-reach-league-cup-semi-finals"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1215/1602934-manchester-city-ease-past-10-man-bradford-to-make-semis/"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-mena/football/league-cup/articles-video/man-city-thrash-bradford-to-reach-carabao-cup-semi-finals-2026-12-15"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-15T19:15:00Z",
-   "title": "Igor Dodik becomes prime minister of Bosnia's Serb-run Republika Srpska",
-   "why": "The Republika Srpska parliament elected Igor Dodik prime minister on Tuesday, with 54 of 84 members in favour, making him the entity's youngest-ever premier. He is the son of nationalist leader Milorad Dodik, whom a Bosnian court barred from public office in 2025.",
-   "matters": "He says his government will push to close the international High Representative's office, which oversees Bosnia's peace agreement.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster"
-    },
-    {
-     "name": "European Western Balkans",
-     "url": "https://europeanwesternbalkans.com/2026/12/16/igor-dodik-announces-shift-in-relations-with-the-eu/"
-    },
-    {
-     "name": "B92 (Tanjug)",
-     "url": "https://www.b92.net/info/region/293893/formirana-vlada-republike-srpske/vest"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-15T19:00:00Z",
-   "title": "Russian missile strike on Kyiv kills at least seven people",
-   "why": "Russian missiles struck Ukraine's capital, Kyiv, on Tuesday evening, killing at least seven people and injuring 10, including four children, Mayor Vitali Klitschko said. Meduza reports four of the dead were at a bus stop. One more person was killed in a strike on Dnipro.",
-   "matters": "It came hours after Volodymyr Zelensky told Reuters he would step aside if Russia agreed to stop the war.",
-   "sources": [
-    {
-     "name": "Reuters (via WTAQ)",
-     "url": "https://wtaq.com/2026/12/15/kyiv-mayor-says-four-killed-three-injured-in-russian-attack-on-capital/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-15T18:00:00Z",
-   "title": "US border agent charged with murder over Minneapolis shooting of nurse",
-   "why": "Prosecutors in Minnesota's Hennepin County on Tuesday charged a US Border Patrol agent with two counts of second-degree murder over the fatal shooting of an intensive care nurse in Minneapolis in January, during a federal immigration operation. A nationwide arrest warrant has been issued.",
-   "matters": "The US Justice Department says the case falls under federal jurisdiction; local prosecutors accuse federal officials of obstructing their inquiry.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781"
-    },
-    {
-     "name": "MPR News",
-     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-15T17:00:00Z",
-   "title": "US approves first blood test that screens for many cancers at once",
-   "why": "The US Food and Drug Administration on Tuesday approved Grail's Galleri test for adults aged 50 and over. It looks for signs of dozens of cancer types in DNA fragments in the blood. In studies it caught about one in three cancers diagnosed within a year, NBC reports.",
-   "matters": "It is meant to add to routine screenings, not replace them, and there is no evidence yet that it saves lives.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-us-approves-a-blood-test-that-spots-early-signs-of-cancers"
-    },
-    {
-     "name": "STAT",
-     "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/health/cancer/fda-approves-cancer-blood-test-rcna614764"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-15T17:00:00Z",
-   "title": "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
-   "why": "Anthropic, OpenAI and Meta said on Tuesday that Moscow-based SKALA Technologies used their tools to recruit poor job-seekers in countries such as Zimbabwe, DR Congo and Ecuador with false promises of non-combat jobs. Anthropic believes at least 15 men were lured to Russia.",
-   "matters": "It is the first time the three companies have jointly exposed such an operation.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-ai-labs-take-down-russian-military-recruiting-scam"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/93057"
-    },
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/ai-giants-russian-company-used-180700977.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-15T17:00:00Z",
-   "title": "Iraq's prime minister orders three Kataib Hezbollah-linked brigades to disband",
-   "why": "Prime Minister Ali al-Zaidi on Tuesday ordered the 45th, 46th and 47th brigades of the state-backed Popular Mobilisation Forces, linked to the Iran-backed Kataib Hezbollah, to disband. Fighters have 72 hours to report to designated camps and must hand over weapons and buildings.",
-   "matters": "Kataib Hezbollah says the order breaks an agreement with Iraq's ruling Shia coalition, but has urged its fighters to show restraint.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
-    },
-    {
-     "name": "Shafaq News",
-     "url": "https://www.shafaq.com/en/Iraq/Al-Zaidi-dissolves-Al-Jazeera-Operations-Command-and-Kataib-Hezbollah-brigades"
-    },
-    {
-     "name": "Rudaw",
-     "url": "https://www.rudaw.net/english/categories/iraq/1080620/zaidi-orders-dissolution-of-kata-ib-hezbollah-linked-pmf-command-brigades-state-media"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-15T16:00:00Z",
-   "title": "Nolan's The Odyssey leads Oscar shortlists with seven mentions",
-   "why": "The Academy published shortlists in 12 categories on Tuesday. Christopher Nolan's The Odyssey appears in seven, ahead of the Spanish drama La Bola Negra, Digger and Dune: Part Three with five each. Nominations will be announced on 21 January and the ceremony is on 14 March.",
-   "matters": "China's entry made the international feature shortlist, its first in that category since 2003, AFP reports.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-the-odyssey-dominates-oscars-shortlists"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/awards/oscar-shortlists-2027-the-odyssey-la-bola-negra-dune-digger/"
-    },
-    {
-     "name": "Academy of Motion Picture Arts and Sciences",
-     "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-15T16:00:00Z",
-   "title": "Lionel Messi named MLS Most Valuable Player for a record third time",
-   "why": "Inter Miami's Lionel Messi became the first player to win Major League Soccer's MVP award three times, and three years in a row, the league said on Tuesday. He took about 79% of the vote after leading the league with 26 goals this season.",
-   "sources": [
-    {
-     "name": "MLS",
-     "url": "https://www.mlssoccer.com/news/inter-miami-lionel-messi-wins-historic-third-landon-donovan-mls-mvp-award"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261215-messi-named-mls-most-valuable-player-for-third-time"
-    },
-    {
-     "name": "theScore",
-     "url": "https://www.thescore.com/mls/news/3664288/messi-wins-historic-3-rd-straight-mls-mvp-award"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-15T15:00:00Z",
-   "title": "European Space Agency members fund first steps towards a crewed spacecraft",
-   "why": "Meeting in Rome on Tuesday, European Space Agency member states unanimously agreed to redirect €260m from projects the US dropped, including €100m for studies on a European capsule to carry astronauts, Reuters reports. ESA aims to fly Europeans from European soil by 2036.",
-   "matters": "The full programme could cost about €10bn over a decade; bigger funding decisions come in 2028.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html"
-    },
-    {
-     "name": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/europe/2026/1215/1602928-eu-space-programme/"
-    },
-    {
-     "name": "The Irish Times",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/15/europe-bids-to-end-dependence-on-us-for-space-flight/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-15T14:00:00Z",
-   "title": "UN says nearly 300 killed in Haiti anti-gang operation",
-   "why": "The UN human rights office says it recorded at least 297 deaths and 150 injuries between 2 and 10 December in a police and military offensive against gangs in Carrefour, near Haiti's capital, Port-au-Prince. It says the true toll is likely higher.",
-   "matters": "UN rights chief Volker Türk called for a swift, independent investigation; more than 16,000 people have fled the area, the UN says.",
-   "sources": [
-    {
-     "name": "Africanews (AP)",
-     "url": "https://www.africanews.com/2026/12/16/haiti-crackdown-leaves-hundreds-dead-un-urges-investigation/"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/2fd80d03492a"
-    },
-    {
-     "name": "UPI (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/nearly-300-killed-nine-days-150714203.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-15T13:40:00Z",
-   "title": "Spain's former interior minister jailed for 12 years over spying operation",
-   "why": "Spain's High Court on Tuesday sentenced Jorge Fernández Díaz, interior minister under Mariano Rajoy, and his deputy Francisco Martínez to 12 years and three months. It found they used police to spy on the People's Party's former treasurer, Luis Bárcenas, in the \"Kitchen\" operation.",
-   "matters": "Both men say they will appeal; the People's Party has suspended Fernández Díaz's membership until the ruling is final.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case"
-    },
-    {
-     "name": "3Cat",
-     "url": "https://www.3cat.cat/3catinfo/cas-kitchen-lexministre-del-pp-jorge-fernandez-diaz-i-el-seu-numero-2-condemnats-a-12-anys-de-preso/noticia/3445474/"
-    },
-    {
-     "name": "El Liberal",
-     "url": "https://www.elliberal.cat/2026/12/15/sentencia-operacion-kitchen-condena-fernandez-diaz-villarejo/"
     }
    ]
   }
