@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T01:44:12Z",
+ "updated": "2026-12-18T07:43:18Z",
  "items": [
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-18T06:30:00Z",
+   "title": "Ukraine attacks the Crimean Bridge again, Russian-installed official says",
+   "why": "Sergei Aksyonov, the Russian-installed head of Crimea, said on Friday that Ukraine had again attacked the bridge linking the peninsula to Russia's Krasnodar region and that traffic was suspended. The extent of any damage was not clear. Ukraine had not commented.",
+   "sources": [
+    {
+     "name": "Reuters (via ThePrint)",
+     "url": "https://theprint.in/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says/3130127"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-18T03:00:00Z",
+   "title": "Bank of Japan raises interest rates to 1.5%, highest since 1995",
+   "why": "The Bank of Japan's board voted 7 to 2 on Friday to raise its key rate from about 1.25% to about 1.5%, its third rise this year. It cited AI-related demand and government measures. The yen stayed near 161 to the US dollar.",
+   "matters": "Higher Japanese rates can make loans dearer in Japan and affect global money flows and the yen.",
+   "sources": [
+    {
+     "name": "Bank of Japan",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "name": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
@@ -62,6 +104,27 @@
     {
      "name": "UA.NEWS",
      "url": "https://ua.news/en/war-vs-rf/kreml-pogodivsia-poshiriti-novorichne-peremiria-na-chorne-more"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-17T12:26:00Z",
+   "title": "Nigeria's power grid collapses twice in 24 hours, causing nationwide blackout",
+   "why": "Nigeria's national electricity grid failed on Wednesday afternoon after four major transmission lines tripped, and again on Thursday, leaving most of the country without mains power. The grid operator, NISO, says it is investigating the cause. It was Nigeria's fourth grid failure this year, Al Jazeera reports.",
+   "matters": "Africa's most populous country relies on fragile power supplies, hurting homes and businesses.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
+    },
+    {
+     "name": "BusinessDay",
+     "url": "https://businessday.ng/energy/article/national-grid-collapses-second-time-in-24-hours/"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/again-national-grid-collapses"
     }
    ]
   },
@@ -217,25 +280,24 @@
   {
    "section": "sport",
    "developing": true,
+   "changed": "Updated: New Zealand all out for 384; Australia have begun their reply",
    "published": "2026-12-17T02:37:00Z",
-   "title": "New Zealand 240 for four at stumps on day one in Adelaide",
-   "why": "Openers Tom Latham (82) and Devon Conway (61) put on 134, a New Zealand record opening stand in Australia, after winning the toss in the second Test. Mitchell Starc took two wickets after tea but walked off with a leg problem, AP reports.",
-   "matters": "The first Test in Perth was drawn, and both sides are missing several injured fast bowlers.",
+   "title": "New Zealand all out for 384 on day two in Adelaide",
+   "why": "Jacob Duffy made a maiden Test fifty, 63, and shared an eighth-wicket stand with Nathan Smith (47) as New Zealand were bowled out shortly before tea in the second Test. Mitchell Starc and Mitch Swepson took three wickets each. Australia then began their reply.",
    "sources": [
     {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/duffy-smith-lift-new-zealand-384-key-eighth-139026303"
+    },
+    {
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/18/black-caps-dismissed-before-tea-after-duffy-stand/"
+    },
+    {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"
-    },
-    {
-     "name": "AP (via Medicine Hat News)",
-     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/17/new-zealand-cruises-early-then-starcs-2-wicket-burst-jolts-day-1-of-2nd-cricket-test-2/"
-    },
-    {
-     "name": "AFP (via ARY News)",
-     "url": "https://arynews.tv/starc-strikes-after-tea-as-new-zealand-240-4-at-stumps"
+     "url": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822"
     }
-   ],
-   "changed": "Updated: close-of-play score and Starc injury concern"
+   ]
   },
   {
    "section": "world",
@@ -798,113 +860,6 @@
     {
      "name": "The Times of Israel",
      "url": "https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-16T07:30:00Z",
-   "title": "Indonesia raises interest rates for fifth time this year to support rupiah",
-   "why": "Bank Indonesia raised its benchmark rate by 0.25 percentage points to 6.25% on 16 December, its fifth rise in 2026. The central bank says it wants to steady the rupiah, which hit record lows against the US dollar, and keep 2027 inflation on target.",
-   "matters": "Higher rates make borrowing dearer for Indonesian households and firms, while a weak rupiah raises import prices.",
-   "sources": [
-    {
-     "name": "Bank Indonesia",
-     "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-16T05:00:00Z",
-   "title": "Woolworths online shopping stays shut until new year after huge hack",
-   "why": "Australia's biggest grocer says its online shopping, closed since 8 December after hackers reached a database of 14 million customers, will return only in stages in the new year. Bunnings, Australia Post and National Australia Bank have also reported cyber attacks.",
-   "matters": "Woolworths says sales fell by about A$180m; Prime Minister Anthony Albanese says AI-enabled attacks show the need for AI guardrails.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261216-australia-s-woolworths-says-online-shopping-down-until-2027-after-hack"
-    },
-    {
-     "name": "Inside Retail",
-     "url": "https://insideretail.com.au/digital/woolworths-wont-reopen-its-e-commerce-sites-until-next-year-202612"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-16T04:50:00Z",
-   "title": "South Korea to phase out its 60 large coal plants by 2040",
-   "why": "South Korea's climate and energy ministry released a roadmap on 16 December to retire all 60 operating large coal-fired units by 2040. Up to nine may be kept as emergency reserves. Coal produced 31.1% of the country's electricity in 2025, according to the think tank Ember.",
-   "matters": "Power demand is expected to rise with planned chip plants and AI data centres, which the government plans to meet with gas.",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261216/korea-to-phase-out-60-coal-power-units-by-2040"
-    },
-    {
-     "name": "Korea Herald (Yonhap)",
-     "url": "https://www.koreaherald.com/article/10971392"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261217-south-korea-says-to-phase-out-60-coal-powered-stations-by-2040-1"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-16T03:30:00Z",
-   "title": "Gunmen kill 10 civilians on Pakistan's coastal highway in Balochistan",
-   "why": "Attackers opened fire on civilians on the Coastal Highway near Pasni, in Balochistan's Gwadar district, on Tuesday, killing 10 and wounding three, Pakistan's military says. It says one soldier and six attackers were also killed.",
-   "matters": "The Balochistan Liberation Front says it attacked security sites in Pasni; the government blames groups it says India backs, which India denies.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
-    },
-    {
-     "name": "Arab News Pakistan",
-     "url": "https://www.arabnews.pk/node/3010120/pakistan"
-    },
-    {
-     "name": "DT Next (PTI)",
-     "url": "https://www.dtnext.in/news/world/10-civilians-six-terrorists-killed-in-attack-in-pakistans-balochistan"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-16T03:00:00Z",
-   "title": "Three Salvadoran soldiers killed fighting gangs in Haiti",
-   "why": "El Salvador's army said on Tuesday that three of its soldiers were killed and two wounded in clashes with gangs in Haiti. President Nayib Bukele sent more than 2,500 troops there in late October; they are fighting gangs alongside Haitian forces near Port-au-Prince.",
-   "matters": "The UN says at least 297 people were killed in Carrefour, near the capital, from 2 to 10 December.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti"
-    },
-    {
-     "name": "The Rio Times",
-     "url": "https://www.riotimesonline.com/three-salvadoran-soldiers-die-haiti-gang-clash-2026/"
     }
    ]
   }
