@@ -11294,5 +11294,191 @@
         ]
       }
     ]
+  },
+  {
+    "id": "089",
+    "published": "2026-12-20",
+    "title": "A brand-new shrew, a Banksy balloon and a plan to replace the House of Lords",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "This week scientists announced a new species of shrew from the mountains of Colorado – the first brand-new land mammal found in the United States in nearly 90 years.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Researchers from the University of Colorado Boulder described the Miipuvuchi shrew (pronounced “ME-poo-vooch”) in the Journal of Mammalogy on 15 December. It lives in forests in the San Juan Mountains of south-west Colorado, is about 7.5 cm (3 inches) long and weighs less than a small coin, and its name comes from the word for “tiny” in the language of the local Ute people. Skull scans and DNA tests showed it is different from every known shrew. The last brand-new US land mammal found from freshly caught animals was a pocket mouse from Texas, back in 1938.",
+        "sources": [
+          [
+            "France 24 (AFP) · New shrew found hiding out in the Rockies",
+            "https://www.france24.com/en/live-news/20261217-new-shrew-found-hiding-out-in-the-rockies"
+          ],
+          [
+            "Scientific American · Scientists discover first new U.S. land mammal in eight decades",
+            "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/"
+          ],
+          [
+            "Smithsonian Magazine · A teensy, furry shrew is the United States’ first brand-new land mammal species in 88 years",
+            "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "This week FIFA confirmed which company will show the 2030 and 2034 men’s football World Cups in the United States. Find the partners.",
+        "pairs": [
+          [
+            "Netflix",
+            "The streaming service that won the US rights, and will show all 104 matches of each tournament in English and Spanish"
+          ],
+          [
+            "Fox",
+            "The US TV network that showed the last three men’s World Cups in English, and lost out this time"
+          ],
+          [
+            "Morocco, Portugal and Spain",
+            "The main hosts of the 2030 World Cup, the tournament’s 100th birthday"
+          ],
+          [
+            "Saudi Arabia",
+            "The host of the 2034 World Cup"
+          ]
+        ],
+        "why": "The pairs are: Netflix – the streaming service that won the US rights; Fox – the TV network that showed the last three World Cups in English; Morocco, Portugal and Spain – the main hosts in 2030; Saudi Arabia – the host in 2034. FIFA’s president Gianni Infantino called it a “landmark agreement”, and the deal is reported to be worth up to about 4 billion US dollars. It means World Cup games in the USA will be behind a paywall (you need a subscription to watch), which Fox criticised, but Netflix says it will offer free watch parties in bars, restaurants and community venues. The 2030 World Cup also marks 100 years since the first one, so Argentina, Paraguay and Uruguay will each host one special match.",
+        "sources": [
+          [
+            "FIFA · Netflix secures exclusive English and Spanish rights in the United States to the 2030 and 2034 FIFA World Cup",
+            "https://inside.fifa.com/tournament-organisation/commercial/media-releases/netflix-2030-and-2034-editions-of-the-fifa-world-cup"
+          ],
+          [
+            "Al Jazeera · FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+            "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox"
+          ],
+          [
+            "France 24 (AFP) · Netflix confirms deal for World Cup US broadcasting rights",
+            "https://www.france24.com/en/live-news/20261217-netflix-confirms-deal-for-world-cup-us-broadcasting-rights"
+          ],
+          [
+            "CNBC · FIFA confirms 2030 and 2034 men’s World Cups will air on Netflix in the U.S.",
+            "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
+          ],
+          [
+            "NBC Chicago (AP) · Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups",
+            "https://www.nbcchicago.com/world-cup/netflix-wins-us-broadcast-rights-2030-2034-men-world-cups/4028320/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A decision announced in Tokyo on Friday 18 December",
+          "The third rise of the year, taking the rate to 1.5%",
+          "Borrowing money in the country now costs more than at any time since 1995"
+        ],
+        "options": [
+          "Japan’s central bank raised its main interest rate",
+          "Japan cut the price of train tickets",
+          "Tokyo was chosen to host the 2036 Olympics",
+          "Japan introduced a new banknote"
+        ],
+        "correct": 0,
+        "why": "It was Japan’s central bank, the Bank of Japan, raising its main interest rate. An interest rate is the price of borrowing money; a central bank raises it to slow down rising prices (inflation). The bank lifted its rate from 1.25% to 1.5% after earlier rises in June and September, the first time since 1989 it has raised rates three times in one year. Prices in Japan are going up faster than the bank’s 2% goal, partly because energy is expensive and the weak yen (Japan’s currency) makes imported goods cost more.",
+        "sources": [
+          [
+            "France 24 (AFP) · Bank of Japan raises rates to 31-year-high to counter inflation",
+            "https://www.france24.com/en/live-news/20261218-bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation"
+          ],
+          [
+            "Euronews · Japan’s central bank raises benchmark interest rate, marking new 31-year high",
+            "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n"
+          ],
+          [
+            "Jiji Press · BOJ decides to hike policy rate to 1.5 pct",
+            "https://jen.jiji.com/business/economy/2026121800671/"
+          ],
+          [
+            "Nikkei Asia · BOJ raises rates to 1.5%, most hikes in a single year since 1989",
+            "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Thursday 17 December the UK prime minister, Andy Burnham, set out a plan to replace the unelected House of Lords with an elected “Senate of the Nations and Regions”. Put these in order, earliest first.",
+        "items": [
+          "Burnham announces his plan to replace the House of Lords",
+          "Most of the hereditary peers – members who inherited their seats from their families – are removed from the Lords",
+          "The Lords and the Commons become two separate houses of Parliament",
+          "A new law removes the last remaining hereditary peers"
+        ],
+        "correctOrder": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "why": "The right order is: the Lords and Commons become two separate houses (in the 1300s, about 700 years ago), most hereditary peers are removed (1999), the last hereditary peers are removed (a law passed in March 2026), and Burnham announces his plan (17 December 2026). The House of Lords is Parliament’s second chamber: it checks and suggests changes to laws, and its roughly 800 members are appointed, not elected. Under the plan, members of the new, smaller Senate would be chosen based on votes cast at the next general election, due by 2029, while the elected House of Commons would stay in charge. Parliament still has to pass the change, and the Lords’ own Speaker and Buckingham Palace have raised concerns about how it would work.",
+        "sources": [
+          [
+            "France 24 · UK’s Burnham wants to scrap 700-year old House of Lords. Here’s what that means",
+            "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords"
+          ],
+          [
+            "Al Jazeera · UK’s Burnham announces plan to replace House of Lords with elected senate",
+            "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
+          ],
+          [
+            "ABC News (Australia) · UK Prime Minister Andy Burnham unveils plan to abolish unelected House of Lords",
+            "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"
+          ],
+          [
+            "NBC News · Britain’s leader lays out plan to abolish the House of Lords",
+            "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
+          ],
+          [
+            "GOV.UK · Hereditary peers bill passes in House of Lords",
+            "https://www.gov.uk/government/news/hereditary-peers-bill-passes-in-house-of-lords-paving-the-way-for-further-reform"
+          ],
+          [
+            "Institute for Government · Joining and leaving the House of Lords",
+            "https://www.instituteforgovernment.org.uk/article/explainer/joining-and-leaving-house-lords"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Wednesday 16 December the street artist Banksy confirmed that a new mural on a shop wall in Newport, Wales, is his work. It is called “The Office Party”. What does it show?",
+        "options": [
+          "A smiling yellow balloon crashing into electricity pylons",
+          "A snowman melting next to a heater",
+          "A rat wearing a party hat on a desk",
+          "Office workers dancing around a photocopier"
+        ],
+        "correct": 0,
+        "why": "It shows a yellow hot-air balloon with a smiley face crashing into two electricity pylons. Banksy is a famous British street artist who keeps his identity secret; he confirms new works by posting photos of them on his official Instagram account, which he did here with the caption “The Office Party”. The mural first appeared on the side of a phone shop in Newport around 20 November, and visitors have been travelling from across Wales and beyond to see it. Banksy has not explained the picture, but some people read the cheerful face amid the damage as a comment on forced cheerfulness. It is his second known artwork in Wales, after “Season’s Greetings” in Port Talbot in 2018.",
+        "sources": [
+          [
+            "Euronews · British artist Banksy claims new Welsh mural titled “The Office Party”",
+            "https://www.euronews.com/2026/12/17/british-artist-banksy-claims-new-welsh-mural-titled-the-office-party"
+          ],
+          [
+            "Africanews (AFP) · UK: Banksy confirms new mural on the side of a shop in Wales",
+            "https://www.africanews.com/amp/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales/"
+          ],
+          [
+            "HuffPost · Banksy confirms new smiley face mural with a very dark twist",
+            "https://www.huffpost.com/entry/banksy-newport-street-art_n_6b238a2ae4b0f4f0202dbffc"
+          ]
+        ]
+      }
+    ]
   }
 ]
