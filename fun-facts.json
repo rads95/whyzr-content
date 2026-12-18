@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2256,6 +2256,32 @@
         {
           "name": "National Geographic",
           "url": "https://www.nationalgeographic.com/animals/article/160108-jonathan-giant-tortoises-animals-science-seychelles-diet"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "category": "Animals",
+      "emoji": "🦥",
+      "title": "Sloths grow gardens in their fur",
+      "text": "A sloth’s fur is a tiny ecosystem. Algae grow in it, giving the animal a greenish tint that may help it hide from eagles overhead. Moths live in there too, and scientists found sloths even snack on the algae.",
+      "sources": [
+        {
+          "name": "Smithsonian’s National Zoo",
+          "url": "https://nationalzoo.si.edu/node/11358"
+        },
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/sloth-poop-moth-relationship"
+        },
+        {
+          "name": "Proceedings of the Royal Society B (Pauli et al., 2014)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3906947"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/why-sloths-leave-the-trees-to-defecate/"
         }
       ]
     }
