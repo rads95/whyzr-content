@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T07:43:18Z",
+ "updated": "2026-12-18T13:44:04Z",
  "items": [
   {
    "section": "world",
    "developing": true,
    "published": "2026-12-18T06:30:00Z",
    "title": "Ukraine attacks the Crimean Bridge again, Russian-installed official says",
-   "why": "Sergei Aksyonov, the Russian-installed head of Crimea, said on Friday that Ukraine had again attacked the bridge linking the peninsula to Russia's Krasnodar region and that traffic was suspended. The extent of any damage was not clear. Ukraine had not commented.",
+   "why": "Sergei Aksyonov, the Russian-installed head of Crimea, said on Friday that Ukraine had again attacked the bridge linking the peninsula to Russia's Krasnodar region and that traffic was suspended. Russia's transport ministry said trains would resume after an inspection. Ukraine has not commented.",
    "sources": [
     {
      "name": "Reuters (via ThePrint)",
@@ -19,6 +19,29 @@
     {
      "name": "RTÉ",
      "url": "https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/"
+    }
+   ],
+   "changed": "Updated: Russia says rail traffic will resume after an inspection"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T03:11:00Z",
+   "title": "US strike on a boat in the Caribbean kills three people",
+   "why": "US Southern Command said on Thursday that its forces struck a speedboat it says was carrying drugs in the Caribbean, killing all three people on board. It did not identify them. It is at least the 76th such strike since September 2025, with at least 253 people killed.",
+   "matters": "A UN human rights expert, Ben Saul, has called the strikes \"murders at sea\"; the US says it is targeting drug traffickers.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+    },
+    {
+     "name": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/americas/2026-12-17/suspected-drug-boat-strike-caribbean-23793245.html"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/latam-us-SOUTHCOM-boat-strike-Ben-Saul-murder/3511797578754"
     }
    ]
   },
@@ -87,6 +110,48 @@
    ]
   },
   {
+   "section": "money",
+   "published": "2026-12-17T21:05:00Z",
+   "title": "Micron shares fall despite record quarterly sales from AI memory demand",
+   "why": "US chipmaker Micron reported revenue of $63.6bn for the quarter to 3 December, up 366% on a year earlier and above forecasts, and predicted $68bn next quarter. Its shares still fell more than 6% in after-hours trading on Thursday.",
+   "matters": "Micron's memory chips go into AI data centres, so investors watch its results for signs of the AI boom's strength.",
+   "sources": [
+    {
+     "name": "Micron (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-17T18:58:00Z",
+   "title": "Romania says it foiled several Russian-linked sabotage plots",
+   "why": "Romania's defence ministry said on Thursday that it had stopped several sabotage attempts coordinated by Russia since late November. Targets included the Mihail Kogalniceanu air base, which hosts NATO troops, drone and explosives makers, and energy sites in Bucharest and three counties.",
+   "matters": "Russia has repeatedly denied waging a sabotage campaign in Europe.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/romania-prevented-multiple-russian-linked-185812879.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+    },
+    {
+     "name": "AP (via CTV News)",
+     "url": "https://www.ctvnews.ca/world/article/romania-says-it-foiled-russian-sabotage-plots-targeting-its-defence-and-energy-sectors/"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-17T16:00:00Z",
    "title": "Kremlin says holiday truces with Ukraine will include the Black Sea",
@@ -146,6 +211,29 @@
     {
      "name": "Investing.com",
      "url": "https://au.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-4840841"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-17T12:00:00Z",
+   "title": "WHO chief visits DR Congo, calls for truce to fight Ebola",
+   "why": "WHO head Tedros Adhanom Ghebreyesus arrived in the Democratic Republic of the Congo on Thursday, his third visit since the Ebola outbreak began in May. Health ministry figures show more than 13,000 confirmed cases and about half of those infected have died.",
+   "matters": "The WHO says more than 130 attacks on health care have hampered the response; Tedros wants a pause in fighting.",
+   "sources": [
+    {
+     "name": "WHO (via AllAfrica)",
+     "url": "https://allafrica.com/stories/202612180078.html"
+    },
+    {
+     "name": "AP (via WSB-TV)",
+     "url": "https://www.wsbtv.com/news/health/who-chief-arrives/QL63J3TXIM5W3GJUF6IJKCFQW4/"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://trtworld.com/article/fd6d589882f2"
     }
    ]
   },
@@ -280,14 +368,14 @@
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: New Zealand all out for 384; Australia have begun their reply",
+   "changed": "Updated: close of day two, Australia 108 for 2",
    "published": "2026-12-17T02:37:00Z",
-   "title": "New Zealand all out for 384 on day two in Adelaide",
-   "why": "Jacob Duffy made a maiden Test fifty, 63, and shared an eighth-wicket stand with Nathan Smith (47) as New Zealand were bowled out shortly before tea in the second Test. Mitchell Starc and Mitch Swepson took three wickets each. Australia then began their reply.",
+   "title": "Head's unbeaten 65 leads Australia's reply to New Zealand in Adelaide",
+   "why": "Australia reached 108 for 2 at the close of day two of the second Test, 276 behind New Zealand's 384. Travis Head was 65 not out and stand-in captain Steve Smith 23. Earlier, Jacob Duffy made a maiden Test fifty for New Zealand.",
    "sources": [
     {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/Sports/wireStory/duffy-smith-lift-new-zealand-384-key-eighth-139026303"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-head-s-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276"
     },
     {
      "name": "1News",
@@ -295,7 +383,7 @@
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822"
+     "url": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038"
     }
    ]
   },
@@ -324,22 +412,24 @@
    "section": "climate",
    "serious": true,
    "published": "2026-12-16T23:30:00Z",
-   "title": "Landslide kills at least 13 people in Peru's Andes",
-   "why": "Mud and rock buried homes in Ascensión district, in Peru's Huancavelica region, on Wednesday evening after heavy rain, Peru's civil defence institute Indeci says. At least 13 people died, at least 10 were injured and four are missing. At least 23 homes were destroyed.",
+   "title": "Landslide kills at least 19 people in Peru's Andes",
+   "why": "Mud and rock buried homes in Ascensión district, in Peru's Huancavelica region, on Wednesday evening after heavy rain. At least 19 people have died and more than a dozen are missing, Peruvian officials say. The government has declared a 60-day state of emergency in the district.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261217-mudslide-kills-at-least-13-in-peruvian-andes"
+     "name": "Reuters (via RTÉ)",
+     "url": "https://www.rte.ie/news/world/2026/1218/1603321-mudslide-kills-at-least-19-in-peruvian-andes/"
     },
     {
-     "name": "Gestión",
-     "url": "https://gestion.pe/peru/huancavelica-deslizamiento-de-cerro-deja-fallecidos-y-sepulta-mas-de-20-viviendas-noticia/"
+     "name": "La República",
+     "url": "https://larepublica.pe/sociedad/2026/12/18/huancavelica-gobierno-declara-en-emergencia-ascension-tras-deslizamiento-que-deja-19-muertos-1573128"
     },
     {
-     "name": "Canal N",
-     "url": "https://canaln.pe/actualidad/huancavelica-deslizamiento-deja-13-fallecidos-12-heridos-y-4-desaparecidos-segun-indeci-n496922"
+     "name": "RPP",
+     "url": "https://rpp.pe/peru/huancavelica/huaico-en-huancavelica-asciende-a-19-la-cifra-de-fallecidos-noticia-1723301"
     }
-   ]
+   ],
+   "changed": "Updated: the death toll rose to at least 19; state of emergency declared",
+   "developing": true
   },
   {
    "section": "climate",
@@ -407,23 +497,23 @@
    "section": "tech",
    "published": "2026-12-16T20:42:00Z",
    "title": "Lutnick tells senators other officials led Nvidia chip export decisions",
-   "why": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that the Treasury and trade officials led export-control policy, and that he did not decide to keep Singapore's Megaspeed off a US blacklist. He said he expected charges in the chip smuggling case soon.",
-   "matters": "Senators from both parties criticised him and Democrat Andy Kim called for his resignation; the White House says Trump backs him.",
+   "why": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that he did not see Nvidia's chief executive, Jensen Huang, as a national security threat, and that other officials led chip export decisions. Nvidia shares closed nearly 12% higher.",
+   "matters": "Lutnick said a former Megaspeed executive would be charged soon; the Attorney General said he had not authorised that statement.",
    "sources": [
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
     },
     {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
     }
    ],
-   "changed": "Updated: what Lutnick told the Senate hearing"
+   "changed": "Updated: Lutnick said Huang was not a security threat; Nvidia shares jumped"
   },
   {
    "section": "world",
@@ -515,6 +605,28 @@
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-16T18:30:00Z",
+   "title": "UN may start 2027 without a leader as Security Council stays split",
+   "why": "Secretary-General António Guterres's term ends on 31 December, and the Security Council's 11th secret vote on Wednesday produced no winner. Costa Rica's Rebeca Grynspan led with 10 votes but faced opposition from two permanent members, diplomats say.",
+   "matters": "If no one is chosen, the UN would have an interim leader for the first time in more than six decades.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/us/2026/12/17/un-risks-entering-2027-with-no-leader-as-grynspan-and-nusseibeh-remain-deadlocked/"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock"
     }
    ]
   },
@@ -734,132 +846,6 @@
     {
      "name": "ABC Australia (Reuters)",
      "url": "https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-16T13:37:00Z",
-   "title": "Tanker sinks after attack off Djibouti, four crew missing",
-   "why": "An oil and chemical tanker, the Lilac, sank on Wednesday after being hit by an unknown projectile about 33 nautical miles north-east of Djibouti, the UK's maritime agency UKMTO says. A passing yacht rescued 19 of the 23 crew; four are missing.",
-   "matters": "No group has claimed it; a maritime security firm says Yemen's Houthis, who have attacked Saudi tankers, were likely responsible.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/four-crew-missing-after-tanker-sinks-off-djibouti-in-likely-houthi-attack-1.500786608"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-16T13:00:00Z",
-   "title": "UK plans £150 household charge to replace the BBC licence fee",
-   "why": "The UK government plans to replace the £180 TV licence with a £150 \"national media licence\" paid by every household from 2028, whether or not they watch the BBC, Culture Secretary Lisa Nandy announced on Wednesday. The BBC's headquarters would move out of London.",
-   "matters": "A £100 fee is planned for those who struggle to pay; opposition parties call it a new tax.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/politics/articles/bbc-licence-fee-plan-every-180136534.html"
-    },
-    {
-     "name": "ITV News (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/nandy-says-bbc-die-without-131618793.html"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-16T12:00:00Z",
-   "title": "Banksy confirms mural of balloon crashing into pylons in Wales",
-   "why": "Street artist Banksy confirmed on Wednesday that a mural on a phone shop in Newport, Wales, is his work, posting it on Instagram with the caption \"The office party\". It shows a smiling yellow hot-air balloon crashing into two electricity pylons. It appeared in November.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261216-uk-street-artist-banksy-claims-latest-mural-in-wales"
-    },
-    {
-     "name": "WalesOnline (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/banksy-mural-appears-newport-side-123845227.html"
-    },
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-16T10:00:00Z",
-   "title": "WHO certifies Bhutan as free of malaria",
-   "why": "The World Health Organization certified the Himalayan kingdom of Bhutan as malaria-free on Wednesday after six decades of effort. Bhutan had nearly 40,000 cases at its peak in 1994 and its last locally acquired case in November 2021.",
-   "matters": "Bhutan is the 48th country to be certified; malaria still killed an estimated 634,000 people worldwide in 2025, WHO says.",
-   "sources": [
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
-    },
-    {
-     "name": "The Daily Star (AFP)",
-     "url": "https://www.thedailystar.net/news/world/south-asia/news/bhutan-certified-malaria-free-who-4362886"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/world/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-16T10:00:00Z",
-   "title": "Zimbabwe plans food aid as two million face hunger from El Niño",
-   "why": "Zimbabwe's cabinet has approved a plan to hand out more than 56,000 tonnes of grain to about 1.9 million people in rural areas early next year. The government says over two million rural people face food shortages from January as El Niño threatens dry spells.",
-   "sources": [
-    {
-     "name": "Africanews (AP)",
-     "url": "https://www.africanews.com/2026/12/16/zimbabwe-approves-food-relief-plan-as-more-than-two-million-face-hunger-in-2027/"
-    },
-    {
-     "name": "NewsDay",
-     "url": "https://newsday.co.zw/article/hunger-stalks-two-million-people-in-rural-areas"
-    },
-    {
-     "name": "New Zimbabwe (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612160073.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-16T08:00:00Z",
-   "title": "Israel's prime minister vows crackdown after protesters attack Arab drivers",
-   "why": "Protesters opposed to Prime Minister Gadi Eisenkot's new government blocked roads at the entrance to Jerusalem on Tuesday night and attacked motorists they identified as Arab, police and Israeli media say. Police arrested four people. Eisenkot called the events racist and said they crossed a red line.",
-   "matters": "Eisenkot's government relies on Arab-led parties; Benjamin Netanyahu's Likud party has called another protest in Tel Aviv on Saturday.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/israeli-pm-eisenkot-vows-crackdown-102347876.html"
-    },
-    {
-     "name": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/israeli-pm-vows-crackdown-on-racist-anti-arab-protests"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/"
     }
    ]
   }
