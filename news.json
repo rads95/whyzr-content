@@ -1,27 +1,529 @@
 {
- "updated": "2026-12-18T13:44:04Z",
+ "updated": "2026-12-19T01:55:05Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-18T22:35:00Z",
+   "title": "Kmart says customer data exposed in breach at review firm Yotpo",
+   "why": "Kmart told customers in Australia and New Zealand on 19 December that an unauthorised party accessed names, email addresses, order numbers and purchases held by Yotpo, a reviews and loyalty platform used by more than 35,000 brands. Kmart says no passwords, addresses or payment details were taken.",
+   "matters": "Retailers including David Jones and Barnes & Noble were also hit; customers should watch for phishing emails that quote real orders.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    },
+    {
+     "name": "SBS (AAP)",
+     "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
+    },
+    {
+     "name": "Calcalist",
+     "url": "https://www.calcalistech.com/ctechnews/article/esivr5cyu"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-18T22:30:00Z",
+   "title": "US soldier convicted of fraud over bets on Maduro's capture",
+   "why": "A federal jury in New York convicted US Army soldier Gannon Van Dyke of wire fraud on 18 December over Polymarket bets on the US raid that captured Venezuela's Nicolás Maduro. Prosecutors say he made over $400,000. He was cleared of four other charges.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T21:32:00Z",
+   "title": "Luigi Mangione jailed for over 35 years in federal stalking case",
+   "why": "A federal judge in New York, Margaret Garnett, on Friday, 18 December, sentenced Luigi Mangione to 35 years and five months in prison. He had pleaded guilty in August to two stalking charges over the December 2024 killing of UnitedHealthcare chief executive Brian Thompson in Manhattan.",
+   "matters": "He still faces a separate New York state murder trial, scheduled for February; he has pleaded not guilty.",
+   "sources": [
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-18T19:20:00Z",
+   "title": "French parliament passes 2027 budget as government survives final no-confidence votes",
+   "why": "France's parliament finished adopting the 2027 budget on Friday 18 December after Prime Minister Sébastien Lecornu's minority government survived four last no-confidence motions. The far-right National Rally did not back them. The government pushed the budget through without a full vote, using a constitutional clause seven times in two weeks.",
+   "matters": "Gives France a budget before spring's presidential election; the government aims to cut the deficit to 5% of GDP in 2027.",
+   "sources": [
+    {
+     "name": "Reuters (via WIFC)",
+     "url": "https://wifc.com/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes/"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html"
+    },
+    {
+     "name": "ICI (Radio France)",
+     "url": "https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T18:40:00Z",
+   "title": "Chilean court jails seven over deadly 2024 Valparaíso region fires",
+   "why": "A court in Valparaíso, Chile, on Friday, 18 December, sentenced seven firefighters and forestry workers to between 20 and 38 years for starting the February 2024 fires near Viña del Mar that killed 138 people. Two other defendants were acquitted.",
+   "matters": "Prosecutors say the group set fires to earn overtime pay; they had sought life sentences, which the court rejected.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+    },
+    {
+     "name": "El Desconcierto",
+     "url": "https://eldesconcierto.cl/actualidad/no-hubo-cadena-perpetua-calificada-justicia-dicta-condena-culpables-del-mega-incendio-vina-del-mar-n5465063"
+    },
+    {
+     "name": "24 Horas (TVN)",
+     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/tribunal-de-valparaiso-dicta-condenas-de-hasta-38-anos-por-megaincendio"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-18T18:00:00Z",
+   "title": "US adds 47 entities to trade blacklist, including Megaspeed's Indonesian unit",
+   "why": "The US Commerce Department added 47 entities across 12 countries and territories to its Entity List on 18 December, mostly over the risk of advanced AI chips being diverted. They include an Indonesian unit of Singapore-based Megaspeed. Listed firms need a US licence, which will normally be refused.",
+   "matters": "Shows Washington tightening controls meant to stop advanced AI chips reaching unauthorised users, after senators criticised slow enforcement.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T17:53:00Z",
+   "title": "Serbia raises death toll from arms factory explosions to 16",
+   "why": "Serbia's interior ministry said on Friday, 18 December, that 16 people, including a firefighter, have died in a chain of explosions that began on 12 December at the state-owned Prva Iskra plant in Baric, near Belgrade. Officials say more than 1,800 were injured; the cause remains unknown.",
+   "matters": "About 6,000 nearby residents were evacuated, the Red Cross says, and prosecutors are investigating.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/death-toll-serbias-explosives-factory-175359335.html"
+    },
+    {
+     "name": "AFP (via TRT World)",
+     "url": "https://www.trtworld.com/article/314bfcb3acb2"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": false,
+   "published": "2026-12-18T17:40:00Z",
+   "title": "UN Security Council sets 2027 timetable for peacekeepers to leave Lebanon",
+   "why": "The UN Security Council voted 13–0 on 18 December, with Russia and China abstaining, to wind down the UNIFIL force in southern Lebanon. Its mandate ends on 31 December; about 7,500 peacekeepers must leave during 2027, doing only limited tasks such as demining.",
+   "matters": "Lebanon's prime minister says the plan helps avoid a security vacuum along the border with Israel.",
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+    },
+    {
+     "name": "WAFA (Anadolu)",
+     "url": "https://english.wafa.ps/Pages/Details/177938"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-18T17:34:00Z",
+   "title": "'Dunesday': fans pack cinemas as Dune and Avengers films open together",
+   "why": "Dune: Part Three and Avengers: Doomsday opened on the same day, with round-the-clock screenings across the US. Thursday previews in North America earned $75 million for Doomsday, a record, and $20 million for Dune, the studios said. AMC says advance sales passed $100 million.",
+   "matters": "Analysts say the combined weekend could set a North American box office record.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-dunesday-fans-throng-theaters-for-biggest-movie-day-of-the-year"
+    },
+    {
+     "name": "Reuters (via Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261219/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-18T17:00:00Z",
+   "title": "Microsoft speeds up encryption overhaul, warning AI could weaken today's codes",
+   "why": "Microsoft says it will move its critical products to 'post-quantum' encryption by the end of 2027, two years earlier than planned. Azure technology chief Mark Russinovich said AI tools can now find new attacks on the maths behind current encryption, though he says it has not been broken.",
+   "matters": "Encryption protects banking, messaging and online shopping; Microsoft urges organisations to check whether older systems can be upgraded.",
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-18T16:07:00Z",
+   "title": "James Bond game 007 First Light to get a sequel",
+   "why": "Danish studio IO Interactive and Amazon MGM Studios said on 18 December that a sequel to 007 First Light is in early development. The Bond game, released in May, has sold more than five million copies; no title or release date has been given.",
+   "sources": [
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/gaming/james-bond-will-return-io-interactive-announces-007-first-light-sequel-as-its-ready-to-take-bonds-adventure-in-gaming-even-further"
+    },
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-18T16:00:00Z",
+   "title": "England lead South Africa by 310 runs after day two in Johannesburg",
+   "why": "England bowled South Africa out for 150 in reply to 372 on day two of the first Test at the Wanderers on 18 December. Sonny Baker took three for 18. Captain Joe Root chose not to enforce the follow-on, and England closed on 88 for two.",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/cricket/news/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg"
+    },
+    {
+     "name": "News24",
+     "url": "https://www.news24.com/sport/cricket/proteas/live-first-test-day-one-proteas-v-england-20261217/"
+    },
+    {
+     "name": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-18-lethargic-proteas-in-deep-trouble/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-18T15:59:00Z",
+   "title": "Cuba says its economy will shrink about 12% this year",
+   "why": "Cuba's economy minister, Joaquín Alonso Vázquez, told the National Assembly in Havana on Friday, 18 December, that GDP will fall about 12% in 2026. He blamed mainly US sanctions and fuel restrictions, along with structural problems at home.",
+   "matters": "That would be a steeper fall than in 2020, during the Covid pandemic, when Cuba's economy shrank 10.9%.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-cuba-s-gdp-to-fall-12-in-2026-under-us-pressure-economy-minister"
+    },
+    {
+     "name": "14ymedio",
+     "url": "https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/cuba/2026/12/19/crisis-en-cuba-la-dictadura-confirmo-que-economia-se-contraera-un-12-mas-que-durante-la-pandemia-del-covid-19/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-18T15:01:00Z",
+   "title": "Germany buys half of Franco-German tank maker KNDS",
+   "why": "Germany signed a deal on 18 December to buy a 50% stake in KNDS, maker of the Leopard 2 and Leclerc tanks, from its German family owners. The French state holds the other half. The price was not disclosed; reports put it at about €6.6 billion.",
+   "matters": "Gives Berlin and Paris equal control of a major European arms maker; ministries say it strengthens European defence.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-berlin-acquires-half-of-franco-german-defence-group-knds"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/unternehmen/industrie/panzerbauer-eigentuemer-verkaufen-50-prozent-von-knds-an-den-bund/100279042.html"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://berliner-zeitung.de/article/bund-steigt-mit-50-prozent-bei-knds-ein-10717439"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-18T13:41:00Z",
+   "title": "Mauritius says it has agreed Chagos Islands 'roadmap' with Britain",
+   "why": "Mauritian Prime Minister Navin Ramgoolam told parliament on Friday, 18 December, that Mauritius and the UK had agreed a roadmap to settle the Chagos Islands' status within two months. Britain paused a 2025 handover deal in April after US criticism. Details were not published.",
+   "matters": "The islands include Diego Garcia, a joint UK–US military base; Downing Street says it wants a solution that protects the base.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/articles/mauritius-pm-says-roadmap-agreed-134124751.html"
+    },
+    {
+     "name": "AFP (via Arab News)",
+     "url": "https://www.arabnews.pk/world/mauritius-says-has-agreed-roadmap-with-uk-on-chagos-islands-3010448"
+    },
+    {
+     "name": "L'Express (Mauritius, via AllAfrica)",
+     "url": "https://fr.allafrica.com/stories/202612180465.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-18T13:00:00Z",
+   "title": "Drones hit three ships off Romania's coast, one captain reported missing",
+   "why": "Drones struck three merchant ships near Romania's Black Sea port of Sulina, close to Ukraine's border, on 18 December, Romanian emergency officials said. The tanker Oris Sofi caught fire; 13 crew were rescued but the Turkish captain was reported missing. Romania did not say where the drones came from.",
+   "matters": "The Sulina Canal is Ukraine's main export route, and Romania is a NATO and EU member.",
+   "sources": [
+    {
+     "name": "Al Jazeera/AFP/Reuters (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/drones-hit-three-ships-off-232458901.html"
+    },
+    {
+     "name": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://kyivpost.com/post/93413"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "developing": true,
+   "published": "2026-12-18T12:55:00Z",
+   "title": "Magnitude-7.2 quake off Hokkaido prompts Japanese 'megaquake' advisory",
+   "why": "A preliminary magnitude-7.2 earthquake struck off eastern Hokkaido, Japan, on Friday night, 18 December. Japan's weather agency issued no tsunami warning, and there were no immediate reports of injuries or damage. It asked 182 municipalities in seven prefectures to stay ready to evacuate for about a week.",
+   "matters": "Officials say the chance of a magnitude-8 quake within a week has risen from 0.1% to 1%; it is not a prediction.",
+   "sources": [
+    {
+     "name": "AP (via ABC News Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/economy/natural-disasters/japan-agency-warns-of-increased-risk-of-major-quake-off-hokkaido"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-918657"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T10:50:00Z",
+   "title": "Migrant boat sinks off Italy's Lampedusa, killing at least 15",
+   "why": "A dinghy carrying a reported 49 people hit rocks off the Italian island of Lampedusa early on Friday, 18 December, after leaving Libya. Italy's coast guard says at least 15 died, including seven children; 32 survived.",
+   "matters": "The UN migration agency says at least 1,186 people have drowned or gone missing on this route this year.",
+   "sources": [
+    {
+     "name": "AP (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/18/shipwreck-off-italian-island-of-lampedusa-kills-at-least-15-migrants-including-7-children/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-18T09:11:00Z",
+   "title": "Japan overhauls defence strategy, citing 'strong sense of crisis'",
+   "why": "Japan's cabinet approved revised national security and defence documents on Friday, 18 December. They plan 66.3 trillion yen (about $410bn) of defence spending over five years, up from 43 trillion, and name China as Japan's greatest strategic challenge.",
+   "matters": "Japan keeps its non-nuclear principles but will decide on nuclear-powered submarines by 2028; China called the changes a threat.",
+   "sources": [
+    {
+     "name": "AFP (via The Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+    },
+    {
+     "name": "AP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/japan-adopts-security-strategy-calling-132235169.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-18T07:01:00Z",
+   "title": "Highland estates worth £40m donated for Scottish nature reserve",
+   "why": "The Scottish Wildlife Trust said on 18 December it had been given three estates covering 15,502 hectares south of Ullapool in the north-west Highlands, its largest-ever land gift. With a neighbouring estate, it now manages over 23,000 hectares, and plans to restore 3,500 hectares of peatland.",
+   "sources": [
+    {
+     "name": "STV News",
+     "url": "https://news.stv.tv/highlands-islands/scottish-wildlife-trust-handed-40000-acres-to-help-restore-wildlife-and-habitats"
+    },
+    {
+     "name": "The Scottish Farmer",
+     "url": "https://www.thescottishfarmer.co.uk/news/26829890.40m-highland-estate-gift-creates-vast-wildlife-reserve/"
+    },
+    {
+     "name": "Scottish Wildlife Trust",
+     "url": "https://scottishwildlifetrust.org.uk/news/scottish-wildlife-trust-trebles-the-size-of-its-largest-wildlife-reserve-thanks-to-landmark-donation/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-18T07:00:00Z",
+   "title": "Eisenkot urges calm after violent right-wing protests; Netanyahu calls new rally",
+   "why": "Police in Jerusalem said 11 people were arrested on 17 December after a right-wing protest against Israel's new government turned violent, with attacks on journalists, police and Arab citizens. Prime Minister Gadi Eisenkot called for calm; his predecessor, Benjamin Netanyahu, called a Tel Aviv rally for Saturday.",
+   "matters": "The unrest is an early test for Eisenkot's week-old coalition, which relies on support from Arab-led parties.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+    },
+    {
+     "name": "AFP (via Yahoo News)",
+     "url": "https://sg.news.yahoo.com/israels-eisenkot-urges-calm-violent-202914816.html"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-18-2026/"
+    }
+   ]
+  },
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: rail traffic resumed, Russia says; the Kremlin promises quick repairs",
    "published": "2026-12-18T06:30:00Z",
    "title": "Ukraine attacks the Crimean Bridge again, Russian-installed official says",
-   "why": "Sergei Aksyonov, the Russian-installed head of Crimea, said on Friday that Ukraine had again attacked the bridge linking the peninsula to Russia's Krasnodar region and that traffic was suspended. Russia's transport ministry said trains would resume after an inspection. Ukraine has not commented.",
+   "why": "Sergei Aksyonov, Moscow-installed head of Crimea, said the bridge linking the peninsula to Russia was attacked overnight on 18 December and traffic was suspended. Russia's transport ministry said trains resumed by midday. The Kremlin promised fast repairs; Ukraine has not commented.",
+   "matters": "Moscow and Kyiv are due to observe three 48-hour holiday ceasefires between 24 December and 8 January.",
    "sources": [
     {
-     "name": "Reuters (via ThePrint)",
-     "url": "https://theprint.in/world/ukraine-attacks-crimean-bridge-moscow-installed-official-says/3130127"
+     "name": "Reuters (via NBC News)",
+     "url": "https://www.nbcnews.com/world/russia/russia-ukraine-war-putin-crimea-kerch-bridge-attack-ceasefires-rcna615307"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
     },
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/"
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93357"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/18/crimean-bridge-attacked-again/"
     }
-   ],
-   "changed": "Updated: Russia says rail traffic will resume after an inspection"
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-18T06:25:00Z",
+   "title": "Death toll from Indian coal mine explosion rises to 42",
+   "why": "Authorities say 42 people have now died after a suspected methane explosion on 13 December at the Chinakuri No. 3 colliery near Asansol, in India's West Bengal state. Rescuers found six more bodies on Friday; Indian media say about 20 miners remain trapped.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+    },
+    {
+     "name": "Dawn (AFP)",
+     "url": "https://www.dawn.com/news/2052109/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers"
+    },
+    {
+     "name": "Telangana Today (IANS)",
+     "url": "https://telanganatoday.com/bengal-mine-disaster-six-more-bodies-recovered-death-toll-rises-to-42"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-18T06:05:00Z",
+   "title": "Australian astronaut's spaceflight off after funding talks with Europe fail",
+   "why": "Australia and the European Space Agency failed to agree funding to fly astronaut Katherine Bennell-Pegg to the International Space Station on a 2028 mission, Science Minister Tim Ayres said on 18 December. The mission was reported to cost about A$100 million; the government cited budget pressures.",
+   "matters": "She would have been the first person to fly to space under the Australian flag.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318"
+    },
+    {
+     "name": "AAP (via Yahoo News Australia)",
+     "url": "https://au.news.yahoo.com/failure-launch-astronauts-space-dream-235147361.html"
+    },
+    {
+     "name": "Space Connect",
+     "url": "https://www.spaceconnectonline.com.au/launch/7420-budgetary-pressures-foil-government-negotiations-to-send-astronaut-on-2027-spaceflight"
+    }
+   ]
   },
   {
    "section": "world",
@@ -85,6 +587,27 @@
     {
      "name": "The Nightly",
      "url": "https://thenightly.com.au/australia/bondi-terror-attack-antisemitism-royal-commission-key-findings-recommendations-c-23315734"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-17T22:30:00Z",
+   "title": "US regulator approves new two-in-one weight-loss injection from Novo Nordisk",
+   "why": "The US Food and Drug Administration approved Glemway on 17 December, a weekly injection combining semaglutide, the drug in Wegovy, with cagrilintide. In trials, adults with obesity lost an average of 22.7% of body weight over 68 weeks. It goes on sale in the US from late December.",
+   "matters": "It is the first US-approved medicine pairing a GLP-1 drug with an amylin-type drug, a new approach to treating obesity.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209"
+    },
+    {
+     "name": "ABC News (US)",
+     "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
     }
    ]
   },
@@ -153,27 +676,6 @@
   },
   {
    "section": "world",
-   "published": "2026-12-17T16:00:00Z",
-   "title": "Kremlin says holiday truces with Ukraine will include the Black Sea",
-   "why": "Kremlin spokesman Dmitry Peskov said on Thursday that the Christmas and New Year ceasefires will also cover the Black Sea, provided Ukraine does not strike there. Hours earlier he had said they would not. Ukraine has said it is ready to observe the truces.",
-   "matters": "Attacks on ships and ports this year have disrupted grain and oil exports from both countries.",
-   "sources": [
-    {
-     "name": "Reuters (via Investing.com)",
-     "url": "https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
-    },
-    {
-     "name": "UA.NEWS",
-     "url": "https://ua.news/en/war-vs-rf/kreml-pogodivsia-poshiriti-novorichne-peremiria-na-chorne-more"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "published": "2026-12-17T12:26:00Z",
    "title": "Nigeria's power grid collapses twice in 24 hours, causing nationwide blackout",
    "why": "Nigeria's national electricity grid failed on Wednesday afternoon after four major transmission lines tripped, and again on Thursday, leaving most of the country without mains power. The grid operator, NISO, says it is investigating the cause. It was Nigeria's fourth grid failure this year, Al Jazeera reports.",
@@ -218,22 +720,27 @@
    "section": "health",
    "serious": true,
    "developing": true,
+   "changed": "Updated: new WHO case figures; MSF reports arson attacks on its Ebola centre in Beni",
    "published": "2026-12-17T12:00:00Z",
-   "title": "WHO chief visits DR Congo, calls for truce to fight Ebola",
-   "why": "WHO head Tedros Adhanom Ghebreyesus arrived in the Democratic Republic of the Congo on Thursday, his third visit since the Ebola outbreak began in May. Health ministry figures show more than 13,000 confirmed cases and about half of those infected have died.",
-   "matters": "The WHO says more than 130 attacks on health care have hampered the response; Tedros wants a pause in fighting.",
+   "title": "WHO chief in DR Congo seeks truce as Ebola centre attacked",
+   "why": "WHO head Tedros Adhanom Ghebreyesus met officials in Kinshasa on 18 December and plans to visit Bunia and Beni. The WHO reports 13,346 confirmed cases and 6,678 deaths as of 14 December. MSF says its Beni treatment centre was hit by two arson attacks; no one was hurt.",
+   "matters": "WHO says more than 130 attacks on health facilities since May are hampering efforts to stop the outbreak.",
    "sources": [
     {
-     "name": "WHO (via AllAfrica)",
-     "url": "https://allafrica.com/stories/202612180078.html"
+     "name": "AP",
+     "url": "https://abcnews.com/Health/wireStory/chief-arrives-congo-push-truce-rebel-conflict-disrupting-139030560"
     },
     {
-     "name": "AP (via WSB-TV)",
-     "url": "https://www.wsbtv.com/news/health/who-chief-arrives/QL63J3TXIM5W3GJUF6IJKCFQW4/"
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
     },
     {
-     "name": "TRT World",
-     "url": "https://trtworld.com/article/fd6d589882f2"
+     "name": "WHO",
+     "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+    },
+    {
+     "name": "MSF",
+     "url": "https://www.msf.org/drc-attacks-healthcare-jeopardise-patient-and-staff-safety-north-kivu-province"
     }
    ]
   },
@@ -259,23 +766,23 @@
    ]
   },
   {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-17T06:30:00Z",
-   "title": "Russian strikes on Ukraine's Zaporizhzhia kill one and injure 23",
-   "why": "Overnight Russian strikes on the south-eastern Ukrainian city of Zaporizhzhia killed one person and injured 23, including two children, Ukrainian officials say. A five-storey block of flats was damaged. Russia's defence ministry says it hit two bridges used to move weapons.",
+   "section": "climate",
+   "published": "2026-12-17T10:00:00Z",
+   "title": "UN-backed climate damage fund approves first $83.6m for five countries",
+   "why": "Meeting in Manila, the Philippine capital, on 17 December, the board of the Fund for Responding to Loss and Damage approved its first projects: Jamaica and Somalia get $20m each, Côte d'Ivoire $19m, Vanuatu $18.2m and Armenia $6.4m. It received 181 requests seeking about $2.9bn.",
+   "matters": "The fund, agreed at UN climate talks in 2022, helps poorer countries recover from climate-linked disasters such as storms and droughts.",
    "sources": [
     {
-     "name": "Reuters (via Daily Maverick)",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-17-more-than-20-injured-as-russian-strikes-batter-southeastern-ukraine/"
+     "name": "Al Jazeera (with AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
+     "name": "Carbon Copy",
+     "url": "https://www.carboncopy.info/loss-and-damage-fund-approves-first-83-6-million-for-five-countries-meets-less-than-3-demand"
     },
     {
-     "name": "Ukrinform",
-     "url": "https://ukrinform.net/rubric-ato/4196152-air-defenses-neutralize-105-drones-used-by-russia-to-attack-ukraine-overnight.html"
+     "name": "The Eastleigh Voice",
+     "url": "https://eastleighvoice.co.ke/regional/436197/somalia-to-benefit-as-long-awaited-climate-damage-fund-backs-first-projects"
     }
    ]
   },
@@ -388,266 +895,49 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-17T01:46:00Z",
-   "title": "Australia extradites former US Marine pilot Daniel Duggan to the US",
-   "why": "Former US Marine Corps pilot Daniel Duggan has been extradited from Australia to the United States, his wife said on Thursday. US prosecutors accuse him of illegally training Chinese military pilots. He faces four charges, including breaking arms export rules, and denies wrongdoing.",
-   "matters": "He had been held in Australia since his arrest in 2022 while fighting extradition.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261217-former-us-marines-pilot-daniel-duggan-extradited-from-australia-to-us"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "serious": true,
+   "developing": true,
+   "changed": "Updated: the death toll rose to at least 21, with about 13 missing",
    "published": "2026-12-16T23:30:00Z",
-   "title": "Landslide kills at least 19 people in Peru's Andes",
-   "why": "Mud and rock buried homes in Ascensión district, in Peru's Huancavelica region, on Wednesday evening after heavy rain. At least 19 people have died and more than a dozen are missing, Peruvian officials say. The government has declared a 60-day state of emergency in the district.",
+   "title": "Landslide kills at least 21 people in Peru's Andes",
+   "why": "A landslide buried homes in the Quinta Boliviana area of Ascensión district, in Peru's Huancavelica region, on the evening of 16 December. Peru's deputy defence minister says at least 21 people died and about 13 are missing. The government has declared a 60-day emergency.",
+   "matters": "Around 190 people have lost their homes, regional emergency officials say, and search teams are still digging.",
    "sources": [
     {
-     "name": "Reuters (via RTÉ)",
-     "url": "https://www.rte.ie/news/world/2026/1218/1603321-mudslide-kills-at-least-19-in-peruvian-andes/"
+     "name": "RPP",
+     "url": "https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381"
+    },
+    {
+     "name": "Andina",
+     "url": "https://andina.pe/agencia/noticia-tragedia-huancavelica-deslizamiento-deja-21-muertos-distrito-ascension-1104231.aspx"
     },
     {
      "name": "La República",
      "url": "https://larepublica.pe/sociedad/2026/12/18/huancavelica-gobierno-declara-en-emergencia-ascension-tras-deslizamiento-que-deja-19-muertos-1573128"
-    },
-    {
-     "name": "RPP",
-     "url": "https://rpp.pe/peru/huancavelica/huaico-en-huancavelica-asciende-a-19-la-cifra-de-fallecidos-noticia-1723301"
-    }
-   ],
-   "changed": "Updated: the death toll rose to at least 19; state of emergency declared",
-   "developing": true
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-16T23:01:00Z",
-   "title": "Scientists warn three-quarters of key coral reefs face severe bleaching risk",
-   "why": "A forecast by the University of Cape Town's Climate Risk Lab and the Barcelona Supercomputing Center says about three-quarters of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle face severe bleaching risk by May 2027. It is not yet peer reviewed.",
-   "matters": "The authors say human-caused warming, more than El Niño, is the main driver; reefs support hundreds of millions of coastal people.",
-   "sources": [
-    {
-     "name": "Carbon Brief",
-     "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/great-barrier-reef-bleaching-crisis/fknp5hl2k"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-16T21:50:00Z",
-   "title": "Lyon finish top of Women's Champions League league phase unbeaten",
-   "why": "OL Lyonnes beat Sweden's BK Häcken 2-0 in France on Wednesday despite playing most of the match with ten players after Melchie Dumornay was sent off. Lyon ended the league phase with 16 points, two ahead of Bayern Munich and Chelsea, without conceding a goal in six games.",
-   "matters": "Finishing first gives Lyon the top seeding for the quarter-finals in March.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261216-lyon-snatch-top-spot-in-women-s-champions-league"
-    },
-    {
-     "name": "UEFA",
-     "url": "https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-women-s-champions-league-matchday-6-highlights-and-r/"
-    },
-    {
-     "name": "Eurosport",
-     "url": "https://www.eurosport.fr/football/ligue-des-champions-feminine/2026-2027/ligue-des-champions-i-carton-plein-pour-lol-lyonnes-le-psg-et-le-paris-fc_sto23365363/story.shtml"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-16T21:30:00Z",
-   "title": "Liverpool beat Bournemouth 4-2 to reach League Cup semi-finals",
-   "why": "Young players starred as Liverpool won their quarter-final at Anfield in England on Wednesday. Victor Muñoz scored twice, with goals from James McConnell, 22, and Trey Nyoni; Bafodé Diakité and Amine Adli replied for Bournemouth. Liverpool join Manchester City and Crystal Palace in the last four.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261216-liverpool-s-kids-shine-as-reds-reach-league-cup-semis"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final"
-    },
-    {
-     "name": "Liverpool FC",
-     "url": "https://www.liverpoolfc.com/news/who-was-liverpool-player-of-the-match-against-bournemouth"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-16T20:42:00Z",
-   "title": "Lutnick tells senators other officials led Nvidia chip export decisions",
-   "why": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that he did not see Nvidia's chief executive, Jensen Huang, as a national security threat, and that other officials led chip export decisions. Nvidia shares closed nearly 12% higher.",
-   "matters": "Lutnick said a former Megaspeed executive would be charged soon; the Attorney General said he had not authorised that statement.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
-    }
-   ],
-   "changed": "Updated: Lutnick said Huang was not a security threat; Nvidia shares jumped"
-  },
-  {
-   "section": "world",
-   "published": "2026-12-16T20:37:00Z",
-   "title": "French top court refuses to refer Marine Le Pen's constitutional challenge",
-   "why": "France's highest appeals court, the Court of Cassation, said on Wednesday it would not send Marine Le Pen's constitutional questions to the Constitutional Council. She is challenging her conviction for misusing EU funds. She denies wrongdoing. Her appeal will be heard on 4 March 2027.",
-   "matters": "A ruling is expected shortly before the April 2027 presidential election's first round, in which she hopes to stand.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
-    },
-    {
-     "name": "ICI",
-     "url": "https://www.ici.fr/infos/faits-divers-justice/marine-le-pen-la-cour-de-cassation-refuse-de-transmettre-sa-qpc-son-pourvoi-examine-le-4-mars-7258090"
-    },
-    {
-     "name": "Public Sénat",
-     "url": "https://publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "serious": true,
-   "published": "2026-12-16T19:12:00Z",
-   "title": "Brazil's Indigenous leader Chief Raoni buried in his Amazon village",
-   "why": "Raoni Metuktire, the Kayapó chief who campaigned for decades against Amazon deforestation, was buried on Wednesday in Piaraçu village in Brazil's Mato Grosso state. He died on Monday, aged about 94, while receiving cancer care, AP and AFP report. President Lula declared three days of national mourning.",
-   "matters": "He was one of the best-known voices worldwide for protecting the Amazon rainforest and Indigenous land rights.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral"
-    },
-    {
-     "name": "AP (via myMotherLode)",
-     "url": "https://mymotherlode.com/news/latin/11395754/indigenous-leader-raoni-laid-to-rest-in-brazilian-amazon-village.html"
-    },
-    {
-     "name": "CNN Brasil",
-     "url": "https://cnnbrasil.com.br/nacional/centro-oeste/mt/cacique-raoni-e-enterrado-no-mato-grosso-apos-dois-dias-de-cerimonias"
-    },
-    {
-     "name": "O Tempo (Agência Brasil)",
-     "url": "https://otempo.com.br/brasil/2026/12/16/cacique-raoni-e-sepultado-na-terra-indigena-capoto-jarina-apos-quase-dois-dias-de-cerimonias"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-16T19:00:00Z",
-   "title": "PSG beat Mamelodi Sundowns 2-0 to retain Intercontinental Cup",
-   "why": "Paris Saint-Germain beat South Africa's Mamelodi Sundowns 2-0 in the FIFA Intercontinental Cup final in Al Rayyan, Qatar, on Wednesday. Ferran Torres scored just before half-time and substitute Quentin Ndjantou added a second near the end.",
-   "matters": "Sundowns, Africa's champions, had reached the final by beating Brazil's Palmeiras on penalties.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.goal.com/en/news/paris-saint-germain-win-fifa-intercontinental-cup-with-2-0-final-victory-over-mamelodi-sundowns/blt431a086c3c363219"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-16T18:30:00Z",
-   "title": "Google to pay $1bn to settle US children's privacy case over AI",
-   "why": "Google agreed on Wednesday to pay $1bn to settle a case brought by the US Federal Trade Commission, which says it switched on its Gemini AI chatbot for under-13s without parental consent. The FTC calls it a record children's privacy penalty.",
-   "matters": "Schools and parents will be able to turn off AI features in Google Search for children's accounts.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: the Council agrees to appoint a caretaker; diplomats name Catherine Pollard",
    "published": "2026-12-16T18:30:00Z",
-   "title": "UN may start 2027 without a leader as Security Council stays split",
-   "why": "Secretary-General António Guterres's term ends on 31 December, and the Security Council's 11th secret vote on Wednesday produced no winner. Costa Rica's Rebeca Grynspan led with 10 votes but faced opposition from two permanent members, diplomats say.",
-   "matters": "If no one is chosen, the UN would have an interim leader for the first time in more than six decades.",
+   "title": "UN set for caretaker chief as Council fails to pick leader",
+   "why": "After 11 failed straw polls, Security Council members resolved on 18 December to appoint an interim caretaker when António Guterres leaves on 31 December, Panama's UN ambassador said. Diplomats told AP the proposed choice is Catherine Pollard of Guyana, a senior UN official; members meet again on Monday.",
+   "matters": "It would be the first time since 1961 that the Council has failed to choose a secretary-general.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"
+     "name": "Reuters (via Arab News)",
+     "url": "https://arabnews.com/world/un-heading-for-caretaker-chief-after-no-deal-on-secretary-general-panama-says-3017033"
     },
     {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/17/un-risks-entering-2027-with-no-leader-as-grynspan-and-nusseibeh-remain-deadlocked/"
+     "name": "AP (via The New Arab)",
+     "url": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"
     },
     {
-     "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-16T18:00:00Z",
-   "title": "Canada's spy chief links Toronto shootings to Iranian methods",
-   "why": "Dan Rogers, head of Canada's intelligence service CSIS, said on Wednesday that this year's shootings at the US consulate and Jewish sites in Toronto \"bear the hallmarks of Iranian tradecraft\". He said investigations continue. No one was hurt in the consulate shootings.",
-   "matters": "Prime Minister Mark Carney told Iran to \"cease and desist\"; Iran has denied involvement in similar attacks elsewhere.",
-   "sources": [
-    {
-     "name": "AP (via Military.com)",
-     "url": "https://www.military.com/canadas-spy-chief-points-to-possible-iranian-role-in-shootings-at-synagogues-and-us-consulate"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites"
-    },
-    {
-     "name": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
     }
    ]
   },
@@ -656,196 +946,27 @@
    "lead": true,
    "serious": true,
    "developing": true,
+   "changed": "Updated: ship attacks near Hormuz pass 200; Saudi Arabia reports a new Houthi strike",
    "published": "2026-12-16T17:26:00Z",
-   "title": "Iran hits at least eight tankers in one day, a wartime record",
-   "why": "Maritime security sources told Reuters that Iran hit at least eight oil tankers across the Gulf region in 24 hours, the most in one day since the war began. Iran's Revolutionary Guards say two tankers hit mines in Hormuz. Brent crude rose 4% on Thursday to $89.66.",
-   "matters": "Iran says ships need its permission to use the strait; the US says the main shipping routes there are clear of mines.",
+   "title": "Ship attacks near Hormuz pass 200 as Iran's tanker campaign intensifies",
+   "why": "An AFP tally on 18 December counted at least 200 attacks on ships near the Strait of Hormuz since the war began; the IMO says at least 27 seafarers have died. Iran's Guards claim more tankers hit mines, and Saudi officials say Houthis hit a power station in Jazan.",
+   "matters": "About a fifth of seaborne oil passed through Hormuz before the war; Brent crude is near $89, up from about $70.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+     "name": "AFP (via Times of Israel)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/at-least-200-ship-attacks-in-hormuz-since-start-of-war"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
     },
     {
-     "name": "Reuters (via Asharq Al-Awsat)",
-     "url": "https://english.aawsat.com/world/5353770-iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-phase"
-    }
-   ],
-   "changed": "Updated: at least eight tankers hit in a day; oil prices up 4%"
-  },
-  {
-   "section": "money",
-   "published": "2026-12-16T17:00:00Z",
-   "title": "EU leaders appoint Spain's Pablo Hernández de Cos to lead the ECB",
-   "why": "EU leaders meeting in Brussels on Wednesday formally appointed Spanish economist Pablo Hernández de Cos as president of the European Central Bank. He will succeed Christine Lagarde on 8 February 2027 for a single eight-year term. He currently heads the Bank for International Settlements.",
-   "matters": "The ECB sets interest rates for the countries that use the euro.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
-    },
-    {
-     "name": "DW (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/eu-appoints-cos-head-european-003800530.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: the UN says all four peacekeepers killed were from Nepal",
-   "published": "2026-12-16T16:00:00Z",
-   "title": "Four Nepalese UN peacekeepers killed when Israeli shell hits post in Syria",
-   "why": "Four Nepalese UN peacekeepers were killed and at least 10 wounded early on Wednesday when Israeli artillery fire hit their post in the Golan buffer zone in southern Syria, the UN says. Israel's military says the shell \"inadvertently\" struck the post.",
-   "matters": "Nepal's foreign minister called it a grave violation of international law and wants inquiries by the UN and Israel.",
-   "sources": [
-    {
-     "name": "CNN (via KESQ)",
-     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/16/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/"
-    },
-    {
-     "name": "The Kathmandu Post",
-     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
-    },
-    {
-     "name": "The Business Standard",
-     "url": "https://www.tbsnews.net/worldbiz/middle-east/four-nepalese-un-peacekeepers-killed-israeli-artillery-strike-syria-1635486"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-16T16:00:00Z",
-   "title": "Astronomers find the most chemically pristine galaxy yet seen",
-   "why": "Astronomers using the Gemini South telescope in Chile have found a tiny galaxy, seen about a billion years after the Big Bang, whose gas is almost free of heavy elements, a study in Nature reports. Its carbon level is about 11,000 times lower than the Sun's.",
-   "matters": "It offers a rare glimpse of conditions close to those in which the universe's first stars formed.",
-   "sources": [
-    {
-     "name": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11349-y"
-    },
-    {
-     "name": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/astronomers-find-a-ghostly-galaxy-filled-with-giant-stars/"
-    },
-    {
-     "name": "Phys.org",
-     "url": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-16T15:56:00Z",
-   "title": "Police recover $200 million of stolen Nvidia chips in California",
-   "why": "Police in Southern California say they recovered Nvidia computer chips worth an estimated $200 million from two stolen truck trailers, after stopping one fleeing on a freeway in Ontario, east of Los Angeles. Two men have been arrested; police describe a 'sophisticated criminal syndicate' and say the investigation continues.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261217-200-mn-of-nvidia-chips-found-in-stolen-us-truck-trailers"
-    },
-    {
-     "name": "AP (via PBS NewsHour)",
-     "url": "https://www.pbs.org/newshour/nation/police-pursuing-a-fleeing-tractor-trailer-discover-an-estimated-200-million-in-stolen-nvidia-chips"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-16T15:36:00Z",
-   "title": "EU and India sign free trade deal after two decades of talks",
-   "why": "The European Union and India signed their free trade agreement in Brussels, Belgium, on Wednesday 16 December. The EU says India will cut or remove tariffs on almost 97% of European goods, saving EU firms around €4 billion a year. The European Parliament must still approve it.",
-   "matters": "Together the two sides form a market of about two billion people, around a quarter of the world's population.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
-    },
-    {
-     "name": "Prothom Alo (AFP)",
-     "url": "https://en.prothomalo.com/international/a84gyc7w9q"
-    },
-    {
-     "name": "DD India",
-     "url": "https://ddindia.co.in/2026/12/india-european-union-sign-landmark-free-trade-agreement-in-presence-of-pm-modi/"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-16T15:34:00Z",
-   "title": "Meta adds break reminders for US teens on Instagram and Facebook",
-   "why": "Meta began prompting US users aged 13 to 17 to take a break after 15 minutes of continuous use, with more prompts at 60 and 90 minutes a day. Parents can also require a time-ordered feed. A two-hour daily limit and overnight block follow in February.",
-   "matters": "The changes come from an agreement with US state attorneys general and apply only in participating US states.",
-   "sources": [
-    {
-     "name": "Meta",
-     "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261216-facebook-instagram-roll-out-features-aimed-at-limiting-teen-use"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-16T15:19:00Z",
-   "title": "US Supreme Court to rule on New Jersey's gun magazine limit",
-   "why": "The US Supreme Court agreed on Wednesday to hear New Jersey's appeal over its ban on gun magazines holding more than 10 rounds. A federal appeals court ruled 10 to 5 in July that the ban breaches the Second Amendment. A decision is expected by the end of June.",
-   "matters": "The ruling could decide the fate of similar magazine limits in more than a dozen US states, Al Jazeera reports.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/articles/us-supreme-court-weigh-jersey-151916872.html"
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-18-2026"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test"
-    },
-    {
-     "name": "Philadelphia Inquirer",
-     "url": "https://www.inquirer.com/news/nation-world/new-jeresy-high-capacity-magazine-supreme-court-20261216.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-16T15:00:00Z",
-   "title": "US Supreme Court to hear bid to shield Trump from Carroll verdict",
-   "why": "The US Supreme Court agreed on Wednesday to hear the Justice Department's appeal against an $83.3m defamation verdict that writer E Jean Carroll won against Donald Trump in 2024. The department argues the government should replace Trump as defendant because he spoke while president.",
-   "matters": "If the court agrees, the case against Trump would be dismissed; no date for arguments has been set.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
-    },
-    {
-     "name": "ABC Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
     }
    ]
   }
