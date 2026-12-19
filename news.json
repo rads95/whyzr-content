@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-19T07:44:12Z",
+ "updated": "2026-12-19T13:43:45Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-19T08:10:00Z",
+   "title": "Bouygues, Free and Orange sign binding €20bn deal to buy SFR",
+   "why": "France's Bouygues Telecom, Free (Iliad) and Orange signed a binding agreement on 19 December to buy rival operator SFR from Altice France for €20.35 billion, splitting its customers between them. A union deal guarantees jobs for SFR's 8,000 affected staff for up to 24 months.",
+   "matters": "If France's competition authority approves, the country would go from four mobile network operators to three, with completion expected by end-2027.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261219-french-mobile-operators-sign-binding-deal-for-24-bn-takeover-of-sfr"
+    },
+    {
+     "name": "La Libre (Belga)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/nouvelle-etape-dans-la-vente-de-sfr-toujours-soumise-a-autorisation-K4SZ5I7BF5GH3AN2X7O7QLOLEI/"
+    },
+    {
+     "name": "Clubic",
+     "url": "https://www.clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
+    }
+   ]
+  },
   {
    "section": "culture",
    "published": "2026-12-19T05:45:00Z",
@@ -372,22 +393,25 @@
   {
    "section": "sport",
    "published": "2026-12-18T16:00:00Z",
-   "title": "England lead South Africa by 310 runs after day two in Johannesburg",
-   "why": "England bowled South Africa out for 150 in reply to 372 on day two of the first Test at the Wanderers on 18 December. Sonny Baker took three for 18. Captain Joe Root chose not to enforce the follow-on, and England closed on 88 for two.",
+   "title": "Root century leaves South Africa chasing 551 against England",
+   "why": "Joe Root made 148 not out, his 42nd Test century, as England declared on 328 for eight at tea on day three of the first Test in Johannesburg on 19 December. South Africa, bowled out for 150 in their first innings, need 551 to win.",
    "sources": [
     {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261219-root-hits-century-as-south-africa-are-set-551-to-win"
+    },
+    {
      "name": "Sky Sports",
-     "url": "https://www.skysports.com/cricket/news/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg"
+     "url": "https://skysports.com/cricket/live-blog/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg"
     },
     {
      "name": "News24",
      "url": "https://www.news24.com/sport/cricket/proteas/live-first-test-day-one-proteas-v-england-20261217/"
-    },
-    {
-     "name": "TimesLIVE",
-     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-18-lethargic-proteas-in-deep-trouble/"
     }
-   ]
+   ],
+   "changed": "Updated: day three, England declared and set South Africa 551 to win",
+   "matters": "No team has ever scored that many to win a Test in the fourth innings.",
+   "developing": true
   },
   {
    "section": "money",
@@ -823,48 +847,6 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-17T12:26:00Z",
-   "title": "Nigeria's power grid collapses twice in 24 hours, causing nationwide blackout",
-   "why": "Nigeria's national electricity grid failed on Wednesday afternoon after four major transmission lines tripped, and again on Thursday, leaving most of the country without mains power. The grid operator, NISO, says it is investigating the cause. It was Nigeria's fourth grid failure this year, Al Jazeera reports.",
-   "matters": "Africa's most populous country relies on fragile power supplies, hurting homes and businesses.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
-    },
-    {
-     "name": "BusinessDay",
-     "url": "https://businessday.ng/energy/article/national-grid-collapses-second-time-in-24-hours/"
-    },
-    {
-     "name": "Daily Trust",
-     "url": "https://dailytrust.com/again-national-grid-collapses"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-17T12:00:00Z",
-   "title": "Bank of England unexpectedly holds interest rates at 4%",
-   "why": "The Bank of England's rate-setting committee voted 5 to 4 on Thursday to keep its main interest rate at 4%, with four members wanting a rise to 4.25%. Investors had expected an increase. UK inflation was 3.6% in November.",
-   "matters": "The Bank says a rise as soon as February is possible, which would affect UK mortgage and loan costs.",
-   "sources": [
-    {
-     "name": "Bank of England",
-     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/business/2026/1217/1603213-bank-of-england-interest-rates/"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://au.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-4840841"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
@@ -891,74 +873,6 @@
      "url": "https://www.msf.org/drc-attacks-healthcare-jeopardise-patient-and-staff-safety-north-kivu-province"
     }
    ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-17T11:00:00Z",
-   "title": "EU fines TikTok a record €1.91bn over addictive app design",
-   "why": "The European Commission fined TikTok €1.91bn (about $2bn) on Thursday under the Digital Services Act, saying features such as endless scrolling and autoplay drive compulsive use, especially by children. TikTok must set out changes by May. It says it will appeal.",
-   "matters": "It is the largest fine yet under the EU's online safety law and could change how the app works in Europe.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-17T10:00:00Z",
-   "title": "UN-backed climate damage fund approves first $83.6m for five countries",
-   "why": "Meeting in Manila, the Philippine capital, on 17 December, the board of the Fund for Responding to Loss and Damage approved its first projects: Jamaica and Somalia get $20m each, Côte d'Ivoire $19m, Vanuatu $18.2m and Armenia $6.4m. It received 181 requests seeking about $2.9bn.",
-   "matters": "The fund, agreed at UN climate talks in 2022, helps poorer countries recover from climate-linked disasters such as storms and droughts.",
-   "sources": [
-    {
-     "name": "Al Jazeera (with AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
-    },
-    {
-     "name": "Carbon Copy",
-     "url": "https://www.carboncopy.info/loss-and-damage-fund-approves-first-83-6-million-for-five-countries-meets-less-than-3-demand"
-    },
-    {
-     "name": "The Eastleigh Voice",
-     "url": "https://eastleighvoice.co.ke/regional/436197/somalia-to-benefit-as-long-awaited-climate-damage-fund-backs-first-projects"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-17T05:30:00Z",
-   "title": "Sara Duterte accepts removal as vice-president, urges supporters not to protest",
-   "why": "Speaking in Davao City on 18 December, Sara Duterte said she would comply with the Senate verdict that removed her as the Philippines' vice-president and asked supporters not to protest. She still calls the trial rigged and has not ruled out a Supreme Court challenge.",
-   "matters": "The conviction bars her from public office for life, ending her plan to run for president in 2028.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1013071/sara-duterte-says-she-accepts-impeachment-verdict-urges-supporters-to-stay-calm/story/"
-    },
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
-    },
-    {
-     "name": "Inquirer",
-     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
-    }
-   ],
-   "changed": "Updated: Duterte says she accepts the verdict and asks supporters not to protest"
   },
   {
    "section": "sport",
@@ -1034,27 +948,54 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: a record number of tankers hit in one day; Iran announces a 'new phase'",
+   "changed": "Updated: two more tankers reported ablaze on 19 December; an AFP analysis disputes Iran's mine claims",
    "published": "2026-12-16T17:26:00Z",
-   "title": "Record day of tanker attacks near Hormuz as Iran claims 'new phase'",
-   "why": "The New Arab counted at least eight tankers hit near the Strait of Hormuz on 18 December, a record for one day. Iran's Revolutionary Guards announced a 'new phase' of control and said ships hit mines on 'unauthorised routes'; US Central Command rejects the mine claim.",
-   "matters": "An AFP tally counts over 200 ship attacks near Hormuz since the war began; Brent crude is near $89.",
+   "title": "Iran says two more tankers hit mines near Hormuz; AFP doubts claim",
+   "why": "Iran's Revolutionary Guards said two more oil tankers hit mines and caught fire near the Strait of Hormuz on 19 December, after a record eight were struck in a day. An AFP review of about 200 attacks found no reported mine strikes; experts blame drones and missiles.",
+   "matters": "Brent crude rose about 5.5% this week to just over $90 a barrel as attacks spread to Gulf transfer hubs.",
    "sources": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
     },
     {
      "name": "The New Arab",
      "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-16T15:00:00Z",
+   "title": "Nepal seeks accountability after Israeli shell kills four UN peacekeepers in Syria",
+   "why": "An Israeli artillery shell hit a UN observer force position in the buffer zone near the Israeli-occupied Golan Heights on 16 December, killing four Nepali peacekeepers and injuring 11, Nepal's army says. Israel's military says the strike was inadvertent and is investigating; UN chief António Guterres condemned it.",
+   "matters": "Nepal's foreign minister has travelled to Israel to press for answers; Israel says it has paused artillery fire pending its inquiry.",
+   "sources": [
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-17-nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria/"
     },
     {
-     "name": "AFP (via Times of Israel)",
-     "url": "https://www.timesofisrael.com/liveblog_entry/at-least-200-ship-attacks-in-hormuz-since-start-of-war"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261217-un-chief-strongly-condemns-killing-of-peacekeepers-in-syria"
     },
     {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+     "name": "Kathmandu Post",
+     "url": "https://kathmandupost.com/national/2026/12/18/foreign-minister-to-visit-israel-on-friday-to-assess-deadly-strike-on-nepali-peacekeepers"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
     }
    ]
   }
