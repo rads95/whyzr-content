@@ -11480,5 +11480,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "090",
+    "published": "2026-12-21",
+    "title": "France waves goodbye to its pandas, the UN can’t pick a boss and a record fine for TikTok",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "This week the USA approved a new weekly weight-loss injection from Novo Nordisk, the company that makes Ozempic and Wegovy, which mixes two different medicines in a single jab.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. On Thursday 17 December the US Food and Drug Administration (FDA), which decides which medicines can be sold in America, approved an injection called Glemway. It combines semaglutide – the main ingredient in Ozempic and Wegovy – with a second, brand-new medicine called cagrilintide, which copies amylin, a natural hormone involved in feeling full. In the main trial, people who took it once a week for 68 weeks lost about a fifth of their body weight on average, compared with about 3% for people given a dummy injection. Novo Nordisk says it should be widely available in the USA from early January.",
+        "sources": [
+          [
+            "FDA · FDA approves new fixed-dose combination therapy for weight reduction and long-term maintenance",
+            "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+          ],
+          [
+            "CNBC · FDA approves Novo’s next-generation obesity injection Glemway",
+            "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+          ],
+          [
+            "Novo Nordisk · FDA approves Glemway for obesity",
+            "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html"
+          ],
+          [
+            "Healthline · FDA approves Glemway, a once-weekly GLP-1 weight loss medication",
+            "https://www.healthline.com/health-news/fda-approves-glemway-glp-1-weight-loss-medication"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Thursday 17 December the European Union fined TikTok €1.91 billion – the biggest fine yet under its online safety rules – for designing its app in a way that keeps people hooked. Find the partners.",
+        "pairs": [
+          [
+            "Infinite scroll",
+            "The never-ending feed: keep swiping and new videos keep appearing, so there is no natural place to stop"
+          ],
+          [
+            "Autoplay",
+            "The next video starts by itself, without you pressing anything"
+          ],
+          [
+            "The European Commission",
+            "The EU’s executive body in Brussels, which investigated TikTok and issued the fine"
+          ],
+          [
+            "The Digital Services Act",
+            "The EU law that makes big online platforms deal with risks to their users, which TikTok was found to have broken"
+          ]
+        ],
+        "why": "The pairs are: infinite scroll – the never-ending feed; autoplay – the next video starts by itself; the European Commission – the EU body that issued the fine; the Digital Services Act – the EU law TikTok broke. The Commission said TikTok knew its design could harm the physical and mental well-being of users, especially children and vulnerable adults, and did not do enough about it. TikTok has until the end of May 2027 to send a plan for changes, which could include switching off infinite scroll and setting time limits for younger users. TikTok says it strongly disagrees and will appeal in the EU courts.",
+        "sources": [
+          [
+            "European Commission · Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+            "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+          ],
+          [
+            "Euronews · EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+            "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+          ],
+          [
+            "Claims Journal (Bloomberg) · Europe fines TikTok record $2 billion for addictive design",
+            "https://www.claimsjournal.com/news/national/2026/12/18/341924.htm"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "Eleven rounds of secret voting since July – and still no winner",
+          "The 15 members of the UN Security Council, five of whom can block any choice with a veto",
+          "António Guterres leaves the job on 31 December"
+        ],
+        "options": [
+          "The UN has not been able to choose its next secretary-general",
+          "The UN is moving its headquarters out of New York",
+          "The UN Security Council is getting five new permanent members",
+          "The UN is changing its official languages"
+        ],
+        "correct": 0,
+        "why": "It is the search for the UN’s next secretary-general – the head of the United Nations – which has got stuck. The Security Council recommends a candidate and all member countries in the General Assembly then appoint them, but after 11 informal polls the Council still has no candidate that all five veto-holding members will accept. Costa Rica’s Rebeca Grynspan has led most of the polls but faces opposition from two of those five. Because Guterres’s second term ends on 31 December, the Council has been discussing a temporary caretaker leader instead – the first time a secretary-general’s term would run out with no successor chosen.",
+        "sources": [
+          [
+            "Al-Monitor (Reuters) · UN Security Council fails to break deadlock over UN chief",
+            "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+          ],
+          [
+            "Aaj English (Reuters) · UN fails to agree on Guterres successor, caretaker sought",
+            "https://english.aaj.tv/news/330485515/un-fails-to-agree-on-guterres-successor-caretaker-sought"
+          ],
+          [
+            "The National · UN secretary-general race",
+            "https://www.thenationalnews.com/news/2026/12/16/un-secretary-general-race/"
+          ],
+          [
+            "Foreign Policy · U.N. secretary-general race: what happens if no one is picked?",
+            "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Thursday 17 December France’s last giant pandas, the twin sisters Yuandudu and Huanlili, left Beauval Zoo in central France and flew to China. Put these moments in Beauval’s panda story in order, earliest first.",
+        "items": [
+          "The twins Yuandudu and Huanlili leave France for a panda breeding centre in Chengdu, China",
+          "Two giant pandas, Huan Huan and Yuan Zi, arrive at Beauval on loan from China",
+          "A new pair of young pandas, Ziyu and Xingyun, arrives from China",
+          "Yuan Meng becomes the first giant panda ever born in France"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Huan Huan and Yuan Zi arrive (January 2012), Yuan Meng is born (2017), the twins leave (17 December 2026), and the new pair arrives (due in January 2027). China lends its giant pandas to foreign zoos for a fee – often called “panda diplomacy” – and cubs born abroad also go back to China in the end. The twins were born at Beauval in August 2021 and their parents went home in late 2025, so for a few weeks France has no pandas for the first time since 2012. The new pair – Ziyu, a four-year-old male, and Xingyun, a three-year-old female – will stay for 10 years and should be on show from early February.",
+        "sources": [
+          [
+            "France 24 (AFP) · Panda twins leave France for China",
+            "https://www.france24.com/en/live-news/20261217-panda-twins-leave-france-for-china"
+          ],
+          [
+            "Global Times · Twin giant pandas leave France for China, new pair expected in 2027",
+            "https://www.globaltimes.cn/page/202612/1376486.shtml?id=12"
+          ],
+          [
+            "ZooParc de Beauval · The giant panda saga",
+            "https://www.zoobeauval.com/en/zooparc/saga-des-pandas"
+          ],
+          [
+            "ECNS · French-born giant pandas Yuan Dudu and Huan Lili return safely to China",
+            "http://www.ecns.cn/news/culture/2026-12-18/detail-ihfnzsym3215429.shtml"
+          ],
+          [
+            "Al Jazeera · Giant panda in French zoo gives birth to female twins (2021)",
+            "https://www.aljazeera.com/news/2021/8/2/giant-panda-in-french-zoo-gives-birth-to-female-twins"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Today, Monday 21 December, is the winter solstice: the shortest day and longest night of the year in the northern half of the world. What causes it?",
+        "options": [
+          "Earth’s axis is tilted, and today the North Pole leans as far away from the Sun as it ever does",
+          "Earth is at its farthest point from the Sun",
+          "The Sun gives out less heat and light in December",
+          "The Moon blocks part of the sunlight in winter"
+        ],
+        "correct": 0,
+        "why": "It is caused by Earth’s tilt. Earth spins on an axis that leans by about 23.4 degrees, so as it travels round the Sun each half of the planet takes turns leaning towards it. At the solstice – at 20:50 UTC today – the northern half leans furthest away, so the Sun takes its lowest path across the sky and daylight is shortest, while the southern half has its summer solstice and longest day. It is not about distance: Earth is actually closest to the Sun in early January, in the middle of the northern winter. From tomorrow, days in the north start getting longer again.",
+        "sources": [
+          [
+            "Royal Museums Greenwich · When is the winter solstice and shortest day?",
+            "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+          ],
+          [
+            "NBC Chicago · Winter solstice 2026: when is the shortest day of the year?",
+            "https://www.nbcchicago.com/weather/winter-solstice-2026-when-is-the-shortest-day-of-the-year-and-when-will-sunsets-get-later/4025749/"
+          ],
+          [
+            "FOX 5 New York · Winter solstice 2026: exact date and time the shortest day of the year arrives",
+            "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives"
+          ],
+          [
+            "EarthSky · Earth comes closest to the Sun every year in early January",
+            "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+          ]
+        ]
+      }
+    ]
   }
 ]
