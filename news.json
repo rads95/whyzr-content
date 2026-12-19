@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-19T01:55:05Z",
+ "updated": "2026-12-19T07:44:12Z",
  "items": [
+  {
+   "section": "culture",
+   "published": "2026-12-19T05:45:00Z",
+   "title": "China cancels Dune: Part Three premiere screenings after Dalai Lama row",
+   "why": "Preview screenings of Dune: Part Three in Beijing, Shanghai, Guangzhou and Shenzhen, due on 19 and 20 December, were cancelled and tickets refunded. Reports link it to the costume designer saying a robe was inspired by one the Dalai Lama wore. No official reason was given.",
+   "matters": "China's general release, planned for 31 December, is now uncertain; Beijing regards the Dalai Lama as a separatist.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261219-china-pulls-dune-screenings-in-reported-dalai-lama-furore-1"
+    },
+    {
+     "name": "SBS (South Korea)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900782"
+    },
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/entertainment/hollywood/dune-3-screenings-cancelled-in-china-after-costume-designer-s-comments-about-dalai-lama-1797656769795"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-19T03:30:00Z",
+   "title": "Vancouver Whitecaps beat New England to win their first MLS Cup",
+   "why": "Uruguayan defender Mathías Laborda scored in the second half as the Vancouver Whitecaps beat the New England Revolution 1-0 at BC Place in Vancouver on 18 December. It is only the second MLS title for a Canadian club, after Toronto in 2017.",
+   "matters": "New England have now lost all six of their MLS Cup finals.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261219-vancouver-whitecaps-beat-new-england-1-0-to-win-first-mls-cup"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/laborda-scores-whitecaps-defeat-revolution-1-0-mls-139055842"
+    },
+    {
+     "name": "TSN",
+     "url": "https://www.tsn.ca/soccer/mls/article/laborda-lifts-whitecaps-past-revolution-for-first-mls-cup-title-in-club-history/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-19T00:31:00Z",
+   "title": "US moves to deport Somali refugees who lack permanent residence",
+   "why": "US Secretary of State Marco Rubio decided on 18 December that Somali refugees without green cards are a potential security threat, letting immigration authorities start removal proceedings. The State Department says about 4,400 of the 150,000 Somalis admitted as refugees since 1991 lack permanent residence.",
+   "matters": "The State Department gave no evidence that the individuals affected had committed fraud or terrorism.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+    },
+    {
+     "name": "CBS News Minnesota",
+     "url": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-18T23:37:00Z",
+   "title": "Floods kill at least 11 people in western Ecuador",
+   "why": "Days of heavy rain flooded the coastal towns of San Vicente and Manta, in Ecuador's Manabí province, on 18 December. Officials say at least 11 people died and at least 12 are missing; firefighters say searches resume on Saturday. The rains are linked to El Niño.",
+   "matters": "The town of San Vicente has been declared a disaster zone.",
+   "developing": true,
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+    },
+    {
+     "name": "El Comercio (Ecuador)",
+     "url": "https://www.elcomercio.com/actualidad/ecuador/san-vicente-declara-zona-desastre-tras-siete-muertos-y-14-desaparecidos/"
+    },
+    {
+     "name": "Radio Mundo (Notimundo)",
+     "url": "https://fmmundo.com/notimundo/actualidad/san-vicente-registra-nueve-fallecidos-15-desaparecidos-fuertes-lluvias-ecu-911-n90673"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-18T22:35:00Z",
@@ -27,6 +113,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-18T22:33:00Z",
+   "title": "Trump says US troops may leave South Korea without a trade deal",
+   "why": "Meeting South Korea's President Lee Jae Myung at Mar-a-Lago in Florida on 18 December, Donald Trump said US troops could be withdrawn unless Seoul reduces what he called a $90bn trade deficit. Lee said South Korea would raise defence spending towards 3.5% of GDP.",
+   "matters": "About 28,500 US troops are based in South Korea. Trump also said he would meet Kim Jong Un next year.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+    },
+    {
+     "name": "Korea Herald",
+     "url": "https://koreaherald.com/article/10974787"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/lee-makes-selfdefense-pitch-as-trump-ties-usfk-to-trade/13031357"
+    }
+   ]
+  },
+  {
    "section": "curious",
    "published": "2026-12-18T22:30:00Z",
    "title": "US soldier convicted of fraud over bets on Maduro's capture",
@@ -43,6 +150,26 @@
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-18T22:00:00Z",
+   "title": "US judge rules Guantanamo cannot be used to hold immigrants",
+   "why": "Federal judge Sparkle Sooknanan in Washington ruled on 18 December that US law does not let the Department of Homeland Security detain immigrants awaiting deportation at the Guantanamo Bay base in Cuba. A DHS lawyer accused her of judicial activism; it is unclear whether the government will appeal.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+    },
+    {
+     "name": "WRAL (AP)",
+     "url": "https://www.wral.com/news/ap/3b26a-federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/fa6f16a6ae86"
     }
    ]
   },
@@ -367,6 +494,27 @@
     {
      "name": "The Jerusalem Post",
      "url": "https://www.jpost.com/international/article-918657"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-18T12:00:00Z",
+   "title": "Ukraine and Moldova open final EU membership talks after Hungary relents",
+   "why": "Ukraine and Moldova opened the last two groups of EU accession talks in Brussels on 18 December, after Hungary's Prime Minister Péter Magyar and Slovakia dropped their objections. Magyar said this 'does not in any way mean' membership will be speeded up.",
+   "matters": "Both countries can now negotiate every area needed to join the EU; Moldova aims to finish by 2028.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html"
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/"
     }
    ]
   },
@@ -789,108 +937,48 @@
   {
    "section": "world",
    "published": "2026-12-17T05:30:00Z",
-   "title": "Philippine Senate convicts Vice-President Sara Duterte, removing her from office",
-   "why": "The Philippine Senate, sitting as an impeachment court in Manila, voted 15 to 4, with one abstention, on Thursday to convict Vice-President Sara Duterte over undeclared wealth that prosecutors put at about $13m. She denies wrongdoing and calls the trial political persecution.",
-   "matters": "The court says the penalty also bars her from public office, ending her hopes of running for president.",
+   "title": "Sara Duterte accepts removal as vice-president, urges supporters not to protest",
+   "why": "Speaking in Davao City on 18 December, Sara Duterte said she would comply with the Senate verdict that removed her as the Philippines' vice-president and asked supporters not to protest. She still calls the trial rigged and has not ruled out a Supreme Court challenge.",
+   "matters": "The conviction bars her from public office for life, ending her plan to run for president in 2028.",
    "sources": [
     {
-     "name": "Inquirer",
-     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
     },
     {
      "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013071/sara-duterte-says-she-accepts-impeachment-verdict-urges-supporters-to-stay-calm/story/"
     },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
-    }
-   ],
-   "changed": "Updated: the Senate voted 15 to 4 to convict her"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-17T04:53:00Z",
-   "title": "Congress overrides Trump's veto, making Epstein files bill law",
-   "why": "The US House voted 415 to 5 and the Senate 98 to 1 on Thursday to override President Donald Trump's veto. The new law lets Epstein survivors, state attorneys general and members of Congress sue the Justice Department over withheld files.",
-   "matters": "It is the first override of a Trump veto this term; Attorney General Todd Blanche says parts will be fought in court.",
-   "sources": [
     {
      "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+     "url": "https://pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     "name": "Inquirer",
+     "url": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
     }
    ],
-   "changed": "Updated: Congress overrode the veto and the bill is now law"
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-17T04:40:00Z",
-   "title": "France's last giant pandas, twins born at Beauval zoo, leave for China",
-   "why": "Twin female giant pandas Yuandudu and Huanlili, born in 2021 at ZooParc de Beauval in central France, left the zoo before dawn on Thursday for a flight to the Chengdu panda base in China. Beauval says a new pair of pandas will arrive from China in early 2027.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261217-panda-twins-leave-france-for-china"
-    },
-    {
-     "name": "ZooParc de Beauval",
-     "url": "https://actus.zoobeauval.com/en/yuandudu-and-huanlili-will-return-to-china-on-17-december-the-pandas-story-continues-at-beauval/"
-    },
-    {
-     "name": "France 3 (franceinfo)",
-     "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/loir-cher/les-deux-derniers-pandas-heberges-en-france-partent-en-chine-c-est-evidemment-un-pincement-au-c-ur-reagit-le-directeur-de-beauval-3434214.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-17T03:22:00Z",
-   "title": "Argentina's Congress suspends presidential primaries for the 2027 election",
-   "why": "Argentina's Chamber of Deputies approved an electoral reform on Wednesday by 139 votes to 113, suspending the mandatory primaries, known as PASO, for 2027 only. The Senate passed it in November. The reform also bars candidates whose convictions have been upheld on appeal.",
-   "matters": "Critics say dropping the primaries helps President Javier Milei's re-election bid; the government says it saves public money.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
-    },
-    {
-     "name": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/"
-    },
-    {
-     "name": "Parlamentario",
-     "url": "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"
-    }
-   ]
+   "changed": "Updated: Duterte says she accepts the verdict and asks supporters not to protest"
   },
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: close of day two, Australia 108 for 2",
+   "changed": "Updated: day three, Australia all out for 363",
    "published": "2026-12-17T02:37:00Z",
-   "title": "Head's unbeaten 65 leads Australia's reply to New Zealand in Adelaide",
-   "why": "Australia reached 108 for 2 at the close of day two of the second Test, 276 behind New Zealand's 384. Travis Head was 65 not out and stand-in captain Steve Smith 23. Earlier, Jacob Duffy made a maiden Test fifty for New Zealand.",
+   "title": "Head hits 151 but New Zealand lead Australia after first innings",
+   "why": "Travis Head made 151 on day three of the second Test in Adelaide, his fifth Test century in a row at the ground. Nathan Smith took five wickets as Australia were all out for 363, 21 behind New Zealand's 384. New Zealand began their second innings before the close.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261218-head-s-fifty-sees-australia-to-108-2-trailing-new-zealand-by-276"
+     "name": "SuperSport (AFP)",
+     "url": "https://supersport.com/cricket/news/074895ac-20b2-4178-bdb4-c9ceeaf2f161/day3-australia-s-head-flays-new-zealand-to-score-fifth-adelaide-century"
     },
     {
-     "name": "1News",
-     "url": "https://www.1news.co.nz/2026/12/18/black-caps-dismissed-before-tea-after-duffy-stand/"
+     "name": "RNZ",
+     "url": "https://rnz.co.nz/news/sport/3273258/live-black-caps-v-australia-second-test-day-three"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038"
+     "url": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"
     }
    ]
   },
@@ -946,12 +1034,20 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: ship attacks near Hormuz pass 200; Saudi Arabia reports a new Houthi strike",
+   "changed": "Updated: a record number of tankers hit in one day; Iran announces a 'new phase'",
    "published": "2026-12-16T17:26:00Z",
-   "title": "Ship attacks near Hormuz pass 200 as Iran's tanker campaign intensifies",
-   "why": "An AFP tally on 18 December counted at least 200 attacks on ships near the Strait of Hormuz since the war began; the IMO says at least 27 seafarers have died. Iran's Guards claim more tankers hit mines, and Saudi officials say Houthis hit a power station in Jazan.",
-   "matters": "About a fifth of seaborne oil passed through Hormuz before the war; Brent crude is near $89, up from about $70.",
+   "title": "Record day of tanker attacks near Hormuz as Iran claims 'new phase'",
+   "why": "The New Arab counted at least eight tankers hit near the Strait of Hormuz on 18 December, a record for one day. Iran's Revolutionary Guards announced a 'new phase' of control and said ships hit mines on 'unauthorised routes'; US Central Command rejects the mine claim.",
+   "matters": "An AFP tally counts over 200 ship attacks near Hormuz since the war began; Brent crude is near $89.",
    "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    },
     {
      "name": "AFP (via Times of Israel)",
      "url": "https://www.timesofisrael.com/liveblog_entry/at-least-200-ship-attacks-in-hormuz-since-start-of-war"
@@ -959,14 +1055,6 @@
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
-    },
-    {
-     "name": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-18-2026"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
     }
    ]
   }
