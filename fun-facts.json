@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2282,6 +2282,28 @@
         {
           "name": "Scientific American",
           "url": "https://www.scientificamerican.com/article/why-sloths-leave-the-trees-to-defecate/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "folklore",
+      "emoji": "🚽",
+      "title": "Drains swirl backwards down under",
+      "myth": "Because of the Earth’s spin, sinks and toilets drain the opposite way in the Southern Hemisphere.",
+      "truth": "The Earth’s spin (the Coriolis effect) steers huge storms, but it is far too weak to steer a sink. The shape of the basin, the angle of a toilet’s jets and leftover swirls in the water decide the direction, in either hemisphere.",
+      "sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+        },
+        {
+          "name": "University of Illinois Physics Van",
+          "url": "https://van.physics.illinois.edu/ask/listing/2187"
+        },
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/northern-hemisphere-or-southern-the-toilets-drain-the-same/g3dsvyw05"
         }
       ]
     }
