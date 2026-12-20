@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-19T13:43:45Z",
+ "updated": "2026-12-20T01:42:33Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-19T19:30:00Z",
+   "title": "Police hurt as Netanyahu-backed Tel Aviv rally against new government turns violent",
+   "why": "Thousands rallied in Tel Aviv on Saturday, 19 December, against Prime Minister Gadi Eisenkot's new government. Police say protesters threw stones, set off fireworks and lit fires on the Ayalon Highway; AP reports police saying at least 29 officers were hurt and more than 20 people arrested.",
+   "matters": "Netanyahu, speaking by video, urged supporters to protest until the government falls; Eisenkot called for calm and condemned attacks on citizens.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/police-injured-at-protests-in-israel-as-netanyahu-calls-for-new-government-to-be-toppled/dz2kfac8r"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+    }
+   ],
+   "changed": "Updated: Saturday's Tel Aviv rally turned violent, police say",
+   "developing": true
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-19T18:00:00Z",
+   "title": "Houthis threaten Saudi ports after coalition strikes on Yemen's Ras Isa",
+   "why": "The Saudi-led coalition said on 19 December it hit Houthi storage sites at Yemen's Ras Isa port and acted against three vessels it accused of smuggling. The Houthis told workers to leave Saudi Red Sea ports and say Saudi strikes killed 10 in Sanaa, which the coalition has not reported.",
+   "matters": "The Houthis also say they hit three power stations in Saudi Arabia's Jazan region; the coalition confirmed an attack on one.",
+   "sources": [
+    {
+     "name": "Reuters (via Al-Monitor)",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+    },
+    {
+     "name": "AFP (via Geo News)",
+     "url": "https://geo.tv/latest/695767-houthis-say-saudi-strikes-kill-10-in-sanaa-as-yemen-conflict-escalates"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-19T17:00:00Z",
+   "title": "Avengers: Doomsday sets Friday box office record as Dune opens strongly",
+   "why": "Avengers: Doomsday took $105 million in the US and Canada on Friday, 18 December, the first film to pass $100 million on an opening Friday, plus $75 million from Thursday previews. Dune: Part Three made about $40 million including previews, TheWrap reports.",
+   "matters": "Industry estimates put Doomsday's weekend near $377 million, which would beat the North American opening record; final figures come on Sunday.",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday"
+    },
+    {
+     "name": "Screen Rant",
+     "url": "https://screenrant.com/avengers-doomsday-box-office-domestic-opening-friday-record/"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261218-dunesday-fans-throng-theaters-for-biggest-movie-day-of-the-year"
+    },
+    {
+     "name": "Reuters (via Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261219/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+    }
+   ],
+   "changed": "Updated: record Friday takings for Avengers: Doomsday"
+  },
+  {
+   "section": "world",
+   "published": "2026-12-19T15:00:00Z",
+   "title": "France deploys 70,000 police as cost-of-living protests draw smaller crowds",
+   "why": "France's interior ministry says about 73,000 people joined cost-of-living protests on Saturday, 19 December, including 5,500 in Paris, as 70,000 police were deployed and marches banned in several city centres. Police used tear gas in cities including Marseille and Lyon; Interior Minister Laurent Nuñez said 662 were arrested.",
+   "matters": "The government has brought forward a 1.6% minimum wage rise; unions say anger over prices will not go away.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+    },
+    {
+     "name": "NBC News (AP)",
+     "url": "https://www.nbcnews.com/world/france/france-deploys-70000-police-imposes-restrictions-ahead-cost-living-pro-rcna615465"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-19T08:10:00Z",
@@ -329,27 +431,6 @@
    ]
   },
   {
-   "section": "culture",
-   "published": "2026-12-18T17:34:00Z",
-   "title": "'Dunesday': fans pack cinemas as Dune and Avengers films open together",
-   "why": "Dune: Part Three and Avengers: Doomsday opened on the same day, with round-the-clock screenings across the US. Thursday previews in North America earned $75 million for Doomsday, a record, and $20 million for Dune, the studios said. AMC says advance sales passed $100 million.",
-   "matters": "Analysts say the combined weekend could set a North American box office record.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261218-dunesday-fans-throng-theaters-for-biggest-movie-day-of-the-year"
-    },
-    {
-     "name": "Reuters (via Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261219/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
-    }
-   ]
-  },
-  {
    "section": "tech",
    "published": "2026-12-18T17:00:00Z",
    "title": "Microsoft speeds up encryption overhaul, warning AI could weaken today's codes",
@@ -607,28 +688,6 @@
   },
   {
    "section": "world",
-   "serious": true,
-   "published": "2026-12-18T07:00:00Z",
-   "title": "Eisenkot urges calm after violent right-wing protests; Netanyahu calls new rally",
-   "why": "Police in Jerusalem said 11 people were arrested on 17 December after a right-wing protest against Israel's new government turned violent, with attacks on journalists, police and Arab citizens. Prime Minister Gadi Eisenkot called for calm; his predecessor, Benjamin Netanyahu, called a Tel Aviv rally for Saturday.",
-   "matters": "The unrest is an early test for Eisenkot's week-old coalition, which relies on support from Arab-led parties.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
-    },
-    {
-     "name": "AFP (via Yahoo News)",
-     "url": "https://sg.news.yahoo.com/israels-eisenkot-urges-calm-violent-202914816.html"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog-december-18-2026/"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "developing": true,
    "changed": "Updated: rail traffic resumed, Russia says; the Kremlin promises quick repairs",
    "published": "2026-12-18T06:30:00Z",
@@ -659,9 +718,13 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-18T06:25:00Z",
-   "title": "Death toll from Indian coal mine explosion rises to 42",
-   "why": "Authorities say 42 people have now died after a suspected methane explosion on 13 December at the Chinakuri No. 3 colliery near Asansol, in India's West Bengal state. Rescuers found six more bodies on Friday; Indian media say about 20 miners remain trapped.",
+   "title": "Death toll from Indian coal mine explosion rises to 50",
+   "why": "The chairman of Eastern Coalfields told Reuters on 19 December that 50 people have now died after a suspected methane explosion on 13 December at the Chinakuri No. 3 colliery near Asansol, in India's West Bengal state. Rescuers found eight more bodies underwater; about eight miners remain missing.",
    "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
@@ -674,7 +737,9 @@
      "name": "Telangana Today (IANS)",
      "url": "https://telanganatoday.com/bengal-mine-disaster-six-more-bodies-recovered-death-toll-rises-to-42"
     }
-   ]
+   ],
+   "matters": "If no one else is found alive, it would be India's deadliest coal mine accident since 1995, Reuters reports.",
+   "changed": "Updated: the death toll rose to 50, with about eight still missing"
   },
   {
    "section": "science",
@@ -737,112 +802,6 @@
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261218-bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-17T22:30:00Z",
-   "title": "Australian inquiry makes 74 recommendations after Bondi Hanukkah attack",
-   "why": "Australia's Royal Commission on Antisemitism and Social Cohesion published its final report on Friday. Commissioner Virginia Bell found the December 2025 attack at Bondi Beach in Sydney, which killed 15 people, could not reasonably have been prevented, but said the gunman should have been refused a gun licence.",
-   "matters": "Prime Minister Anthony Albanese says the government supports all the recommendations in principle, including armed rapid-response police units.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"
-    },
-    {
-     "name": "Capital Brief",
-     "url": "https://www.capitalbrief.com/briefing/more-police-would-not-have-stopped-bondi-terror-royal-commission-8d64555f-9f1f-4db4-92f8-714952fa50a0/"
-    },
-    {
-     "name": "The Nightly",
-     "url": "https://thenightly.com.au/australia/bondi-terror-attack-antisemitism-royal-commission-key-findings-recommendations-c-23315734"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-17T22:30:00Z",
-   "title": "US regulator approves new two-in-one weight-loss injection from Novo Nordisk",
-   "why": "The US Food and Drug Administration approved Glemway on 17 December, a weekly injection combining semaglutide, the drug in Wegovy, with cagrilintide. In trials, adults with obesity lost an average of 22.7% of body weight over 68 weeks. It goes on sale in the US from late December.",
-   "matters": "It is the first US-approved medicine pairing a GLP-1 drug with an amylin-type drug, a new approach to treating obesity.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209"
-    },
-    {
-     "name": "ABC News (US)",
-     "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-17T21:45:00Z",
-   "title": "Everton beat Fleetwood 4-0 to complete League Cup semi-final line-up",
-   "why": "Everton won their quarter-final away at League Two side Fleetwood Town in England on Thursday. James Tarkowski scored first, Thierno Barry added two and Tyrique George a late fourth. Fleetwood had knocked out Arsenal in an earlier round.",
-   "matters": "Everton face holders Manchester City, and Liverpool play Crystal Palace, in January's two-legged semi-finals.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261217-everton-crush-arsenal-giant-killers-fleetwood-to-reach-league-cup-semi-finals"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/sport/soccer/2026/1217/1603207-everton-end-fleetwood-fairytale-to-reach-last-four/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-17T21:05:00Z",
-   "title": "Micron shares fall despite record quarterly sales from AI memory demand",
-   "why": "US chipmaker Micron reported revenue of $63.6bn for the quarter to 3 December, up 366% on a year earlier and above forecasts, and predicted $68bn next quarter. Its shares still fell more than 6% in after-hours trading on Thursday.",
-   "matters": "Micron's memory chips go into AI data centres, so investors watch its results for signs of the AI boom's strength.",
-   "sources": [
-    {
-     "name": "Micron (SEC filing)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-17T18:58:00Z",
-   "title": "Romania says it foiled several Russian-linked sabotage plots",
-   "why": "Romania's defence ministry said on Thursday that it had stopped several sabotage attempts coordinated by Russia since late November. Targets included the Mihail Kogalniceanu air base, which hosts NATO troops, drone and explosives makers, and energy sites in Bucharest and three counties.",
-   "matters": "Russia has repeatedly denied waging a sabotage campaign in Europe.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/romania-prevented-multiple-russian-linked-185812879.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
-    },
-    {
-     "name": "AP (via CTV News)",
-     "url": "https://www.ctvnews.ca/world/article/romania-says-it-foiled-russian-sabotage-plots-targeting-its-defence-and-energy-sectors/"
     }
    ]
   },
@@ -948,12 +907,20 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: two more tankers reported ablaze on 19 December; an AFP analysis disputes Iran's mine claims",
+   "changed": "Updated: Iran now says four tankers caught fire on 19 December",
    "published": "2026-12-16T17:26:00Z",
-   "title": "Iran says two more tankers hit mines near Hormuz; AFP doubts claim",
-   "why": "Iran's Revolutionary Guards said two more oil tankers hit mines and caught fire near the Strait of Hormuz on 19 December, after a record eight were struck in a day. An AFP review of about 200 attacks found no reported mine strikes; experts blame drones and missiles.",
+   "title": "Iran says four tankers ablaze near Hormuz; AFP analysis doubts mine claims",
+   "why": "Iran's Revolutionary Guards said four tankers caught fire after explosions during ship-to-ship oil transfers in the Strait of Hormuz on 19 December, blaming mines; Reuters could not verify this. An AFP review of about 200 attacks found no mine strikes; experts blame drones and missiles.",
    "matters": "Brent crude rose about 5.5% this week to just over $90 a barrel as attacks spread to Gulf transfer hubs.",
    "sources": [
+    {
+     "name": "The Irish Times (Reuters)",
+     "url": "https://irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
@@ -978,9 +945,13 @@
    "developing": true,
    "published": "2026-12-16T15:00:00Z",
    "title": "Nepal seeks accountability after Israeli shell kills four UN peacekeepers in Syria",
-   "why": "An Israeli artillery shell hit a UN observer force position in the buffer zone near the Israeli-occupied Golan Heights on 16 December, killing four Nepali peacekeepers and injuring 11, Nepal's army says. Israel's military says the strike was inadvertent and is investigating; UN chief António Guterres condemned it.",
+   "why": "An Israeli artillery shell hit a UN observer force position in the buffer zone near the Israeli-occupied Golan Heights on 16 December, killing four Nepali peacekeepers and injuring 11, Nepal's army says. Israel says the strike was inadvertent. Syria and Nepal are now seeking an independent UN-led investigation.",
    "matters": "Nepal's foreign minister has travelled to Israel to press for answers; Israel says it has paused artillery fire pending its inquiry.",
    "sources": [
+    {
+     "name": "Reuters (via Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
+    },
     {
      "name": "TimesLIVE (Reuters)",
      "url": "https://www.timeslive.co.za/news/world/2026-12-17-nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria/"
@@ -997,7 +968,8 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
     }
-   ]
+   ],
+   "changed": "Updated: Syria and Nepal call for an independent UN-led inquiry"
   }
  ]
 }
