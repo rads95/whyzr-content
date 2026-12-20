@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2304,6 +2304,32 @@
         {
           "name": "SBS News",
           "url": "https://www.sbs.com.au/news/article/northern-hemisphere-or-southern-the-toilets-drain-the-same/g3dsvyw05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🥗",
+      "title": "Caesar salad’s surprise Caesar",
+      "text": "Caesar salad has nothing to do with Julius Caesar. It’s named after Caesar Cardini, an Italian immigrant whose restaurant in Tijuana, Mexico, is credited with inventing it in 1924. Many of his diners were Americans who had crossed the border to escape Prohibition.",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad"
+        },
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/the-surprising-origins-of-the-worlds-most-ubiquitous-salad/1howfcut0"
+        },
+        {
+          "name": "NBC New York (Associated Press)",
+          "url": "https://www.nbcnewyork.com/entertainment/the-scene/caesar-salad-turns-100-history/5564713/"
+        },
+        {
+          "name": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/california-news/tijuana-celebrates-century-caesar-salad/3453351/"
         }
       ]
     }
