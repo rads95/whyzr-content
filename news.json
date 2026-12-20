@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T07:52:26Z",
+ "updated": "2026-12-20T13:42:04Z",
  "items": [
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-20T09:30:00Z",
+   "title": "Tens of thousands join Hezbollah rally against Lebanon's government in Beirut",
+   "why": "Hezbollah supporters rallied near government headquarters in central Beirut on 20 December, after nearly three weeks of protests and road blockades. Security sources gave estimates from about 75,000 to 200,000. Leader Naim Qassem said the movement had \"no limits\" until its goals were met.",
+   "matters": "Prime Minister Nawaf Salam says the government will not drop its plan to disarm Hezbollah.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-hezbollah-gathers-for-show-of-force-in-major-beirut-rally"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-20T04:20:00Z",
@@ -70,6 +92,27 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-20T01:44:00Z",
+   "title": "Australia's Home Affairs department takes services offline after cyber attack",
+   "why": "Australia's Department of Home Affairs, which handles visas and citizenship, says a cyber incident has hit \"a limited number of non-core online services\". Some forms and portals were taken offline on 20 December as a precaution. It has not said whether any data was taken.",
+   "matters": "It follows attacks on Kmart, Aldi and more than 90 Australian organisations this month.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+    }
+   ]
+  },
+  {
    "section": "culture",
    "published": "2026-12-20T00:00:00Z",
    "title": "Bangkok opens Queen Mother Sirikit's royal crematorium to the public",
@@ -132,14 +175,35 @@
    ]
   },
   {
+   "section": "culture",
+   "published": "2026-12-19T19:46:00Z",
+   "title": "Iran bans Grand Theft Auto VI over violence and sexual content",
+   "why": "Iran's National Foundation for Computer Games says shops and websites may no longer sell Grand Theft Auto VI. Deputy director Reza Ahmadi cited violence, nudity, sexual content and drug use. Neighbouring Iraq banned the game earlier this month.",
+   "matters": "The ban may be hard to enforce, as the game can still be bought through online console stores.",
+   "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/middle-east/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-3017133"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612193862"
+    },
+    {
+     "name": "KESQ (CNN)",
+     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/20/iran-bans-gta-vi-over-drug-use-sexual-content-and-unconventional-relationships/"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: police now say 43 officers were hurt and 45 people arrested",
+   "changed": "Updated: Prime Minister Eisenkot says \"we will not surrender to violence\"",
    "published": "2026-12-19T19:30:00Z",
    "title": "Tel Aviv protest against Eisenkot government leaves dozens hurt, police say",
    "why": "Thousands rallied in Tel Aviv, Israel, on 19 December against Prime Minister Gadi Eisenkot's new government. Police say 43 officers were hurt and 45 people arrested after stones and fireworks were thrown and a police car was set alight. Former prime minister Benjamin Netanyahu urged supporters to keep protesting.",
-   "matters": "Al Jazeera calls it the biggest protest yet against Israel's new government; Eisenkot has called for calm.",
+   "matters": "Eisenkot says the government \"will not surrender to violence\"; Netanyahu says he does not want violence.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -155,7 +219,11 @@
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
+     "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/"
     }
    ]
   },
@@ -184,6 +252,28 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.pk/saudi-arabia/houthi-drone-attacks-jeddah-gas-company-3010538"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-19T18:00:00Z",
+   "title": "Drone strike on football pitch in Sudan's Nyala kills civilians, reports say",
+   "why": "A drone struck a football pitch in a displacement area of Nyala, in Sudan's South Darfur state, on 19 December. The rights group Emergency Lawyers says 13 civilians died and blames the army; a witness and a medic told AFP nine were killed. The army has not commented.",
+   "matters": "Aid workers estimate Sudan's war between the army and the RSF, which began in April 2023, has killed over 200,000.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+    },
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/middle-east/sudan-army-drone-strike-on-refugee-camp-kills-13-rights-group-3017139"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"
     }
    ]
   },
@@ -817,27 +907,6 @@
   },
   {
    "section": "world",
-   "published": "2026-12-18T13:41:00Z",
-   "title": "Mauritius says it has agreed Chagos Islands 'roadmap' with Britain",
-   "why": "Mauritian Prime Minister Navin Ramgoolam told parliament on Friday, 18 December, that Mauritius and the UK had agreed a roadmap to settle the Chagos Islands' status within two months. Britain paused a 2025 handover deal in April after US criticism. Details were not published.",
-   "matters": "The islands include Diego Garcia, a joint UK–US military base; Downing Street says it wants a solution that protects the base.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/articles/mauritius-pm-says-roadmap-agreed-134124751.html"
-    },
-    {
-     "name": "AFP (via Arab News)",
-     "url": "https://www.arabnews.pk/world/mauritius-says-has-agreed-roadmap-with-uk-on-chagos-islands-3010448"
-    },
-    {
-     "name": "L'Express (Mauritius, via AllAfrica)",
-     "url": "https://fr.allafrica.com/stories/202612180465.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "serious": true,
    "developing": true,
    "changed": "Updated: Romania's president blames Russia; Romanian jets shot down a drone on 19 December",
@@ -885,96 +954,6 @@
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-18T12:29:00Z",
-   "title": "China reports first MERS cases since 2015, with one death",
-   "why": "Health officials in Urumqi, in China's north-western Xinjiang region, announced three confirmed cases of Middle East respiratory syndrome (MERS) on 18 December. One patient, an older woman with serious existing illnesses, died; the other two have recovered or are improving. No further cases have been found among close contacts.",
-   "matters": "Officials have not said how the patients were infected. There is no licensed vaccine for MERS, which camels mainly carry.",
-   "sources": [
-    {
-     "name": "Reuters (via Free Malaysia Today)",
-     "url": "https://freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death"
-    },
-    {
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/china/article/351803/Three-MERS-cases-confirmed-in-Urumqi-leaving-one-dead"
-    },
-    {
-     "name": "SBS News (Korea)",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900731"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/19/china-confirms-first-mers-cases-in-11-years-one-dead"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-18T12:00:00Z",
-   "title": "Ukraine and Moldova open final EU membership talks after Hungary relents",
-   "why": "Ukraine and Moldova opened the last two groups of EU accession talks in Brussels on 18 December, after Hungary's Prime Minister Péter Magyar and Slovakia dropped their objections. Magyar said this 'does not in any way mean' membership will be speeded up.",
-   "matters": "Both countries can now negotiate every area needed to join the EU; Moldova aims to finish by 2028.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
-    },
-    {
-     "name": "RFE/RL",
-     "url": "https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html"
-    },
-    {
-     "name": "IntelliNews",
-     "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-18T10:50:00Z",
-   "title": "Migrant boat sinks off Italy's Lampedusa, killing at least 15",
-   "why": "A dinghy carrying a reported 49 people hit rocks off the Italian island of Lampedusa early on Friday, 18 December, after leaving Libya. Italy's coast guard says at least 15 died, including seven children; 32 survived.",
-   "matters": "The UN migration agency says at least 1,186 people have drowned or gone missing on this route this year.",
-   "sources": [
-    {
-     "name": "AP (via ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/news/world/2026/12/18/shipwreck-off-italian-island-of-lampedusa-kills-at-least-15-migrants-including-7-children/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-18T09:11:00Z",
-   "title": "Japan overhauls defence strategy, citing 'strong sense of crisis'",
-   "why": "Japan's cabinet approved revised national security and defence documents on Friday, 18 December. They plan 66.3 trillion yen (about $410bn) of defence spending over five years, up from 43 trillion, and name China as Japan's greatest strategic challenge.",
-   "matters": "Japan keeps its non-nuclear principles but will decide on nuclear-powered submarines by 2028; China called the changes a threat.",
-   "sources": [
-    {
-     "name": "AFP (via The Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
-    },
-    {
-     "name": "AP (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/japan-adopts-security-strategy-calling-132235169.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
     }
    ]
   },
@@ -1064,22 +1043,22 @@
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: day three, Australia all out for 363",
+   "changed": "Updated: day four, New Zealand declared and Australia need 351",
    "published": "2026-12-17T02:37:00Z",
-   "title": "Head hits 151 but New Zealand lead Australia after first innings",
-   "why": "Travis Head made 151 on day three of the second Test in Adelaide, his fifth Test century in a row at the ground. Nathan Smith took five wickets as Australia were all out for 363, 21 behind New Zealand's 384. New Zealand began their second innings before the close.",
+   "title": "New Zealand set injury-hit Australia 351 to win Adelaide Test",
+   "why": "New Zealand declared on 329 for eight in their second innings on day four of the second Test in Adelaide, setting Australia 351 to win. Australia, hit by injuries including to wicketkeeper Alex Carey, were nine without loss at the close.",
    "sources": [
     {
-     "name": "SuperSport (AFP)",
-     "url": "https://supersport.com/cricket/news/074895ac-20b2-4178-bdb4-c9ceeaf2f161/day3-australia-s-head-flays-new-zealand-to-score-fifth-adelaide-century"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-injury-hit-australia-9-0-chasing-351-to-beat-new-zealand-in-2nd-test"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882"
     },
     {
      "name": "RNZ",
      "url": "https://rnz.co.nz/news/sport/3273258/live-black-caps-v-australia-second-test-day-three"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"
     }
    ]
   },
