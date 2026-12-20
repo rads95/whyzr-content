@@ -11662,5 +11662,195 @@
         ]
       }
     ]
+  },
+  {
+    "id": "091",
+    "published": "2026-12-22",
+    "title": "Müller’s Canadian crown, a 20-year trade deal signed and the schoolchildren who sing Spain’s lottery",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Friday 18 December a team from Canada, the Vancouver Whitecaps, won the MLS Cup – the championship of North America’s top football league – with the former Germany and Bayern Munich star Thomas Müller in their side.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Major League Soccer (MLS) has teams from both the USA and Canada, and on Friday 18 December the Vancouver Whitecaps beat the New England Revolution 1-0 in the final at their home stadium, BC Place, in front of 54,620 fans. The only goal came in the 63rd minute from the Uruguayan defender Mathías Laborda, who was named the best player of the final. It is the Whitecaps’ first MLS Cup, a year after they lost the 2025 final to Lionel Messi’s Inter Miami. Thomas Müller, who spent most of his career at Bayern Munich and won the 2014 World Cup with Germany, joined Vancouver in 2025 and has now added a North American title to his long list of trophies.",
+        "sources": [
+          [
+            "Al Jazeera (AFP) · MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+            "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer"
+          ],
+          [
+            "Yahoo Sports (USA Today) · Vancouver Whitecaps beat New England Revolution to win first MLS Cup",
+            "https://sports.yahoo.com/soccer/articles/mls-cup-live-updates-vancouver-000106087.html"
+          ],
+          [
+            "Yahoo Sports (MLS) · CHAMPIONS: Vancouver Whitecaps bring home MLS Cup 2026 title",
+            "https://sports.yahoo.com/soccer/articles/champions-vancouver-whitecaps-bring-home-041800803.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Wednesday 16 December Google agreed to pay $1 billion to settle a US case about children’s privacy and the AI features in its search engine – the biggest penalty ever under America’s children’s privacy rules. Find the partners.",
+        "pairs": [
+          [
+            "The FTC",
+            "The Federal Trade Commission, the US government agency that protects consumers and brought the case"
+          ],
+          [
+            "Gemini",
+            "Google’s AI chatbot, which the FTC said was switched on by default for children without parents being clearly told"
+          ],
+          [
+            "AI Overviews",
+            "The AI-written summaries at the top of Google search results, which schools will now be able to switch off"
+          ],
+          [
+            "COPPA",
+            "The US children’s online privacy law, which protects children under 13 and which the FTC said Google broke"
+          ]
+        ],
+        "why": "The pairs are: the FTC – the US consumer agency that brought the case; Gemini – Google’s AI chatbot, switched on by default; AI Overviews – the AI summaries at the top of search results; COPPA – the law protecting the privacy of children under 13. The FTC said Google turned on Gemini and AI search features for children without clearly telling parents or getting their consent. Under the deal, schools will be able to choose a version of Google Search without AI Overviews and other AI tools, and Google must delete personal information it collected from children through Gemini unless parents agreed to it. Google did not admit breaking the law, but agreed to pay the $1 billion.",
+        "sources": [
+          [
+            "TheWrap · Google to pay $1 billion to settle FTC claims, give students AI-free search",
+            "https://www.thewrap.com/industry-news/public-policy-legal/google-to-pay-1-billion-ftc-settlement-schools-students-opt-out-ai-search/"
+          ],
+          [
+            "The 74 · Google to pay $1 billion, let parents and schools turn off AI in search",
+            "https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/"
+          ],
+          [
+            "GovTech (Bay Area News Group) · Google to pay record $1B settlement over AI in schools",
+            "https://www.govtech.com/education/k-12/google-to-pay-record-1b-settlement-over-ai-in-schools"
+          ],
+          [
+            "KATV · Google settles with FTC for $1B, allows parents, schools to opt out of AI mode for children",
+            "https://katv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A quarter of a percentage point – for the third time this year",
+          "Prices in the eurozone rising almost twice as fast as the 2% target",
+          "Christine Lagarde and a decision made on Thursday 17 December"
+        ],
+        "options": [
+          "The European Central Bank raised interest rates",
+          "The European Central Bank cut interest rates",
+          "Five more countries agreed to start using the euro",
+          "The EU agreed to print new euro banknotes"
+        ],
+        "correct": 0,
+        "why": "It was the European Central Bank (ECB) raising interest rates. The ECB, led by Christine Lagarde, sets interest rates for the countries that use the euro, and on Thursday 17 December it raised them by 0.25 percentage points – its third rise this year – taking its key deposit rate to 2.75%. An interest rate is the price of borrowing money: making loans dearer tends to cool spending, which helps slow down rising prices. Prices in the eurozone were 3.7% higher in November than a year earlier, far above the ECB’s 2% goal, mainly because energy has stayed expensive since March – which is why it raised rates rather than cutting them.",
+        "sources": [
+          [
+            "Euronews · ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+            "https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+          ],
+          [
+            "Khaleej Times (Reuters) · ECB raises interest rates again under ‘cloud of uncertainty’",
+            "https://www.khaleejtimes.com/business/ecb-raises-interest-rates-again-under-cloud-of-uncertainty"
+          ],
+          [
+            "Anadolu Agency · ECB raises interest rates by 25 basis points amid persistent energy shock",
+            "https://aa.com.tr/en/economy/ecb-raises-interest-rates-by-25-basis-points-amid-persistent-energy-shock/4162829"
+          ],
+          [
+            "Cyprus Mail · ECB lifts rates as persistent energy shock fuels inflation concerns",
+            "https://cyprus-mail.com/2026/12/17/ecb-lifts-rates-as-persistent-energy-shock-fuels-inflation-concerns"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Wednesday 16 December the European Union and India signed a free trade agreement in Brussels, creating a free trade zone of about two billion people. Put these moments in the deal’s long story in order, earliest first.",
+        "items": [
+          "The deal is signed in Brussels, with India’s prime minister Narendra Modi looking on",
+          "The EU and India first start talks on a free trade deal",
+          "The talks are relaunched after years on ice",
+          "The talks are frozen because the two sides cannot agree"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: talks begin (2007), talks are frozen (2013), talks are relaunched (June 2022), and the deal is signed (16 December 2026). A free trade agreement is a deal between countries to remove or cut taxes on goods they buy from each other, called tariffs. The talks stalled in 2013 because the two sides could not agree, restarted in 2022, and were finally completed in January 2026, when the deal was nicknamed “the mother of all deals”. Now that it is signed, it still has to be approved – including by the European Parliament – before it can take effect.",
+        "sources": [
+          [
+            "Onmanorama (Reuters) · India, EU sign landmark free trade agreement after nearly 20 years of talks",
+            "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+          ],
+          [
+            "FinanzNachrichten (dpa-AFX) · EU-India FTA to liberalize bilateral exports",
+            "https://www.finanznachrichten.de/nachrichten-2026-12/70412514-eu-india-fta-to-liberalize-bilateral-exports-020.htm"
+          ],
+          [
+            "Asia News Network (The Statesman) · India, EU sign ‘mother of all deals’ in Brussels",
+            "https://asianews.network/india-eu-sign-mother-of-all-deals-in-brussels-in-presence-of-pm-modi-top-eu-leaders/"
+          ],
+          [
+            "EU External Action Service · EU and India conclude landmark Free Trade Agreement",
+            "https://www.eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en"
+          ],
+          [
+            "Dawn (Reuters, 2022) · EU, India relaunch free trade talks",
+            "https://www.dawn.com/news/1695374"
+          ],
+          [
+            "The Tribune (2022) · India, EU re-launch FTA negotiations",
+            "https://www.tribuneindia.com/news/nation/india-eu-re-launch-fta-negotiations-405058"
+          ],
+          [
+            "Euronews · EU-India free trade deal explained (January 2026)",
+            "https://www.euronews.com/2026/01/27/euindia-free-trade-deal-explained-why-it-matters-for-growth-and-jobs"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Today, Tuesday 22 December, Spain holds its famous Christmas lottery draw, El Gordo, at the Teatro Real in Madrid. Who sings out the winning numbers?",
+        "options": [
+          "Children from San Ildefonso, a school in Madrid",
+          "Opera singers from the Teatro Real",
+          "The King of Spain",
+          "A computer voice, to make sure it is fair"
+        ],
+        "correct": 0,
+        "why": "It is schoolchildren from San Ildefonso, a school in Madrid. Pupils pick the numbered balls from two big spinning drums and sing out each number and its prize in a special chant, live on television. “El Gordo” means “the fat one” – the nickname of the top prize. The lottery dates back to 1812, when it was started to raise money during the Napoleonic Wars, and it hands out billions of euros, often shared by families, friends and workmates who buy tickets together.",
+        "sources": [
+          [
+            "Ara (English) · Christmas Lottery 2026: prizes, schedule and everything you need to know",
+            "https://en.ara.cat/society/christmas-lottery-2026-prizes-schedule-and-everything-you-need-to-know-about-the-big-draw_1_5933458.html"
+          ],
+          [
+            "NBC News · Spain’s ‘fat’ lottery delivers hefty prize in centuries-old Christmas tradition",
+            "https://www.nbcnews.com/news/world/el-gordo-spain-christmas-lottery-billions-rcna184974"
+          ],
+          [
+            "Yahoo News (dpa) · Spain’s ‘El Gordo’ lottery hands out record €2.77 billion windfall",
+            "https://www.yahoo.com/news/articles/spains-el-gordo-lottery-hands-155531370.html"
+          ],
+          [
+            "Asharq Al-Awsat (Reuters) · Spain’s Christmas Lottery spreads cash and seasonal joy to winners",
+            "https://english.aawsat.com/varieties/5094074-spains-christmas-lottery-spreads-cash-and-seasonal-joy-winners?page=6"
+          ]
+        ]
+      }
+    ]
   }
 ]
