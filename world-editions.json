@@ -11852,5 +11852,183 @@
         ]
       }
     ]
+  },
+  {
+    "id": "092",
+    "published": "2026-12-23",
+    "title": "Manchester United bottom at Christmas, Bhutan beats malaria and Wawrinka’s farewell with Federer",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "After losing 3-2 at Arsenal on Sunday 20 December, Manchester United – one of the most famous clubs in the world – will spend Christmas at the very bottom of England’s Premier League for the first time since 1936.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Manchester United lost 3-2 to the league leaders Arsenal at the Emirates Stadium in London on Sunday 20 December: Christos Tzolis, Piero Hincapié and Kai Havertz scored for Arsenal, and Bruno Fernandes scored both United goals. The defeat left United 20th – last of the 20 teams – with 11 points from 16 games, and their next match is not until 27 December, so they will be bottom on Christmas Day for the first time since 1936. It matters because the bottom three teams at the end of the season drop down to the second division; United, led by their new manager Mauricio Pochettino, have not been relegated since 1974.",
+        "sources": [
+          [
+            "AP (via KSAT) · Manchester United in last place in the Premier League after losing to league leader Arsenal",
+            "https://www.ksat.com/sports/2026/12/20/manchester-united-in-last-place-in-the-premier-league-after-losing-to-league-leader-arsenal/"
+          ],
+          [
+            "Sky Sports · Arsenal 3-2 Man Utd: Gunners leave Red Devils bottom of Premier League at Christmas",
+            "https://www.skysports.com/football/arsenal-vs-manchester-united/6245078974125928232"
+          ],
+          [
+            "Al Jazeera · Manchester United go bottom of Premier League table after defeat to Arsenal",
+            "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Saturday 19 December the Swiss tennis star Stan Wawrinka, who won three Grand Slam titles, said goodbye to tennis with a farewell night called “One Last Backhand”. Find the partners.",
+        "pairs": [
+          [
+            "Roger Federer",
+            "Wawrinka’s doubles partner on the night – the two Swiss won Olympic gold together in 2008"
+          ],
+          [
+            "Andy Murray and Gaël Monfils",
+            "The pair Wawrinka and his partner beat 6-3, 6-2 in the farewell doubles match"
+          ],
+          [
+            "Geneva",
+            "The Swiss city that hosted the farewell, in the arena where Switzerland played home matches on its way to winning the 2014 Davis Cup"
+          ],
+          [
+            "The one-handed backhand",
+            "Wawrinka’s most famous shot, which gave the night its name"
+          ]
+        ],
+        "why": "The pairs are: Roger Federer – his partner and fellow Olympic champion from 2008; Andy Murray and Gaël Monfils – the opponents they beat 6-3, 6-2; Geneva – the host city; the one-handed backhand – his trademark shot, hit with one hand instead of two. Wawrinka, now 41, played his last official match in Basel in October, and this exhibition (a match played for fun and for charity, not for ranking points) was his goodbye to fans. Earlier in the evening he also beat Monfils 6-4 in a one-set singles match. Wawrinka won three Grand Slam finals – the 2014 Australian Open, the 2015 French Open and the 2016 US Open – beating the world number one each time, in an era dominated by Federer, Rafael Nadal, Novak Djokovic and Murray.",
+        "sources": [
+          [
+            "NBC Sports (AP) · Federer reunites with retiring Wawrinka in doubles for career-capping exhibition night",
+            "https://www.nbcsports.com/tennis/news/federer-reunites-with-retiring-wawrinka-in-doubles-for-career-capping-exhibition-night"
+          ],
+          [
+            "Al Jazeera · Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+            "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer"
+          ],
+          [
+            "Yahoo Sports (Tennishead) · Roger Federer and Andy Murray pay tribute to Stan Wawrinka after farewell exhibition in Geneva",
+            "https://sports.yahoo.com/tennis/articles/roger-federer-andy-murray-pay-090000849.html"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A Himalayan kingdom of just under 800,000 people, between China and India",
+          "Not a single locally caught case since November 2021",
+          "A certificate from the World Health Organization, handed out on Wednesday 16 December"
+        ],
+        "options": [
+          "Bhutan was certified free of malaria",
+          "Nepal was certified free of malaria",
+          "Bhutan was certified free of polio",
+          "Bhutan joined the World Health Organization"
+        ],
+        "correct": 0,
+        "why": "It was Bhutan being certified free of malaria. Malaria is a disease spread by mosquito bites, and on Wednesday 16 December the World Health Organization (WHO) confirmed that Bhutan has stopped it spreading inside the country. To earn this certificate, a country must show that no one has caught malaria locally for at least three years in a row – Bhutan’s last local case was in November 2021, down from nearly 40,000 cases at its peak in 1994. Bhutan, which started fighting the disease in 1964, is now one of 48 countries (and one territory) certified malaria-free; visitors can still bring in cases from abroad, which is why it keeps watching closely.",
+        "sources": [
+          [
+            "WHO South-East Asia · Bhutan certified malaria-free by WHO",
+            "https://www.who.int/southeastasia/news/detail/16-12-2026-bhutan-certified-malaria-free-by-who"
+          ],
+          [
+            "The Daily Star (AFP) · Bhutan certified malaria-free: WHO",
+            "https://www.thedailystar.net/news/world/south-asia/news/bhutan-certified-malaria-free-who-4362886"
+          ],
+          [
+            "All India Radio News · WHO certifies Bhutan as malaria-free after six decades of sustained commitment",
+            "https://newsonair.gov.in/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-commitment/"
+          ],
+          [
+            "UK Travel Health Pro · Malaria-free certification: Bhutan",
+            "https://travelhealthpro.org.uk/news/malaria-free-certification-bhutan"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Monday 21 December the Philippines’ president, Ferdinand Marcos Jr, chose Senator Vicente “Tito” Sotto to be the country’s new vice president, after the Senate removed Sara Duterte from the job. Put these moments in order, earliest first.",
+        "items": [
+          "President Marcos names Sotto as his choice for vice president",
+          "Sotto, then famous as a TV comedian and noontime-show host, runs for the Senate for the first time",
+          "The Senate finds Sara Duterte guilty in her impeachment trial and removes her as vice president",
+          "Sotto runs for vice president in an election but loses to Sara Duterte"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: Sotto first runs for the Senate (1992), he loses the vice-presidential election to Sara Duterte (2022), the Senate removes Duterte (Thursday 17 December 2026), and Marcos names Sotto as her replacement (Monday 21 December 2026). An impeachment is a trial of a top official by lawmakers: 15 senators found Duterte guilty of having wealth she could not explain, more than the two-thirds needed, and she is now banned from public office for life; she accepts the verdict but calls it politically motivated. Sotto, 78, does not become vice president automatically – a majority of both houses of Congress, voting separately, must first confirm him, and he would then serve until June 2028.",
+        "sources": [
+          [
+            "Free Malaysia Today (Reuters) · Philippines’ Marcos nominates veteran senator Sotto for vice president",
+            "https://www.freemalaysiatoday.com/category/world/2026/12/21/philippines-marcos-nominates-veteran-senator-sotto-for-vice-president"
+          ],
+          [
+            "Daily Tribune · Marcos picks Sotto to succeed Sara Duterte",
+            "https://tribune.net.ph/2026/12/21/marcos-picks-sotto-to-succeed-sara-duterte"
+          ],
+          [
+            "Khaleej Times (AFP, Reuters) · Philippine Senate convicts Sara Duterte, removes her as Vice-President",
+            "https://www.khaleejtimes.com/world/asia/philippine-senate-votes-to-oust-vice-president-sara-duterte-2"
+          ],
+          [
+            "Philippine Daily Inquirer · Sara Duterte found guilty by the Senate impeachment court",
+            "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+          ],
+          [
+            "GMA News · Sara Duterte found guilty, 15 votes oust VP",
+            "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Friday 18 December the Bank of Japan, the country’s central bank, raised its main interest rate from 1.25% to 1.5%. When were Japan’s interest rates last this high?",
+        "options": [
+          "In the mid-1990s – about 31 years ago",
+          "In 2019, just before the pandemic",
+          "Last year",
+          "Never – this is the highest ever"
+        ],
+        "correct": 0,
+        "why": "It was the mid-1990s. The new rate of 1.5% is Japan’s highest since 1995, 31 years ago, because for most of the time since then the Bank of Japan has kept borrowing costs very low to encourage spending in an economy where prices hardly rose. Now prices are rising faster than the bank’s 2% goal – “core” prices (leaving out fresh food) were 2.6% higher in November than a year earlier – pushed up by expensive energy and a weak yen (about 161 yen to the US dollar), which makes imported goods dearer. An interest rate is the price of borrowing money, and raising it tends to cool spending and slow rising prices; this was Japan’s third rise this year, and the board voted 7 to 2 for it.",
+        "sources": [
+          [
+            "Al Jazeera · Japan hikes interest rates to highest level since 1995",
+            "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+          ],
+          [
+            "Hürriyet Daily News · Bank of Japan hikes key interest rate to 31-year high",
+            "https://www.hurriyetdailynews.com/bank-of-japan-hikes-key-interest-rate-to-31-year-high-230707"
+          ],
+          [
+            "Stock Analysis · Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up",
+            "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+          ],
+          [
+            "Trading Economics · Japan raises policy rate to highest since 1995",
+            "https://tradingeconomics.com/japan/interest-rate/news/511284"
+          ]
+        ]
+      }
+    ]
   }
 ]
