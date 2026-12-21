@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2330,6 +2330,28 @@
         {
           "name": "NBC Los Angeles",
           "url": "https://www.nbclosangeles.com/news/california-news/tijuana-celebrates-century-caesar-salad/3453351/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "category": "Everyday",
+      "emoji": "🎄",
+      "title": "The X in Xmas",
+      "text": "Writing Xmas doesn’t cross Christ out of Christmas. The X is the Greek letter chi, the first letter of Christos, meaning Christ. Scribes were shortening his name this way about a thousand years ago, and \"X’temmas\" turns up in English as early as 1551.",
+      "sources": [
+        {
+          "name": "History.com",
+          "url": "https://www.history.com/articles/xmas-origin-christmas-nickname"
+        },
+        {
+          "name": "Cambridge Dictionary blog (About Words)",
+          "url": "https://dictionaryblog.cambridge.org/2011/12/19/merry-xmas"
+        },
+        {
+          "name": "Dictionary.com",
+          "url": "https://www.dictionary.com/e/xmas-christogram/"
         }
       ]
     }
