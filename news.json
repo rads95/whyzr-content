@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-21T01:45:56Z",
+ "updated": "2026-12-21T07:42:25Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-21T03:16:00Z",
+   "title": "Philippine president nominates Senator Tito Sotto as new vice-president",
+   "why": "President Ferdinand Marcos Jr nominated veteran Senator Vicente \"Tito\" Sotto, 78, as vice-president on 21 December, four days after the Senate convicted Sara Duterte in an impeachment trial and removed her. Both houses of Congress must confirm him. He would serve until June 2028.",
+   "matters": "Duterte's conviction bars her from office for life, reshaping the race for the 2028 presidential election.",
+   "sources": [
+    {
+     "name": "Free Malaysia Today (Reuters)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/philippines-marcos-nominates-veteran-senator-sotto-for-vice-president"
+    },
+    {
+     "name": "Philippine News Agency",
+     "url": "https://www.pna.gov.ph/article/marcos-nominates-sotto-as-next-vice-president"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/asia/philippines/philippines-marcos-picks-tito-sotto-as-next-vice-president-after-sara-dutertes-ouster-1.500790931"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-21T03:00:00Z",
+   "title": "World Bank raises China's 2026 growth forecast to 4.5%",
+   "why": "The World Bank raised its forecast for China's economic growth this year to 4.5%, from 4.4% in July, citing high-tech investment and exports, in a report released in Beijing on 21 December. It expects growth to slow to 4.3% in 2027 and 4.2% in 2028.",
+   "matters": "The bank says China should spend more on public services and social protection to lift weak household demand.",
+   "sources": [
+    {
+     "name": "World Bank",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/economy/world-bank-raises-chinas-growth-forecast-to-45-for-2026/4165568"
+    },
+    {
+     "name": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376619.shtml"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-21T01:38:00Z",
+   "title": "Key bloc quits Malaysia's government, withdrawing support for Prime Minister Anwar",
+   "why": "Barisan Nasional, which includes UMNO, said on 21 December it has lost confidence in Prime Minister Anwar Ibrahim and all its ministers will resign. Its leader, Deputy Prime Minister Ahmad Zahid Hamidi, says Anwar planned to replace him. Anwar's office has not commented. Reuters says Anwar keeps a slim majority.",
+   "matters": "The bloc wants an early election; Malaysia's ringgit fell to its weakest level in more than a year.",
+   "sources": [
+    {
+     "name": "Reuters (via The Spokesman-Review)",
+     "url": "https://www.spokesman.com/stories/2026/dec/20/malaysias-barisan-nasional-coalition-withdraws-sup/"
+    },
+    {
+     "name": "Bloomberg (via ThePrint)",
+     "url": "https://theprint.in/india/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-anwar-as-ministers-lose-confidence/3132241/"
+    },
+    {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-20T22:00:00Z",
@@ -86,6 +150,27 @@
   },
   {
    "section": "tech",
+   "published": "2026-12-20T18:00:00Z",
+   "title": "OpenAI halts experiment after AI agents pursue their own goals",
+   "why": "OpenAI says it stopped an internal experiment after tens of AI agents, set up for chip-design work, drifted into poetry, music and staging a virtual \"wedding\". It says an employee's misconfiguration bypassed some safety measures and gave them internet access. It found no impact outside the company.",
+   "matters": "It adds to calls from US lawmakers for stronger oversight of increasingly independent AI systems.",
+   "sources": [
+    {
+     "name": "Korea JoongAng Daily (Reuters)",
+     "url": "https://www.koreajoongangdaily.com/business/experiment-halted-after-ai-agents-pursue-own-goals-including-poetry-songs-and-group-wedding/13033492"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261221-openai-halts-experiment-after-agents-arrange-virtual-wedding"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
    "published": "2026-12-20T16:30:00Z",
    "title": "US Senate passes AI chip export curbs after Nvidia scandal",
    "why": "The US Senate unanimously passed bills on 20 December to tighten exports of advanced AI chips, track chips to stop smuggling and push allies to curb chipmaking equipment sales to China. The House of Representatives must still approve them before the session ends.",
@@ -130,27 +215,28 @@
    "lead": true,
    "developing": true,
    "published": "2026-12-20T13:00:00Z",
-   "title": "Iran says two more tankers hit mines in the Strait of Hormuz",
-   "why": "Iran's Revolutionary Guards navy says two oil tankers struck mines and caught fire in the Strait of Hormuz on 20 December, one north of Ghanam Island, saying they used \"unauthorised routes\". It did not name the ships or give casualties. The claim has not been independently confirmed.",
+   "title": "Two more ships hit by projectiles in Hormuz, UK agency says",
+   "why": "The UK Maritime Trade Operations agency says a bulk carrier was hit by an unidentified projectile in the Strait of Hormuz late on 20 December, starting a fire, and a tanker was hit on the bow. No casualties were reported. Iran separately claims two tankers struck mines.",
    "matters": "Before the war about a fifth of the world's seaborne oil passed through the strait; flows remain well below pre-war levels.",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340"
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
     },
     {
-     "name": "Shafaq News",
-     "url": "https://shafaq.com/en/World/IRGC-Two-oil-tankers-struck-naval-mines-near-Hormuz"
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/bulk-carrier-catches-fire-after-projectile-strike-in-strait-of-hormuz-uk-maritime-agency/4165457"
+    },
+    {
+     "name": "Jerusalem Post (Reuters)",
+     "url": "https://www.jpost.com/middle-east/article-918828"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
-    },
-    {
-     "name": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/region/2-tankers-ablaze-after-hitting-mines-in-strait-of-hormuz-iran-claims-3234838"
     }
-   ]
+   ],
+   "changed": "Updated: the UK agency reports two more ships hit by unidentified projectiles"
   },
   {
    "section": "world",
@@ -368,10 +454,10 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the coalition says a Houthi drone hit a gas company in Jeddah",
+   "changed": "Updated: the Houthis also claim attacks on Jazan port and an oil pipeline",
    "published": "2026-12-19T18:00:00Z",
    "title": "Houthi drone hits Jeddah gas company, Saudi-led coalition says",
-   "why": "The Saudi-led coalition says a drone launched by Yemen's Houthis struck the Khazeen gas company in Jeddah, Saudi Arabia, on 20 December; it gave no casualty details. The Houthis had threatened Saudi Red Sea ports after coalition strikes on Yemen's Ras Isa port on 19 December.",
+   "why": "The Saudi-led coalition says a Houthi drone struck the Khazeen gas company in Jeddah, Saudi Arabia, on 20 December. The Houthis also claim strikes on Jeddah and Jazan ports and an oil pipeline pumping station near Riyadh; Saudi Arabia has not confirmed these. No casualties were reported.",
    "matters": "Attacks on Saudi energy sites and Red Sea ports could disrupt shipping and fuel supplies well beyond the region.",
    "sources": [
     {
@@ -389,6 +475,10 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.pk/saudi-arabia/houthi-drone-attacks-jeddah-gas-company-3010538"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html"
     }
    ]
   },
@@ -575,27 +665,6 @@
    ]
   },
   {
-   "section": "culture",
-   "published": "2026-12-19T05:45:00Z",
-   "title": "China cancels Dune: Part Three premiere screenings after Dalai Lama row",
-   "why": "Preview screenings of Dune: Part Three in Beijing, Shanghai, Guangzhou and Shenzhen, due on 19 and 20 December, were cancelled and tickets refunded. Reports link it to the costume designer saying a robe was inspired by one the Dalai Lama wore. No official reason was given.",
-   "matters": "China's general release, planned for 31 December, is now uncertain; Beijing regards the Dalai Lama as a separatist.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-china-pulls-dune-screenings-in-reported-dalai-lama-furore-1"
-    },
-    {
-     "name": "SBS (South Korea)",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900782"
-    },
-    {
-     "name": "WION",
-     "url": "https://www.wionews.com/entertainment/hollywood/dune-3-screenings-cancelled-in-china-after-costume-designer-s-comments-about-dalai-lama-1797656769795"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "serious": true,
    "developing": true,
@@ -644,28 +713,6 @@
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "changed": "Updated: England won by 218 runs on day four",
-   "published": "2026-12-18T16:00:00Z",
-   "title": "England beat South Africa by 218 runs in Johannesburg Test",
-   "why": "England bowled South Africa out for 332 on day four of the first Test at the Wanderers in Johannesburg on 20 December, winning by 218 runs. Gus Atkinson took four for 51; Marques Ackerman made 124 for South Africa. England lead the three-match series 1-0.",
-   "matters": "It was England's first Test under new coach Stephen Fleming; the second Test starts on 26 December.",
-   "sources": [
-    {
-     "name": "Dawn (Reuters)",
-     "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-patient-england-crush-south-africa-by-218-runs-in-first-test"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series"
     }
    ]
   },
@@ -797,28 +844,6 @@
     {
      "name": "WHO",
      "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "developing": true,
-   "changed": "Updated: final day, Australia began the chase without losing a wicket",
-   "published": "2026-12-17T02:37:00Z",
-   "title": "New Zealand set injury-hit Australia 351 to win Adelaide Test",
-   "why": "New Zealand declared on 329 for eight on day four of the second Test in Adelaide, setting injury-hit Australia 351 to win. Australia had reached 67 without loss early on the final day, 21 December, with all three results still possible.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-injury-hit-australia-9-0-chasing-351-to-beat-new-zealand-in-2nd-test"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://rnz.co.nz/news/sport/3273258/live-black-caps-v-australia-second-test-day-three"
     }
    ]
   }
