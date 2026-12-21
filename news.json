@@ -1,25 +1,224 @@
 {
- "updated": "2026-12-20T13:42:04Z",
+ "updated": "2026-12-21T01:45:56Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-20T22:00:00Z",
+   "title": "Beau Greaves comes from two sets down to reach darts last 32",
+   "why": "England's Beau Greaves beat Germany's Gabriel Clemens 3-2 at the PDC World Darts Championship in London on 20 December, winning nine legs in a row after trailing by two sets. She faces Jack Drayton in the third round.",
+   "matters": "She equals Fallon Sherrock's 2020 run, the best result by a woman at the championship.",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924"
+    },
+    {
+     "name": "VAVEL",
+     "url": "https://www.vavel.com/en/more-sport/2026/12/20/1284641-beau-greaves-vs-gabriel-clemens-live-set-by-set-score-180s-and-world-darts-championship-updates.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-20T18:31:00Z",
+   "title": "Manchester United bottom of the Premier League after 3-2 defeat at Arsenal",
+   "why": "Arsenal beat Manchester United 3-2 in London on 20 December to go six points clear at the top of England's Premier League. United are bottom with 11 points from 16 games, their fifth defeat in six league matches under Mauricio Pochettino.",
+   "matters": "ABC reports it is the first time since 1936 that United have been bottom of England's top flight at Christmas.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-man-utd-slump-to-bottom-of-premier-league-after-defeat-at-arsenal"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-20T18:30:00Z",
+   "title": "France beat Germany 28-18 to win women's European handball title",
+   "why": "France beat Germany 28-18 in the final of the women's European Handball Championship in Katowice, Poland, on 20 December, after leading 14-6 at half-time. It is France's second European title, after 2018. Sarah Bouktit was their top scorer with six goals.",
+   "matters": "The win also secures France a place at the 2028 Los Angeles Olympics, the French federation says.",
+   "sources": [
+    {
+     "name": "EHF",
+     "url": "https://ehfeuro.eurohandball.com/news/en/glauser-helps-france-return-to-the-european-throne-after-eight-years/"
+    },
+    {
+     "name": "French Handball Federation",
+     "url": "https://www.equipe-france.fr/handball/feminin/championnat-d-europe-2026-les-bleues-surclassent-lallemagne-et-decrochent-leur-deuxieme-titre-europeen"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/direct-euro-de-handball-les-bleues-bientot-sur-le-toit-de-l-europe-suivez-la-finale-france-allemagne-avec-nous_8336649.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-20T18:00:00Z",
+   "title": "Cyber attack on state telecom firm disrupts Libyan government websites",
+   "why": "A cyber attack on 19 December hit servers of the state-owned Libya Telecommunications and Technology Company, partly cutting access to several government websites, Libyan authorities said on 20 December. The attackers and the full extent of the disruption are not yet known; services are being restored.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/cyberattack-disrupts-libyan-state-websites-3010569"
+    },
+    {
+     "name": "StratNews Global",
+     "url": "https://stratnewsglobal.com/technology/libya-cyberattack-government-websites-telecom-servers/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-20T16:30:00Z",
+   "title": "US Senate passes AI chip export curbs after Nvidia scandal",
+   "why": "The US Senate unanimously passed bills on 20 December to tighten exports of advanced AI chips, track chips to stop smuggling and push allies to curb chipmaking equipment sales to China. The House of Representatives must still approve them before the session ends.",
+   "matters": "The rules could hit firms such as Nvidia and the Dutch chip-tool maker ASML, and may anger China.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+     "name": "Reuters (via AOL)",
+     "url": "https://www.aol.com/articles/us-senate-passes-export-control-195511000.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-20T16:00:00Z",
+   "title": "French skier Azzolin gives up first World Cup podium over missed gate",
+   "why": "France's Antoine Azzolin, 23, asked to be removed from second place in the 13 December slalom at Val d'Isère after video showed he straddled a gate. Skiing's governing body, FIS, confirmed he should have been disqualified and praised his sportsmanship. He also cited online abuse.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-azzolin-surrenders-slalom-podium-after-videos-show-he-missed-gate"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722"
+    },
+    {
+     "name": "Eurosport",
+     "url": "https://www.eurosport.fr/ski-alpin/val-d-isere/2026/antoine-azzolin-renonce-a-son-podium-a-val-disere_sto23366498/story.shtml"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "published": "2026-12-20T13:00:00Z",
+   "title": "Iran says two more tankers hit mines in the Strait of Hormuz",
+   "why": "Iran's Revolutionary Guards navy says two oil tankers struck mines and caught fire in the Strait of Hormuz on 20 December, one north of Ghanam Island, saying they used \"unauthorised routes\". It did not name the ships or give casualties. The claim has not been independently confirmed.",
+   "matters": "Before the war about a fifth of the world's seaborne oil passed through the strait; flows remain well below pre-war levels.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340"
+    },
+    {
+     "name": "Shafaq News",
+     "url": "https://shafaq.com/en/World/IRGC-Two-oil-tankers-struck-naval-mines-near-Hormuz"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/2-tankers-ablaze-after-hitting-mines-in-strait-of-hormuz-iran-claims-3234838"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-20T12:47:00Z",
+   "title": "Over 120 migrants found on uninhabited Thai island, trafficking probe opened",
+   "why": "Thai border police found 42 migrants on Koh Kam, off Krabi in southern Thailand, on 19 December and 80 more on 20 December, from Bangladesh and Myanmar, including Rohingya. It followed the discovery of an abandoned camp where police say people were held for ransom.",
+   "matters": "Thailand is a major transit route for Rohingya fleeing Myanmar and Bangladesh, often smuggled towards Malaysia.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-over-120-migrants-from-myanmar-bangladesh-found-on-thai-island"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
+    },
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869828"
+    }
+   ]
+  },
   {
    "section": "world",
    "developing": true,
    "published": "2026-12-20T09:30:00Z",
-   "title": "Tens of thousands join Hezbollah rally against Lebanon's government in Beirut",
-   "why": "Hezbollah supporters rallied near government headquarters in central Beirut on 20 December, after nearly three weeks of protests and road blockades. Security sources gave estimates from about 75,000 to 200,000. Leader Naim Qassem said the movement had \"no limits\" until its goals were met.",
-   "matters": "Prime Minister Nawaf Salam says the government will not drop its plan to disarm Hezbollah.",
+   "title": "Gunfire after Hezbollah's biggest Beirut rally kills at least one",
+   "why": "Shots were fired near a Sunni-majority area of Beirut, Lebanon, on 20 December as Hezbollah supporters left their largest anti-government rally yet. Al Jazeera reports one dead and 23 injured; security sources told Reuters and The National two people died. The army says it arrested the gunman.",
+   "matters": "Prime Minister Nawaf Salam ordered a swift investigation as the power struggle with Hezbollah deepens.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    },
+    {
+     "name": "ABC Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
     },
     {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-hezbollah-gathers-for-show-of-force-in-major-beirut-rally"
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+    }
+   ],
+   "serious": true,
+   "changed": "Updated: gunfire after the rally killed at least one person; the army arrested a gunman"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-20T07:00:00Z",
+   "title": "Car blast near Tehran kills two in suspected assassination, Iranian media say",
+   "why": "A vehicle exploded in Safadasht, about 65km west of Iran's capital, Tehran, on 20 December, killing a technical expert at a private company and his driver, Tasnim and Fars agencies say. They call it an assassination; officials have not confirmed this, and the judiciary is investigating.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
     }
    ]
   },
@@ -71,27 +270,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-20T02:00:00Z",
-   "title": "NBA strips Milwaukee Bucks of two draft picks over secret contract deal",
-   "why": "The NBA fined the Milwaukee Bucks $15 million, removed their 2031 and 2032 first-round draft picks and suspended general manager Jon Horst. The league found the team secretly promised guard Gary Trent Jr. a bigger future contract if he first signed cheaply.",
-   "matters": "It is the second NBA punishment for getting around the salary cap in three months, after the LA Clippers case.",
-   "sources": [
-    {
-     "name": "NBA",
-     "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-nba-punishes-bucks-trent-for-salary-cap-evasion-scheme"
-    },
-    {
-     "name": "Front Office Sports",
-     "url": "https://frontofficesports.com/article/nba-fines-bucks-15m-two-draft-picks-for-cap-circumvention-with-gary-trent-jr/"
-    }
-   ]
-  },
-  {
    "section": "tech",
    "published": "2026-12-20T01:44:00Z",
    "title": "Australia's Home Affairs department takes services offline after cyber attack",
@@ -130,47 +308,6 @@
     {
      "name": "The Nation Thailand",
      "url": "https://www.nationthailand.com/news/general/40074704"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-19T22:10:00Z",
-   "title": "Ten-man Barcelona beat Real Sociedad 3-0 to go 11 points clear",
-   "why": "Raphinha scored twice in the first five minutes at Camp Nou in Barcelona on Saturday, and João Cancelo added a third after Gerard Martín was sent off. It was Barcelona's 12th straight win in all competitions. Second-placed Real Madrid play on Sunday.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-raphinha-double-helps-10-man-liga-leaders-barca-beat-real-sociedad-1"
-    },
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-barcelona-vs-real-sociedad-laliga-2026-12-19"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-19T21:00:00Z",
-   "title": "Brazil's Gabriel Medina and Australia's Molly Picklum win world surfing titles",
-   "why": "At the season-ending Pipe Masters in Hawaii on Saturday, Medina, 32, clinched his fourth world title by beating Australia's Ethan Ewing, after missing 2025 through injury. Picklum, 24, beat five-time champion Carissa Moore to keep the women's title.",
-   "matters": "Medina equals Mark Richards on four world titles; only the American Kelly Slater, with 11, has won more.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-brazil-s-medina-wins-fourth-world-surfing-title"
-    },
-    {
-     "name": "World Surf League",
-     "url": "https://www.worldsurfleague.com/posts/564542/picklum-medina-claim-26-world-titles-lexus-pipe-masters-805-post-show-finals-day"
-    },
-    {
-     "name": "The Guardian (via AOL)",
-     "url": "https://www.aol.co.uk/articles/molly-picklum-wins-back-back-004113000.html"
     }
    ]
   },
@@ -259,10 +396,14 @@
    "section": "world",
    "serious": true,
    "published": "2026-12-19T18:00:00Z",
-   "title": "Drone strike on football pitch in Sudan's Nyala kills civilians, reports say",
-   "why": "A drone struck a football pitch in a displacement area of Nyala, in Sudan's South Darfur state, on 19 December. The rights group Emergency Lawyers says 13 civilians died and blames the army; a witness and a medic told AFP nine were killed. The army has not commented.",
+   "title": "Drone strikes on Sudan's Nyala reportedly kill dozens, UN says",
+   "why": "The UN says drone strikes on Nyala, in Sudan's South Darfur state, on 19 December reportedly killed dozens and injured hundreds, including at a displacement camp. The rights group Emergency Lawyers blames the army for a football pitch strike it says killed 13. The army has not commented.",
    "matters": "Aid workers estimate Sudan's war between the army and the RSF, which began in April 2023, has killed over 200,000.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
@@ -275,7 +416,9 @@
      "name": "The New Arab",
      "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"
     }
-   ]
+   ],
+   "developing": true,
+   "changed": "Updated: the UN says drone strikes on Nyala reportedly killed dozens"
   },
   {
    "section": "world",
@@ -325,56 +468,23 @@
   },
   {
    "section": "culture",
-   "changed": "Updated: record Friday takings for Avengers: Doomsday",
+   "changed": "Updated: Doomsday set a North American opening weekend record",
    "published": "2026-12-19T17:00:00Z",
-   "title": "Avengers: Doomsday sets Friday box office record as Dune opens strongly",
-   "why": "Avengers: Doomsday took $105 million in the US and Canada on Friday, 18 December, the first film to pass $100 million on an opening Friday, plus $75 million from Thursday previews. Dune: Part Three made about $40 million including previews, TheWrap reports.",
-   "matters": "Industry estimates put Doomsday's weekend near $377 million, which would beat the North American opening record; final figures come on Sunday.",
+   "title": "Avengers: Doomsday sets North American opening weekend record",
+   "why": "Avengers: Doomsday took an estimated $365 million in the US and Canada over its opening weekend, the biggest ever, and about $975 million worldwide, second only to Avengers: Endgame. Dune: Part Three opened with $78 million.",
+   "matters": "Together the two films made the biggest combined weekend in box office history, studio estimates say.",
    "sources": [
     {
-     "name": "TheWrap",
-     "url": "https://thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday"
-    },
-    {
-     "name": "Screen Rant",
-     "url": "https://screenrant.com/avengers-doomsday-box-office-domestic-opening-friday-record/"
-    },
-    {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261218-dunesday-fans-throng-theaters-for-biggest-movie-day-of-the-year"
+     "url": "https://www.france24.com/en/live-news/20261220-avengers-doomsday-scores-a-record-opening-weekend-at-n-american-box-office"
     },
     {
-     "name": "Reuters (via Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261219/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle"
+     "name": "Disney",
+     "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-19T16:15:00Z",
-   "title": "Gill and Kohli centuries give India one-day series win over Sri Lanka",
-   "why": "Chasing 312 in Ahmedabad, India, on Saturday, India won the third one-day international by nine wickets. Captain Shubman Gill (172 not out) and Virat Kohli (107 not out) shared an unbroken stand of 273. India took the series 2-1 after losing the opener.",
-   "matters": "The ICC says it is India's highest partnership in a successful one-day run chase; Kohli now has 57 one-day centuries.",
-   "sources": [
-    {
-     "name": "ICC",
-     "url": "https://www.icc-cricket.com/news/gill-kohli-smash-records-to-secure-a-series-win-for-india"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-gill-kohli-tons-fire-india-to-odi-series-win-over-sri-lanka-1"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket"
-    },
-    {
-     "name": "Yahoo Sports (Willow)",
-     "url": "https://sports.yahoo.com/general/articles/shubman-gill-virat-kohlis-273-214400325.html"
+     "name": "Yahoo Entertainment",
+     "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-shatters-us-box-office-records-winning-dunesday-rivalry-211627178.html"
     }
    ]
   },
@@ -422,6 +532,28 @@
    ]
   },
   {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-19T12:00:00Z",
+   "title": "WHO reports Nipah virus outbreak in India's Telangana, risk low",
+   "why": "The World Health Organization says seven people have tested positive for Nipah virus in Telangana state, India, five of whom died, in the state's first recorded cases. It suspects locally made palm wine. About 579 contacts are being followed, and the WHO rates the risk as low.",
+   "matters": "Nipah has no licensed vaccine or specific treatment; local officials say recent tests have come back negative.",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+    },
+    {
+     "name": "The Federal",
+     "url": "https://thefederal.com/category/states/south/telangana/who-flags-possible-palm-wine-link-to-telangana-nipah-outbreak-says-risk-low-266783"
+    },
+    {
+     "name": "Siasat Daily",
+     "url": "https://www.siasat.com/no-fresh-nipah-cases-in-telangana-who-issues-statement-3604454/"
+    }
+   ]
+  },
+  {
    "section": "money",
    "published": "2026-12-19T08:10:00Z",
    "title": "Bouygues, Free and Orange sign binding €20bn deal to buy SFR",
@@ -464,48 +596,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-19T03:30:00Z",
-   "title": "Vancouver Whitecaps beat New England to win their first MLS Cup",
-   "why": "Uruguayan defender Mathías Laborda scored in the second half as the Vancouver Whitecaps beat the New England Revolution 1-0 at BC Place in Vancouver on 18 December. It is only the second MLS title for a Canadian club, after Toronto in 2017.",
-   "matters": "New England have now lost all six of their MLS Cup finals.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-vancouver-whitecaps-beat-new-england-1-0-to-win-first-mls-cup"
-    },
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/Sports/wireStory/laborda-scores-whitecaps-defeat-revolution-1-0-mls-139055842"
-    },
-    {
-     "name": "TSN",
-     "url": "https://www.tsn.ca/soccer/mls/article/laborda-lifts-whitecaps-past-revolution-for-first-mls-cup-title-in-club-history/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-19T00:31:00Z",
-   "title": "US moves to deport Somali refugees who lack permanent residence",
-   "why": "US Secretary of State Marco Rubio decided on 18 December that Somali refugees without green cards are a potential security threat, letting immigration authorities start removal proceedings. The State Department says about 4,400 of the 150,000 Somalis admitted as refugees since 1991 lack permanent residence.",
-   "matters": "The State Department gave no evidence that the individuals affected had committed fraud or terrorism.",
-   "sources": [
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
-    },
-    {
-     "name": "CBS News Minnesota",
-     "url": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "serious": true,
    "developing": true,
@@ -526,198 +616,6 @@
     {
      "name": "Infobae",
      "url": "https://infobae.com/america/agencias/2026/12/20/aumentan-a-19-los-muertos-por-las-fuertes-lluvias-en-el-centro-de-la-costa-de-ecuador"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-18T22:35:00Z",
-   "title": "Kmart says customer data exposed in breach at review firm Yotpo",
-   "why": "Kmart told customers in Australia and New Zealand on 19 December that an unauthorised party accessed names, email addresses, order numbers and purchases held by Yotpo, a reviews and loyalty platform used by more than 35,000 brands. Kmart says no passwords, addresses or payment details were taken.",
-   "matters": "Retailers including David Jones and Barnes & Noble were also hit; customers should watch for phishing emails that quote real orders.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
-    },
-    {
-     "name": "SBS (AAP)",
-     "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
-    },
-    {
-     "name": "Calcalist",
-     "url": "https://www.calcalistech.com/ctechnews/article/esivr5cyu"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-18T22:33:00Z",
-   "title": "Trump says US troops may leave South Korea without a trade deal",
-   "why": "Meeting South Korea's President Lee Jae Myung at Mar-a-Lago in Florida on 18 December, Donald Trump said US troops could be withdrawn unless Seoul reduces what he called a $90bn trade deficit. Lee said South Korea would raise defence spending towards 3.5% of GDP.",
-   "matters": "About 28,500 US troops are based in South Korea. Trump also said he would meet Kim Jong Un next year.",
-   "sources": [
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
-    },
-    {
-     "name": "Korea Herald",
-     "url": "https://koreaherald.com/article/10974787"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/lee-makes-selfdefense-pitch-as-trump-ties-usfk-to-trade/13031357"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-18T22:30:00Z",
-   "title": "US soldier convicted of fraud over bets on Maduro's capture",
-   "why": "A federal jury in New York convicted US Army soldier Gannon Van Dyke of wire fraud on 18 December over Polymarket bets on the US raid that captured Venezuela's Nicolás Maduro. Prosecutors say he made over $400,000. He was cleared of four other charges.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-18T22:00:00Z",
-   "title": "US judge rules Guantanamo cannot be used to hold immigrants",
-   "why": "Federal judge Sparkle Sooknanan in Washington ruled on 18 December that US law does not let the Department of Homeland Security detain immigrants awaiting deportation at the Guantanamo Bay base in Cuba. A DHS lawyer accused her of judicial activism; it is unclear whether the government will appeal.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
-    },
-    {
-     "name": "WRAL (AP)",
-     "url": "https://www.wral.com/news/ap/3b26a-federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/fa6f16a6ae86"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-18T21:32:00Z",
-   "title": "Luigi Mangione jailed for over 35 years in federal stalking case",
-   "why": "A federal judge in New York, Margaret Garnett, on Friday, 18 December, sentenced Luigi Mangione to 35 years and five months in prison. He had pleaded guilty in August to two stalking charges over the December 2024 killing of UnitedHealthcare chief executive Brian Thompson in Manhattan.",
-   "matters": "He still faces a separate New York state murder trial, scheduled for February; he has pleaded not guilty.",
-   "sources": [
-    {
-     "name": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-18T19:20:00Z",
-   "title": "French parliament passes 2027 budget as government survives final no-confidence votes",
-   "why": "France's parliament finished adopting the 2027 budget on Friday 18 December after Prime Minister Sébastien Lecornu's minority government survived four last no-confidence motions. The far-right National Rally did not back them. The government pushed the budget through without a full vote, using a constitutional clause seven times in two weeks.",
-   "matters": "Gives France a budget before spring's presidential election; the government aims to cut the deficit to 5% of GDP in 2027.",
-   "sources": [
-    {
-     "name": "Reuters (via WIFC)",
-     "url": "https://wifc.com/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes/"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html"
-    },
-    {
-     "name": "ICI (Radio France)",
-     "url": "https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-18T18:45:00Z",
-   "title": "Canadian actress Geneviève Bujold dies in Los Angeles aged 84",
-   "why": "Montreal-born Bujold died on Friday, 18 December, her family said, without giving a cause. She won a Golden Globe and an Oscar nomination for playing Anne Boleyn in 'Anne of the Thousand Days' (1969), and starred in 'Coma' and 'Dead Ringers'.",
-   "sources": [
-    {
-     "name": "AP (via KCRA)",
-     "url": "https://www.kcra.com/article/genevieve-bujold-dies-at-84/74748673"
-    },
-    {
-     "name": "Radio Canada International",
-     "url": "https://ici.radio-canada.ca/rci/en/news/2308449/acclaimed-montreal-born-actress-genevieve-bujold-dies-at-84"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/culture-lifestyle/culture/genevieve-bujold-dead/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-18T18:40:00Z",
-   "title": "Chilean court jails seven over deadly 2024 Valparaíso region fires",
-   "why": "A court in Valparaíso, Chile, on Friday, 18 December, sentenced seven firefighters and forestry workers to between 20 and 38 years for starting the February 2024 fires near Viña del Mar that killed 138 people. Two other defendants were acquitted.",
-   "matters": "Prosecutors say the group set fires to earn overtime pay; they had sought life sentences, which the court rejected.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
-    },
-    {
-     "name": "El Desconcierto",
-     "url": "https://eldesconcierto.cl/actualidad/no-hubo-cadena-perpetua-calificada-justicia-dicta-condena-culpables-del-mega-incendio-vina-del-mar-n5465063"
-    },
-    {
-     "name": "24 Horas (TVN)",
-     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/tribunal-de-valparaiso-dicta-condenas-de-hasta-38-anos-por-megaincendio"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-18T18:00:00Z",
-   "title": "US adds 47 entities to trade blacklist, including Megaspeed's Indonesian unit",
-   "why": "The US Commerce Department added 47 entities across 12 countries and territories to its Entity List on 18 December, mostly over the risk of advanced AI chips being diverted. They include an Indonesian unit of Singapore-based Megaspeed. Listed firms need a US licence, which will normally be refused.",
-   "matters": "Shows Washington tightening controls meant to stop advanced AI chips reaching unauthorised users, after senators criticised slow enforcement.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
     }
    ]
   },
@@ -750,158 +648,24 @@
    ]
   },
   {
-   "section": "tech",
-   "published": "2026-12-18T17:42:00Z",
-   "title": "Hackers steal customer data from Spain's state rail operator Renfe",
-   "why": "Renfe, Spain's state rail company, says intruders took registered website users' email addresses, phone numbers, loyalty card numbers and protected passwords. The attack is believed to have begun on 11 December and was detected on 14 December. Renfe says bank card and ID numbers were not affected.",
-   "matters": "Renfe advises customers to change their passwords and watch for fake messages pretending to be from the company.",
-   "sources": [
-    {
-     "name": "COPE",
-     "url": "https://www.cope.es/actualidad/espana/noticias/renfe-denuncia-ciberataque-robo-datos-clientes-comprometidos-telefonos-moviles-correos-electronicos-numeros-tarjetas-fidelizacion-20261218_3497110.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-spain-s-rail-operator-hit-by-cyberattack"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data"
-    },
-    {
-     "name": "El Español",
-     "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261218/renfe-alerta-nuevo-ciberataque-ocurrio-viernes-robaron-datos-clientes-correos-telefonos/1003744500633_0.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-18T17:40:00Z",
-   "title": "UN Security Council sets 2027 timetable for peacekeepers to leave Lebanon",
-   "why": "The UN Security Council voted 13–0 on 18 December, with Russia and China abstaining, to wind down the UNIFIL force in southern Lebanon. Its mandate ends on 31 December; about 7,500 peacekeepers must leave during 2027, doing only limited tasks such as demining.",
-   "matters": "Lebanon's prime minister says the plan helps avoid a security vacuum along the border with Israel.",
-   "sources": [
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
-    },
-    {
-     "name": "WAFA (Anadolu)",
-     "url": "https://english.wafa.ps/Pages/Details/177938"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-18T17:00:00Z",
-   "title": "Microsoft speeds up encryption overhaul, warning AI could weaken today's codes",
-   "why": "Microsoft says it will move its critical products to 'post-quantum' encryption by the end of 2027, two years earlier than planned. Azure technology chief Mark Russinovich said AI tools can now find new attacks on the maths behind current encryption, though he says it has not been broken.",
-   "matters": "Encryption protects banking, messaging and online shopping; Microsoft urges organisations to check whether older systems can be upgraded.",
-   "sources": [
-    {
-     "name": "Microsoft",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
-    },
-    {
-     "name": "CyberScoop",
-     "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-18T16:07:00Z",
-   "title": "James Bond game 007 First Light to get a sequel",
-   "why": "Danish studio IO Interactive and Amazon MGM Studios said on 18 December that a sequel to 007 First Light is in early development. The Bond game, released in May, has sold more than five million copies; no title or release date has been given.",
-   "sources": [
-    {
-     "name": "Game Informer",
-     "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
-    },
-    {
-     "name": "TechRadar",
-     "url": "https://www.techradar.com/gaming/james-bond-will-return-io-interactive-announces-007-first-light-sequel-as-its-ready-to-take-bonds-adventure-in-gaming-even-further"
-    },
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
-    }
-   ]
-  },
-  {
    "section": "sport",
-   "developing": true,
-   "changed": "Updated: day three, England declared and set South Africa 551 to win",
+   "changed": "Updated: England won by 218 runs on day four",
    "published": "2026-12-18T16:00:00Z",
-   "title": "Root century leaves South Africa chasing 551 against England",
-   "why": "Joe Root made 148 not out, his 42nd Test century, as England declared on 328 for eight at tea on day three of the first Test in Johannesburg on 19 December. South Africa, bowled out for 150 in their first innings, need 551 to win.",
-   "matters": "No team has ever scored that many to win a Test in the fourth innings.",
+   "title": "England beat South Africa by 218 runs in Johannesburg Test",
+   "why": "England bowled South Africa out for 332 on day four of the first Test at the Wanderers in Johannesburg on 20 December, winning by 218 runs. Gus Atkinson took four for 51; Marques Ackerman made 124 for South Africa. England lead the three-match series 1-0.",
+   "matters": "It was England's first Test under new coach Stephen Fleming; the second Test starts on 26 December.",
    "sources": [
     {
+     "name": "Dawn (Reuters)",
+     "url": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test"
+    },
+    {
      "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-root-hits-century-as-south-africa-are-set-551-to-win"
+     "url": "https://www.france24.com/en/live-news/20261220-patient-england-crush-south-africa-by-218-runs-in-first-test"
     },
     {
      "name": "Sky Sports",
-     "url": "https://skysports.com/cricket/live-blog/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg"
-    },
-    {
-     "name": "News24",
-     "url": "https://www.news24.com/sport/cricket/proteas/live-first-test-day-one-proteas-v-england-20261217/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-18T15:59:00Z",
-   "title": "Cuba says its economy will shrink about 12% this year",
-   "why": "Cuba's economy minister, Joaquín Alonso Vázquez, told the National Assembly in Havana on Friday, 18 December, that GDP will fall about 12% in 2026. He blamed mainly US sanctions and fuel restrictions, along with structural problems at home.",
-   "matters": "That would be a steeper fall than in 2020, during the Covid pandemic, when Cuba's economy shrank 10.9%.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261218-cuba-s-gdp-to-fall-12-in-2026-under-us-pressure-economy-minister"
-    },
-    {
-     "name": "14ymedio",
-     "url": "https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/cuba/2026/12/19/crisis-en-cuba-la-dictadura-confirmo-que-economia-se-contraera-un-12-mas-que-durante-la-pandemia-del-covid-19/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-18T15:01:00Z",
-   "title": "Germany buys half of Franco-German tank maker KNDS",
-   "why": "Germany signed a deal on 18 December to buy a 50% stake in KNDS, maker of the Leopard 2 and Leclerc tanks, from its German family owners. The French state holds the other half. The price was not disclosed; reports put it at about €6.6 billion.",
-   "matters": "Gives Berlin and Paris equal control of a major European arms maker; ministries say it strengthens European defence.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261218-berlin-acquires-half-of-franco-german-defence-group-knds"
-    },
-    {
-     "name": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/panzerbauer-eigentuemer-verkaufen-50-prozent-von-knds-an-den-bund/100279042.html"
-    },
-    {
-     "name": "Berliner Zeitung",
-     "url": "https://berliner-zeitung.de/article/bund-steigt-mit-50-prozent-bei-knds-ein-10717439"
+     "url": "https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series"
     }
    ]
   },
@@ -960,27 +724,27 @@
   {
    "section": "world",
    "developing": true,
-   "changed": "Updated: a new attack overnight into 20 December halted trains, Russian officials say",
+   "changed": "Updated: Ukraine confirmed the strikes; Russian attacks killed four in Zaporizhzhia, Zelensky says",
    "published": "2026-12-18T06:30:00Z",
-   "title": "Ukraine attacks Crimean Bridge again, halting trains, Russian officials say",
-   "why": "Crimea's Russian-installed leader, Sergei Aksyonov, says Ukraine fired more than 200 drones and missiles at the Crimean Bridge overnight into 20 December, the second attack in three days. Rail traffic was suspended while the bridge is inspected. Ukraine has not commented.",
-   "matters": "The bridge is Russia's main link to occupied Crimea; holiday ceasefires are planned from 24 December.",
+   "title": "Ukraine strikes Crimean Bridge again as Russian attacks hit Zaporizhzhia",
+   "why": "Ukraine's General Staff says more than 20 strikes on the Crimean Bridge's railway on 20 December halted traffic; Russian officials say over 200 drones and missiles were fired. President Volodymyr Zelensky says Russian strikes on Zaporizhzhia killed four people and injured 65 in 24 hours.",
+   "matters": "Three-day holiday ceasefires agreed after US-mediated talks are due to start on 24 December.",
    "sources": [
-    {
-     "name": "TASS",
-     "url": "https://tass.com/emergencies/2238431"
-    },
-    {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/world/5354777-ukraine-stages-new-attack-crimea-bridge-says-russia"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/93474"
-    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2"
+    },
+    {
+     "name": "TASS",
+     "url": "https://tass.com/emergencies/2238431"
     }
    ]
   },
@@ -988,27 +752,23 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: army divers joined the search; reported tolls differ",
+   "changed": "Updated: officials put the toll at 50 and told families to prepare for the worst",
    "published": "2026-12-18T06:25:00Z",
-   "title": "Army divers join search after deadly Indian coal mine explosion",
-   "why": "Army divers joined the search on 20 December at the Chinakuri colliery near Asansol, in India's West Bengal state, after a 13 December explosion. AFP says officials have confirmed at least 42 deaths; the chairman of Eastern Coalfields told Reuters on 19 December the toll was 50.",
+   "title": "Indian coal mine blast toll rises to 50 as search nears end",
+   "why": "Officials say 50 people are now known to have died after the 13 December explosion at the Chinakuri colliery near Asansol, in India's West Bengal state. Army divers have joined the final search, and officials told families of missing miners to prepare for the worst.",
    "matters": "Reuters reports it would be India's deadliest coal mine accident since 1995 if no one else is found alive.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-army-divers-join-india-coal-mine-rescue-operations-42-dead"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
     },
     {
      "name": "Reuters (via Yahoo News)",
      "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2052109/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261220-army-divers-join-india-coal-mine-rescue-operations-42-dead"
     }
    ]
   },
@@ -1043,134 +803,22 @@
   {
    "section": "sport",
    "developing": true,
-   "changed": "Updated: day four, New Zealand declared and Australia need 351",
+   "changed": "Updated: final day, Australia began the chase without losing a wicket",
    "published": "2026-12-17T02:37:00Z",
    "title": "New Zealand set injury-hit Australia 351 to win Adelaide Test",
-   "why": "New Zealand declared on 329 for eight in their second innings on day four of the second Test in Adelaide, setting Australia 351 to win. Australia, hit by injuries including to wicketkeeper Alex Carey, were nine without loss at the close.",
+   "why": "New Zealand declared on 329 for eight on day four of the second Test in Adelaide, setting injury-hit Australia 351 to win. Australia had reached 67 without loss early on the final day, 21 December, with all three results still possible.",
    "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261220-injury-hit-australia-9-0-chasing-351-to-beat-new-zealand-in-2nd-test"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882"
-    },
-    {
      "name": "RNZ",
      "url": "https://rnz.co.nz/news/sport/3273258/live-black-caps-v-australia-second-test-day-three"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the death toll rose to at least 21, with about 13 missing",
-   "published": "2026-12-16T23:30:00Z",
-   "title": "Landslide kills at least 21 people in Peru's Andes",
-   "why": "A landslide buried homes in the Quinta Boliviana area of Ascensión district, in Peru's Huancavelica region, on the evening of 16 December. Peru's deputy defence minister says at least 21 people died and about 13 are missing. The government has declared a 60-day emergency.",
-   "matters": "Around 190 people have lost their homes, regional emergency officials say, and search teams are still digging.",
-   "sources": [
-    {
-     "name": "RPP",
-     "url": "https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381"
-    },
-    {
-     "name": "Andina",
-     "url": "https://andina.pe/agencia/noticia-tragedia-huancavelica-deslizamiento-deja-21-muertos-distrito-ascension-1104231.aspx"
-    },
-    {
-     "name": "La República",
-     "url": "https://larepublica.pe/sociedad/2026/12/18/huancavelica-gobierno-declara-en-emergencia-ascension-tras-deslizamiento-que-deja-19-muertos-1573128"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: the Council agrees to appoint a caretaker; diplomats name Catherine Pollard",
-   "published": "2026-12-16T18:30:00Z",
-   "title": "UN set for caretaker chief as Council fails to pick leader",
-   "why": "After 11 failed straw polls, Security Council members resolved on 18 December to appoint an interim caretaker when António Guterres leaves on 31 December, Panama's UN ambassador said. Diplomats told AP the proposed choice is Catherine Pollard of Guyana, a senior UN official; members meet again on Monday.",
-   "matters": "It would be the first time since 1961 that the Council has failed to choose a secretary-general.",
-   "sources": [
-    {
-     "name": "Reuters (via Arab News)",
-     "url": "https://arabnews.com/world/un-heading-for-caretaker-chief-after-no-deal-on-secretary-general-panama-says-3017033"
-    },
-    {
-     "name": "AP (via The New Arab)",
-     "url": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "lead": true,
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Rubio says the US is no closer to ending the war",
-   "published": "2026-12-16T17:26:00Z",
-   "title": "Iran says tankers burn near Hormuz; US sees no end to war",
-   "why": "Iran's Revolutionary Guards say four tankers caught fire near the Strait of Hormuz on 19 December, blaming mines. An AFP analysis says damage in earlier attacks points to drones and missiles. US Secretary of State Marco Rubio says Washington is no closer to ending the war.",
-   "matters": "About a fifth of the world's oil passed through Hormuz before the war, so attacks there push up fuel prices.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-ships-in-hormuz-hit-by-strikes-not-mines-sources-afp-analysis"
-    },
-    {
-     "name": "Irish Times",
-     "url": "https://irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
-    },
-    {
-     "name": "Iran International",
-     "url": "https://www.iranintl.com/en/liveblog/202612126297"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Syria and Nepal call for an independent UN-led inquiry",
-   "published": "2026-12-16T15:00:00Z",
-   "title": "Nepal seeks accountability after Israeli shell kills four UN peacekeepers in Syria",
-   "why": "An Israeli artillery shell hit a UN observer force position in the buffer zone near the Israeli-occupied Golan Heights on 16 December, killing four Nepali peacekeepers and injuring 11, Nepal's army says. Israel says the strike was inadvertent. Syria and Nepal are now seeking an independent UN-led investigation.",
-   "matters": "Nepal's foreign minister has travelled to Israel to press for answers; Israel says it has paused artillery fire pending its inquiry.",
-   "sources": [
-    {
-     "name": "Reuters (via Devdiscourse)",
-     "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
-    },
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-17-nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria/"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261217-un-chief-strongly-condemns-killing-of-peacekeepers-in-syria"
-    },
-    {
-     "name": "Kathmandu Post",
-     "url": "https://kathmandupost.com/national/2026/12/18/foreign-minister-to-visit-israel-on-friday-to-assess-deadly-strike-on-nepali-peacekeepers"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
     }
    ]
   }
