@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-21T07:42:25Z",
+ "updated": "2026-12-21T13:42:57Z",
  "items": [
+  {
+   "section": "culture",
+   "published": "2026-12-21T10:00:00Z",
+   "title": "Egyptian singer Mohamed Mounir, known as 'The King', dies aged 72",
+   "why": "Egypt's culture ministry announced on 21 December that Mohamed Mounir has died. Born near Aswan in 1954, he blended Nubian music with pop, jazz and reggae across more than 20 albums. His songs became anthems during Egypt's 2011 revolution.",
+   "matters": "He was one of the Arab world's best-loved voices and a leading champion of Nubian culture and language.",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72"
+    },
+    {
+     "name": "Arab News (AP)",
+     "url": "https://www.arabnews.com/lifestyle/renowned-egyptian-singer-mohamed-mounir-dies-at-72-3017267"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/egypts-legendary-singer-mohamed-mounir-dies-aged-72-1.500791289"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-21T09:45:00Z",
+   "title": "Lebanon arrests former army chief over 2020 Beirut port explosion",
+   "why": "Judge Tarek Bitar ordered the arrest of former army commander General Jean Kahwaji and other former senior officers on 21 December. A judicial source told AFP four were detained; other reports put the number higher. The August 2020 blast killed more than 220 people.",
+   "matters": "No one has yet been convicted over the explosion, and the inquiry was frozen for years by political and legal challenges.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-21T09:40:00Z",
+   "title": "French foreign minister briefly enters Gaza with aid trucks",
+   "why": "France's Foreign Minister Jean-Noël Barrot crossed into Gaza at Kerem Shalom on 21 December with seven trucks of tents, staying a few minutes, French officials say. He is described as the first foreign minister to enter since the war began. He urged Israel to lift its blockade.",
+   "matters": "France says 90 tonnes more aid will follow, a test of whether Israel's new government will ease access to Gaza.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-21T07:55:00Z",
+   "title": "Poland charges four over alleged sabotage plots for Russia",
+   "why": "Poland's internal security agency says four Polish citizens, detained on 19 November, face espionage charges. Two are accused of a July arson attack on a centre for Ukrainian refugees in Riga, Latvia; two allegedly planned to burn a warehouse in Gdańsk. Investigators say Russian military intelligence directed them.",
+   "matters": "European governments say Russia is behind a growing wave of sabotage aimed at countries that support Ukraine.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
+    },
+    {
+     "name": "TVP World",
+     "url": "https://tvpworld.com/97149836/4-arrested-as-poland-foils-russia-backed-sabotage-plot-targeting-ukraine-aid-warehouse"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-21T07:30:00Z",
+   "title": "New Zealand beat Australia by 77 runs in Adelaide Test",
+   "why": "New Zealand won the second Test against Australia at Adelaide Oval by 77 runs on 21 December, bowling Australia out for 273 in the final session. Matthew Fisher took four wickets. New Zealand lead the four-match series 1-0.",
+   "matters": "It is New Zealand's first Test win on Australian soil in 15 years.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"
+    },
+    {
+     "name": "Kuwait Times (AFP)",
+     "url": "https://kuwaittimes.com/article/55921/sports/cricket/new-zealand-beat-australia-by-77-runs-to-win-thrilling-second-test/"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-21T03:16:00Z",
@@ -47,23 +152,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-21T01:38:00Z",
-   "title": "Key bloc quits Malaysia's government, withdrawing support for Prime Minister Anwar",
-   "why": "Barisan Nasional, which includes UMNO, said on 21 December it has lost confidence in Prime Minister Anwar Ibrahim and all its ministers will resign. Its leader, Deputy Prime Minister Ahmad Zahid Hamidi, says Anwar planned to replace him. Anwar's office has not commented. Reuters says Anwar keeps a slim majority.",
-   "matters": "The bloc wants an early election; Malaysia's ringgit fell to its weakest level in more than a year.",
+   "title": "Malaysia's Anwar says he keeps majority after key bloc quits government",
+   "why": "Barisan Nasional, which includes UMNO, withdrew support for Prime Minister Anwar Ibrahim on 21 December. In a televised speech, Anwar said he still commands a comfortable majority. ABC Australia says he would hold about 126 of 222 seats. The king accepted Ahmad Zahid Hamidi's resignation as deputy prime minister.",
+   "matters": "An election is due by February 2028, but talk of an early vote is growing; the ringgit fell to a one-year low.",
    "sources": [
     {
-     "name": "Reuters (via The Spokesman-Review)",
-     "url": "https://www.spokesman.com/stories/2026/dec/20/malaysias-barisan-nasional-coalition-withdraws-sup/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
     },
     {
-     "name": "Bloomberg (via ThePrint)",
-     "url": "https://theprint.in/india/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-anwar-as-ministers-lose-confidence/3132241/"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"
     },
     {
      "name": "Malay Mail",
      "url": "https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946"
+    },
+    {
+     "name": "Reuters (via The Spokesman-Review)",
+     "url": "https://www.spokesman.com/stories/2026/dec/20/malaysias-barisan-nasional-coalition-withdraws-sup/"
     }
-   ]
+   ],
+   "changed": "Updated: Anwar says he still has a comfortable majority; Zahid has resigned as deputy prime minister"
   },
   {
    "section": "sport",
@@ -211,12 +321,34 @@
    ]
   },
   {
+   "section": "health",
+   "serious": true,
+   "published": "2026-12-20T16:00:00Z",
+   "title": "China reports first MERS cases since 2015, including one death",
+   "why": "China has told the World Health Organization of three confirmed MERS infections in Urumqi, in the Xinjiang region; one patient, a woman in her seventies, died. None had travelled or touched camels, and no link between them is known. No onward spread has been found among 367 contacts.",
+   "matters": "The WHO rates the global risk from MERS as moderate and advises against travel or trade restrictions on China.",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+    },
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/china-tells-who-of-first-mers-cases-since-2015-including-death-3017226"
+    }
+   ]
+  },
+  {
    "section": "world",
    "lead": true,
    "developing": true,
    "published": "2026-12-20T13:00:00Z",
    "title": "Two more ships hit by projectiles in Hormuz, UK agency says",
-   "why": "The UK Maritime Trade Operations agency says a bulk carrier was hit by an unidentified projectile in the Strait of Hormuz late on 20 December, starting a fire, and a tanker was hit on the bow. No casualties were reported. Iran separately claims two tankers struck mines.",
+   "why": "The UK Maritime Trade Operations agency says a bulk carrier and a tanker were hit by unidentified projectiles in the Strait of Hormuz on 20 December, causing fires. No casualties were reported. The US military says its blockade of Iranian ports has turned back 174 ships.",
    "matters": "Before the war about a fifth of the world's seaborne oil passed through the strait; flows remain well below pre-war levels.",
    "sources": [
     {
@@ -233,10 +365,10 @@
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
     }
    ],
-   "changed": "Updated: the UK agency reports two more ships hit by unidentified projectiles"
+   "changed": "Updated: the US says its blockade has turned back 174 ships; Iran's foreign minister says Iranians 'will not kneel'"
   },
   {
    "section": "world",
@@ -583,22 +715,24 @@
    "serious": true,
    "published": "2026-12-19T15:20:00Z",
    "title": "Deadly clashes in Bangladesh as Hasina supporters block highways",
-   "why": "Security forces clashed on Saturday, 19 December, with supporters of ousted prime minister Sheikh Hasina's banned Awami League in Gopalganj and Madaripur districts, central Bangladesh. AP reports at least seven dead and 61 injured; a police officer told AFP eight had died.",
-   "matters": "Hasina, sentenced to death in absentia, says she will return from India by 31 December; thousands of security personnel have been deployed.",
+   "why": "Security forces clashed on 19 December with supporters of ousted prime minister Sheikh Hasina's banned Awami League in Gopalganj and Madaripur, central Bangladesh. Police and hospital officials say at least nine people died and nearly 100 were hurt. Hasina says at least 12 were killed.",
+   "matters": "Hasina, sentenced to death in absentia, says she will return from India by 31 December; army officers have been given extra powers.",
    "sources": [
+    {
+     "name": "France 24 (AP)",
+     "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9"
+    },
+    {
+     "name": "The Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2646650/bangladesh-tightens-security-ahead-of-hasinas-possible-return"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-    },
-    {
-     "name": "The Wire (AP)",
-     "url": "https://m.thewire.in/article/south-asia/scores-hurt-seven-killed-bangladesh-security-forces-hasina-supporters"
     }
-   ]
+   ],
+   "developing": true,
+   "changed": "Updated: officials now say at least nine died; the government has tightened security and border controls"
   },
   {
    "section": "world",
@@ -618,49 +752,6 @@
     {
      "name": "NBC News (AP)",
      "url": "https://www.nbcnews.com/world/france/france-deploys-70000-police-imposes-restrictions-ahead-cost-living-pro-rcna615465"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-19T12:00:00Z",
-   "title": "WHO reports Nipah virus outbreak in India's Telangana, risk low",
-   "why": "The World Health Organization says seven people have tested positive for Nipah virus in Telangana state, India, five of whom died, in the state's first recorded cases. It suspects locally made palm wine. About 579 contacts are being followed, and the WHO rates the risk as low.",
-   "matters": "Nipah has no licensed vaccine or specific treatment; local officials say recent tests have come back negative.",
-   "sources": [
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
-    },
-    {
-     "name": "The Federal",
-     "url": "https://thefederal.com/category/states/south/telangana/who-flags-possible-palm-wine-link-to-telangana-nipah-outbreak-says-risk-low-266783"
-    },
-    {
-     "name": "Siasat Daily",
-     "url": "https://www.siasat.com/no-fresh-nipah-cases-in-telangana-who-issues-statement-3604454/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-19T08:10:00Z",
-   "title": "Bouygues, Free and Orange sign binding €20bn deal to buy SFR",
-   "why": "France's Bouygues Telecom, Free (Iliad) and Orange signed a binding agreement on 19 December to buy rival operator SFR from Altice France for €20.35 billion, splitting its customers between them. A union deal guarantees jobs for SFR's 8,000 affected staff for up to 24 months.",
-   "matters": "If France's competition authority approves, the country would go from four mobile network operators to three, with completion expected by end-2027.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261219-french-mobile-operators-sign-binding-deal-for-24-bn-takeover-of-sfr"
-    },
-    {
-     "name": "La Libre (Belga)",
-     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/nouvelle-etape-dans-la-vente-de-sfr-toujours-soumise-a-autorisation-K4SZ5I7BF5GH3AN2X7O7QLOLEI/"
-    },
-    {
-     "name": "Clubic",
-     "url": "https://www.clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
     }
    ]
   },
@@ -816,34 +907,6 @@
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261220-army-divers-join-india-coal-mine-rescue-operations-42-dead"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Tedros reached Bunia on 19 December and called for a pause in fighting",
-   "published": "2026-12-17T12:00:00Z",
-   "title": "WHO chief Tedros urges truce in eastern DR Congo to fight Ebola",
-   "why": "World Health Organization chief Tedros Adhanom Ghebreyesus arrived in Bunia, in DR Congo's Ituri province, on 19 December and called for a pause in fighting and safe corridors for health workers. The WHO reports 13,346 confirmed cases and 6,678 deaths as of 14 December.",
-   "matters": "WHO says more than 130 attacks on health facilities since May are hampering efforts to stop the outbreak.",
-   "sources": [
-    {
-     "name": "Global News (AP)",
-     "url": "https://globalnews.ca/news/12199526/who-congo-ebola-response/"
-    },
-    {
-     "name": "EFE (via Unitel)",
-     "url": "https://unitel.bo/noticias/agencias/tedros-llega-al-este-de-la-rdc-con-su-peticion-de-corredores-humanitarios-ante-el-ebola-FA25618863"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
-    },
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
     }
    ]
   }
