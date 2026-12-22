@@ -12030,5 +12030,171 @@
         ]
       }
     ]
+  },
+  {
+    "id": "093",
+    "published": "2026-12-24",
+    "title": "Sigourney Weaver goes British, a giant booster caught by its tower and New Zealand’s 15-year wait ends",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Sigourney Weaver, the American star of the Alien films, said on BBC radio on Sunday 20 December that she is becoming a British citizen – thanks to her English-born mother.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Weaver, 77, told the BBC Radio 4 show Desert Island Discs – where famous guests choose the music they would take to a desert island – “Next week I go to the ceremony that makes me a British citizen.” She explained that she already has British citizenship, but it only feels complete once you have been through the official ceremony. Her mother, the actress Elizabeth Inglis, grew up in Essex in England, moved to the USA and became an American citizen in 1943; Weaver said she regrets never exploring England with her mother, who died in 2007.",
+        "sources": [
+          [
+            "Euronews · Sigourney Weaver set to become British citizen before Christmas",
+            "https://www.euronews.com/2026/12/21/sigourney-weaver-set-to-become-british-citizen-before-christmas"
+          ],
+          [
+            "People (via Yahoo) · Sigourney Weaver reveals she will officially become a British citizen next week",
+            "https://www.yahoo.com/entertainment/celebrity/royals/articles/sigourney-weaver-reveals-she-officially-161052324.html"
+          ],
+          [
+            "The Independent (via Yahoo) · Alien star Sigourney Weaver reveals surprise move to become British citizen before Christmas",
+            "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alien-star-sigourney-weaver-reveals-101209308.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Monday 21 December New Zealand’s cricket team beat Australia by 77 runs in a Test match – their first Test win in Australia for 15 years. Find the partners.",
+        "pairs": [
+          [
+            "Adelaide",
+            "The Australian city where the match was played"
+          ],
+          [
+            "2011",
+            "The last time New Zealand had won a Test match in Australia"
+          ],
+          [
+            "Tom Latham",
+            "New Zealand’s captain"
+          ],
+          [
+            "Rachin Ravindra",
+            "The New Zealand player who took the last Australian wicket to win the match"
+          ]
+        ],
+        "why": "The pairs are: Adelaide – the host city; 2011 – New Zealand’s previous Test win in Australia; Tom Latham – the captain; Rachin Ravindra – the man who took the final wicket. A Test is the longest form of cricket, played over up to five days. On the last day, in heat close to 40°C, Australia needed 351 runs to win but were all out for 273 – helped by a brilliant run-out by Glenn Phillips and four wickets for the fast bowler Matthew Fisher. The win puts New Zealand 1-0 ahead in the four-match series, with the next Test starting in Melbourne on Boxing Day, 26 December.",
+        "sources": [
+          [
+            "Al Jazeera (AFP) · New Zealand end 15-year wait for Test win over Australia in dramatic style",
+            "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket"
+          ],
+          [
+            "ICC · Latham lauds team effort behind historic Australia win",
+            "https://www.icc-cricket.com/tournaments/world-test-championship/news/latham-lauds-team-effort-behind-historic-australia-win"
+          ],
+          [
+            "CricTracker · Latham savours New Zealand’s drought-breaking win in Adelaide",
+            "https://www.crictracker.com/cricket-news/its-obviously-really-special-latham-savours-new-zealands-drought-breaking-win-in-adelaide/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A brown robe worn by Timothée Chalamet’s character, Paul Atreides",
+          "A costume designer who said it was inspired by a design worn by the Dalai Lama",
+          "A Beijing premiere planned for 21–22 December, suddenly called off"
+        ],
+        "options": [
+          "China called off the premiere of Dune: Part Three",
+          "Timothée Chalamet quit Dune: Part Three",
+          "The Dalai Lama appeared in Dune: Part Three",
+          "Dune: Part Three won a film prize in Beijing"
+        ],
+        "correct": 0,
+        "why": "It was China calling off the premiere of Dune: Part Three. On Saturday 19 December the film’s official account on Weibo, a Chinese social-media site, said the premiere and events planned for 21–22 December were cancelled, giving only “changes in event arrangements” as the reason, and cinemas in Beijing and Shenzhen cancelled early screenings. Reports linked this to the Oscar-winning costume designer Jacqueline West, who told W magazine that a robe Chalamet wears was inspired by a design the Dalai Lama wore. The Dalai Lama is Tibet’s exiled Buddhist spiritual leader and a Nobel Peace Prize winner, whom China’s government regards as a separatist; tickets were still on sale for the film’s China release on 31 December.",
+        "sources": [
+          [
+            "Al Jazeera (AFP, Reuters) · China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+            "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy"
+          ],
+          [
+            "Variety · ‘Dune: Part Three’ China premiere with Denis Villeneuve cancelled",
+            "https://au.variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-43837/"
+          ],
+          [
+            "Euronews · Chinese premiere of ‘Dune: Part Three’ cancelled after costume designer credits Dalai Lama",
+            "https://www.euronews.com/2026/12/21/chinese-premiere-of-dune-part-three-cancelled-after-costume-designer-credits-dalai-lama"
+          ],
+          [
+            "Khaleej Times (AFP) · China pulls ‘Dune’ screenings in reported Dalai Lama furore",
+            "https://www.khaleejtimes.com/entertainment/china-pulls-dune-screenings-in-reported-dalai-lama-furore-3"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Monday 21 December SpaceX flew its giant Starship rocket for the 16th time from Texas – and caught the huge booster with the launch tower’s metal arms. Put these moments in order, earliest first.",
+        "items": [
+          "The tower’s arms catch the booster as it comes back down",
+          "On the previous flight, in November, the tower catches the Starship spaceship for the first time – but the booster is lost",
+          "The spaceship releases 24 Starlink internet satellites in orbit",
+          "A leak in the ground fuel-loading system stops a launch attempt on Sunday 20 December"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: the spaceship is caught on Flight 15 (November), Sunday’s launch is stopped by a leak (20 December), the booster is caught (Monday 21 December, about six and a half minutes after liftoff) and the spaceship releases its 24 Starlink satellites (about 35 minutes after liftoff). Starship has two parts: a giant first stage called Super Heavy, which pushes the rocket off the ground and then flies back, and the Starship spaceship on top, which carries on into space. Catching them with the tower means they can be reused, which should make spaceflight cheaper; this was SpaceX’s first booster catch since March 2025, and the first for the newest version of the booster. SpaceX then planned to try to catch the spaceship too, on Tuesday 22 December – if both halves came home, it would be the first time a whole rocket that reached orbit had been recovered.",
+        "sources": [
+          [
+            "Euronews · SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
+            "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery"
+          ],
+          [
+            "Spaceflight Now · SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
+            "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+          ],
+          [
+            "SpaceQ · SpaceX catches its first V3 booster on Starship Flight 16",
+            "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Wednesday 16 December a huge study in the medical journal The Lancet Public Health looked at how what adults eat affects their health in 204 countries. Which eating habit did it find costs the world the most years of healthy life?",
+        "options": [
+          "Eating too little fruit",
+          "Eating too much red meat",
+          "Drinking too many sugary drinks",
+          "Eating too little fish"
+        ],
+        "correct": 0,
+        "why": "It was eating too little fruit. The study, part of the Global Burden of Disease project led from the University of Washington in the USA, compared 15 parts of the diet and found that in 2023 too little fruit cost the most years of healthy life worldwide, ahead of too much salt (second) and too few whole grains such as oats, brown rice and wholemeal bread (third). Fewer than 1 in 100 adults in the world ate the roughly 345 grams of fruit a day linked to the lowest risk of disease. Poor diet is a big cause of heart disease and diabetes, so the researchers say healthy food needs to become cheaper and easier to get.",
+        "sources": [
+          [
+            "Euronews · Too much salt and too little fruit: Poor diets pose an increased health risk worldwide",
+            "https://www.euronews.com/2026/12/17/too-much-salt-and-too-little-fruit-poor-diets-pose-an-increased-health-risk-worldwide"
+          ],
+          [
+            "Medical Xpress · Not enough fruit, too much salt driving diet-related deaths",
+            "https://medicalxpress.com/news/2026-12-fruit-salt-diet-deaths.html"
+          ],
+          [
+            "Science Media Centre Spain · Poor nutrition was linked to almost 15 per cent of deaths worldwide in 2023",
+            "https://sciencemediacentre.es/en/poor-nutrition-was-linked-almost-15-cent-deaths-worldwide-2023"
+          ]
+        ]
+      }
+    ]
   }
 ]
