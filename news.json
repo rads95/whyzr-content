@@ -1,13 +1,38 @@
 {
- "updated": "2026-12-22T07:41:16Z",
+ "updated": "2026-12-22T13:42:13Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-22T03:00:00Z",
+   "title": "Australia blames offshore criminals, not states, for wave of cyberattacks",
+   "why": "Australian Signals Directorate chief Abigail Bradshaw said on 22 December that well-resourced criminals based abroad, not foreign governments, are behind recent attacks. Woolworths, the biggest supermarket chain, has empty shelves and its online shopping is down until the new year. The banks were not hacked, she said.",
+   "matters": "Prime Minister Anthony Albanese urged people not to stockpile and said AI is making attacks more sophisticated.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/business/2026/1222/1603753-australia-hacks-carried-out-by-opportunistic-criminals/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks"
+    }
+   ]
+  },
   {
    "section": "climate",
    "developing": true,
    "published": "2026-12-22T00:06:00Z",
    "title": "Christmas-week storm brings snow chaos to Seattle and threatens US travel",
-   "why": "Heavy snow hit the US Pacific north-west on 20–21 December, cutting power to hundreds of thousands and cancelling hundreds of Seattle flights, AP reports. Forecasters say the storm will cross the country before Christmas, with snow, possible tornadoes in the South and heavy rain in the east.",
-   "matters": "AAA expects more than 121 million Americans to travel over the holidays, with 23 December likely the worst day.",
+   "why": "Heavy snow hit the US Pacific north-west on 20–21 December, cancelling hundreds of Seattle flights; about 350,000 Seattle-area customers were without power on Monday. The National Weather Service says the storm is moving into the Plains, bringing Arctic cold and heavy snow to the Midwest by midweek.",
+   "matters": "US aviation officials expect the busiest travel week in 20 years, with almost 50,000 flights on Wednesday.",
    "sources": [
     {
      "name": "AP (via OPB)",
@@ -20,18 +45,23 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
+    },
+    {
+     "name": "Al Jazeera (22 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
     }
-   ]
+   ],
+   "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday"
   },
   {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Iran says it struck a Kuwait air base; a drone strike in Iraq killed four",
+   "changed": "Updated: Iran blamed the US and vowed revenge; Kuwait condemned Iran's attack",
    "published": "2026-12-21T23:39:00Z",
-   "title": "Iran claims Kuwait base strike as drone attack in Iraq kills four",
-   "why": "Iran's Revolutionary Guards say they fired missiles at a US Patriot system at Kuwait's Ali Al Salem air base; Kuwait reported drone and missile threats. A drone strike in southern Iraq killed four people, including three Iranians, Iran says. Iraq ordered an inquiry; Axios reported the US was responsible.",
+   "title": "Iran vows revenge after Iraq drone strike; Kuwait condemns base attack",
+   "why": "A drone strike in southern Iraq on 21 December killed three Iranians and an Iraqi militia commander. Iran blamed the US and its security chief promised \"painful revenge\"; Axios cited US officials saying US forces did it. Kuwait condemned Iran's claimed missile strike on its Ali Al Salem air base.",
    "matters": "The war that began in February keeps spreading to Iran's neighbours, several of which host US forces.",
    "sources": [
     {
@@ -49,6 +79,14 @@
     {
      "name": "Al Jazeera (live)",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+    },
+    {
+     "name": "Al Jazeera (Iran blames US)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+    },
+    {
+     "name": "Al Jazeera (Kuwait)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
     }
    ]
   },
@@ -168,8 +206,8 @@
    "section": "climate",
    "developing": true,
    "published": "2026-12-21T18:57:00Z",
-   "title": "Catastrophic fire danger and heatwave hit south-east Australia",
-   "why": "Catastrophic fire danger was declared for South Australia's Yorke and Eyre peninsulas on Tuesday 22 December, with total fire bans across much of the south-east. The Bureau of Meteorology forecast 41C in Melbourne and 40C in Adelaide before a cooler change.",
+   "title": "Heatwave fuels bushfires in south-east Australia, with property losses feared",
+   "why": "Catastrophic fire danger was declared for parts of South Australia on 22 December as temperatures neared 40C in several cities. In Victoria, fast-moving grassfires near Dereel and Corindhap, south of Ballarat, prompted leave-now warnings; authorities said property losses were likely.",
    "matters": "South Australia's fire chief says conditions are the most severe since the deadly 2019 fires.",
    "sources": [
     {
@@ -183,8 +221,13 @@
     {
      "name": "Yahoo News Australia",
      "url": "https://au.news.yahoo.com/bureau-of-meteorology-issues-extreme-weather-alert-as-dry-lightning-and-thunderstorms-to-hit-222751331.html"
+    },
+    {
+     "name": "ABC Australia (Victoria fires)",
+     "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"
     }
-   ]
+   ],
+   "changed": "Updated: fast-moving grassfires near Ballarat in Victoria forced evacuations"
   },
   {
    "section": "sport",
@@ -300,7 +343,7 @@
    "serious": true,
    "published": "2026-12-21T15:15:00Z",
    "title": "Pakistan says India and Afghanistan were behind deadly mine camp attack",
-   "why": "Pakistan's military said on 21 December that its investigation found Indian involvement in the attack on the Reko Diq mining camp in Balochistan, which it says was directed from Afghanistan. Eight hostages, including an Australian and two South Africans, were killed. India calls the claims baseless; Afghanistan has denied involvement.",
+   "why": "Pakistan's military said on 21 December that India was involved in the attack on the Reko Diq mining camp in Balochistan, directed from Afghanistan. Eight hostages, including an Australian and two South Africans, were killed. India and Afghanistan deny involvement. Canadian firm Barrick has suspended operations there.",
    "sources": [
     {
      "name": "ABC Australia (AP)",
@@ -313,8 +356,13 @@
     {
      "name": "The Defense Post",
      "url": "https://thedefensepost.com/2026/12/21/pakistan-reko-diq-attack/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
     }
-   ]
+   ],
+   "changed": "Updated: Barrick has suspended work at Reko Diq and declared force majeure"
   },
   {
    "section": "world",
@@ -335,6 +383,26 @@
     {
      "name": "TRT World",
      "url": "https://www.trtworld.com/article/c892dac8d63b"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-21T15:00:00Z",
+   "title": "India bars foreigners and overseas citizens from anti-government protests",
+   "why": "India's Home Ministry issued an order on 21 December barring foreigners and Overseas Citizen of India cardholders from protests, strikes or agitations against the state or its projects. Those who take part can be refused entry or stay. It follows the case of actor Imran Khan, a US citizen.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests"
+    },
+    {
+     "name": "The Federal (PTI)",
+     "url": "https://thefederal.com/category/news/foreigners-oci-cardholders-barred-participating-protests-266985"
+    },
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/india/after-imran-khan-row-centre-curbs-political-activities-of-foreigners-oci-holders-a-look-at-the-new-rules/3133266/"
     }
    ]
   },
@@ -491,6 +559,28 @@
     {
      "name": "RSF",
      "url": "https://rsf.org/en/azerbaijani-journalist-natig-javadli-dies-detention-rsf-calls-authorities-hold-those-responsible"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-21T12:00:00Z",
+   "title": "UN-backed experts project famine in three areas of South Sudan",
+   "why": "The IPC Famine Review Committee says famine is likely in Nyirol, Uror and Akobo West counties in Jonglei state before the end of March. Conflict, an El Niño-linked dry spell and aid cuts are driving the crisis. UN agencies say 8.7 million people could face crisis-level hunger by July.",
+   "matters": "South Sudan had famines in 2017 and 2020; aid agencies say urgent funding and access are needed.",
+   "sources": [
+    {
+     "name": "FAO",
+     "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+    },
+    {
+     "name": "Daily Sabah (Reuters)",
+     "url": "https://www.dailysabah.com/world/africa/south-sudan-faces-imminent-famine-as-fighting-deepens-hunger-crisis"
     }
    ]
   },
@@ -1000,34 +1090,6 @@
     {
      "name": "Infobae",
      "url": "https://infobae.com/america/agencias/2026/12/20/aumentan-a-19-los-muertos-por-las-fuertes-lluvias-en-el-centro-de-la-costa-de-ecuador"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Japan's weather agency raised the magnitude from 7.2 to 7.4",
-   "published": "2026-12-18T12:55:00Z",
-   "title": "Japan upgrades Hokkaido quake to magnitude 7.4, keeps 'megaquake' advisory",
-   "why": "Japan's Meteorological Agency upgraded the earthquake that struck off Hokkaido on the night of 18 December from magnitude 7.2 to 7.4. Its week-long advisory covers 182 municipalities and puts the chance of a magnitude-8 quake at about 1%. No major damage was reported.",
-   "matters": "People in northern Japan are asked to stay ready to evacuate quickly; officials say it is not a prediction.",
-   "sources": [
-    {
-     "name": "1News (AP)",
-     "url": "https://www.1news.co.nz/2026/12/19/japan-warns-of-possible-megaquake-after-magnitude-74-quake/"
-    },
-    {
-     "name": "Nikkei Asia (Kyodo)",
-     "url": "https://asia.nikkei.com/economy/natural-disasters/japan-agency-warns-of-increased-risk-of-major-quake-off-hokkaido"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/world/2026/12/19/japan-warns-of-bigger-quake-for-a-week-after-magnitude-74"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
     }
    ]
   }
