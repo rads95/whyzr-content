@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2352,6 +2352,32 @@
         {
           "name": "Dictionary.com",
           "url": "https://www.dictionary.com/e/xmas-christogram/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "category": "Weird but true",
+      "emoji": "🗽",
+      "title": "Lady Liberty used to be copper-coloured",
+      "text": "When it was unveiled in 1886, the Statue of Liberty was the shiny reddish-brown of a new penny. Its copper skin slowly reacted with New York’s air and sea spray, turning green within a few decades. That green coat actually protects the metal, and a plan to paint over it was dropped after a public outcry.",
+      "sources": [
+        {
+          "name": "History.com",
+          "url": "https://www.history.com/articles/statue-of-liberty-green-color-change"
+        },
+        {
+          "name": "Mental Floss",
+          "url": "https://www.mentalfloss.com/history/statue-of-liberty-originally-different-color"
+        },
+        {
+          "name": "PBS",
+          "url": "https://www.pbs.org/video/why-is-the-statue-of-liberty-green-k31x0j"
+        },
+        {
+          "name": "ZME Science",
+          "url": "https://www.zmescience.com/other/feature-post/why-is-the-statue-of-liberty-so-green-theres-more-to-it-than-just-a-pretty-color"
         }
       ]
     }
