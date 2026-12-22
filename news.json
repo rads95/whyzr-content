@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:49:30Z",
+ "updated": "2026-12-22T07:41:16Z",
  "items": [
   {
    "section": "climate",
@@ -70,6 +70,28 @@
     {
      "name": "SEN",
      "url": "https://www.sen.com.au/news/2026/12/21/cricket-news-todd-murphy-called-up-to-australia-squad-boxing-day-test"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-21T22:37:00Z",
+   "title": "Buffalo supermarket gunman convicted of US federal hate crimes",
+   "why": "A federal jury in Buffalo, New York, found Payton Gendron, 23, guilty on all 27 counts on 21 December over the 2022 shooting that killed 10 Black people at a Tops supermarket. He is already serving life in prison under state charges.",
+   "matters": "The same jury will decide in January whether he should face the death penalty, which New York state law does not allow.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty"
     }
    ]
   },
@@ -181,6 +203,27 @@
     {
      "name": "NBA.com",
      "url": "https://www.nba.com/news/carmelo-anthony-manu-ginobili-among-2027-fiba-hall-of-fame-class"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-21T17:17:00Z",
+   "title": "Roberto Martínez named head coach of the US men's football team",
+   "why": "US Soccer appointed Spaniard Roberto Martínez, 53, on 21 December to lead the men's national team through the 2030 World Cup. He replaces Mauricio Pochettino, who left for Manchester United, and previously coached Belgium and Portugal.",
+   "matters": "His first match is against Mexico on 25 March in the Concacaf Nations League semi-finals.",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks/"
+    },
+    {
+     "name": "Fox Sports",
+     "url": "https://www.foxsports.com/stories/soccer/its-official-roberto-martinez-named-coach-u-s-mens-soccer-team"
+    },
+    {
+     "name": "MLS",
+     "url": "https://www.mlssoccer.com/news/roberto-martinez-named-usmnt-head-coach"
     }
    ]
   },
@@ -401,6 +444,53 @@
     {
      "name": "Free Malaysia Today (Bernama)",
      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/ecb-advises-keeping-cash-on-hand-in-case-of-cyberattacks-on-banks"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-21T12:52:00Z",
+   "title": "Poland charges four men over Russia-linked arson plots",
+   "why": "Poland's security agency says four Polish men, aged 30 to 42, were paid in cryptocurrency by Russian military intelligence. Two allegedly set fire to a building helping Ukrainians in Latvia's capital, Riga, in July; two allegedly planned to burn a Gdańsk warehouse of tyres for Ukraine's army.",
+   "matters": "Poland's security agency says the aim was to curb aid to Ukraine, disrupt its supply lines and intimidate its supporters.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/21/poland-gru-arson-plot/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-21T12:22:00Z",
+   "title": "Jailed Azerbaijani journalist Natig Javadli dies in custody in Baku",
+   "why": "Natig Javadli, 55, a reporter for the Berlin-based outlet Meydan TV, died on 21 December in a pre-trial detention centre in Azerbaijan's capital, Baku. The justice ministry says initial findings point to heart failure and a forensic examination is under way.",
+   "matters": "JAMnews reports about 40 journalists are detained in Azerbaijan; Javadli and colleagues denied charges they called political.",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
+    },
+    {
+     "name": "JAMnews",
+     "url": "https://jam-news.net/journalist-natig-javadli-dies-in-custody-after-being-denied-timely-medical-care/"
+    },
+    {
+     "name": "RSF",
+     "url": "https://rsf.org/en/azerbaijani-journalist-natig-javadli-dies-detention-rsf-calls-authorities-hold-those-responsible"
     }
    ]
   },
@@ -938,33 +1028,6 @@
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Ukraine confirmed the strikes; Russian attacks killed four in Zaporizhzhia, Zelensky says",
-   "published": "2026-12-18T06:30:00Z",
-   "title": "Ukraine strikes Crimean Bridge again as Russian attacks hit Zaporizhzhia",
-   "why": "Ukraine's General Staff says more than 20 strikes on the Crimean Bridge's railway on 20 December halted traffic; Russian officials say over 200 drones and missiles were fired. President Volodymyr Zelensky says Russian strikes on Zaporizhzhia killed four people and injured 65 in 24 hours.",
-   "matters": "Three-day holiday ceasefires agreed after US-mediated talks are due to start on 24 December.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2"
-    },
-    {
-     "name": "TASS",
-     "url": "https://tass.com/emergencies/2238431"
     }
    ]
   }
