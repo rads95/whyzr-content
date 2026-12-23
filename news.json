@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23T07:45:11Z",
+ "updated": "2026-12-23T14:49:55Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-23T07:32:00Z",
+   "title": "Philippine Congress confirms Vicente Sotto as vice president after Duterte's removal",
+   "why": "Both houses of the Philippine Congress on 23 December confirmed veteran senator Vicente \"Tito\" Sotto III as vice president, replacing Sara Duterte. An impeachment court removed her on 17 December, convicting her over unexplained wealth; she denies wrongdoing. Sotto is due to take his oath on 24 December.",
+   "matters": "The verdict bars Duterte from office for life, ending her plan to run for president in 2028.",
+   "sources": [
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263"
+    },
+    {
+     "name": "Reuters (via NBC News)",
+     "url": "https://www.nbcnews.com/world/phillipines/philippines-ex-comedian-vice-president-congress-duterte-ouster-rcna616093"
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/23/2578705/congress-confirms-tito-sotto-philippines-16th-vice-president"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-23T06:16:00Z",
@@ -70,23 +91,26 @@
    "section": "world",
    "serious": true,
    "published": "2026-12-22T21:20:00Z",
-   "title": "Russian missiles strike Kyiv and Zaporizhzhia ahead of holiday truces",
-   "why": "Russian ballistic missiles hit Ukraine's capital, Kyiv, and the south-eastern city of Zaporizhzhia on 22 December, cutting power and water in parts of Kyiv. Ukrainian emergency services say at least seven people were killed across the two cities.",
-   "matters": "Both Moscow and Kyiv have pledged to observe three short ceasefires over Christmas, New Year and Orthodox Christmas.",
+   "title": "Russian barrage kills at least 14 in Ukraine hours before Christmas truce",
+   "why": "Russia hit Kyiv, Zaporizhzhia and other cities with missiles and drones from the evening of 22 December into 23 December. Ukrainian officials say at least 14 people were killed. Russia's defence ministry says it struck military, energy and port infrastructure.",
+   "matters": "The first of three agreed holiday ceasefires is due to begin at 21:01 GMT on 23 December.",
    "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
-    },
-    {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
     }
-   ]
+   ],
+   "lead": true,
+   "developing": true,
+   "changed": "Updated: the death toll rose to at least 14 as attacks continued on 23 December"
   },
   {
    "section": "world",
@@ -287,7 +311,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "serious": true,
    "developing": true,
    "changed": "Updated: Trump says there is no immediate plan for new strikes after meeting Eisenkot",
@@ -647,222 +670,24 @@
    ]
   },
   {
-   "section": "money",
-   "serious": false,
-   "published": "2026-12-21T14:46:00Z",
-   "title": "Putin launches gas production at giant Arctic field in Russia",
-   "why": "President Vladimir Putin ordered Gazprom's Kharasavey gas field on Russia's Arctic Yamal Peninsula into production on 21 December, by video link from Saint Petersburg. Gazprom says it holds about 2 trillion cubic metres of gas, mainly for Russian winter heating; it was once expected to supply China.",
-   "matters": "Output is forecast to reach 32 billion cubic metres a year by 2029, according to Kremlin figures.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/putin-praise-giant-arctic-gasfield-161231107.html"
-    },
-    {
-     "name": "Interfax",
-     "url": "https://interfax.com/newsroom/top-stories/120420/"
-    },
-    {
-     "name": "TASS",
-     "url": "https://tass.com/economy/2238877"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "serious": false,
-   "published": "2026-12-21T14:27:00Z",
-   "title": "Egypt finds sarcophagi linked to son of Pharaoh Ramses II",
-   "why": "Egyptian officials announced on 21 December the discovery of an 11-metre burial shaft at Saqqara, south of Cairo, holding sarcophagi linked to Prince Khaemwaset, a son of Ramses II, and his mother Queen Isetnofret. A joint Egyptian mission made the find after five years of work.",
-   "matters": "Where Khaemwaset, sometimes called the first Egyptologist, was buried has long been unknown; officials say more study is needed.",
-   "sources": [
-    {
-     "name": "AP (via Daily Sabah)",
-     "url": "https://dailysabah.com/life/history/archaeologists-uncover-burial-shaft-rich-in-artifacts-in-egypt"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/egypt-announces-discovery-of-tombs-of-ramses-iis-son-and-his-mother/"
-    },
-    {
-     "name": "Daily News Egypt",
-     "url": "https://dailynewsegypt.com/2026/12/21/madbouly-visits-saqqara-dig-that-uncovered-burial-chambers-linked-to-ramses-iis-son/"
-    }
-   ]
-  },
-  {
-   "section": "world",
+   "section": "health",
    "serious": true,
-   "published": "2026-12-21T14:11:00Z",
-   "title": "Former English councillor jailed for life for drugging and raping wife",
-   "why": "Philip Young, a former Conservative councillor in Swindon, was given a life sentence at Winchester Crown Court on 21 December after admitting 56 offences, most against his then-wife over 13 years. He must serve at least 24 years, AFP and CBS report. Four other men were also jailed.",
-   "matters": "Media have compared the case to France's Pelicot trial, which drew attention to drug-facilitated sexual abuse.",
+   "published": "2026-12-21T13:05:00Z",
+   "title": "China reports first MERS cases since 2015, including one death",
+   "why": "China has told the World Health Organization of three confirmed cases of MERS, a coronavirus usually linked to camels, in Urumqi in north-western Xinjiang. A 79-year-old woman died. The WHO says no infections were found among 367 contacts, and none of the patients had travelled.",
+   "matters": "Experts say the cases are unusual and need investigating, but are not currently a sign of wider spread.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence"
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/"
+     "name": "Reuters (via Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts"
     },
     {
-     "name": "BBC (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/us/articles/chemical-rapist-husband-jailed-life-170955606.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T14:01:00Z",
-   "title": "Saddam Haftar replaces father as head of eastern Libya's army",
-   "why": "Eastern Libya's parliament named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, replacing his 83-year-old father, Field Marshal Khalifa Haftar, lawmakers say. The deputy post Saddam held was abolished. No official reason was given; he is due to be sworn in on 28 December.",
-   "matters": "Libya remains split between a UN-recognised government in Tripoli and a rival, Haftar-backed administration in the east.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
-    },
-    {
-     "name": "TRT World (Anadolu)",
-     "url": "https://www.trtworld.com/article/cc06f1773491"
-    },
-    {
-     "name": "Daily News Egypt",
-     "url": "https://africa.dailynewsegypt.com/libya-saddam-haftar-army-chief/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "serious": false,
-   "published": "2026-12-21T13:22:00Z",
-   "title": "European Central Bank official urges people to keep emergency cash at home",
-   "why": "Anneli Tuominen, a member of the European Central Bank's supervisory board, told Germany's Handelsblatt on 21 December that people should keep some cash at home in case cyberattacks disrupt payments. Cyber incidents reported by banks to the ECB doubled to 90 this year, she said.",
-   "matters": "She says savers need not fear losing money but should expect more banking delays and outages.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
-    },
-    {
-     "name": "Tagesspiegel (dpa)",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-immer-mehr-und-ausgefeiltere-cyberangriffe-ezb-bankenaufseherin-rat-zu-bargeld-fur-notfalle-16439044.html"
-    },
-    {
-     "name": "Free Malaysia Today (Bernama)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/ecb-advises-keeping-cash-on-hand-in-case-of-cyberattacks-on-banks"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T12:52:00Z",
-   "title": "Poland charges four men over Russia-linked arson plots",
-   "why": "Poland's security agency says four Polish men, aged 30 to 42, were paid in cryptocurrency by Russian military intelligence. Two allegedly set fire to a building helping Ukrainians in Latvia's capital, Riga, in July; two allegedly planned to burn a Gdańsk warehouse of tyres for Ukraine's army.",
-   "matters": "Poland's security agency says the aim was to curb aid to Ukraine, disrupt its supply lines and intimidate its supporters.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/21/poland-gru-arson-plot/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T12:22:00Z",
-   "title": "Jailed Azerbaijani journalist Natig Javadli dies in custody in Baku",
-   "why": "Natig Javadli, 55, a reporter for the Berlin-based outlet Meydan TV, died on 21 December in a pre-trial detention centre in Azerbaijan's capital, Baku. The justice ministry says initial findings point to heart failure and a forensic examination is under way.",
-   "matters": "JAMnews reports about 40 journalists are detained in Azerbaijan; Javadli and colleagues denied charges they called political.",
-   "sources": [
-    {
-     "name": "RFE/RL",
-     "url": "https://rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
-    },
-    {
-     "name": "JAMnews",
-     "url": "https://jam-news.net/journalist-natig-javadli-dies-in-custody-after-being-denied-timely-medical-care/"
-    },
-    {
-     "name": "RSF",
-     "url": "https://rsf.org/en/azerbaijani-journalist-natig-javadli-dies-detention-rsf-calls-authorities-hold-those-responsible"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T12:00:00Z",
-   "title": "UN-backed experts project famine in three areas of South Sudan",
-   "why": "The IPC Famine Review Committee says famine is likely in Nyirol, Uror and Akobo West counties in Jonglei state before the end of March. Conflict, an El Niño-linked dry spell and aid cuts are driving the crisis. UN agencies say 8.7 million people could face crisis-level hunger by July.",
-   "matters": "South Sudan had famines in 2017 and 2020; aid agencies say urgent funding and access are needed.",
-   "sources": [
-    {
-     "name": "FAO",
-     "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
-    },
-    {
-     "name": "Daily Sabah (Reuters)",
-     "url": "https://www.dailysabah.com/world/africa/south-sudan-faces-imminent-famine-as-fighting-deepens-hunger-crisis"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T11:35:00Z",
-   "title": "Israeli shelling of UN building in Gaza City kills three, rescuers say",
-   "why": "Israeli shells hit an out-of-service UNRWA building sheltering displaced people in eastern Gaza City on 21 December, killing at least three people, including a child, Gaza's civil defence says. UNRWA said no staff were there. Israel's military said it was looking into the report.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
-    },
-    {
-     "name": "Reuters (via bdnews24)",
-     "url": "https://bdnews24.com/world/mkurlvdlx4"
-    },
-    {
-     "name": "The Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/israeli-shelling-said-to-kill-3-including-child-in-former-unrwa-facility-in-gaza-city-idf-looking-into-reports"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-21T10:00:00Z",
-   "title": "Egyptian singer Mohamed Mounir, known as 'The King', dies aged 72",
-   "why": "Egypt's culture ministry announced on 21 December that Mohamed Mounir has died. Born near Aswan in 1954, he blended Nubian music with pop, jazz and reggae across more than 20 albums. His songs became anthems during Egypt's 2011 revolution.",
-   "matters": "He was one of the Arab world's best-loved voices and a leading champion of Nubian culture and language.",
-   "sources": [
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72"
-    },
-    {
-     "name": "Arab News (AP)",
-     "url": "https://www.arabnews.com/lifestyle/renowned-egyptian-singer-mohamed-mounir-dies-at-72-3017267"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/egypts-legendary-singer-mohamed-mounir-dies-aged-72-1.500791289"
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/asia-pacific/china-reports-3-mers-coronavirus-cases-including-1-death-who/4165786"
     }
    ]
   },
@@ -891,68 +716,6 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T09:40:00Z",
-   "title": "French foreign minister briefly enters Gaza with aid trucks",
-   "why": "France's Foreign Minister Jean-Noël Barrot crossed into Gaza at Kerem Shalom on 21 December with seven trucks of tents, staying a few minutes, French officials say. He is described as the first foreign minister to enter since the war began. He urged Israel to lift its blockade.",
-   "matters": "France says 90 tonnes more aid will follow, a test of whether Israel's new government will ease access to Gaza.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T09:01:00Z",
-   "title": "Serbian police arrest former prime minister Milos Vucevic over corruption",
-   "why": "Serbian police arrested former prime minister Milos Vucevic and eight others on 21 December on suspicion of abuse of office, money laundering and tax evasion, prosecutors in Novi Sad say. Former president Aleksandar Vucic called the arrest political persecution.",
-   "matters": "The arrests come two months after a student-led movement defeated Vucevic's party in elections.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
-    },
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245"
-    },
-    {
-     "name": "TVP World",
-     "url": "https://tvpworld.com/97152040/serbias-former-pm-vucevic-arrested-over-power-abuse-money-laundering-allegations"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-21T07:56:00Z",
-   "title": "Mbappé scores twice on 28th birthday as Real Madrid win 3-0",
-   "why": "Kylian Mbappé scored a penalty and a second goal as Real Madrid beat Deportivo La Coruña 3-0 away in Spain's La Liga on 20 December, his 28th birthday. Jude Bellingham added the third. Madrid remain second, eight points behind leaders Barcelona.",
-   "sources": [
-    {
-     "name": "France 24 (AP)",
-     "url": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again"
-    },
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-asia/football/primera-division/articles/deportivo-0-3-real-madrid-birthday-boy-mbappe-stars-in-routine-win-2026-12-20"
     }
    ]
   },
@@ -1023,58 +786,6 @@
     {
      "name": "Pattaya Mail (TNA)",
      "url": "https://www.pattayamail.com/thailandnews/thai-authorities-rescue-240-migrants-from-suspected-trafficking-camps-in-krabi-575589"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-19T18:00:00Z",
-   "title": "Drone strikes on Sudan's Nyala reportedly kill dozens, UN says",
-   "why": "The UN says drone strikes on Nyala, in Sudan's South Darfur state, on 19 December reportedly killed dozens and injured hundreds, including at a displacement camp. The rights group Emergency Lawyers blames the army for a football pitch strike it says killed 13. The army has not commented.",
-   "matters": "Aid workers estimate Sudan's war between the army and the RSF, which began in April 2023, has killed over 200,000.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
-    },
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/sudan-army-drone-strike-on-refugee-camp-kills-13-rights-group-3017139"
-    },
-    {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"
-    }
-   ],
-   "developing": true,
-   "changed": "Updated: the UN says drone strikes on Nyala reportedly killed dozens"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: a projectile strike on Jazan port killed a Filipino worker, Saudi Arabia says",
-   "published": "2026-12-19T18:00:00Z",
-   "title": "Projectile strike on Saudi Arabia's Jazan port kills Filipino worker",
-   "why": "A projectile hit a pier at Jazan port in south-western Saudi Arabia on 20 December, killing one worker and injuring two, Saudi Arabia's energy ministry says; the Philippines says the dead worker was Filipino. The Saudi-led coalition blamed Yemen's Houthis, who claimed the attack.",
-   "matters": "Houthi attacks on Saudi ports and energy sites have grown since fighting in Yemen resumed in July.",
-   "sources": [
-    {
-     "name": "Daily Sabah",
-     "url": "https://www.dailysabah.com/world/mid-east/likely-houthi-attack-kills-1-at-saudi-port-2-vessels-struck-in-hormuz"
-    },
-    {
-     "name": "GMA News",
-     "url": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1013337/owwa-confirms-death-of-filipino-in-strike-on-saudi-arabia-s-jazan-port/story/"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/21/saudi-arabia-jazan-port-strike/"
     }
    ]
   },
