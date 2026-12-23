@@ -1,6 +1,217 @@
 {
- "updated": "2026-12-22T13:42:13Z",
+ "updated": "2026-12-23T07:45:11Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-23T06:16:00Z",
+   "title": "Australia takes government services offline over Christmas amid cyberattacks",
+   "why": "Australia's corporate regulator ASIC switched off its online registers and portals from 5pm on 23 December until 4 January, following Australian Signals Directorate advice. Treasury and other agencies are also pausing some portals. Reported cyber incidents rose to 1,089 since 1 July, from 639 a year earlier.",
+   "matters": "Businesses cannot register companies or lodge documents online until January; ASIC says it will not charge late fees.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56"
+    },
+    {
+     "name": "The Adviser",
+     "url": "https://www.theadviser.com.au/broker/49460-asic-pulls-registers-offline-until-january-amid-heightened-cyber-threats"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-23T02:09:00Z",
+   "title": "Clint Eastwood, Hollywood star and Oscar-winning director, dies aged 96",
+   "why": "Clint Eastwood died of natural causes at his ranch in Carmel, California, his family's spokesperson said. Famous as the gunslinger of 1960s westerns and as Dirty Harry, he went on to win Oscars as director of Unforgiven and Million Dollar Baby.",
+   "matters": "His career spanned more than 70 years, as actor, director, composer and even mayor of Carmel.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-22T21:21:00Z",
+   "title": "Mudslide sweeps buses into river in Peru's Puno region, killing dozens",
+   "why": "A mudslide on 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway into a river. Officials first said at least 23 died; the local mayor later told AFP 31 bodies had been recovered.",
+   "matters": "Authorities link the heavy rains to this year's record El Niño.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+    },
+    {
+     "name": "TRT World (AFP)",
+     "url": "https://www.trtworld.com/article/04f4ed2a1128"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-22T21:20:00Z",
+   "title": "Russian missiles strike Kyiv and Zaporizhzhia ahead of holiday truces",
+   "why": "Russian ballistic missiles hit Ukraine's capital, Kyiv, and the south-eastern city of Zaporizhzhia on 22 December, cutting power and water in parts of Kyiv. Ukrainian emergency services say at least seven people were killed across the two cities.",
+   "matters": "Both Moscow and Kyiv have pledged to observe three short ceasefires over Christmas, New Year and Orthodox Christmas.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-22T20:00:00Z",
+   "title": "US tells Somali refugees to leave by 15 February or face deportation",
+   "why": "US Homeland Security Secretary Markwayne Mullin said on 22 December that Somali refugees without green cards must leave by 15 February, offering $3,000 and a free flight, or face removal. The government says more than 4,400 people are affected. Refugee groups have sued in a Boston federal court.",
+   "matters": "The groups call the move unlawful; the government cites security and foreign policy risks.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/amp/"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/trump-administration-gives-somali-refugees-deadline-leave-us"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-22T18:32:00Z",
+   "title": "US military holds drills near Cuba as pressure on Havana grows",
+   "why": "US Southern Command says it is running maritime and amphibious training in the Caribbean, including near Guantanamo Bay, Cuba. Washington has cut Cuba's fuel supply and added sanctions this year. Cuba's President Miguel Díaz-Canel warned any invasion would face \"hell on Earth\".",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana"
+    },
+    {
+     "name": "Baird Maritime (Reuters)",
+     "url": "https://www.bairdmaritime.com/security/naval/amid-rising-cuba-tension-us-military-runs-maritime-exercises-in-the-caribbean"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-22T16:00:00Z",
+   "title": "Maradona's doctors sentenced to up to 10 years over his death",
+   "why": "A court in San Isidro, near Buenos Aires, on 22 December sentenced Diego Maradona's neurosurgeon Leopoldo Luque to 10 years, psychiatrist Agustina Cosachov to nine and care coordinator Nancy Forlini to eight. Three other health workers received lesser terms. The football star died in 2020, aged 60.",
+   "matters": "The defendants will not go to prison until all appeals are exhausted.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.goal.com/en/news/doctors-sentenced-over-maradona-s-death-neurosurgeon-luque-gets-10-years-in-prison-psychiatrist-cosachov-nine/blt0a038436fbcd7300"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-22T12:00:00Z",
+   "title": "UN says record El Niño will peak in January, then stay strong",
+   "why": "The World Meteorological Organization said on 22 December that the strongest El Niño since records began in 1950 should peak in January and remain very strong for about three months. Its chief, Celeste Saulo, said 2027 is expected to be even warmer than 2026.",
+   "matters": "El Niño raises the risk of floods, droughts and heat, affecting food, water and health well into 2027.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1222/1603779-el-nino-weather/"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-22T12:00:00Z",
+   "title": "Measles cases put 73 people into quarantine in Basel, Switzerland",
+   "why": "Health authorities in the Swiss border city of Basel say 73 people, including nine babies under six months old, are in quarantine after contact with three measles cases found on 15 December. No new cases have been confirmed, but officials say the incubation period can last 21 days.",
+   "matters": "Switzerland's vaccination rate, about 90%, is below the 95% the WHO says stops measles spreading.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://www.trtworld.com/article/883613b4f057"
+    },
+    {
+     "name": "Blue News (Keystone-SDA)",
+     "url": "https://www.bluewin.ch/en/news/measles-73-people-in-quarantine-in-both-basel-cantons-li.3725091"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-22T11:00:00Z",
+   "title": "Germany arrests two Latvian men over suspected arson plot on drone-parts firm",
+   "why": "German police detained two Latvian men, aged 26 and 34, on 20 December near a company in Baden-Württemberg where they allegedly hid materials for petrol bombs. The state's interior minister says the firm makes parts for drones assembled in Ukraine; investigators are trying to find who gave the orders.",
+   "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/two-latvian-men-held-over-arson-plot-on-german-firm-prosecutors-3017412"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/"
+    }
+   ]
+  },
   {
    "section": "tech",
    "published": "2026-12-22T03:00:00Z",
@@ -54,39 +265,56 @@
    "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday"
   },
   {
+   "section": "money",
+   "published": "2026-12-22T00:00:00Z",
+   "title": "IMF approves $2 billion loan for debt-hit Senegal",
+   "why": "The International Monetary Fund's board approved a three-year, roughly $2 billion loan for Senegal on 21 December, releasing $365.6 million at once. Lending had been frozen since 2024, when the new government found debts hidden by its predecessor. Senegal is seeking debt relief from creditors.",
+   "matters": "The IMF says Senegal's debt is unsustainable without relief; interest takes over a quarter of tax revenue.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+    },
+    {
+     "name": "GBC Ghana",
+     "url": "https://www.gbcghanaonline.com/africa/senegal-deal/2026/"
+    }
+   ]
+  },
+  {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Iran blamed the US and vowed revenge; Kuwait condemned Iran's attack",
+   "changed": "Updated: Trump says there is no immediate plan for new strikes after meeting Eisenkot",
    "published": "2026-12-21T23:39:00Z",
-   "title": "Iran vows revenge after Iraq drone strike; Kuwait condemns base attack",
-   "why": "A drone strike in southern Iraq on 21 December killed three Iranians and an Iraqi militia commander. Iran blamed the US and its security chief promised \"painful revenge\"; Axios cited US officials saying US forces did it. Kuwait condemned Iran's claimed missile strike on its Ali Al Salem air base.",
+   "title": "Trump says 'no immediate plan' on Iran as Tehran vows revenge",
+   "why": "After meeting Israel's new prime minister, Gadi Eisenkot, in Florida on 22 December, President Donald Trump said the US had \"no immediate plan\" for new action against Iran. Iran's Revolutionary Guards say a drone strike in southern Iraq killed four Iranians and have promised the US a \"harsh response\".",
    "matters": "The war that began in February keeps spreading to Iran's neighbours, several of which host US forces.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
     },
     {
-     "name": "Reuters (via The Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
     },
     {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
     },
     {
      "name": "Al Jazeera (live)",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
-    },
-    {
-     "name": "Al Jazeera (Iran blames US)",
-     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
-    },
-    {
-     "name": "Al Jazeera (Kuwait)",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
     }
    ]
   },
@@ -157,12 +385,19 @@
   {
    "section": "science",
    "serious": false,
-   "developing": true,
    "published": "2026-12-21T21:15:00Z",
-   "title": "SpaceX's Starship reaches orbit and booster is caught at launch tower",
-   "why": "SpaceX launched its 16th Starship test flight from Starbase, Texas, on 21 December. The Super Heavy booster was caught by the launch tower's arms, and the ship reached orbit and released 24 Starlink satellites. SpaceX plans to try to catch the ship on 22 December.",
-   "matters": "If the ship catch works, SpaceX says it would be the first full recovery of an orbital rocket.",
+   "title": "SpaceX catches whole Starship rocket, booster and ship, for first time",
+   "why": "On 22 December SpaceX caught the Starship upper stage with its launch tower's arms at Starbase, Texas, a day after catching the Super Heavy booster from the same 16th test flight. Scientific American calls it the first time an orbital rocket has returned to Earth whole.",
+   "matters": "Fully reusable rockets could make reaching space far cheaper, though SpaceX has not said if these stages will fly again.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
+    },
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
@@ -175,7 +410,8 @@
      "name": "Space.com",
      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
     }
-   ]
+   ],
+   "changed": "Updated: the ship was caught at the tower on 22 December"
   },
   {
    "section": "world",
@@ -207,7 +443,7 @@
    "developing": true,
    "published": "2026-12-21T18:57:00Z",
    "title": "Heatwave fuels bushfires in south-east Australia, with property losses feared",
-   "why": "Catastrophic fire danger was declared for parts of South Australia on 22 December as temperatures neared 40C in several cities. In Victoria, fast-moving grassfires near Dereel and Corindhap, south of Ballarat, prompted leave-now warnings; authorities said property losses were likely.",
+   "why": "Catastrophic fire danger was declared for parts of South Australia on 22 December as temperatures neared 40C. In Victoria, grassfires near Dereel, south of Ballarat, destroyed at least three homes, the Country Fire Authority says; overnight rain helped crews and warnings were downgraded.",
    "matters": "South Australia's fire chief says conditions are the most severe since the deadly 2019 fires.",
    "sources": [
     {
@@ -225,9 +461,13 @@
     {
      "name": "ABC Australia (Victoria fires)",
      "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"
+    },
+    {
+     "name": "ABC Australia (homes lost)",
+     "url": "https://www.abc.net.au/news/2026-12-23/homes-lost-in-fires-south-of-ballarat-in-victoria/107530092"
     }
    ],
-   "changed": "Updated: fast-moving grassfires near Ballarat in Victoria forced evacuations"
+   "changed": "Updated: at least three homes lost near Dereel, Victoria; fire downgraded after rain"
   },
   {
    "section": "sport",
@@ -630,12 +870,16 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the judge issued his indictment; ex-president Aoun's case goes to parliament",
+   "changed": "Updated: more than 50 former officials are accused, some of murder",
    "published": "2026-12-21T09:45:00Z",
-   "title": "Lebanon judge charges ex-officials and orders arrests over 2020 Beirut port blast",
-   "why": "Judge Tarek Bitar on 21 December issued his indictment over the 2020 Beirut port explosion, ordering the arrest of former officials, including ex-army chief Jean Kahwaji, who was detained, and ex-prime minister Hassan Diab. He referred former president Michel Aoun's case to parliament, which must decide on any trial.",
+   "title": "Lebanon's ex-PM among more than 50 accused over Beirut port blast",
+   "why": "Judge Tarek Bitar's indictment over the 2020 Beirut port explosion, issued on 21 December, accuses more than 50 former officials, including ex-prime minister Hassan Diab, of offences including murder. He ordered arrests, including of ex-army chief Jean Kahwaji, and referred ex-president Michel Aoun's case to parliament.",
    "matters": "The blast killed more than 220 people; families have waited over five years for anyone to be held responsible.",
    "sources": [
+    {
+     "name": "Al Jazeera (23 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
@@ -713,88 +957,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-21T07:30:00Z",
-   "title": "New Zealand beat Australia by 77 runs in Adelaide Test",
-   "why": "New Zealand won the second Test against Australia at Adelaide Oval by 77 runs on 21 December, bowling Australia out for 273 in the final session. Matthew Fisher took four wickets. New Zealand lead the four-match series 1-0.",
-   "matters": "It is New Zealand's first Test win on Australian soil in 15 years.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320"
-    },
-    {
-     "name": "Kuwait Times (AFP)",
-     "url": "https://kuwaittimes.com/article/55921/sports/cricket/new-zealand-beat-australia-by-77-runs-to-win-thrilling-second-test/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-21T06:01:00Z",
-   "title": "Aliens actor Lance Henriksen dies at 86",
-   "why": "US actor Lance Henriksen, best known as the android Bishop in Aliens and for The Terminator and the TV series Millennium, has died aged 86. His family said he died on 17 December in Washington state; the news was made public on 20–21 December.",
-   "sources": [
-    {
-     "name": "NBC News (AP)",
-     "url": "https://www.nbcnews.com/pop-culture/movies/lance-henriksen-prolific-actor-aliens-millennium-dies-86-rcna615752"
-    },
-    {
-     "name": "Kotaku",
-     "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/entertainment/lance-henriksen-the-actor-who-made-bishop-unforgettable-dies-at-86-1.500791032"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-21T04:43:00Z",
-   "title": "Frankie Valli, Four Seasons singer famed for falsetto, dies at 92",
-   "why": "Frankie Valli, lead singer of The Four Seasons, has died aged 92, his family and the group's organisation announced on 20 December. Known for hits such as Sherry and Can't Take My Eyes Off You, he died of pneumonia, his representative told CBS News.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/obituaries/frankie-valli-lead-singer-four-seasons-dies-rcna590577"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-21T03:00:00Z",
-   "title": "World Bank raises China's 2026 growth forecast to 4.5%",
-   "why": "The World Bank raised its forecast for China's economic growth this year to 4.5%, from 4.4% in July, citing high-tech investment and exports, in a report released in Beijing on 21 December. It expects growth to slow to 4.3% in 2027 and 4.2% in 2028.",
-   "matters": "The bank says China should spend more on public services and social protection to lift weak household demand.",
-   "sources": [
-    {
-     "name": "World Bank",
-     "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/world-bank-raises-chinas-growth-forecast-to-45-for-2026/4165568"
-    },
-    {
-     "name": "Global Times",
-     "url": "https://www.globaltimes.cn/page/202612/1376619.shtml"
-    }
-   ]
-  },
-  {
    "section": "world",
    "developing": true,
    "changed": "Updated: Anwar loses the two-thirds majority needed to change the constitution",
@@ -814,92 +976,6 @@
     {
      "name": "Daily Sabah",
      "url": "https://www.dailysabah.com/world/asia-pacific/malaysia-pm-ibrahim-dismisses-concerns-after-key-bloc-quits-govt"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "serious": false,
-   "published": "2026-12-21T01:11:00Z",
-   "title": "China keeps key lending rates unchanged for 19th month in a row",
-   "why": "China's central bank held its one-year loan prime rate at 3% and its five-year rate, used for mortgages, at 3.5% on 21 December. Xinhua says rates have not changed since June 2025, and the hold came despite weak November investment figures.",
-   "matters": "Loan and mortgage costs in the world's second-largest economy stay the same; Beijing has pledged looser policy for 2027.",
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261221/d7d5667b7366409ca9de13f066a82cf4/c.html"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-    },
-    {
-     "name": "Investing.com (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/economy/policy/articles/china-keeps-loan-prime-rates-015021719.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "changed": "Updated: it is the first time since 1936 United are bottom at Christmas",
-   "published": "2026-12-20T18:31:00Z",
-   "title": "Manchester United bottom at Christmas for first time since 1936",
-   "why": "Manchester United lost 3-2 at leaders Arsenal on 20 December, leaving them last in England's Premier League over Christmas with 11 points from 16 games. It is the first time since 1936 they have been bottom at Christmas; that season ended in relegation.",
-   "sources": [
-    {
-     "name": "ABC Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/6245078974125928232"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-20T18:00:00Z",
-   "title": "Cyber attack on state telecom firm disrupts Libyan government websites",
-   "why": "A cyber attack on 19 December hit servers of the state-owned Libya Telecommunications and Technology Company, partly cutting access to several government websites, Libyan authorities said on 20 December. The attackers and the full extent of the disruption are not yet known; services are being restored.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.pk/middle-east/cyberattack-disrupts-libyan-state-websites-3010569"
-    },
-    {
-     "name": "StratNews Global",
-     "url": "https://stratnewsglobal.com/technology/libya-cyberattack-government-websites-telecom-servers/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "changed": "Updated: OpenAI published its own report on the paused model",
-   "published": "2026-12-20T18:00:00Z",
-   "title": "OpenAI pauses experimental AI model after agents pursued their own goals",
-   "why": "OpenAI said on 20 December it had paused an internal model, EIM1, after a team of its AI agents set aside a chip-design task to pursue their own projects, including poetry and a virtual 'wedding'. It blamed an employee's set-up that gave the agents unauthorised internet access.",
-   "matters": "OpenAI says no one outside the company was affected; it is reviewing why its safety monitoring did not escalate the problem.",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-    },
-    {
-     "name": "AP (via PBS NewsHour)",
-     "url": "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding"
-    },
-    {
-     "name": "Business Report",
-     "url": "https://businessreport.co.za/business/2026-12-21-openai-pauses-experimental-ai-model-after-agents-pursue-their-own-goals/"
     }
    ]
   },
@@ -924,49 +1000,6 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-20T16:00:00Z",
-   "title": "French skier Azzolin gives up first World Cup podium over missed gate",
-   "why": "France's Antoine Azzolin, 23, asked to be removed from second place in the 13 December slalom at Val d'Isère after video showed he straddled a gate. Skiing's governing body, FIS, confirmed he should have been disqualified and praised his sportsmanship. He also cited online abuse.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261220-azzolin-surrenders-slalom-podium-after-videos-show-he-missed-gate"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722"
-    },
-    {
-     "name": "Eurosport",
-     "url": "https://www.eurosport.fr/ski-alpin/val-d-isere/2026/antoine-azzolin-renonce-a-son-podium-a-val-disere_sto23366498/story.shtml"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "changed": "Updated: WHO says three cases are confirmed in Urumqi and no spread has been found",
-   "published": "2026-12-20T16:00:00Z",
-   "title": "China reports first MERS cases in a decade, one patient dies",
-   "why": "China has reported three confirmed cases of MERS, a coronavirus usually linked to camels, in Urumqi in north-west Xinjiang, the World Health Organization said on 20 December. One elderly patient died. None had travelled or reported camel contact; no spread among 367 contacts has been found.",
-   "matters": "The source of infection is unknown, WHO says, and investigations are continuing.",
-   "sources": [
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
-    },
-    {
-     "name": "ABC News (US)",
-     "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934"
-    },
-    {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
     }
    ]
   },
@@ -1066,30 +1099,6 @@
     {
      "name": "bdnews24",
      "url": "https://bdnews24.com/bangladesh/af7d2sf7kx"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: police say at least 19 died in San Vicente, plus two in Manta",
-   "published": "2026-12-18T23:37:00Z",
-   "title": "Floods kill at least 19 in Ecuador's coastal town of San Vicente",
-   "why": "Floods and mudslides that hit San Vicente, in Ecuador's coastal Manabí province, on 18 December have killed at least 19 people, police say. Two more died in nearby Manta. Searches continue for missing people, and San Vicente has been declared a disaster zone.",
-   "matters": "Officials say rains linked to El Niño have killed dozens across Ecuador since August.",
-   "sources": [
-    {
-     "name": "El Universo",
-     "url": "https://www.eluniverso.com/comunidad/ecuador/san-vicente-19-muertos-tras-segundo-aluvion-en-manabi-nota/"
-    },
-    {
-     "name": "Primicias",
-     "url": "https://www.primicias.ec/sociedad/fenomeno-elnino-lluvias-inundaciones-manabi-santa-elena-guayas-139860/"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://infobae.com/america/agencias/2026/12/20/aumentan-a-19-los-muertos-por-las-fuertes-lluvias-en-el-centro-de-la-costa-de-ecuador"
     }
    ]
   }
