@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2378,6 +2378,32 @@
         {
           "name": "ZME Science",
           "url": "https://www.zmescience.com/other/feature-post/why-is-the-statue-of-liberty-so-green-theres-more-to-it-than-just-a-pretty-color"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "tale",
+      "emoji": "👑",
+      "title": "Good King Wenceslas",
+      "story": "On the Feast of Stephen, King Wenceslas spots a poor man gathering firewood in the snow. He sets out with his page, carrying food, wine and pine logs. When the page falters in the bitter cold, he treads in the king’s footprints and finds them miraculously warm.",
+      "origin": "The carol was written by English hymn-writer John Mason Neale in 1853 and set to a 13th-century spring tune, “Tempus adest floridum”. The real Wenceslas was a 10th-century Duke of Bohemia: a duke, not a king, in his own lifetime.",
+      "sources": [
+        {
+          "name": "Radio Prague International",
+          "url": "https://english.radio.cz/node/8173346"
+        },
+        {
+          "name": "Classic FM",
+          "url": "https://www.classicfm.com/discover-music/real-story-good-king-wenceslas-carol/"
+        },
+        {
+          "name": "Classical Music magazine",
+          "url": "https://www.classical-music.com/features/articles/good-king-wenceslas-lyrics/"
+        },
+        {
+          "name": "Hymnary.org",
+          "url": "https://hymnary.org/text/good_king_wenceslas_looked_out"
         }
       ]
     }
