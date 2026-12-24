@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2404,6 +2404,32 @@
         {
           "name": "Hymnary.org",
           "url": "https://hymnary.org/text/good_king_wenceslas_looked_out"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🥠",
+      "title": "Fortune cookies came from Japan",
+      "text": "That cookie with your Chinese takeaway has Japanese roots. Bakers near Kyoto were folding fortunes into crisp crackers called tsujiura senbei in the 1800s, and Japanese immigrants brought the idea to California. Chinese American restaurants only made them a staple around World War II.",
+      "sources": [
+        {
+          "name": "History.com",
+          "url": "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese"
+        },
+        {
+          "name": "KQED",
+          "url": "https://www.kqed.org/news/11742748/unwrapping-the-california-origins-of-the-fortune-cookie"
+        },
+        {
+          "name": "Mental Floss",
+          "url": "https://www.mentalfloss.com/posts/fortune-cookie-facts"
+        },
+        {
+          "name": "YaleGlobal Online (Yale University), summarising The New York Times",
+          "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie"
         }
       ]
     }
