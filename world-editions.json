@@ -12382,5 +12382,183 @@
         ]
       }
     ]
+  },
+  {
+    "id": "095",
+    "published": "2026-12-26",
+    "title": "Tutankhamun’s feather fan, Ronaldo’s 992nd goal and France brings its election forward",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Wednesday 23 December France moved its 2027 presidential election one week earlier, so that the final vote no longer falls the day after the May Day holiday.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. The president’s office, the Élysée Palace, announced that the two rounds of voting will now be held on 11 and 25 April 2027, instead of 18 April and 2 May. Most parties had complained that the deciding round would have come the day after 1 May, Labour Day, a holiday known for big street marches, while campaigning is banned the day before a vote. President Emmanuel Macron cannot stand again because he has served the maximum of two terms, so France will choose a new president.",
+        "sources": [
+          [
+            "France 24 · France’s 2027 presidential election brought forward to avoid post-May Day vote",
+            "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+          ],
+          [
+            "Euronews · France reschedules 2027 presidential election following May Day concerns",
+            "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+          ],
+          [
+            "Yahoo News (AFP) · France presidential election brought forward to April 11 and 25",
+            "https://www.yahoo.com/news/politics/articles/france-presidential-election-brought-forward-160225293.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Thursday 17 December Egypt put a 3,300-year-old ostrich-feather fan that belonged to the boy king Tutankhamun on show for the first time – the only one of his eight fans whose feathers survived. Find the partners.",
+        "pairs": [
+          [
+            "Tutankhamun",
+            "The young pharaoh who held the fan in his own hand"
+          ],
+          [
+            "Howard Carter",
+            "The British archaeologist whose team found the king’s tomb in 1922"
+          ],
+          [
+            "Grand Egyptian Museum",
+            "The new museum near the pyramids of Giza where the fan is now on display"
+          ],
+          [
+            "Ostrich",
+            "The bird whose 30 white and brown feathers are still on the fan"
+          ]
+        ],
+        "why": "The pairs are: Tutankhamun – the pharaoh who owned the fan; Howard Carter – the archaeologist who found his tomb in 1922; the Grand Egyptian Museum – its new home in Giza; the ostrich – the bird that gave the feathers. The fan has 15 tall white feathers above 15 shorter brown ones, fixed to an ivory handle with gold bands. It was so fragile that experts first advised against moving it from the old Egyptian Museum in Cairo; after a year of careful restoration it now sits in a sealed case filled with nitrogen gas to protect it.",
+        "sources": [
+          [
+            "Euronews · Once deemed too delicate to move, Tutankhamun’s only surviving ostrich-feather fan goes on display in Egypt",
+            "https://www.euronews.com/2026/12/21/once-deemed-too-delicate-to-move-tutankhamuns-only-surviving-ostrich-feather-fan-goes-on-d"
+          ],
+          [
+            "Smithsonian Magazine · This fragile 3,300-year-old ostrich-feather fan was crafted for Tutankhamun himself to hold",
+            "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/"
+          ],
+          [
+            "IFLScience · Experts were too worried to move Tutankhamun’s sole surviving ostrich-feather fan, but it’s now on public display",
+            "https://www.iflscience.com/experts-were-too-worried-to-move-tutankhamuns-sole-surviving-ostrich-feather-fan-but-its-now-on-public-display-85516"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "Parmesan, gorgonzola and prosciutto",
+          "A big farm law passed by the US Congress on Friday 18 December",
+          "Italy’s farmers and ministers ask the European Union to step in"
+        ],
+        "options": [
+          "Italy banned American cheese from its shops",
+          "A new US farm law treats famous Italian food names as everyday words that US producers can use",
+          "Italian cooking was made a world heritage treasure",
+          "The EU and the USA signed a deal to protect Italian food names"
+        ],
+        "correct": 1,
+        "why": "It was the new US farm law treating Italian food names as everyday words. The 2026 Farm Bill lists dozens of names – such as parmesan, gorgonzola, asiago, mortadella and prosciutto – that the US considers “generic”, meaning ordinary words for a type of food rather than the name of a product from one particular place, and it tells US officials to defend American producers’ right to use them abroad. In Europe many of these names are protected so that only food made in the right region can carry them. Italy’s biggest farmers’ union and its agriculture and foreign ministers protested and asked the EU to act; the US law does not change the rules inside Europe itself.",
+        "sources": [
+          [
+            "Euronews · US Farm Bill lets American producers use Italian DOP names as generic brands",
+            "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"
+          ],
+          [
+            "CBS News · Italy protests as US farm bill lists Italian food names as generic (updated 22 December 2026)",
+            "https://cbsnews.com/news/us-cheeses-using-italian-names-sparks-backlash"
+          ],
+          [
+            "Food Ingredients First · US Farm Bill and “common” food names such as parmesan and prosciutto (21 December 2026)",
+            "https://www.foodingredientsfirst.com/news/us-farm-bill-food-names.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Wednesday 23 December Cristiano Ronaldo, aged 41, scored the 992nd goal of his career as his Saudi club Al-Nassr beat Al-Ahli 3-1 to win the Saudi Super Cup – leaving him just eight goals short of 1,000. Put these clubs in the order he first joined them, earliest first.",
+        "items": [
+          "Real Madrid",
+          "Al-Nassr",
+          "Manchester United",
+          "Juventus"
+        ],
+        "correctOrder": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "why": "The right order is: Manchester United (2003), Real Madrid (2009), Juventus (2018) and Al-Nassr (from the start of 2023). Ronaldo began at Sporting Lisbon in Portugal, moved to Manchester United as a teenager, then spent nine years at Real Madrid, where he scored about 450 goals – more than at any other club. After three years at Juventus in Italy he briefly went back to Manchester United before moving to Saudi Arabia. The Super Cup final was played in Kuwait City, and the win gave him his 38th trophy as a professional.",
+        "sources": [
+          [
+            "France 24 · Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+            "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup"
+          ],
+          [
+            "SBS News · Ronaldo scores 992nd career goal to lead Al-Nassr to Super Cup victory",
+            "https://news.sbs.co.kr/english/article.do?news_id=N1008907838"
+          ],
+          [
+            "ETV Bharat · Saudi Super Cup: Cristiano Ronaldo scores his 992nd goal; Al-Nassr clinch title beating Al-Ahli",
+            "https://www.etvbharat.com/en/sports/saudi-super-cup-cristiano-ronaldo-scores-992th-career-goal-as-al-nassr-beat-al-ahli-in-final-enn26122401269"
+          ],
+          [
+            "Sports Mole · Cristiano Ronaldo chases 1,000: How many goals has the legendary forward scored during his professional career?",
+            "https://www.sportsmole.co.uk/football/man-utd/feature/how-many-goals-has-cristiano-ronaldo-scored-during-his-professional-career_564859.html"
+          ],
+          [
+            "Sky Sports · Cristiano Ronaldo’s 700 club goals: how he scored his record haul for Man Utd, Real Madrid, Juventus and Sporting",
+            "https://skysports.com/amp/football/news/11095/12717145/cristiano-ronaldos-700-club-goals-how-forward-scored-his-record-haul-for-man-utd-real-madrid-juventus-and-sporting"
+          ],
+          [
+            "Sky Sports · Cristiano Ronaldo: Former Man Utd and Real Madrid legend’s career numbers analysed as he turns 40",
+            "https://www.skysports.com/amp/football/news/11096/13302957/cristiano-ronaldo-former-man-utd-and-real-madrid-legends-career-numbers-analysed-as-he-turns-40"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Wednesday 23 December the USA said it had agreed with China – the world’s two biggest economies – to extend their “trade truce”, a deal to keep taxes on each other’s goods low, until July 2027. Roughly how long is the extension?",
+        "options": [
+          "One week",
+          "Six months",
+          "Ten years",
+          "Forever – the truce is now permanent"
+        ],
+        "correct": 1,
+        "why": "It was six months. The truce was due to end on 10 January 2027 and now runs until 10 July 2027, US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said in a joint statement. Under the deal, which Donald Trump and Xi Jinping first agreed in Busan, South Korea, in late 2025, both sides keep tariffs – taxes on imported goods – low, and China keeps exporting rare earths, special metals needed for things like phones, cars and wind turbines. The US said the extension “avoids unnecessary disruption to the economy”.",
+        "sources": [
+          [
+            "ABC News (AP) · Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+            "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+          ],
+          [
+            "ClickOnDetroit (AP) · Trump administration says the US and China agree to extend their trade truce for 6 months",
+            "https://www.clickondetroit.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+          ],
+          [
+            "Yahoo Finance · US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says",
+            "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+          ],
+          [
+            "Nikkei Asia · US and China extend trade truce by 6 months to July 10",
+            "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10"
+          ]
+        ]
+      }
+    ]
   }
 ]
