@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24T01:43:54Z",
+ "updated": "2026-12-24T07:42:33Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-23T21:05:00Z",
+   "title": "Catherine Pollard named caretaker UN chief, the first woman to lead it",
+   "why": "The UN General Assembly approved Guyanese official Catherine Pollard by acclamation on 23 December as caretaker secretary-general from 1 January to 28 February. The Security Council has failed in 11 polls since July to agree a successor to António Guterres, the first such deadlock since 1961.",
+   "matters": "The UN starts 2027 without a permanent leader while wars and aid cuts strain its work.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+    }
+   ]
+  },
   {
    "section": "climate",
    "published": "2026-12-23T20:00:00Z",
@@ -44,6 +65,26 @@
    ]
   },
   {
+   "section": "sport",
+   "published": "2026-12-23T19:30:00Z",
+   "title": "Ronaldo scores as Al Nassr win the Saudi Super Cup",
+   "why": "Al Nassr beat Al Ahli 3-1 in the Saudi Super Cup final in Kuwait on 23 December, with goals from Rakan Al-Ghamdi, a Cristiano Ronaldo penalty and Sadio Mané. It was Ronaldo's 992nd career goal, leaving him eight short of 1,000.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
+    },
+    {
+     "name": "The Daily Star (Reuters)",
+     "url": "https://www.thedailystar.net/sports/football/news/ronaldo-strikes-al-nassr-win-saudi-super-cup-4368281"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451"
+    }
+   ]
+  },
+  {
    "section": "climate",
    "serious": true,
    "published": "2026-12-23T18:00:00Z",
@@ -62,6 +103,50 @@
     {
      "name": "Gulf News (AFP)",
      "url": "https://gulfnews.com/world/africa/lightning-strike-kills-six-during-football-match-in-south-africa-1.500794467"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-23T17:56:00Z",
+   "title": "SpaceX admits slowing Starlink in Ukraine over drone use",
+   "why": "SpaceX said on 23 December that in October it capped Starlink connections in Ukraine at 80mph, saying a US Air Force contract barred their use on drones. It has since lifted the cap in Ukrainian-held areas. Ukraine's embassy in Washington rejects the explanation and says it was given no warning.",
+   "matters": "Ukrainian officials say the limits hampered drones used against Russian attacks; US lawmakers may investigate.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+    },
+    {
+     "name": "Reuters (via NBC News)",
+     "url": "https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-23T14:10:00Z",
+   "title": "Chemical plant explosion in northern China leaves five workers missing",
+   "why": "An explosion hit a chemical plant in Xinjiang county, in China's Shanxi province, at about 10pm local time on 23 December. Local officials say five workers are missing and one was hurt; state broadcaster CCTV says more than 1,000 villagers were evacuated in case of a second blast.",
+   "matters": "Early state media reports of two deaths have not been confirmed; the cause is under investigation.",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261224/790d7e8e119c413496d49043543777b4/c.html"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746"
+    },
+    {
+     "name": "AFP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/five-missing-china-chemical-plant-054218613.html"
     }
    ]
   },
@@ -195,6 +280,7 @@
    "section": "climate",
    "serious": true,
    "developing": true,
+   "changed": "Updated: the confirmed death toll rose to 54, with 60 people missing",
    "published": "2026-12-22T21:21:00Z",
    "title": "Mudslide in Peru's Puno region kills at least 54, officials say",
    "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. The head of Puno's regional emergency centre says 54 people are confirmed dead and 60 are missing.",
@@ -212,17 +298,31 @@
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
     }
-   ],
-   "changed": "Updated: the confirmed death toll rose to 54, with 60 people missing"
+   ]
   },
   {
    "section": "world",
+   "lead": true,
    "serious": true,
+   "developing": true,
+   "changed": "Updated: the truce appears to be holding; the toll from the strikes rose to at least 19",
    "published": "2026-12-22T21:20:00Z",
-   "title": "Christmas truce begins in Ukraine after Russian barrage kills at least 14",
-   "why": "A 48-hour ceasefire took effect at 21:01 GMT on 23 December, hours after Russian missiles and drones hit Kyiv, Zaporizhzhia and the Dnipropetrovsk region. Ukrainian officials say at least 14 people were killed. Russia's defence ministry ordered troops to hold fire along the whole front line.",
+   "title": "Christmas truce appears to hold in Ukraine after deadly Russian strikes",
+   "why": "A 48-hour ceasefire took effect at 21:01 GMT on 23 December and no violations had been reported by Christmas Eve morning. Russian strikes in the hours before it killed at least 19 people, Ukrainian officials say, with energy and water sites also hit.",
    "matters": "Both sides warn they will respond to any violation; two more pauses are planned for New Year and Orthodox Christmas.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+    },
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/ceasefire-russia-ukraine-christmas-5Hjdprd_2/"
+    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
@@ -239,13 +339,11 @@
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
     }
-   ],
-   "lead": true,
-   "developing": true,
-   "changed": "Updated: the first holiday ceasefire began at 21:01 GMT on 23 December"
+   ]
   },
   {
    "section": "world",
+   "changed": "Updated: a judge paused the deportation plan until at least 8 January",
    "published": "2026-12-22T20:00:00Z",
    "title": "US judge pauses plan to deport Somali refugees until 8 January",
    "why": "A federal judge in Boston, Myong Joun, on 23 December temporarily blocked the US government's plan to deport more than 4,400 Somali refugees who lack green cards, while he considers a lawsuit. Officials had told them to leave by 15 February or face removal.",
@@ -263,8 +361,7 @@
      "name": "Reuters (via HuffPost)",
      "url": "https://www.huffpost.com/entry/judge-temporarily-blocks-trump-effort-to-deport-somali-refugees_n_6b2c12b6e4b03813b7a6389f"
     }
-   ],
-   "changed": "Updated: a judge paused the deportation plan until at least 8 January"
+   ]
   },
   {
    "section": "world",
@@ -397,6 +494,7 @@
   {
    "section": "climate",
    "developing": true,
+   "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday",
    "published": "2026-12-22T00:06:00Z",
    "title": "Christmas-week storm brings snow chaos to Seattle and threatens US travel",
    "why": "Heavy snow hit the US Pacific north-west on 20–21 December, cancelling hundreds of Seattle flights; about 350,000 Seattle-area customers were without power on Monday. The National Weather Service says the storm is moving into the Plains, bringing Arctic cold and heavy snow to the Midwest by midweek.",
@@ -418,8 +516,7 @@
      "name": "Al Jazeera (22 Dec)",
      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
     }
-   ],
-   "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday"
+   ]
   },
   {
    "section": "world",
@@ -456,6 +553,7 @@
   {
    "section": "climate",
    "developing": true,
+   "changed": "Updated: at least three homes lost near Dereel, Victoria; fire downgraded after rain",
    "published": "2026-12-21T18:57:00Z",
    "title": "Heatwave fuels bushfires in south-east Australia, with property losses feared",
    "why": "Catastrophic fire danger was declared for parts of South Australia on 22 December as temperatures neared 40C. In Victoria, grassfires near Dereel, south of Ballarat, destroyed at least three homes, the Country Fire Authority says; overnight rain helped crews and warnings were downgraded.",
@@ -481,8 +579,7 @@
      "name": "ABC Australia (homes lost)",
      "url": "https://www.abc.net.au/news/2026-12-23/homes-lost-in-fires-south-of-ballarat-in-victoria/107530092"
     }
-   ],
-   "changed": "Updated: at least three homes lost near Dereel, Victoria; fire downgraded after rain"
+   ]
   },
   {
    "section": "tech",
