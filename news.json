@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:42:33Z",
+ "updated": "2026-12-24T13:40:32Z",
  "items": [
   {
    "section": "world",
@@ -155,9 +155,13 @@
    "developing": true,
    "published": "2026-12-23T12:00:00Z",
    "title": "Tanker attacks near Hormuz and Basra disrupt Gulf oil shipping",
-   "why": "Iran's Revolutionary Guards say several oil tankers hit sea mines and caught fire in the Strait of Hormuz on 23 December; this has not been independently confirmed. Iraqi officials say drones hit tankers near the port of Basra, and a security official said Iraq could not export oil that day.",
+   "why": "Iran's Revolutionary Guards say more tankers hit sea mines near the Strait of Hormuz on 24 December, unconfirmed so far. Iraq says drones hit three tankers near Basra. The US military says it disabled a Panama-flagged ship trying to evade its blockade of Iranian ports.",
    "matters": "Oil is about 90% of Iraq's government revenue, and most of its exports leave through Basra.",
    "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
@@ -170,7 +174,8 @@
      "name": "The New Arab",
      "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed"
     }
-   ]
+   ],
+   "changed": "Updated: more ships reported hit on 24 December; the US says it disabled a blockade runner"
   },
   {
    "section": "culture",
@@ -305,12 +310,20 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: the truce appears to be holding; the toll from the strikes rose to at least 19",
+   "changed": "Updated: both sides report violations along the front; strike toll rises to at least 20",
    "published": "2026-12-22T21:20:00Z",
-   "title": "Christmas truce appears to hold in Ukraine after deadly Russian strikes",
-   "why": "A 48-hour ceasefire took effect at 21:01 GMT on 23 December and no violations had been reported by Christmas Eve morning. Russian strikes in the hours before it killed at least 19 people, Ukrainian officials say, with energy and water sites also hit.",
+   "title": "Ukraine and Russia trade accusations as Christmas truce largely holds",
+   "why": "A 48-hour ceasefire began at 21:01 GMT on 23 December. President Zelensky says Russian drones and shelling hit front-line areas but no major missile attacks came; Russia says Ukraine broke the truce 346 times. Ukrainian officials say strikes before it killed at least 20 people.",
    "matters": "Both sides warn they will respond to any violation; two more pauses are planned for New Year and Orthodox Christmas.",
    "sources": [
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
@@ -364,6 +377,27 @@
    ]
   },
   {
+   "section": "science",
+   "published": "2026-12-22T20:00:00Z",
+   "title": "SpaceX catches both stages of its Starship rocket for the first time",
+   "why": "SpaceX caught Starship's upper stage at its launch tower in Texas on 22 December, about 22 hours after catching the Super Heavy booster. Elon Musk says both are in good shape and will fly again; the ship also released 24 Starlink satellites.",
+   "matters": "Rockets that can be reused fully could make getting to space much cheaper.",
+   "sources": [
+    {
+     "name": "AP (via ABC7)",
+     "url": "https://abc7news.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/"
+    },
+    {
+     "name": "AFP (via Arab News)",
+     "url": "https://www.arabnews.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3017459"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-22T18:32:00Z",
    "title": "US military holds drills near Cuba as pressure on Havana grows",
@@ -401,93 +435,6 @@
     {
      "name": "Goal",
      "url": "https://www.goal.com/en/news/doctors-sentenced-over-maradona-s-death-neurosurgeon-luque-gets-10-years-in-prison-psychiatrist-cosachov-nine/blt0a038436fbcd7300"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-22T12:00:00Z",
-   "title": "UN says record El Niño will peak in January, then stay strong",
-   "why": "The World Meteorological Organization said on 22 December that the strongest El Niño since records began in 1950 should peak in January and remain very strong for about three months. Its chief, Celeste Saulo, said 2027 is expected to be even warmer than 2026.",
-   "matters": "El Niño raises the risk of floods, droughts and heat, affecting food, water and health well into 2027.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1222/1603779-el-nino-weather/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-22T12:00:00Z",
-   "title": "Measles cases put 73 people into quarantine in Basel, Switzerland",
-   "why": "Health authorities in the Swiss border city of Basel say 73 people, including nine babies under six months old, are in quarantine after contact with three measles cases found on 15 December. No new cases have been confirmed, but officials say the incubation period can last 21 days.",
-   "matters": "Switzerland's vaccination rate, about 90%, is below the 95% the WHO says stops measles spreading.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/883613b4f057"
-    },
-    {
-     "name": "Blue News (Keystone-SDA)",
-     "url": "https://www.bluewin.ch/en/news/measles-73-people-in-quarantine-in-both-basel-cantons-li.3725091"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-22T11:00:00Z",
-   "title": "Germany arrests two Latvian men over suspected arson plot on drone-parts firm",
-   "why": "German police detained two Latvian men, aged 26 and 34, on 20 December near a company in Baden-Württemberg where they allegedly hid materials for petrol bombs. The state's interior minister says the firm makes parts for drones assembled in Ukraine; investigators are trying to find who gave the orders.",
-   "sources": [
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/world/two-latvian-men-held-over-arson-plot-on-german-firm-prosecutors-3017412"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-22T03:00:00Z",
-   "title": "Australia blames offshore criminals, not states, for wave of cyberattacks",
-   "why": "Australian Signals Directorate chief Abigail Bradshaw said on 22 December that well-resourced criminals based abroad, not foreign governments, are behind recent attacks. Woolworths, the biggest supermarket chain, has empty shelves and its online shopping is down until the new year. The banks were not hacked, she said.",
-   "matters": "Prime Minister Anthony Albanese urged people not to stockpile and said AI is making attacks more sophisticated.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/australia-cyberattacks-criminal-syndicates-not-state-actors-asd-national-cabinet/ye882cxjn"
-    },
-    {
-     "name": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/business/2026/1222/1603753-australia-hacks-carried-out-by-opportunistic-criminals/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks"
     }
    ]
   },
@@ -676,29 +623,6 @@
     {
      "name": "CNBC",
      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the total is now 240 migrants; arrest warrants issued for three Thai suspects",
-   "published": "2026-12-20T12:47:00Z",
-   "title": "Thailand finds 240 migrants on uninhabited islands after traffickers' camp found",
-   "why": "Thai police say 240 migrants, mostly from Bangladesh and Myanmar, including Rohingya, have been found on small islands off Krabi province since 19 December. Two men who escaped a camp say people were held there for ransom. Arrest warrants have been issued for three Thai suspects.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp"
-    },
-    {
-     "name": "TRT World (Reuters)",
-     "url": "https://www.trtworld.com/article/0bcbb1d1cb86"
-    },
-    {
-     "name": "Pattaya Mail (TNA)",
-     "url": "https://www.pattayamail.com/thailandnews/thai-authorities-rescue-240-migrants-from-suspected-trafficking-camps-in-krabi-575589"
     }
    ]
   }
