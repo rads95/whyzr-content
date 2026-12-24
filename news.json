@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-23T14:49:55Z",
+ "updated": "2026-12-24T01:43:54Z",
  "items": [
+  {
+   "section": "climate",
+   "published": "2026-12-23T20:00:00Z",
+   "title": "Chile orders Anglo American's Los Bronces copper mine to stay shut",
+   "why": "Chile's mining minister, Daniel Mas, said on 23 December the Los Bronces mine near Santiago must stay closed until four safety measures are met. Acidic copper-processing liquid has spilled repeatedly into a tributary of the Mapocho river since late November. Two company executives face criminal charges.",
+   "matters": "The river helps supply Santiago's drinking water; the water company switched to other sources.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261223-chile-closes-anglo-american-mine-over-toxic-spill"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+    },
+    {
+     "name": "Mining Technology",
+     "url": "https://www.mining-technology.com/news/anglo-american-halts-operations-los-bronces-10-days/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-23T19:30:00Z",
+   "title": "US and China extend trade truce by six months, to July",
+   "why": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on 23 December that the Busan trade agreement, due to expire in January, now runs to 10 July 2027. Tariffs stay at current levels. China had not commented officially.",
+   "matters": "It keeps the world's two biggest economies from new tariff rises, though a row over US chip export curbs continues.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+    },
+    {
+     "name": "CNN (via KIFI)",
+     "url": "https://localnews8.com/money/cnn-business-consumer/2026/12/23/us-and-china-extend-trade-truce-by-another-six-months/"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-23T18:00:00Z",
+   "title": "Lightning kills six at village football match in South Africa",
+   "why": "Lightning struck a sports ground in Raphahlelo village, in South Africa's Limpopo province, during a football match on 23 December, killing six people and injuring 11, local officials said. The weather service had warned of severe thunderstorms in the area.",
+   "matters": "Officials urge people to avoid open spaces, especially sports fields, during thunderstorms.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match"
+    },
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/news/lightning-kills-six-people-playing-soccer-at-limpopo-sports-grounds/"
+    },
+    {
+     "name": "Gulf News (AFP)",
+     "url": "https://gulfnews.com/world/africa/lightning-strike-kills-six-during-football-match-in-south-africa-1.500794467"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "developing": true,
+   "published": "2026-12-23T12:00:00Z",
+   "title": "Tanker attacks near Hormuz and Basra disrupt Gulf oil shipping",
+   "why": "Iran's Revolutionary Guards say several oil tankers hit sea mines and caught fire in the Strait of Hormuz on 23 December; this has not been independently confirmed. Iraqi officials say drones hit tankers near the port of Basra, and a security official said Iraq could not export oil that day.",
+   "matters": "Oil is about 90% of Iraq's government revenue, and most of its exports leave through Basra.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-23T12:00:00Z",
+   "title": "Spain to stay out of Eurovision 2027 over Israel's participation",
+   "why": "Spain's public broadcaster RTVE said on 23 December that its board had voted to skip the 2027 Eurovision Song Contest in Burgas, Bulgaria, in protest at Israel taking part. It is Spain's second boycott in a row; Ireland and the Netherlands are also staying away.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+    },
+    {
+     "name": "Reuters (via NBC News)",
+     "url": "https://www.nbcnews.com/world/europe/spain-pulls-2027-eurovision-contest-israels-inclusion-rcna616110"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2026/1223/1603922-spain-confirms-it-will-not-return-to-eurovision-in-2027/"
+    }
+   ]
+  },
+  {
+   "section": "health",
+   "published": "2026-12-23T10:00:00Z",
+   "title": "Kenya declares its Ebola outbreak over after 42 days without cases",
+   "why": "Kenya's health minister, Aden Duale, declared the outbreak over in Nairobi on 23 December, after 42 days with no new case. Kenya recorded nine cases and two deaths, all linked to a man who had travelled from the Democratic Republic of Congo.",
+   "matters": "Surveillance continues for 90 days, as Congo's much larger outbreak goes on.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+    },
+    {
+     "name": "The Standard (Kenya)",
+     "url": "https://www.standardmedia.co.ke/national/article/2001564769/health-ministry-declares-kenya-ebola-free"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-23T07:32:00Z",
@@ -69,69 +196,75 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-22T21:21:00Z",
-   "title": "Mudslide sweeps buses into river in Peru's Puno region, killing dozens",
-   "why": "A mudslide on 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway into a river. Officials first said at least 23 died; the local mayor later told AFP 31 bodies had been recovered.",
-   "matters": "Authorities link the heavy rains to this year's record El Niño.",
+   "title": "Mudslide in Peru's Puno region kills at least 54, officials say",
+   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. The head of Puno's regional emergency centre says 54 people are confirmed dead and 60 are missing.",
+   "matters": "President Keiko Fujimori cancelled a trip to the US to lead relief; officials link the rains to the record El Niño.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261223-death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino"
+    },
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     },
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
-    },
-    {
-     "name": "TRT World (AFP)",
-     "url": "https://www.trtworld.com/article/04f4ed2a1128"
     }
-   ]
+   ],
+   "changed": "Updated: the confirmed death toll rose to 54, with 60 people missing"
   },
   {
    "section": "world",
    "serious": true,
    "published": "2026-12-22T21:20:00Z",
-   "title": "Russian barrage kills at least 14 in Ukraine hours before Christmas truce",
-   "why": "Russia hit Kyiv, Zaporizhzhia and other cities with missiles and drones from the evening of 22 December into 23 December. Ukrainian officials say at least 14 people were killed. Russia's defence ministry says it struck military, energy and port infrastructure.",
-   "matters": "The first of three agreed holiday ceasefires is due to begin at 21:01 GMT on 23 December.",
+   "title": "Christmas truce begins in Ukraine after Russian barrage kills at least 14",
+   "why": "A 48-hour ceasefire took effect at 21:01 GMT on 23 December, hours after Russian missiles and drones hit Kyiv, Zaporizhzhia and the Dnipropetrovsk region. Ukrainian officials say at least 14 people were killed. Russia's defence ministry ordered troops to hold fire along the whole front line.",
+   "matters": "Both sides warn they will respond to any violation; two more pauses are planned for New Year and Orthodox Christmas.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
     },
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+     "name": "Xinhua",
+     "url": "https://english.news.cn/europe/20261224/f2b75925ef664461befe01ea10c042e6/c.html"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
     }
    ],
    "lead": true,
    "developing": true,
-   "changed": "Updated: the death toll rose to at least 14 as attacks continued on 23 December"
+   "changed": "Updated: the first holiday ceasefire began at 21:01 GMT on 23 December"
   },
   {
    "section": "world",
    "published": "2026-12-22T20:00:00Z",
-   "title": "US tells Somali refugees to leave by 15 February or face deportation",
-   "why": "US Homeland Security Secretary Markwayne Mullin said on 22 December that Somali refugees without green cards must leave by 15 February, offering $3,000 and a free flight, or face removal. The government says more than 4,400 people are affected. Refugee groups have sued in a Boston federal court.",
-   "matters": "The groups call the move unlawful; the government cites security and foreign policy risks.",
+   "title": "US judge pauses plan to deport Somali refugees until 8 January",
+   "why": "A federal judge in Boston, Myong Joun, on 23 December temporarily blocked the US government's plan to deport more than 4,400 Somali refugees who lack green cards, while he considers a lawsuit. Officials had told them to leave by 15 February or face removal.",
+   "matters": "Refugee groups call the plan unlawful; the government says the refugees' presence carries serious foreign policy risks.",
    "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation"
     },
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/amp/"
+     "name": "AP (via PBS)",
+     "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
     },
     {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/trump-administration-gives-somali-refugees-deadline-leave-us"
+     "name": "Reuters (via HuffPost)",
+     "url": "https://www.huffpost.com/entry/judge-temporarily-blocks-trump-effort-to-deport-somali-refugees_n_6b2c12b6e4b03813b7a6389f"
     }
-   ]
+   ],
+   "changed": "Updated: a judge paused the deportation plan until at least 8 January"
   },
   {
    "section": "world",
@@ -289,27 +422,6 @@
    "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday"
   },
   {
-   "section": "money",
-   "published": "2026-12-22T00:00:00Z",
-   "title": "IMF approves $2 billion loan for debt-hit Senegal",
-   "why": "The International Monetary Fund's board approved a three-year, roughly $2 billion loan for Senegal on 21 December, releasing $365.6 million at once. Lending had been frozen since 2024, when the new government found debts hidden by its predecessor. Senegal is seeking debt relief from creditors.",
-   "matters": "The IMF says Senegal's debt is unsustainable without relief; interest takes over a quarter of tax revenue.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
-    },
-    {
-     "name": "GBC Ghana",
-     "url": "https://www.gbcghanaonline.com/africa/senegal-deal/2026/"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -338,126 +450,6 @@
     {
      "name": "Al Jazeera (live)",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-21T23:36:00Z",
-   "title": "Australia call up Todd Murphy and Sam Konstas for Boxing Day Test",
-   "why": "Off-spinner Todd Murphy replaces the injured Matthew Kuhnemann in Australia's squad for the third Test against New Zealand at the Melbourne Cricket Ground from 26 December. Opener Sam Konstas joins as batting cover. Australia trail the four-match series 1-0.",
-   "matters": "Australia need at least a drawn series to keep the Trans-Tasman Trophy, so Melbourne is crucial.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020"
-    },
-    {
-     "name": "cricket.com.au",
-     "url": "https://www.cricket.com.au/news/4627155/todd-murphy-sam-konstas-boxing-day-test-australia-injury-issues-new-zealand-series-mitchell-starc-alex-carey-finger-matthew-renshaw-matt-kuhnemann-pat-cummins-josh-hazlewood-mitchell-santner"
-    },
-    {
-     "name": "SEN",
-     "url": "https://www.sen.com.au/news/2026/12/21/cricket-news-todd-murphy-called-up-to-australia-squad-boxing-day-test"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T22:37:00Z",
-   "title": "Buffalo supermarket gunman convicted of US federal hate crimes",
-   "why": "A federal jury in Buffalo, New York, found Payton Gendron, 23, guilty on all 27 counts on 21 December over the 2022 shooting that killed 10 Black people at a Tops supermarket. He is already serving life in prison under state charges.",
-   "matters": "The same jury will decide in January whether he should face the death penalty, which New York state law does not allow.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T22:15:00Z",
-   "title": "North Korea adopts new measures to strengthen its nuclear forces",
-   "why": "North Korean leader Kim Jong Un said the ruling party had adopted unspecified 'additional decisive measures' to strengthen the country's nuclear posture, state media reported. He spoke at a four-day party meeting in Pyongyang that ended on 21 December, and said the nuclear arsenal was not up for negotiation.",
-   "matters": "It signals no change in Pyongyang's refusal to discuss giving up its nuclear weapons.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
-    },
-    {
-     "name": "Yonhap (via The Korea Times)",
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/politics/2026/12/22/kim-jong-un-vows-additional-steps-to-strengthen-nuclear"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "serious": false,
-   "published": "2026-12-21T21:15:00Z",
-   "title": "SpaceX catches whole Starship rocket, booster and ship, for first time",
-   "why": "On 22 December SpaceX caught the Starship upper stage with its launch tower's arms at Starbase, Texas, a day after catching the Super Heavy booster from the same 16th test flight. Scientific American calls it the first time an orbital rocket has returned to Earth whole.",
-   "matters": "Fully reusable rockets could make reaching space far cheaper, though SpaceX has not said if these stages will fly again.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
-    },
-    {
-     "name": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
-    },
-    {
-     "name": "AP (via WPXI)",
-     "url": "https://www.wpxi.com/news/science/spacex-starship/7EG6SAACGQ4KXGYDL3Z5343CKI/"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
-    }
-   ],
-   "changed": "Updated: the ship was caught at the tower on 22 December"
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T21:08:00Z",
-   "title": "UN Security Council picks Catherine Pollard as interim secretary-general",
-   "why": "The UN Security Council on 21 December unanimously recommended Catherine Pollard, a senior UN official from Guyana, as caretaker secretary-general from 1 January to 28 February. The council has failed to agree on a permanent successor to António Guterres, the first such deadlock since 1961.",
-   "matters": "The General Assembly must still approve her; she would be the first woman to lead the UN.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
-    },
-    {
-     "name": "Arab News (AP)",
-     "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332"
-    },
-    {
-     "name": "China Daily (Xinhua)",
-     "url": "https://www.chinadaily.com.cn/a/202612/22/WS6b29b28be4b03ebf851a3a2d.html"
     }
    ]
   },
@@ -493,92 +485,6 @@
    "changed": "Updated: at least three homes lost near Dereel, Victoria; fire downgraded after rain"
   },
   {
-   "section": "sport",
-   "published": "2026-12-21T18:33:00Z",
-   "title": "Lauren Jackson, Ginóbili and Parker named in FIBA Hall of Fame",
-   "why": "Australian great Lauren Jackson is among eight inductees named on 21 December for the FIBA Hall of Fame, with Manu Ginóbili, Tony Parker, Carmelo Anthony, Sheryl Swoopes, Mali's Hamchétou Maïga-Ba, Belgium's Ann Wauters and coach Željko Obradović. They will be inducted in Doha, Qatar, in September 2027.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434"
-    },
-    {
-     "name": "Basketball Australia",
-     "url": "https://www.basketball.com.au/news/lauren-jackson-fiba-hall-of-fame-class-of-2027"
-    },
-    {
-     "name": "NBA.com",
-     "url": "https://www.nba.com/news/carmelo-anthony-manu-ginobili-among-2027-fiba-hall-of-fame-class"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-21T17:17:00Z",
-   "title": "Roberto Martínez named head coach of the US men's football team",
-   "why": "US Soccer appointed Spaniard Roberto Martínez, 53, on 21 December to lead the men's national team through the 2030 World Cup. He replaces Mauricio Pochettino, who left for Manchester United, and previously coached Belgium and Portugal.",
-   "matters": "His first match is against Mexico on 25 March in the Concacaf Nations League semi-finals.",
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks/"
-    },
-    {
-     "name": "Fox Sports",
-     "url": "https://www.foxsports.com/stories/soccer/its-official-roberto-martinez-named-coach-u-s-mens-soccer-team"
-    },
-    {
-     "name": "MLS",
-     "url": "https://www.mlssoccer.com/news/roberto-martinez-named-usmnt-head-coach"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-21T16:25:00Z",
-   "title": "Bee swarm halts top-flight football match in Benin",
-   "why": "Players and officials lay flat on the pitch when a swarm of bees invaded a Benin league match between Espoir de Savalou and Djeffa FC in Savalou, central Benin, on 20 December. Play stopped for more than 15 minutes, AFP reports. No injuries were reported.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch"
-    },
-    {
-     "name": "Pan Africa Football",
-     "url": "https://panafricafootball.com/article/espoir-fc-abeilles-ligue-1"
-    },
-    {
-     "name": "24heureinfo",
-     "url": "https://24heureinfo.com/sport/benin-abeilles-interrompent-match-ligue-1-savalou/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T16:13:00Z",
-   "title": "Macron calls for new international force in southern Lebanon",
-   "why": "Visiting French UN peacekeepers at Deir Kifa in southern Lebanon on 21 December, President Emmanuel Macron proposed a new multinational mission to support Lebanon's army after the UN force, UNIFIL, leaves. He also called on Israel to end its occupation of southern Lebanon.",
-   "matters": "UNIFIL, in Lebanon since 1978, sees its mandate end on 31 December, with troops drawing down next year.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon"
-    },
-    {
-     "name": "Reuters (via The Jerusalem Post)",
-     "url": "https://www.jpost.com/middle-east/article-918907"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/macron-spends-final-christmas-as-president-with-french-peacekeepers-in-lebanon/"
-    },
-    {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/macron-lebanon-calls-new-international-force-south"
-    }
-   ]
-  },
-  {
    "section": "tech",
    "serious": false,
    "developing": true,
@@ -598,96 +504,6 @@
     {
      "name": "elDiario.es",
      "url": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T15:15:00Z",
-   "title": "Pakistan says India and Afghanistan were behind deadly mine camp attack",
-   "why": "Pakistan's military said on 21 December that India was involved in the attack on the Reko Diq mining camp in Balochistan, directed from Afghanistan. Eight hostages, including an Australian and two South Africans, were killed. India and Afghanistan deny involvement. Canadian firm Barrick has suspended operations there.",
-   "sources": [
-    {
-     "name": "ABC Australia (AP)",
-     "url": "https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212"
-    },
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2052793"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/21/pakistan-reko-diq-attack/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
-    }
-   ],
-   "changed": "Updated: Barrick has suspended work at Reko Diq and declared force majeure"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-21T15:09:00Z",
-   "title": "Gold mine collapse in eastern Sudan kills dozens of miners",
-   "why": "At least 35 miners were killed and nine injured when a shaft collapsed at the Al-Karkara gold mine in Sudan's Kassala state on 21 December, the Sudanese Mineral Resources Company said. AFP, citing mine workers, put the toll at 43. The company blamed a broken ladder.",
-   "matters": "Sudan has seen repeated deadly collapses at small-scale gold mines, including one in West Kordofan in September.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
-    },
-    {
-     "name": "Dabanga",
-     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse"
-    },
-    {
-     "name": "TRT World",
-     "url": "https://www.trtworld.com/article/c892dac8d63b"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-21T15:00:00Z",
-   "title": "India bars foreigners and overseas citizens from anti-government protests",
-   "why": "India's Home Ministry issued an order on 21 December barring foreigners and Overseas Citizen of India cardholders from protests, strikes or agitations against the state or its projects. Those who take part can be refused entry or stay. It follows the case of actor Imran Khan, a US citizen.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests"
-    },
-    {
-     "name": "The Federal (PTI)",
-     "url": "https://thefederal.com/category/news/foreigners-oci-cardholders-barred-participating-protests-266985"
-    },
-    {
-     "name": "ThePrint",
-     "url": "https://theprint.in/india/after-imran-khan-row-centre-curbs-political-activities-of-foreigners-oci-holders-a-look-at-the-new-rules/3133266/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "published": "2026-12-21T13:05:00Z",
-   "title": "China reports first MERS cases since 2015, including one death",
-   "why": "China has told the World Health Organization of three confirmed cases of MERS, a coronavirus usually linked to camels, in Urumqi in north-western Xinjiang. A 79-year-old woman died. The WHO says no infections were found among 367 contacts, and none of the patients had travelled.",
-   "matters": "Experts say the cases are unusual and need investigating, but are not currently a sign of wider spread.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
-    },
-    {
-     "name": "Reuters (via Korea Times)",
-     "url": "https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/asia-pacific/china-reports-3-mers-coronavirus-cases-including-1-death-who/4165786"
     }
    ]
   },
@@ -786,30 +602,6 @@
     {
      "name": "Pattaya Mail (TNA)",
      "url": "https://www.pattayamail.com/thailandnews/thai-authorities-rescue-240-migrants-from-suspected-trafficking-camps-in-krabi-575589"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: army officers given policing powers ahead of Hasina's possible return",
-   "published": "2026-12-19T15:20:00Z",
-   "title": "Bangladesh tightens security ahead of Hasina's possible return after deadly clashes",
-   "why": "Bangladesh has given army officers with its border force powers to disperse gatherings and make arrests until June 2027, after clashes on 19 December between Awami League supporters and security forces in Gopalganj and Madaripur. Local media count at least seven dead; AFP, citing police and hospitals, says nine.",
-   "matters": "Ex-prime minister Sheikh Hasina, sentenced to death in absentia, says she will return from India by 31 December.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9"
-    },
-    {
-     "name": "Prothom Alo",
-     "url": "https://en.prothomalo.com/bangladesh/local-news/e80c0ic6nn"
-    },
-    {
-     "name": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/af7d2sf7kx"
     }
    ]
   }
