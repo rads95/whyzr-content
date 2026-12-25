@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2430,6 +2430,28 @@
         {
           "name": "YaleGlobal Online (Yale University), summarising The New York Times",
           "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "category": "Animals",
+      "emoji": "🦛",
+      "title": "Hippos don’t sweat blood",
+      "text": "Hippos ooze a reddish, oily liquid that has long fooled people into thinking they sweat blood. It isn’t blood at all: it’s a skin secretion that helps protect them from sunburn. In other words, hippos make their own sunscreen.",
+      "sources": [
+        {
+          "name": "Science History Institute – Distillations: Sweating Blood",
+          "url": "https://www.sciencehistory.org/stories/magazine/sweating-blood/"
+        },
+        {
+          "name": "Scientific American – Do hippopotamuses actually sweat blood?",
+          "url": "https://www.scientificamerican.com/article/do-hippopotamuses-actuall/"
+        },
+        {
+          "name": "Discover Magazine – New sunscreen could be inspired by hippo sweat",
+          "url": "https://www.discovermagazine.com/lather-up-new-sunscreen-could-be-inspired-by-hippo-sweat-28439"
         }
       ]
     }
