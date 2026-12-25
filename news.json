@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-24T13:40:32Z",
+ "updated": "2026-12-25T07:43:16Z",
  "items": [
+  {
+   "section": "climate",
+   "developing": true,
+   "published": "2026-12-24T16:00:00Z",
+   "title": "Paraguay River nears its 1983 flood record in the capital, Asunción",
+   "why": "The Paraguay River reached about 8.9 metres in Asunción on 24 December, close to the 9.01-metre record set in 1983, and port officials expect it to rise further. More than 11,000 families have been displaced, and the government declared a 120-day nationwide climate disaster.",
+   "matters": "Officials link the floods to the strong El Niño, which officials also blame for the deadly mudslide in Peru.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
+    },
+    {
+     "name": "ABC Color",
+     "url": "https://www.abc.com.py/nacionales/2026/12/23/rio-paraguay-alcanza-882-metros-y-advierten-que-superaria-los-9-metros-en-los-proximos-dias/"
+    },
+    {
+     "name": "Última Hora",
+     "url": "https://ultimahora.com/asuncion-nivel-del-rio-paraguay-puede-quebrar-record-historico-a-finales-del-2026"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-24T10:00:00Z",
+   "title": "Suicide bombing at funeral in north-west Pakistan kills at least 27",
+   "why": "A suicide bomber struck funeral prayers in Qambar Khel, in Khyber district of Pakistan's Khyber Pakhtunkhwa province near the Afghan border, on 24 December. A provincial government spokesperson says at least 27 people were killed and dozens wounded. No group has claimed it; the Pakistani Taliban denied involvement.",
+   "matters": "It follows Pakistani air strikes in Afghanistan a day earlier, raising tension between the neighbours.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/Pakistan-funeral-suicide-bombing/6561798117107"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/24/suicide-blast-at-funeral-in-pakistan-kills-13-and-injures-24"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-23T21:05:00Z",
@@ -129,6 +178,27 @@
   },
   {
    "section": "world",
+   "published": "2026-12-23T17:00:00Z",
+   "title": "France brings its 2027 presidential election forward by one week",
+   "why": "The Élysée said on 23 December that the two rounds will be held on 11 and 25 April 2027, instead of 18 April and 2 May. Most parties had objected that the original run-off fell the day after May Day marches.",
+   "matters": "President Emmanuel Macron cannot stand again, so the vote will choose his successor.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+    },
+    {
+     "name": "The Local France",
+     "url": "https://www.thelocal.fr/20261223/france-to-move-dates-of-2027-presidential-election"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "serious": true,
    "developing": true,
    "published": "2026-12-23T14:10:00Z",
@@ -154,28 +224,28 @@
    "section": "money",
    "developing": true,
    "published": "2026-12-23T12:00:00Z",
-   "title": "Tanker attacks near Hormuz and Basra disrupt Gulf oil shipping",
-   "why": "Iran's Revolutionary Guards say more tankers hit sea mines near the Strait of Hormuz on 24 December, unconfirmed so far. Iraq says drones hit three tankers near Basra. The US military says it disabled a Panama-flagged ship trying to evade its blockade of Iranian ports.",
-   "matters": "Oil is about 90% of Iraq's government revenue, and most of its exports leave through Basra.",
+   "title": "Iran claims more tankers hit mines near Hormuz; US calls it false",
+   "why": "Iran's army says more oil tankers struck sea mines east of the Strait of Hormuz, putting the total at 14 incidents in two days; none has been independently confirmed. US Treasury Secretary Scott Bessent says the claims are false. Iraq says drones hit three tankers near Basra on 23 December.",
+   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide; oil is about 90% of Iraq's government revenue.",
    "sources": [
+    {
+     "name": "Al Jazeera (live)",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+    },
     {
      "name": "The National",
      "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
     },
     {
-     "name": "Al Jazeera",
+     "name": "Al Jazeera (Basra)",
      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
-    },
-    {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed"
     }
    ],
-   "changed": "Updated: more ships reported hit on 24 December; the US says it disabled a blockade runner"
+   "changed": "Updated: Iran now claims 14 incidents; the US says the claims are false"
   },
   {
    "section": "culture",
@@ -219,69 +289,6 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-23T07:32:00Z",
-   "title": "Philippine Congress confirms Vicente Sotto as vice president after Duterte's removal",
-   "why": "Both houses of the Philippine Congress on 23 December confirmed veteran senator Vicente \"Tito\" Sotto III as vice president, replacing Sara Duterte. An impeachment court removed her on 17 December, convicting her over unexplained wealth; she denies wrongdoing. Sotto is due to take his oath on 24 December.",
-   "matters": "The verdict bars Duterte from office for life, ending her plan to run for president in 2028.",
-   "sources": [
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263"
-    },
-    {
-     "name": "Reuters (via NBC News)",
-     "url": "https://www.nbcnews.com/world/phillipines/philippines-ex-comedian-vice-president-congress-duterte-ouster-rcna616093"
-    },
-    {
-     "name": "Philstar",
-     "url": "https://www.philstar.com/headlines/2026/12/23/2578705/congress-confirms-tito-sotto-philippines-16th-vice-president"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-23T06:16:00Z",
-   "title": "Australia takes government services offline over Christmas amid cyberattacks",
-   "why": "Australia's corporate regulator ASIC switched off its online registers and portals from 5pm on 23 December until 4 January, following Australian Signals Directorate advice. Treasury and other agencies are also pausing some portals. Reported cyber incidents rose to 1,089 since 1 July, from 639 a year earlier.",
-   "matters": "Businesses cannot register companies or lodge documents online until January; ASIC says it will not charge late fees.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56"
-    },
-    {
-     "name": "The Adviser",
-     "url": "https://www.theadviser.com.au/broker/49460-asic-pulls-registers-offline-until-january-amid-heightened-cyber-threats"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-23T02:09:00Z",
-   "title": "Clint Eastwood, Hollywood star and Oscar-winning director, dies aged 96",
-   "why": "Clint Eastwood died of natural causes at his ranch in Carmel, California, his family's spokesperson said. Famous as the gunslinger of 1960s westerns and as Dirty Harry, he went on to win Oscars as director of Unforgiven and Million Dollar Baby.",
-   "matters": "His career spanned more than 70 years, as actor, director, composer and even mayor of Carmel.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980"
-    }
-   ]
-  },
-  {
    "section": "climate",
    "serious": true,
    "developing": true,
@@ -310,319 +317,62 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: both sides report violations along the front; strike toll rises to at least 20",
+   "changed": "Updated: front largely quiet on Christmas Eve; US-run monitoring channel set up",
    "published": "2026-12-22T21:20:00Z",
-   "title": "Ukraine and Russia trade accusations as Christmas truce largely holds",
-   "why": "A 48-hour ceasefire began at 21:01 GMT on 23 December. President Zelensky says Russian drones and shelling hit front-line areas but no major missile attacks came; Russia says Ukraine broke the truce 346 times. Ukrainian officials say strikes before it killed at least 20 people.",
-   "matters": "Both sides warn they will respond to any violation; two more pauses are planned for New Year and Orthodox Christmas.",
+   "title": "Christmas truce in Ukraine largely holds as both sides allege violations",
+   "why": "A US-brokered 48-hour ceasefire runs until 21:01 GMT on 25 December. President Zelensky says Russia used small drones, artillery and guns near the front, but no missiles; Russia says Ukrainian forces kept attacking its positions. Strikes before the truce killed at least 17 people, AP reports.",
+   "matters": "Two more 48-hour pauses are planned, from 31 December and 6 January; peace talks remain stalled.",
    "sources": [
     {
-     "name": "RFE/RL",
-     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934"
+     "name": "AP (via PBS)",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     },
     {
+     "name": "The Hill (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/world/articles/zelensky-says-russia-violated-christmas-162259323.html"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+    },
+    {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
     },
     {
-     "name": "LBC",
-     "url": "https://www.lbc.co.uk/article/ceasefire-russia-ukraine-christmas-5Hjdprd_2/"
-    },
-    {
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/europe/20261224/f2b75925ef664461befe01ea10c042e6/c.html"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: a judge paused the deportation plan until at least 8 January",
-   "published": "2026-12-22T20:00:00Z",
-   "title": "US judge pauses plan to deport Somali refugees until 8 January",
-   "why": "A federal judge in Boston, Myong Joun, on 23 December temporarily blocked the US government's plan to deport more than 4,400 Somali refugees who lack green cards, while he considers a lawsuit. Officials had told them to leave by 15 February or face removal.",
-   "matters": "Refugee groups call the plan unlawful; the government says the refugees' presence carries serious foreign policy risks.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation"
-    },
-    {
-     "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
-    },
-    {
-     "name": "Reuters (via HuffPost)",
-     "url": "https://www.huffpost.com/entry/judge-temporarily-blocks-trump-effort-to-deport-somali-refugees_n_6b2c12b6e4b03813b7a6389f"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-22T20:00:00Z",
-   "title": "SpaceX catches both stages of its Starship rocket for the first time",
-   "why": "SpaceX caught Starship's upper stage at its launch tower in Texas on 22 December, about 22 hours after catching the Super Heavy booster. Elon Musk says both are in good shape and will fly again; the ship also released 24 Starlink satellites.",
-   "matters": "Rockets that can be reused fully could make getting to space much cheaper.",
-   "sources": [
-    {
-     "name": "AP (via ABC7)",
-     "url": "https://abc7news.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/"
-    },
-    {
-     "name": "AFP (via Arab News)",
-     "url": "https://www.arabnews.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3017459"
-    },
-    {
-     "name": "Interesting Engineering",
-     "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-22T18:32:00Z",
-   "title": "US military holds drills near Cuba as pressure on Havana grows",
-   "why": "US Southern Command says it is running maritime and amphibious training in the Caribbean, including near Guantanamo Bay, Cuba. Washington has cut Cuba's fuel supply and added sanctions this year. Cuba's President Miguel Díaz-Canel warned any invasion would face \"hell on Earth\".",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana"
-    },
-    {
-     "name": "Baird Maritime (Reuters)",
-     "url": "https://www.bairdmaritime.com/security/naval/amid-rising-cuba-tension-us-military-runs-maritime-exercises-in-the-caribbean"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-22T16:00:00Z",
-   "title": "Maradona's doctors sentenced to up to 10 years over his death",
-   "why": "A court in San Isidro, near Buenos Aires, on 22 December sentenced Diego Maradona's neurosurgeon Leopoldo Luque to 10 years, psychiatrist Agustina Cosachov to nine and care coordinator Nancy Forlini to eight. Three other health workers received lesser terms. The football star died in 2020, aged 60.",
-   "matters": "The defendants will not go to prison until all appeals are exhausted.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.goal.com/en/news/doctors-sentenced-over-maradona-s-death-neurosurgeon-luque-gets-10-years-in-prison-psychiatrist-cosachov-nine/blt0a038436fbcd7300"
     }
    ]
   },
   {
    "section": "climate",
    "developing": true,
-   "changed": "Updated: about 350,000 Seattle-area customers were still without power on Monday",
+   "changed": "Updated: the storm moved east, hitting flights and power on Christmas Eve",
    "published": "2026-12-22T00:06:00Z",
-   "title": "Christmas-week storm brings snow chaos to Seattle and threatens US travel",
-   "why": "Heavy snow hit the US Pacific north-west on 20–21 December, cancelling hundreds of Seattle flights; about 350,000 Seattle-area customers were without power on Monday. The National Weather Service says the storm is moving into the Plains, bringing Arctic cold and heavy snow to the Midwest by midweek.",
-   "matters": "US aviation officials expect the busiest travel week in 20 years, with almost 50,000 flights on Wednesday.",
+   "title": "Christmas Eve storm disrupts US flights and floods parts of the north-east",
+   "why": "High winds, heavy rain and ice on 24 December led to more than 1,200 US flight cancellations and 6,800 delays, FlightAware data show, with ground stops at New York airports. About 185,000 customers lost power, and flooding forced evacuations in Norwich, Connecticut. Drier weather is forecast for Christmas Day.",
+   "matters": "US aviation officials expected the busiest holiday travel week in 20 years.",
    "sources": [
+    {
+     "name": "BBC (via Yahoo News)",
+     "url": "https://au.news.yahoo.com/thousands-us-flights-delayed-christmas-212244160.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+    },
+    {
+     "name": "NBC Connecticut",
+     "url": "https://www.nbcconnecticut.com/news/local/live-updates-christmas-eve-storm-in-connecticut/3808609/"
+    },
     {
      "name": "AP (via OPB)",
      "url": "https://www.opb.org/article/2026/12/21/heavy-pacific-northwest-snow-snarls-christmas-travel-knocks-out-power-for-hundreds-of-thousands/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
-    },
-    {
-     "name": "Al Jazeera (22 Dec)",
-     "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Trump says there is no immediate plan for new strikes after meeting Eisenkot",
-   "published": "2026-12-21T23:39:00Z",
-   "title": "Trump says 'no immediate plan' on Iran as Tehran vows revenge",
-   "why": "After meeting Israel's new prime minister, Gadi Eisenkot, in Florida on 22 December, President Donald Trump said the US had \"no immediate plan\" for new action against Iran. Iran's Revolutionary Guards say a drone strike in southern Iraq killed four Iranians and have promised the US a \"harsh response\".",
-   "matters": "The war that began in February keeps spreading to Iran's neighbours, several of which host US forces.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
-    },
-    {
-     "name": "Al Jazeera (live)",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "developing": true,
-   "changed": "Updated: at least three homes lost near Dereel, Victoria; fire downgraded after rain",
-   "published": "2026-12-21T18:57:00Z",
-   "title": "Heatwave fuels bushfires in south-east Australia, with property losses feared",
-   "why": "Catastrophic fire danger was declared for parts of South Australia on 22 December as temperatures neared 40C. In Victoria, grassfires near Dereel, south of Ballarat, destroyed at least three homes, the Country Fire Authority says; overnight rain helped crews and warnings were downgraded.",
-   "matters": "South Australia's fire chief says conditions are the most severe since the deadly 2019 fires.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"
-    },
-    {
-     "name": "AAP",
-     "url": "https://aapnews.aap.com.au/news/aussies-brace-for-scorcher-catastrophic-fire-threats"
-    },
-    {
-     "name": "Yahoo News Australia",
-     "url": "https://au.news.yahoo.com/bureau-of-meteorology-issues-extreme-weather-alert-as-dry-lightning-and-thunderstorms-to-hit-222751331.html"
-    },
-    {
-     "name": "ABC Australia (Victoria fires)",
-     "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"
-    },
-    {
-     "name": "ABC Australia (homes lost)",
-     "url": "https://www.abc.net.au/news/2026-12-23/homes-lost-in-fires-south-of-ballarat-in-victoria/107530092"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "developing": true,
-   "published": "2026-12-21T16:10:00Z",
-   "title": "Cyberattack disrupts online services of Spain's traffic authority",
-   "why": "Spain's traffic authority, the DGT, said on 21 December that a cyberattack had hit some of its services, including the MiDGT app and online paperwork for drivers. It warned disruption could last several days and is working with Spain's national cybersecurity centres.",
-   "matters": "It comes as Spaniards travel for Christmas, days after Spain's rail operator Renfe reported a data breach.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted"
-    },
-    {
-     "name": "Reuters (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/articles/spains-traffic-authority-says-services-161451549.html"
-    },
-    {
-     "name": "elDiario.es",
-     "url": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: more than 50 former officials are accused, some of murder",
-   "published": "2026-12-21T09:45:00Z",
-   "title": "Lebanon's ex-PM among more than 50 accused over Beirut port blast",
-   "why": "Judge Tarek Bitar's indictment over the 2020 Beirut port explosion, issued on 21 December, accuses more than 50 former officials, including ex-prime minister Hassan Diab, of offences including murder. He ordered arrests, including of ex-army chief Jean Kahwaji, and referred ex-president Michel Aoun's case to parliament.",
-   "matters": "The blast killed more than 220 people; families have waited over five years for anyone to be held responsible.",
-   "sources": [
-    {
-     "name": "Al Jazeera (23 Dec)",
-     "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Anwar loses the two-thirds majority needed to change the constitution",
-   "published": "2026-12-21T01:38:00Z",
-   "title": "Malaysia's Anwar says he keeps majority after Barisan Nasional quits government",
-   "why": "Barisan Nasional, which includes UMNO, withdrew from Prime Minister Anwar Ibrahim's government on 21 December, saying it had lost confidence in him. Anwar says he still commands a 'comfortable majority', about 126 of 222 seats by agency counts, but he loses the two-thirds needed to change the constitution.",
-   "matters": "An election is due by February 2028, but Anwar could now call one early.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
-    },
-    {
-     "name": "Reuters (via The Business Standard)",
-     "url": "https://www.tbsnews.net/worldbiz/asia/malaysias-barisan-nasional-coalition-withdraws-support-pm-ministers-resign-1638816"
-    },
-    {
-     "name": "Daily Sabah",
-     "url": "https://www.dailysabah.com/world/asia-pacific/malaysia-pm-ibrahim-dismisses-concerns-after-key-bloc-quits-govt"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "serious": false,
-   "developing": true,
-   "changed": "Updated: the House passed the bill 331-0 on 21 December; it now goes to President Trump",
-   "published": "2026-12-20T16:30:00Z",
-   "title": "US Congress passes bill tightening AI chip exports to China",
-   "why": "The US House of Representatives voted 331-0 on 21 December for a package tightening controls on advanced AI chip exports to China, after the Senate passed it unanimously. It follows a scandal at chipmaker Nvidia and now goes to President Donald Trump, who could veto it.",
-   "matters": "China says it will take 'resolute measures' if the bill becomes law.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     }
    ]
   }
