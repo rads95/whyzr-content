@@ -12560,5 +12560,171 @@
         ]
       }
     ]
+  },
+  {
+    "id": "096",
+    "published": "2026-12-27",
+    "title": "Tripoli’s airport reopens, a Christmas Eve spacewalk and a court stops Meta’s smart glasses",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Thursday 24 December Libya reopened Tripoli International Airport, the main airport of its capital city, which had been closed for 12 years after it was badly damaged in fighting.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Prime Minister Abdul Hamid Dbeibah, head of the Tripoli-based government recognised by the UN, reopened the airport’s Terminal 1 at a ceremony shown on television, and domestic flights, including to the eastern city of Benghazi, were due to restart the next day. The airport, once Libya’s busiest, was wrecked in 2014 during the unrest that followed the fall of Muammar Gaddafi, so since then people in Tripoli have had to use Mitiga, a smaller former military air base. A second terminal is now being built so that the airport can one day handle about 20 million passengers a year.",
+        "sources": [
+          [
+            "Al Jazeera · Libya reopens Tripoli International Airport after 12 years of closure",
+            "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+          ],
+          [
+            "Arab News (Reuters) · Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+            "https://www.arabnews.pk/middle-east/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure-3011004"
+          ],
+          [
+            "Yahoo News UK (DW, with Reuters and AFP) · Libya reopens Tripoli airport after 12-year closure due to conflict",
+            "https://uk.news.yahoo.com/libya-reopens-tripoli-airport-12-003700417.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Tuesday 22 December the World Meteorological Organization said the current “exceptional” El Niño – a natural warming of the Pacific Ocean that changes weather around the world – will reach its peak around January. Find the partners.",
+        "pairs": [
+          [
+            "El Niño",
+            "A warming of the sea surface in the central and eastern tropical Pacific Ocean"
+          ],
+          [
+            "La Niña",
+            "The opposite phase that El Niño takes turns with, with calmer “neutral” years in between"
+          ],
+          [
+            "WMO",
+            "The United Nations’ weather and climate agency, which made the forecast"
+          ],
+          [
+            "2027",
+            "The year the WMO expects to be even warmer than 2026"
+          ]
+        ],
+        "why": "The pairs are: El Niño – the warming of the tropical Pacific; La Niña – the phase it takes turns with; the WMO – the UN weather agency that made the forecast; 2027 – the year expected to be even warmer than 2026. El Niño comes back every two to seven years and usually lasts nine to 12 months, shifting winds, rain and temperatures around the globe. The WMO calls this one exceptional – news reports describe it as the strongest since records began in 1950 – and says it will stay very strong for about three more months, with its effects lasting into 2027. The agency’s chief, Celeste Saulo, said 2026 will be one of the warmest years on record and 2027 is expected to be even warmer.",
+        "sources": [
+          [
+            "World Meteorological Organization · Exceptional El Niño nears its peak, impacts will persist into 2027 (22 December 2026)",
+            "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+          ],
+          [
+            "Al Jazeera · UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+            "https://aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+          ],
+          [
+            "Dawn (AFP) · El Niño to peak in January, then stay strong: UN",
+            "https://www.dawn.com/news/2053032/el-nino-to-peak-in-january-then-stay-strong-un"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A court in Amsterdam, on Thursday 24 December",
+          "Glasses with tiny built-in cameras, made with brands such as Ray-Ban and Oakley",
+          "Campaigners said people could be filmed without noticing"
+        ],
+        "options": [
+          "The Netherlands banned wearing sunglasses while driving",
+          "A Dutch court ordered Meta to stop selling its camera smart glasses in the Netherlands",
+          "Ray-Ban won a prize for the year’s best design",
+          "Meta launched new glasses that translate speech"
+        ],
+        "correct": 1,
+        "why": "It was a Dutch court ordering Meta to stop selling its smart glasses in the Netherlands. In an interim ruling – a temporary decision made before the full case is heard – the Amsterdam District Court agreed with Dutch consumer and digital-rights groups that the glasses make it too easy to film people secretly, and said Meta, not just the wearer, is responsible for protecting other people’s privacy. It also banned Meta from using recordings of people living in the Netherlands to train its artificial intelligence. Meta, which owns Facebook and Instagram, disagrees and says it will appeal; if it does not comply it faces fines of €100,000 a day from 18 January.",
+        "sources": [
+          [
+            "PBS News (AP) · Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+            "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+          ],
+          [
+            "CNBC · Dutch court orders Meta to halt sales of smart glasses in Netherlands",
+            "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+          ],
+          [
+            "ABC News Australia (Reuters/AP) · Dutch court bans sale of Meta glasses, citing privacy concerns",
+            "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Thursday 24 December – Christmas Eve – NASA’s Anil Menon and Canada’s Joshua Kutryk stepped outside the International Space Station to start fixing its cooling system. Put the steps of the repair in order, earliest first.",
+        "items": [
+          "Astronauts take out the broken pump and fit a spare that was already kept on the station",
+          "One of the station’s two outside cooling loops suddenly shuts down",
+          "If needed, a last spacewalk to put the old pump in its storage place and tidy up",
+          "Menon and Kutryk unplug pipes and cables from the broken pump"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: the cooling loop shuts down (Monday 21 December); Menon and Kutryk unplug the broken pump (Thursday 24 December); astronauts swap in the spare pump (planned for Saturday 26 December); and, only if needed, a final tidy-up spacewalk (Tuesday 29 December). The station has two cooling loops that pump a liquid called ammonia through big radiators to get rid of heat into space. When one loop stopped, NASA said the seven people on board were safe because the other loop kept working. It is not the first festive repair: in 2013 two NASA astronauts also spent Christmas Eve outside the station putting in a new ammonia pump.",
+        "sources": [
+          [
+            "NASA · NASA to cover US spacewalks to fix thermal issue, replace pump module (22 December 2026)",
+            "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+          ],
+          [
+            "CBS News · Christmas Eve spacewalk planned to repair space station cooling system",
+            "https://cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair"
+          ],
+          [
+            "France 24 (AFP) · ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+            "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
+          ],
+          [
+            "Fox News · Astronauts make rare Christmas Eve spacewalk (24 December 2013)",
+            "https://www.foxnews.com/science/astronauts-make-rare-christmas-eve-spacewalk"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Friday 25 December Japan – which hosts more American troops than any other country outside the USA – said it will pay much more towards the cost of the US forces based there. Roughly how big is the increase for the next five years?",
+        "options": [
+          "Japan will pay about half as much as before",
+          "About the same as before",
+          "More than 50% more than before",
+          "Ten times as much as before"
+        ],
+        "correct": 2,
+        "why": "It was more than 50% more. Foreign Minister Toshimitsu Motegi announced that Japan will pay a record of up to about 1.66 trillion yen (roughly $10 billion) over the five years starting with its 2027 financial year, up from about 1.06 trillion yen in the current five-year deal – a rise of around 57%. Japanese media reported that US President Donald Trump’s government had first asked for as much as 3 trillion yen. Much of the money is spent inside Japan, for example on wages for Japanese staff at the bases, electricity and water, and repairs.",
+        "sources": [
+          [
+            "Nippon.com (Jiji Press) · Japan to boost US forces’ host-nation support to 1.66 trillion yen",
+            "https://www.nippon.com/en/articles/-/59535"
+          ],
+          [
+            "SBS News · US and Japan agree on 1.66 trillion yen in host nation support for US Forces Japan over 5 years, a 57% increase",
+            "https://news.sbs.co.kr/english/article.do?news_id=N1008909710"
+          ],
+          [
+            "KRRO (Reuters) · Japan agrees record $10 billion in US troop hosting payment",
+            "https://krro.com/2026/12/24/japan-agrees-record-10-billion-in-us-troop-hosting-payment/"
+          ]
+        ]
+      }
+    ]
   }
 ]
