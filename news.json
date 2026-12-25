@@ -1,25 +1,180 @@
 {
- "updated": "2026-12-25T07:43:16Z",
+ "updated": "2026-12-25T13:45:16Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-25T11:00:00Z",
+   "title": "Finland says downed object was highly likely a Russian cruise missile",
+   "why": "President Alexander Stubb said on 25 December that the object Finnish fighter jets shot down over central Finland on 23 December was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. He said there was no reason to think it was aimed at Finland; an investigation continues.",
+   "matters": "Stubb, whose country is a NATO member, said Russia's war in Ukraine is spilling over into Finnish territory.",
+   "sources": [
+    {
+     "name": "Yle",
+     "url": "https://yle.fi/a/74-20264001"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-25T11:00:00Z",
+   "title": "Pope Leo prays for peace in Ukraine, Gaza and Sudan at Christmas",
+   "why": "In his Christmas Day \"Urbi et Orbi\" blessing in Rome, Pope Leo XIV said civilian victims in Ukraine were \"ever more numerous\", aid to Gaza was \"insufficient\" and Sudan's war \"seemingly endless\". He prayed for an end to the \"darkness of humanity\" behind such conflicts.",
+   "matters": "In his homily he warned against putting economic interests above human dignity and spoke of urgent challenges posed by AI.",
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-25T09:00:00Z",
+   "title": "Bangladesh tightens border as exiled ex-leader Sheikh Hasina plans return",
+   "why": "Sheikh Hasina, Bangladesh's former prime minister, who lives in exile in India and was sentenced to death in absentia in 2025, plans to return overland in the coming days, her party and aides say. The government says she would be arrested on arrival and has deployed extra border guards.",
+   "matters": "Her return could raise political tension; recent clashes between rival supporters have been deadly, Al Jazeera reports.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence"
+    },
+    {
+     "name": "bdnews24",
+     "url": "https://bdnews24.com/bangladesh/84vb4op195"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-24T20:30:00Z",
+   "title": "Floods in DR Congo's capital, Kinshasa, kill at least 115",
+   "why": "Four days of heavy rain from 21 to 24 December flooded Kinshasa, the capital of the Democratic Republic of Congo. A provincial health report and the city's governor say at least 115 people died and 12 are missing; at least 5,600 households were affected.",
+   "matters": "Health officials warn of a cholera risk after wells, latrines and at least 10 health centres were damaged.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+    },
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-24T18:38:00Z",
+   "title": "Trump says he will decide within weeks on military action against Cuba",
+   "why": "President Donald Trump told NBC News on 24 December he would decide within the \"next couple of weeks\" whether military action against Cuba is needed. He did not rule out seeking a change of government. Cuba's top diplomat in Washington says Cuba is \"not a threat\".",
+   "matters": "China's foreign ministry urged the US to \"immediately cease its threats of force\" against Cuba.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-24T18:00:00Z",
+   "title": "Trump says he will sign bill tightening AI chip exports to China",
+   "why": "US President Donald Trump told NBC News on 24 December he would sign the Export Controls Modernization Act, passed unanimously by Congress, though he said it \"can cause lots of problems\". It keeps a ban on Nvidia's most advanced chips going to China for at least 18 months.",
+   "matters": "China says it will respond with \"resolute countermeasures\", testing the newly extended US-China trade truce.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+    }
+   ]
+  },
   {
    "section": "climate",
    "developing": true,
    "published": "2026-12-24T16:00:00Z",
-   "title": "Paraguay River nears its 1983 flood record in the capital, Asunción",
-   "why": "The Paraguay River reached about 8.9 metres in Asunción on 24 December, close to the 9.01-metre record set in 1983, and port officials expect it to rise further. More than 11,000 families have been displaced, and the government declared a 120-day nationwide climate disaster.",
-   "matters": "Officials link the floods to the strong El Niño, which officials also blame for the deadly mudslide in Peru.",
+   "title": "Paraguay River breaks its 1983 flood record in the capital, Asunción",
+   "why": "The Paraguay River reached 9.02 metres at Asunción's port at 9pm on 24 December, passing the 9.01-metre record set in 1983, the ports authority said. More than 41,000 people have been displaced in the city, and at least 26 have died in storms and floods nationwide, EFE reports.",
+   "matters": "The government has declared a 120-day climate disaster and links the floods to the strong El Niño.",
    "sources": [
     {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
+     "name": "Última Hora",
+     "url": "https://www.ultimahora.com/el-rio-paraguay-sube-en-asuncion-a-9-02-metros-y-supera-record-de-1983"
     },
     {
      "name": "ABC Color",
-     "url": "https://www.abc.com.py/nacionales/2026/12/23/rio-paraguay-alcanza-882-metros-y-advierten-que-superaria-los-9-metros-en-los-proximos-dias/"
+     "url": "https://www.abc.com.py/nacionales/2026/12/24/record-historico-rio-paraguay-supera-la-marca-de-1983-y-asuncion-esta-bajo-agua/"
     },
     {
-     "name": "Última Hora",
-     "url": "https://ultimahora.com/asuncion-nivel-del-rio-paraguay-puede-quebrar-record-historico-a-finales-del-2026"
+     "name": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/24/el-rio-paraguay-sube-en-asuncion-a-901-metros-nivel-record-de-1983-en-medio-de-el-nino/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
+    }
+   ],
+   "changed": "Updated: the river passed its 1983 record"
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-24T11:00:00Z",
+   "title": "Dutch court orders Meta to stop selling its camera glasses",
+   "why": "In an interim ruling on 24 December, Amsterdam District Court ordered Meta to halt sales of its camera-equipped smart glasses in the Netherlands and not to use recordings of people there to train AI. Fines of €100,000 a day, up to €10 million, start on 18 January.",
+   "matters": "The court said the glasses make secret filming too easy; Meta disagrees and says it will appeal.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "name": "NL Times",
+     "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks"
     }
    ]
   },
@@ -47,6 +202,27 @@
     {
      "name": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-24T01:28:00Z",
+   "title": "Christmas Eve supermoon is the closest full moon since 2018",
+   "why": "The full \"Cold Moon\" peaked at 01:28 GMT on 24 December, about 357,000 km from Earth, the nearest a full moon has come since January 2018, UPI reports. It looked up to 13% bigger and 30% brighter than a full moon at its farthest.",
+   "matters": "Ireland's weather service warns of the year's highest tides and strong rip currents over the holiday.",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/23/cold-moon-supermoon-earth-orbit-2026/9091798058598"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
     }
    ]
   },
@@ -224,91 +400,58 @@
    "section": "money",
    "developing": true,
    "published": "2026-12-23T12:00:00Z",
-   "title": "Iran claims more tankers hit mines near Hormuz; US calls it false",
-   "why": "Iran's army says more oil tankers struck sea mines east of the Strait of Hormuz, putting the total at 14 incidents in two days; none has been independently confirmed. US Treasury Secretary Scott Bessent says the claims are false. Iraq says drones hit three tankers near Basra on 23 December.",
-   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide; oil is about 90% of Iraq's government revenue.",
+   "title": "Tanker crew missing off Oman as Iran claims more Hormuz mine strikes",
+   "why": "India says a projectile hit the tanker Al Tarf off Shinas, Oman, on 24 December, injuring three crew and leaving two missing; UK agency UKMTO later said a tug beside it was hit. Iran claims more tankers struck mines near Hormuz; the US calls such claims false.",
+   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide.",
    "sources": [
     {
-     "name": "Al Jazeera (live)",
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+    },
+    {
+     "name": "Al Jazeera",
      "url": "https://aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
     },
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
-    },
-    {
-     "name": "Al Jazeera (Basra)",
-     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
     }
    ],
-   "changed": "Updated: Iran now claims 14 incidents; the US says the claims are false"
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-23T12:00:00Z",
-   "title": "Spain to stay out of Eurovision 2027 over Israel's participation",
-   "why": "Spain's public broadcaster RTVE said on 23 December that its board had voted to skip the 2027 Eurovision Song Contest in Burgas, Bulgaria, in protest at Israel taking part. It is Spain's second boycott in a row; Ireland and the Netherlands are also staying away.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
-    },
-    {
-     "name": "Reuters (via NBC News)",
-     "url": "https://www.nbcnews.com/world/europe/spain-pulls-2027-eurovision-contest-israels-inclusion-rcna616110"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/entertainment/2026/1223/1603922-spain-confirms-it-will-not-return-to-eurovision-in-2027/"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "published": "2026-12-23T10:00:00Z",
-   "title": "Kenya declares its Ebola outbreak over after 42 days without cases",
-   "why": "Kenya's health minister, Aden Duale, declared the outbreak over in Nairobi on 23 December, after 42 days with no new case. Kenya recorded nine cases and two deaths, all linked to a man who had travelled from the Democratic Republic of Congo.",
-   "matters": "Surveillance continues for 90 days, as Congo's much larger outbreak goes on.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
-    },
-    {
-     "name": "The Standard (Kenya)",
-     "url": "https://www.standardmedia.co.ke/national/article/2001564769/health-ministry-declares-kenya-ebola-free"
-    }
-   ]
+   "changed": "Updated: two Indian crew missing after a tanker was hit off Oman"
   },
   {
    "section": "climate",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the confirmed death toll rose to 54, with 60 people missing",
+   "changed": "Updated: civil defence officials now report at least 61 dead",
    "published": "2026-12-22T21:21:00Z",
-   "title": "Mudslide in Peru's Puno region kills at least 54, officials say",
-   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. The head of Puno's regional emergency centre says 54 people are confirmed dead and 60 are missing.",
+   "title": "Mudslide in Peru's Puno region kills at least 61, officials say",
+   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. Civil defence officials say at least 61 people died; prosecutors report 64 and the local mayor 70, with dozens still missing.",
    "matters": "President Keiko Fujimori cancelled a trip to the US to lead relief; officials link the rains to the record El Niño.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261223-death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino"
     },
     {
-     "name": "Al Jazeera (Reuters)",
+     "name": "Infobae",
+     "url": "https://www.infobae.com/peru/2026/12/22/tragedia-en-puno-huaico-sepulta-vehiculos-y-deja-pasajeros-muertos-y-heridos-en-la-carretera-interoceanica/"
+    },
+    {
+     "name": "La República",
+     "url": "https://larepublica.pe/sociedad/2026/12/24/huaico-puno-muertos-se-elevan-a-70-y-rescatistas-buscan-a-otras-50-personas-771456"
+    },
+    {
+     "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
     }
    ]
   },
@@ -317,62 +460,27 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: front largely quiet on Christmas Eve; US-run monitoring channel set up",
+   "changed": "Updated: truce ends tonight; both sides report thousands of violations",
    "published": "2026-12-22T21:20:00Z",
-   "title": "Christmas truce in Ukraine largely holds as both sides allege violations",
-   "why": "A US-brokered 48-hour ceasefire runs until 21:01 GMT on 25 December. President Zelensky says Russia used small drones, artillery and guns near the front, but no missiles; Russia says Ukrainian forces kept attacking its positions. Strikes before the truce killed at least 17 people, AP reports.",
-   "matters": "Two more 48-hour pauses are planned, from 31 December and 6 January; peace talks remain stalled.",
+   "title": "Christmas truce in Ukraine nears its end as both sides allege violations",
+   "why": "A US-brokered 48-hour ceasefire ends at 21:01 GMT on 25 December. Russia's defence ministry says Ukraine broke it 3,210 times in a day; Ukraine's military reports 101 clashes. The Kremlin says the truce is holding. Ukrainian police say Russian attacks killed two people in Donetsk.",
+   "matters": "Two more pauses are planned from 31 December and 6 January; Ukraine and European allies want one unbroken truce.",
    "sources": [
     {
-     "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-    },
-    {
-     "name": "The Hill (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/zelensky-says-russia-violated-christmas-162259323.html"
-    },
-    {
-     "name": "RFE/RL",
-     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+     "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "developing": true,
-   "changed": "Updated: the storm moved east, hitting flights and power on Christmas Eve",
-   "published": "2026-12-22T00:06:00Z",
-   "title": "Christmas Eve storm disrupts US flights and floods parts of the north-east",
-   "why": "High winds, heavy rain and ice on 24 December led to more than 1,200 US flight cancellations and 6,800 delays, FlightAware data show, with ground stops at New York airports. About 185,000 customers lost power, and flooding forced evacuations in Norwich, Connecticut. Drier weather is forecast for Christmas Day.",
-   "matters": "US aviation officials expected the busiest holiday travel week in 20 years.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo News)",
-     "url": "https://au.news.yahoo.com/thousands-us-flights-delayed-christmas-212244160.html"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
-    },
-    {
-     "name": "NBC Connecticut",
-     "url": "https://www.nbcconnecticut.com/news/local/live-updates-christmas-eve-storm-in-connecticut/3808609/"
-    },
-    {
-     "name": "AP (via OPB)",
-     "url": "https://www.opb.org/article/2026/12/21/heavy-pacific-northwest-snow-snarls-christmas-travel-knocks-out-power-for-hundreds-of-thousands/"
+     "name": "PBS",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
     }
    ]
   }
