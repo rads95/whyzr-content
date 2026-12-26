@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-26T07:44:58Z",
+ "updated": "2026-12-26T13:44:12Z",
  "items": [
+  {
+   "section": "health",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-26T09:40:00Z",
+   "title": "Ebola deaths in DR Congo pass 7,000, health ministry says",
+   "why": "The Democratic Republic of Congo's health ministry reported 7,021 deaths from 13,946 confirmed cases on 26 December, making this the second-deadliest Ebola outbreak on record after West Africa's in 2014-16. The Bundibugyo strain behind it has no approved vaccine or treatment.",
+   "matters": "Fighting in eastern Congo has hampered the response, with more than 130 attacks on health facilities reported since May.",
+   "sources": [
+    {
+     "name": "AP (ABC News)",
+     "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+    },
+    {
+     "name": "Reuters (Irish Times)",
+     "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/"
+    },
+    {
+     "name": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-26T06:30:00Z",
@@ -40,6 +63,77 @@
     {
      "name": "theScore",
      "url": "https://www.thescore.com/nba/news/3692892/le-bron-leads-76-ers-past-lakers-in-return-to-l-a"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-26T00:00:00Z",
+   "title": "Kim Jong Un opens North Korean ski resort as daughter skis",
+   "why": "North Korean leader Kim Jong Un opened a new ski resort in Samjiyon, near Mount Paektu and the Chinese border, on 24 December, state news agency KCNA reported. Photos showed his daughter, Kim Ju Ae, skiing without a helmet or goggles.",
+   "matters": "North Korea is building up tourism to earn money despite UN sanctions.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261226-north-korea-s-kim-opens-ski-resort-as-daughter-hits-slopes"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
+    },
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-25T22:24:00Z",
+   "title": "Fire at a care home in southern Brazil kills 14",
+   "why": "A fire broke out on the evening of 25 December at a care home in Porto Belo, in Brazil's Santa Catarina state, killing 14 people, most of them elderly residents, officials say. Seven people were taken to hospital. Forensic police are investigating the cause.",
+   "sources": [
+    {
+     "name": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/santa-catarina-decreto-luto-oficial-mortes-casa-repouso/"
+    },
+    {
+     "name": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559734-bombeiros-encerram-operacao-em-incendio-que-deixou-14-mortos-em-casa-de-repouso.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "lead": true,
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: Kyiv officials say one person was killed and 13 injured",
+   "published": "2026-12-25T22:05:00Z",
+   "title": "Russian strikes on Kyiv after Christmas truce kill one, injure 13",
+   "why": "Russia fired ballistic missiles and 73 drones at Ukraine about an hour after a US-brokered 48-hour truce ended late on 25 December, Ukraine's air force said. Kyiv officials say one man was killed and 13 injured; a power plant was hit, cutting power and water.",
+   "matters": "More short truces are planned over New Year and Orthodox Christmas, but US-backed peace talks have produced little so far.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
     }
    ]
   },
@@ -110,6 +204,29 @@
    ]
   },
   {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-25T18:49:00Z",
+   "title": "Sudan calls cross-border attack from Ethiopia a 'declaration of war'",
+   "why": "Sudan's army says Rapid Support Forces (RSF) paramilitaries attacked from Ethiopian territory near the Gallabat crossing in Gedaref state on 25 December. Foreign Minister Mohieddin Salem called it Ethiopian aggression and a \"declaration of war\". Ethiopia denies any role and calls for a ceasefire.",
+   "matters": "Sudan says the UN Security Council will hold an emergency meeting on Monday over the fighting.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/"
+    }
+   ]
+  },
+  {
    "section": "culture",
    "published": "2026-12-25T15:00:00Z",
    "title": "King Charles warns technology must not eclipse humanity in Christmas message",
@@ -127,6 +244,27 @@
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-25T15:00:00Z",
+   "title": "Rio de Janeiro on highest heat alert as Brazil swelters through Christmas",
+   "why": "Rio de Janeiro is on level 5 of 5 of its heat alert scale, the highest since it began in 2024, and reached 36.7C on 25 December, Brazil's weather institute said. The city says 4,086 people were treated for possible heat-related illness in six days.",
+   "matters": "A Brazilian meteorologist says a strong El Niño and global warming mean 2026 will likely beat the national heat record.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261226-brazil-swelters-under-intense-christmas-day-heat-wave"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/natal-segue-com-calor-extremo-em-cinco-capitais-temperatura-maxima-deve-chegar-a-40oc/"
     }
    ]
   },
@@ -218,6 +356,7 @@
   },
   {
    "section": "world",
+   "changed": "Updated: Finland summoned Russia's ambassador",
    "published": "2026-12-25T11:00:00Z",
    "title": "Finland says downed object was highly likely a Russian cruise missile",
    "why": "President Alexander Stubb said on 25 December that the object Finnish jets shot down over central Finland on 23 December was \"highly likely\" a Russian Kh-101 cruise missile. Finland summoned Russia's ambassador; Foreign Minister Elina Valtonen called it a \"serious and exceptional violation\" of Finnish airspace.",
@@ -239,35 +378,35 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
     }
-   ],
-   "changed": "Updated: Finland summoned Russia's ambassador"
+   ]
   },
   {
    "section": "world",
+   "serious": true,
    "developing": true,
+   "changed": "Updated: thousands of her supporters protested ahead of her planned return",
    "published": "2026-12-25T09:00:00Z",
-   "title": "Exiled ex-leader Sheikh Hasina says she will return to Bangladesh on Monday",
-   "why": "Sheikh Hasina, Bangladesh's former prime minister, who lives in exile in India and was sentenced to death in absentia in 2025, plans to cross at the Benapole land border on the morning of 28 December, her Awami League party says. The government says she will be arrested on arrival.",
-   "matters": "Activists of the governing BNP held a vigil at the border, and some districts halted bus services over fears of violence.",
+   "title": "Thousands protest as exiled ex-leader Sheikh Hasina plans Monday return",
+   "why": "Police say about 15,000 supporters of Sheikh Hasina's banned Awami League rallied in Faridpur, southern Bangladesh, on 26 December, some throwing petrol bombs and blocking highways. She plans to cross from India at Benapole on 28 December; the government says she can return only through extradition.",
+   "matters": "Her return could inflame unrest that police say has killed at least 26 people since November.",
    "sources": [
     {
-     "name": "Dawn (AFP/Reuters)",
-     "url": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
     },
     {
      "name": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/6bw3plt7ky"
+     "url": "https://bdnews24.com/bangladesh/u93ybnndul"
     },
     {
-     "name": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/news/bnp-stages-overnight-vigil-along-benapole-border-4369786"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party"
     }
-   ],
-   "changed": "Updated: her party set the return for Monday 28 December at Benapole"
+   ]
   },
   {
    "section": "tech",
@@ -314,23 +453,47 @@
    ]
   },
   {
-   "section": "world",
-   "published": "2026-12-24T18:38:00Z",
-   "title": "Trump says he will decide within weeks on military action against Cuba",
-   "why": "President Donald Trump told NBC News on 24 December he would decide within the \"next couple of weeks\" whether military action against Cuba is needed. He did not rule out seeking a change of government. Cuba's top diplomat in Washington says Cuba is \"not a threat\".",
-   "matters": "China's foreign ministry urged the US to \"immediately cease its threats of force\" against Cuba.",
+   "section": "science",
+   "developing": true,
+   "published": "2026-12-24T18:42:00Z",
+   "title": "Stuck clamp stalls spacewalk to fix space station's failed cooling pump",
+   "why": "On 24 December, NASA's Anil Menon and Canada's Joshua Kutryk spent 6 hours 20 minutes outside the International Space Station but disconnected only two of four ammonia lines from a pump that failed on 21 December. CBS News reports another attempt is planned for Sunday.",
+   "matters": "The crew is safe, but with one of two cooling loops down, some station systems have been powered off.",
    "sources": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
     },
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
+     "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "changed": "Updated: a US warship was filmed off Cuba's coast",
+   "published": "2026-12-24T18:38:00Z",
+   "title": "US warship filmed off Cuba as Trump weighs military action",
+   "why": "Reuters verified footage, filmed by cruise passengers on 24 December, of the US Navy ship Hershel \"Woody\" Williams about 12km off Cuba's coast. President Donald Trump says he will decide within weeks whether military action is needed. Havana has stepped up military preparations.",
+   "matters": "Trinidad and Tobago says it is withdrawing its diplomats from Cuba over fears of a US strike.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
     }
    ]
   },
@@ -379,6 +542,7 @@
   {
    "section": "climate",
    "developing": true,
+   "changed": "Updated: the river passed its 1983 record",
    "published": "2026-12-24T16:00:00Z",
    "title": "Paraguay River breaks its 1983 flood record in the capital, Asunción",
    "why": "The Paraguay River reached 9.02 metres at Asunción's port at 9pm on 24 December, passing the 9.01-metre record set in 1983, the ports authority said. More than 41,000 people have been displaced in the city, and at least 26 have died in storms and floods nationwide, EFE reports.",
@@ -400,8 +564,7 @@
      "name": "UPI",
      "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
     }
-   ],
-   "changed": "Updated: the river passed its 1983 record"
+   ]
   },
   {
    "section": "climate",
@@ -427,56 +590,9 @@
    ]
   },
   {
-   "section": "tech",
-   "published": "2026-12-24T11:00:00Z",
-   "title": "Dutch court orders Meta to stop selling its camera glasses",
-   "why": "In an interim ruling on 24 December, Amsterdam District Court ordered Meta to halt sales of its camera-equipped smart glasses in the Netherlands and not to use recordings of people there to train AI. Fines of €100,000 a day, up to €10 million, start on 18 January.",
-   "matters": "The court said the glasses make secret filming too easy; Meta disagrees and says it will appeal.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
-    },
-    {
-     "name": "NL Times",
-     "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-24T10:00:00Z",
-   "title": "Suicide bombing at funeral in north-west Pakistan kills at least 27",
-   "why": "A suicide bomber struck funeral prayers in Qambar Khel, in Khyber district of Pakistan's Khyber Pakhtunkhwa province near the Afghan border, on 24 December. A provincial government spokesperson says at least 27 people were killed and dozens wounded. No group has claimed it; the Pakistani Taliban denied involvement.",
-   "matters": "It follows Pakistani air strikes in Afghanistan a day earlier, raising tension between the neighbours.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/Pakistan-funeral-suicide-bombing/6561798117107"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/2026/12/24/suicide-blast-at-funeral-in-pakistan-kills-13-and-injures-24"
-    },
-    {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
-    }
-   ]
-  },
-  {
    "section": "money",
    "developing": true,
+   "changed": "Updated: two Indian crew missing after a tanker was hit off Oman",
    "published": "2026-12-23T12:00:00Z",
    "title": "Tanker crew missing off Oman as Iran claims more Hormuz mine strikes",
    "why": "India says a projectile hit the tanker Al Tarf off Shinas, Oman, on 24 December, injuring three crew and leaving two missing; UK agency UKMTO later said a tug beside it was hit. Iran claims more tankers struck mines near Hormuz; the US calls such claims false.",
@@ -502,8 +618,7 @@
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
     }
-   ],
-   "changed": "Updated: two Indian crew missing after a tanker was hit off Oman"
+   ]
   },
   {
    "section": "climate",
@@ -534,35 +649,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "lead": true,
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Russia struck Kyiv soon after the truce ended",
-   "published": "2026-12-22T21:20:00Z",
-   "title": "Russian missiles hit Kyiv an hour after the Christmas truce ends",
-   "why": "Russia fired ballistic missiles at Kyiv about an hour after a US-brokered 48-hour truce ended at 21:01 GMT on 25 December, Mayor Vitali Klitschko said. He said an infrastructure site was hit; power and water cuts were reported. Casualties were not yet known.",
-   "matters": "Russia rejected Ukrainian and European calls to extend the truce; two more pauses are planned from 31 December and 6 January.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-    },
-    {
-     "name": "CBS News (AFP)",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://www.yahoo.com/news/world/articles/russia-launches-ballistic-missiles-kyiv-222148374.html"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
     }
    ]
   }
