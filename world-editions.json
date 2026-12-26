@@ -12726,5 +12726,175 @@
         ]
       }
     ]
+  },
+  {
+    "id": "097",
+    "published": "2026-12-28",
+    "title": "Curiosity breaks a Mars record, a prince’s granite coffins and Hollywood’s $10 billion year",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Wednesday 23 December Japan’s prime minister, Sanae Takaichi, announced the biggest yearly budget in her country’s history – almost a quarter bigger than this year’s.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. The government’s plan for the year starting in April 2027 is about 151.7 trillion yen (roughly $940 billion), up about 24% from around 122.3 trillion yen this year – a record. Part of the jump is a change in bookkeeping: money that used to be added later in the year through extra “supplementary” budgets is now included from the start, and spending on defence, growth industries and interest on the country’s debt is also rising. Japan expects record tax income of nearly 100 trillion yen but will still borrow about 39.5 trillion yen by selling new government bonds, and the cabinet was due to approve the plan on Friday 25 December.",
+        "sources": [
+          [
+            "Anadolu Agency · Japan unveils record $938.5B initial budget for fiscal 2027",
+            "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090"
+          ],
+          [
+            "Nippon.com (Jiji Press) · Japan’s FY2027 budget to hit record 151.7 trillion yen",
+            "https://nippon.com/en/articles/-/59443"
+          ],
+          [
+            "The Standard (Reuters) · Japan eyes record 151.7 trillion yen budget, limits borrowing on strong tax revenue",
+            "https://www.thestandard.com.hk/finance/article/352162/Japan-eyes-record-1517-trillion-yen-budget-limits-borrowing-on-strong-tax-revenue"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Monday 21 December Egypt announced that archaeologists had found an 11-metre-deep burial shaft holding stone coffins inscribed with the names of a prince and a queen from the family of the pharaoh Ramses II, about 3,200 years ago. Find the partners.",
+        "pairs": [
+          [
+            "Khaemwaset",
+            "A son of Ramses II and a high priest who restored older monuments – sometimes called the world’s first Egyptologist"
+          ],
+          [
+            "Isetnofret",
+            "His mother, one of Ramses II’s chief queens"
+          ],
+          [
+            "Saqqara",
+            "The vast ancient burial ground south of Cairo where the shaft was found"
+          ],
+          [
+            "Pink granite",
+            "The stone the coffins, called sarcophagi, were carved from"
+          ]
+        ],
+        "why": "The pairs are: Khaemwaset – the son of Ramses II who restored ancient monuments; Isetnofret – his mother, a chief queen of Ramses II; Saqqara – the ancient burial ground near Cairo where the shaft was found; pink granite – the stone of the sarcophagi. A team from Egypt’s Supreme Council of Antiquities and an Egyptian university found a chamber with sarcophagi carrying the names and titles of Queen Isetnofret and Prince Khaemwaset, along with alabaster jars and small lucky charms called amulets. Khaemwaset was so interested in the past that he repaired monuments that were already ancient in his own time, which is why some experts call him the first Egyptologist. The finds are still being studied, and officials have not said when visitors will be able to see them.",
+        "sources": [
+          [
+            "Phys.org (AP) · Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+            "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html"
+          ],
+          [
+            "Dawn (Reuters) · Archaeologists find sarcophagi linked to Egyptian prince",
+            "https://www.dawn.com/news/2052926/archaeologists-find-sarcophagi-linked-to-egyptian-prince"
+          ],
+          [
+            "Archaeology Magazine · Sarcophagi naming son of Ramesses II found in Saqqara",
+            "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/"
+          ],
+          [
+            "HeritageDaily · Burial chamber linked to son of Ramses II uncovered at Saqqara",
+            "https://www.heritagedaily.com/2026/12/burial-chamber-linked-to-son-of-ramses-ii-uncovered-at-saqqara/160456"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "A song made with the help of an AI tool reached No. 1 on South Korea’s biggest music chart, Melon",
+          "From 4 January, songwriters must say whether – and how – they used AI",
+          "Only the parts made by people will count"
+        ],
+        "options": [
+          "South Korea banned songs made with AI from its music charts",
+          "In South Korea, songs made partly with AI can now earn royalties for their human-made parts",
+          "A K-pop group replaced its lead singer with an AI voice",
+          "South Korea created a new music award just for AI songs"
+        ],
+        "correct": 1,
+        "why": "It was South Korea letting songs made partly with AI earn royalties – the fees songwriters get when their music is played or streamed – for the parts made by humans. On Wednesday 23 December the Korea Music Copyright Association (KOMCA), the country’s biggest music-rights group, announced new rules that start on 4 January: lyrics, melody and arrangement are judged separately, and each counts only if a person did the main creative work, while songs generated just by typing a prompt still get nothing. Songwriters must declare which AI tools they used and how. The change followed “The Adult I Dreamed Of”, a hit made with the AI tool Suno that topped the Melon chart but earned its creators no songwriting royalties because such songs could not be registered.",
+        "sources": [
+          [
+            "The Korea Times · AI-assisted songs can now earn royalties in Korea for human-made parts",
+            "https://www.koreatimes.co.kr/entertainment/music/20261223/ai-assisted-songs-can-now-earn-royalties-in-korea-for-human-made-parts"
+          ],
+          [
+            "Outlook India (AFP) · South Korea introduces new royalty rule for AI-generated songs from 2027",
+            "https://www.outlookindia.com/art-entertainment/k-drama/south-korea-introduces-new-royalty-rule-for-ai-generated-songs-from-2027"
+          ],
+          [
+            "PhilSTAR Life · South Korea to allow AI-assisted music to earn royalties",
+            "https://philstarlife.com/news-and-views/279389-south-korea-ai-assisted-music-earn-royalties-humans-did-most-work"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Wednesday 23 December NASA’s Curiosity rover became the longest-working spacecraft ever on the surface of another world. Put these Mars moments in order, earliest first.",
+        "items": [
+          "Curiosity lands inside Gale Crater on Mars",
+          "Curiosity reaches 5,112 Martian days at work, one more than Opportunity",
+          "NASA’s Opportunity rover lands on Mars, expected to last about 90 Martian days",
+          "A planet-wide dust storm cuts Opportunity off, and it never calls home again"
+        ],
+        "correctOrder": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "why": "The right order is: Opportunity lands (January 2004); Curiosity lands in Gale Crater (August 2012); a dust storm silences Opportunity (June 2018); Curiosity beats its record (23 December 2026). Opportunity was meant to work for about 90 Martian days but kept going for 5,111 before dust blocked the sunlight its solar panels needed. Curiosity has now worked for 5,112 Martian days – called “sols”, each about 24 hours and 39 minutes long – and celebrated with its first selfie in five years. It is still climbing Mount Sharp, a mountain about 5 km high in the middle of the crater.",
+        "sources": [
+          [
+            "NASA · NASA’s Curiosity Mars rover becomes longest-operating surface mission",
+            "https://nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+          ],
+          [
+            "Newsweek · NASA’s Curiosity rover breaks record after 14 years on Mars",
+            "https://newsweek.com/nasas-curiosity-rover-breaks-record-after-14-years-on-mars-12859571"
+          ],
+          [
+            "Popular Science · NASA’s Curiosity rover sets Martian record",
+            "https://www.popsci.com/science/nasa-curiosity-mars-rover-longest-mission/"
+          ],
+          [
+            "Phys.org (NASA) · NASA’s Curiosity Mars rover becomes longest-operating spacecraft on another world",
+            "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Tuesday 22 December, cinema ticket sales in the USA and Canada passed $10 billion for 2026, helped by the big December releases Avengers: Doomsday and Dune: Part Three. Why was that a milestone?",
+        "options": [
+          "It had never happened before",
+          "It was the first time since 2019, before the Covid pandemic closed cinemas",
+          "It beat the all-time record, set in 2018",
+          "Cinema tickets were half price all year"
+        ],
+        "correct": 1,
+        "why": "It was the first time since 2019. Ticket sales in North America regularly topped $10 billion a year before the Covid pandemic closed cinemas in 2020, but had not reached that level since, according to the analytics firm Rentrak. It is not a record: the best year was 2018, with about $11.9 billion, and 2019 brought in about $11.4 billion. December helped a lot – Avengers: Doomsday opened to about $365 million in the USA and Canada, the biggest opening weekend there ever.",
+        "sources": [
+          [
+            "Anadolu Agency · Hollywood box office tops $10B in US, Canada",
+            "https://aa.com.tr/en/americas/hollywood-box-office-tops-10b-in-us-canada/4169110"
+          ],
+          [
+            "The A.V. Club · Domestic box office crosses the $10 billion mark for the first time all decade",
+            "https://avclub.com/domestic-box-office-breaks-10-billion-first-time-2020s"
+          ],
+          [
+            "The American Bazaar · Hollywood box office crosses $10 billion",
+            "https://americanbazaaronline.com/2026/12/24/hollywood-box-office-crosses-10-billion-dunesday-495362/"
+          ]
+        ]
+      }
+    ]
   }
 ]
