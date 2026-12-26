@@ -1,24 +1,88 @@
 {
- "updated": "2026-12-25T13:45:16Z",
+ "updated": "2026-12-26T01:44:34Z",
  "items": [
   {
-   "section": "world",
-   "published": "2026-12-25T11:00:00Z",
-   "title": "Finland says downed object was highly likely a Russian cruise missile",
-   "why": "President Alexander Stubb said on 25 December that the object Finnish fighter jets shot down over central Finland on 23 December was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. He said there was no reason to think it was aimed at Finland; an investigation continues.",
-   "matters": "Stubb, whose country is a NATO member, said Russia's war in Ukraine is spilling over into Finnish territory.",
+   "section": "sport",
+   "published": "2026-12-25T20:30:00Z",
+   "title": "Wembanyama scores 41 as Spurs beat Knicks in Christmas Finals rematch",
+   "why": "Victor Wembanyama scored 41 points, 18 of them in the fourth quarter, as the San Antonio Spurs beat the New York Knicks 93-91 at Madison Square Garden on 25 December. It was the teams' first meeting since June's NBA Finals.",
+   "matters": "The French star is the youngest player to score 40 or more points in two Christmas Day games, the NBA says.",
    "sources": [
     {
-     "name": "Yle",
-     "url": "https://yle.fi/a/74-20264001"
+     "name": "France 24 (AP)",
+     "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-25T15:00:00Z",
+   "title": "King Charles warns technology must not eclipse humanity in Christmas message",
+   "why": "In his Christmas Day broadcast, recorded for the first time at his private home, Highgrove, in south-west England, King Charles III said technology's potential was \"almost limitless, both for tremendous good and also for great harm\". He did not name AI directly.",
+   "matters": "He said compassion and selflessness are \"what sets man apart from machine\".",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
     },
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"
+     "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-25T14:00:00Z",
+   "title": "Pakistan orders Al Jazeera to close its Islamabad bureau",
+   "why": "Pakistan withdrew Al Jazeera's permission to operate, a government letter dated 24 December shows. Officials cite missing paperwork and object to the network calling those behind a deadly attack on a mining project in Balochistan \"fighters\" and \"separatists\". Al Jazeera condemned the move.",
+   "matters": "Al Jazeera calls it a serious escalation against press freedom and has asked Pakistan to reverse it.",
+   "sources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-25T12:00:00Z",
+   "title": "Crush at Christmas charity event in Nigeria kills at least 19",
+   "why": "A crowd crush at a Christmas charity handout in Calabar, capital of Nigeria's Cross River State, killed at least 19 people and injured 12, police say. Most of the dead were women. Police are investigating the cause; the senator linked to the event was questioned and released.",
+   "matters": "Rights groups link deadly crushes at food handouts to growing hardship in Nigeria.",
+   "sources": [
+    {
+     "name": "Al Jazeera (AP)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+    },
+    {
+     "name": "GBC Ghana",
+     "url": "https://www.gbcghanaonline.com/africa/stampede-at-christmas-charity-event-in-nigeria-leaves-19-dead/2026/"
+    },
+    {
+     "name": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/igp-orders-probe-into-calabar-christmas-day-stampede-mourns-19-victims/"
     }
    ]
   },
@@ -45,6 +109,32 @@
   },
   {
    "section": "world",
+   "published": "2026-12-25T11:00:00Z",
+   "title": "Finland says downed object was highly likely a Russian cruise missile",
+   "why": "President Alexander Stubb said on 25 December that the object Finnish jets shot down over central Finland on 23 December was \"highly likely\" a Russian Kh-101 cruise missile. Finland summoned Russia's ambassador; Foreign Minister Elina Valtonen called it a \"serious and exceptional violation\" of Finnish airspace.",
+   "matters": "Stubb says there is no sign it was aimed at Finland, but NATO's chief called it another dangerous result of Russia's war.",
+   "sources": [
+    {
+     "name": "Yle",
+     "url": "https://yle.fi/a/74-20264001"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+    }
+   ],
+   "changed": "Updated: Finland summoned Russia's ambassador"
+  },
+  {
+   "section": "world",
    "developing": true,
    "published": "2026-12-25T09:00:00Z",
    "title": "Bangladesh tightens border as exiled ex-leader Sheikh Hasina plans return",
@@ -62,6 +152,27 @@
     {
      "name": "bdnews24",
      "url": "https://bdnews24.com/bangladesh/84vb4op195"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-25T06:00:00Z",
+   "title": "South Korea says suspected AI-assisted hack exposed 860,000 travellers' data",
+   "why": "The Korea Customs Service said on 25 December that a suspected AI-assisted attack on its online traveller declaration site may have exposed data on about 860,000 people, including names, dates of birth and partial passport numbers. It detected the unusual access on 22 December.",
+   "matters": "The agency has not said why it suspects AI was used or who was behind the attack.",
+   "sources": [
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
     }
    ]
   },
@@ -127,6 +238,27 @@
     {
      "name": "UPI",
      "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-24T18:00:00Z",
+   "title": "Libya reopens Tripoli International Airport after 12 years",
+   "why": "Prime Minister Abdul Hamid Dbeibah reopened the rebuilt airport in Libya's capital, Tripoli, on 24 December, Libya's independence day. It was badly damaged in fighting between armed groups in 2014. Its first terminal can handle about six million passengers a year.",
+   "matters": "Domestic flights were due to restart first; no international flights have been announced yet.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+    },
+    {
+     "name": "Africanews (AFP)",
+     "url": "https://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261225/e52ed8d1482942f8a1a3710a836ab467/c.html"
     }
    ]
   },
@@ -206,193 +338,23 @@
    ]
   },
   {
-   "section": "science",
-   "published": "2026-12-24T01:28:00Z",
-   "title": "Christmas Eve supermoon is the closest full moon since 2018",
-   "why": "The full \"Cold Moon\" peaked at 01:28 GMT on 24 December, about 357,000 km from Earth, the nearest a full moon has come since January 2018, UPI reports. It looked up to 13% bigger and 30% brighter than a full moon at its farthest.",
-   "matters": "Ireland's weather service warns of the year's highest tides and strong rip currents over the holiday.",
-   "sources": [
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/23/cold-moon-supermoon-earth-orbit-2026/9091798058598"
-    },
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-23T21:05:00Z",
-   "title": "Catherine Pollard named caretaker UN chief, the first woman to lead it",
-   "why": "The UN General Assembly approved Guyanese official Catherine Pollard by acclamation on 23 December as caretaker secretary-general from 1 January to 28 February. The Security Council has failed in 11 polls since July to agree a successor to António Guterres, the first such deadlock since 1961.",
-   "matters": "The UN starts 2027 without a permanent leader while wars and aid cuts strain its work.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
-    }
-   ]
-  },
-  {
    "section": "climate",
-   "published": "2026-12-23T20:00:00Z",
-   "title": "Chile orders Anglo American's Los Bronces copper mine to stay shut",
-   "why": "Chile's mining minister, Daniel Mas, said on 23 December the Los Bronces mine near Santiago must stay closed until four safety measures are met. Acidic copper-processing liquid has spilled repeatedly into a tributary of the Mapocho river since late November. Two company executives face criminal charges.",
-   "matters": "The river helps supply Santiago's drinking water; the water company switched to other sources.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261223-chile-closes-anglo-american-mine-over-toxic-spill"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
-    },
-    {
-     "name": "Mining Technology",
-     "url": "https://www.mining-technology.com/news/anglo-american-halts-operations-los-bronces-10-days/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-23T19:30:00Z",
-   "title": "US and China extend trade truce by six months, to July",
-   "why": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on 23 December that the Busan trade agreement, due to expire in January, now runs to 10 July 2027. Tariffs stay at current levels. China had not commented officially.",
-   "matters": "It keeps the world's two biggest economies from new tariff rises, though a row over US chip export curbs continues.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-    },
-    {
-     "name": "CNN (via KIFI)",
-     "url": "https://localnews8.com/money/cnn-business-consumer/2026/12/23/us-and-china-extend-trade-truce-by-another-six-months/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-23T19:30:00Z",
-   "title": "Ronaldo scores as Al Nassr win the Saudi Super Cup",
-   "why": "Al Nassr beat Al Ahli 3-1 in the Saudi Super Cup final in Kuwait on 23 December, with goals from Rakan Al-Ghamdi, a Cristiano Ronaldo penalty and Sadio Mané. It was Ronaldo's 992nd career goal, leaving him eight short of 1,000.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
-    },
-    {
-     "name": "The Daily Star (Reuters)",
-     "url": "https://www.thedailystar.net/sports/football/news/ronaldo-strikes-al-nassr-win-saudi-super-cup-4368281"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
    "published": "2026-12-23T18:00:00Z",
-   "title": "Lightning kills six at village football match in South Africa",
-   "why": "Lightning struck a sports ground in Raphahlelo village, in South Africa's Limpopo province, during a football match on 23 December, killing six people and injuring 11, local officials said. The weather service had warned of severe thunderstorms in the area.",
-   "matters": "Officials urge people to avoid open spaces, especially sports fields, during thunderstorms.",
+   "title": "Brazil swelters through Christmas as Rio de Janeiro passes 40C",
+   "why": "Rio de Janeiro has had temperatures above 40C this week, with heat expected to last until the weekend. Al Jazeera reports the city raised its heat alert to the top level for the first time; Rio's health department says 4,086 people were treated for possible heat-related problems.",
+   "matters": "Scientists link the heat to a strong El Niño and global warming; 2026 may beat Brazil's 2024 temperature record.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match"
+     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
     },
     {
-     "name": "The Citizen",
-     "url": "https://www.citizen.co.za/news/lightning-kills-six-people-playing-soccer-at-limpopo-sports-grounds/"
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/brazil039s-rio-issues-high-level-heat-alert-as-temperatures-soar"
     },
     {
-     "name": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/africa/lightning-strike-kills-six-during-football-match-in-south-africa-1.500794467"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-23T17:56:00Z",
-   "title": "SpaceX admits slowing Starlink in Ukraine over drone use",
-   "why": "SpaceX said on 23 December that in October it capped Starlink connections in Ukraine at 80mph, saying a US Air Force contract barred their use on drones. It has since lifted the cap in Ukrainian-held areas. Ukraine's embassy in Washington rejects the explanation and says it was given no warning.",
-   "matters": "Ukrainian officials say the limits hampered drones used against Russian attacks; US lawmakers may investigate.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
-    },
-    {
-     "name": "Reuters (via NBC News)",
-     "url": "https://www.nbcnews.com/tech/tech-news/spacex-says-slowed-starlink-ukraine-unauthorized-drone-use-rcna616184"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-23T17:00:00Z",
-   "title": "France brings its 2027 presidential election forward by one week",
-   "why": "The Élysée said on 23 December that the two rounds will be held on 11 and 25 April 2027, instead of 18 April and 2 May. Most parties had objected that the original run-off fell the day after May Day marches.",
-   "matters": "President Emmanuel Macron cannot stand again, so the vote will choose his successor.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
-    },
-    {
-     "name": "The Local France",
-     "url": "https://www.thelocal.fr/20261223/france-to-move-dates-of-2027-presidential-election"
-    },
-    {
-     "name": "LCP",
-     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-23T14:10:00Z",
-   "title": "Chemical plant explosion in northern China leaves five workers missing",
-   "why": "An explosion hit a chemical plant in Xinjiang county, in China's Shanxi province, at about 10pm local time on 23 December. Local officials say five workers are missing and one was hurt; state broadcaster CCTV says more than 1,000 villagers were evacuated in case of a second blast.",
-   "matters": "Early state media reports of two deaths have not been confirmed; the cause is under investigation.",
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261224/790d7e8e119c413496d49043543777b4/c.html"
-    },
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746"
-    },
-    {
-     "name": "AFP (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/world/articles/five-missing-china-chemical-plant-054218613.html"
+     "name": "Exame",
+     "url": "https://exame.com/brasil/rio-entra-em-alerta-de-calor-extremo-e-deve-registrar-40c-durante-o-natal/"
     }
    ]
   },
@@ -431,12 +393,16 @@
    "section": "climate",
    "serious": true,
    "developing": true,
-   "changed": "Updated: civil defence officials now report at least 61 dead",
+   "changed": "Updated: the local mayor puts the toll at 73",
    "published": "2026-12-22T21:21:00Z",
    "title": "Mudslide in Peru's Puno region kills at least 61, officials say",
-   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. Civil defence officials say at least 61 people died; prosecutors report 64 and the local mayor 70, with dozens still missing.",
+   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. Civil defence officials reported at least 61 dead; San Gabán's mayor told AFP on 25 December the toll was 73, with about 60 missing.",
    "matters": "President Keiko Fujimori cancelled a trip to the US to lead relief; officials link the rains to the record El Niño.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino"
@@ -460,27 +426,27 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: truce ends tonight; both sides report thousands of violations",
+   "changed": "Updated: Russia struck Kyiv soon after the truce ended",
    "published": "2026-12-22T21:20:00Z",
-   "title": "Christmas truce in Ukraine nears its end as both sides allege violations",
-   "why": "A US-brokered 48-hour ceasefire ends at 21:01 GMT on 25 December. Russia's defence ministry says Ukraine broke it 3,210 times in a day; Ukraine's military reports 101 clashes. The Kremlin says the truce is holding. Ukrainian police say Russian attacks killed two people in Donetsk.",
-   "matters": "Two more pauses are planned from 31 December and 6 January; Ukraine and European allies want one unbroken truce.",
+   "title": "Russian missiles hit Kyiv an hour after the Christmas truce ends",
+   "why": "Russia fired ballistic missiles at Kyiv about an hour after a US-brokered 48-hour truce ended at 21:01 GMT on 25 December, Mayor Vitali Klitschko said. He said an infrastructure site was hit; power and water cuts were reported. Casualties were not yet known.",
+   "matters": "Russia rejected Ukrainian and European calls to extend the truce; two more pauses are planned from 31 December and 6 January.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+     "name": "CBS News (AFP)",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
     },
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     "name": "Kyiv Independent",
+     "url": "https://www.yahoo.com/news/world/articles/russia-launches-ballistic-missiles-kyiv-222148374.html"
     },
     {
-     "name": "PBS",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
     }
    ]
   }
