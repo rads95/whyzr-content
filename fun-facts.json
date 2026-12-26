@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2452,6 +2452,28 @@
         {
           "name": "Discover Magazine – New sunscreen could be inspired by hippo sweat",
           "url": "https://www.discovermagazine.com/lather-up-new-sunscreen-could-be-inspired-by-hippo-sweat-28439"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "folklore",
+      "emoji": "🦎",
+      "title": "Chameleons change colour to hide",
+      "myth": "Chameleons change colour to blend in with whatever they are sitting on.",
+      "truth": "They can only shift within a limited range, and they mostly hide using body shape and their normal colours. Their brightest colour changes are for showing off: warning rivals, signalling to mates and showing who backs down. Shade changes may also help them warm up or cool down.",
+      "sources": [
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/chameleon-camouflage-color-change-myth-news"
+        },
+        {
+          "name": "PLOS Biology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214816"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/chameleons-talk-tough-by-changing-colors/"
         }
       ]
     }
