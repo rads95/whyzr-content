@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-26T01:44:34Z",
+ "updated": "2026-12-26T07:44:58Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-26T06:30:00Z",
+   "title": "Rain cuts short first day of Boxing Day Test with Australia 81-3",
+   "why": "Only 29 overs were possible at the Melbourne Cricket Ground on 26 December before rain ended play, with Australia on 81 for three against New Zealand. Kyle Jamieson took two wickets and Matt Henry one.",
+   "matters": "New Zealand lead the four-Test series 1-0 after winning in Adelaide, and are chasing a rare series win in Australia.",
+   "sources": [
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/sport/3362906/melbourne-rain-stalls-black-caps-progress-in-boxing-day-test"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261226-australia-50-2-at-lunch-in-rain-affected-3rd-new-zealand-test"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-26T00:30:00Z",
+   "title": "LeBron James faces his son Bronny as 76ers beat Lakers",
+   "why": "LeBron James scored 24 points with 12 rebounds as the Philadelphia 76ers beat the Los Angeles Lakers 126-104 on 25 December, his first game back in Los Angeles since leaving the Lakers. Late on, he briefly guarded his son Bronny, a Lakers guard.",
+   "matters": "It was the first time a father and son have played against each other in an NBA game.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261226-wembanyama-leads-spurs-past-knicks-lebron-makes-triumphant-return-to-la"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802"
+    },
+    {
+     "name": "theScore",
+     "url": "https://www.thescore.com/nba/news/3692892/le-bron-leads-76-ers-past-lakers-in-return-to-l-a"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-25T21:00:00Z",
+   "title": "Chad's army says Boko Haram attack killed 56 soldiers",
+   "why": "Chad's army says Boko Haram fighters attacked a patrol in the Lake Chad region, near the border with Niger, on 24 December, killing 56 soldiers and wounding 145. An army spokesman said more than 200 attackers were killed. The figures could not be independently verified.",
+   "matters": "Armed groups have stepped up attacks across the Lake Chad basin, which spans Chad, Niger, Nigeria and Cameroon.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
+    },
+    {
+     "name": "Alwihda Info",
+     "url": "https://www.alwihdainfo.com/tchad-56-soldats-tues-dans-de-violents-combats-contre-boko-haram/"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-25T20:30:00Z",
@@ -19,6 +83,29 @@
     {
      "name": "theScore",
      "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-25T20:00:00Z",
+   "title": "Landslides kill at least 17 in Ecuador's Esmeraldas province",
+   "why": "Heavy rain from 25 December caused landslides and floods in Esmeraldas and Atacames, on Ecuador's northern Pacific coast. Infrastructure minister Roberto Luque says at least 17 people died; troops have been sent to help, and three shelters have opened.",
+   "matters": "Officials link the rains to the strong El Niño, which has also caused deadly floods in Peru and Paraguay.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+    },
+    {
+     "name": "Primicias",
+     "url": "https://www.primicias.ec/sociedad/esmeraldas-fenomeno-nino-inundaciones-deslizamientos-140301/"
+    },
+    {
+     "name": "El Universo",
+     "url": "https://www.eluniverso.com/comunidad/ecuador/ministro-luque-confirma-que-17-personas-fallecieron-tras-deslizamientos-en-esmeraldas-nota/"
     }
    ]
   },
@@ -87,6 +174,28 @@
    ]
   },
   {
+   "section": "sport",
+   "serious": true,
+   "published": "2026-12-25T12:00:00Z",
+   "title": "South African 200m record holder Clarence Munyai dies aged 28",
+   "why": "Sprinter Clarence Munyai died on 24 December, his family and Athletics South Africa said. No cause was given. His 19.69-second 200m run in Pretoria in 2018 is still the national record, and he competed at the Rio and Tokyo Olympics.",
+   "matters": "He was part of the relay team that set an African 4x100m record at the 2019 World Championships.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead"
+    },
+    {
+     "name": "News24",
+     "url": "https://www.news24.com/southafrica/news/south-african-sprint-star-clarence-munyai-dies-20261225/"
+    },
+    {
+     "name": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-athlete-clarence-munyai-dies-on-christmas-eve-aged-28/"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-25T11:00:00Z",
    "title": "Pope Leo prays for peace in Ukraine, Gaza and Sudan at Christmas",
@@ -137,23 +246,28 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-25T09:00:00Z",
-   "title": "Bangladesh tightens border as exiled ex-leader Sheikh Hasina plans return",
-   "why": "Sheikh Hasina, Bangladesh's former prime minister, who lives in exile in India and was sentenced to death in absentia in 2025, plans to return overland in the coming days, her party and aides say. The government says she would be arrested on arrival and has deployed extra border guards.",
-   "matters": "Her return could raise political tension; recent clashes between rival supporters have been deadly, Al Jazeera reports.",
+   "title": "Exiled ex-leader Sheikh Hasina says she will return to Bangladesh on Monday",
+   "why": "Sheikh Hasina, Bangladesh's former prime minister, who lives in exile in India and was sentenced to death in absentia in 2025, plans to cross at the Benapole land border on the morning of 28 December, her Awami League party says. The government says she will be arrested on arrival.",
+   "matters": "Activists of the governing BNP held a vigil at the border, and some districts halted bus services over fears of violence.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence"
+     "name": "Dawn (AFP/Reuters)",
+     "url": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party"
     },
     {
      "name": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/84vb4op195"
+     "url": "https://bdnews24.com/bangladesh/6bw3plt7ky"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/news/bnp-stages-overnight-vigil-along-benapole-border-4369786"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
     }
-   ]
+   ],
+   "changed": "Updated: her party set the return for Monday 28 December at Benapole"
   },
   {
    "section": "tech",
@@ -290,6 +404,29 @@
    "changed": "Updated: the river passed its 1983 record"
   },
   {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-24T11:30:00Z",
+   "title": "Wildfire near Christchurch, New Zealand, destroys 16 homes",
+   "why": "A fire that broke out over Christmas in West Melton, just west of Christchurch on New Zealand's South Island, has burned about 2,900 hectares and destroyed 16 properties, fire officials say. More than 600 people were evacuated; no one has been reported seriously hurt.",
+   "matters": "Christchurch and Selwyn are under a state of emergency, and officials say crews may need weeks to bring it under control.",
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
+    },
+    {
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/26/canterbury-fire-16-properties-destroyed-as-crews-halt-spread-of-blaze/"
+    }
+   ]
+  },
+  {
    "section": "tech",
    "published": "2026-12-24T11:00:00Z",
    "title": "Dutch court orders Meta to stop selling its camera glasses",
@@ -334,27 +471,6 @@
     {
      "name": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-23T18:00:00Z",
-   "title": "Brazil swelters through Christmas as Rio de Janeiro passes 40C",
-   "why": "Rio de Janeiro has had temperatures above 40C this week, with heat expected to last until the weekend. Al Jazeera reports the city raised its heat alert to the top level for the first time; Rio's health department says 4,086 people were treated for possible heat-related problems.",
-   "matters": "Scientists link the heat to a strong El Niño and global warming; 2026 may beat Brazil's 2024 temperature record.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
-    },
-    {
-     "name": "The Star (Reuters)",
-     "url": "https://www.thestar.com.my/news/world/2026/12/24/brazil039s-rio-issues-high-level-heat-alert-as-temperatures-soar"
-    },
-    {
-     "name": "Exame",
-     "url": "https://exame.com/brasil/rio-entra-em-alerta-de-calor-extremo-e-deve-registrar-40c-durante-o-natal/"
     }
    ]
   },
