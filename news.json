@@ -1,30 +1,95 @@
 {
- "updated": "2026-12-27T01:43:34Z",
+ "updated": "2026-12-27T07:42:48Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-27T01:30:00Z",
+   "title": "China's factory profit growth slows sharply in November",
+   "why": "Profits at China's larger industrial firms rose 4.9% in November from a year earlier, down from 20.1% in October, the National Bureau of Statistics said on 27 December. Profits for January to November rose 14.8%, with electronics makers' profits roughly doubling on AI-related demand.",
+   "matters": "Weak demand in much of China's economy affects global trade, commodity prices and the cost of goods made there.",
+   "sources": [
+    {
+     "name": "Reuters (via Free Malaysia Today)",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    },
+    {
+     "name": "Xinhua (via China Daily)",
+     "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b307088e4b03ebf851a494b.html"
+    },
+    {
+     "name": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-27T00:00:00Z",
+   "title": "SK hynix starts early mass production of next-generation AI memory chips",
+   "why": "South Korea's SK hynix said on 27 December it has begun mass-producing HBM4E, a high-bandwidth memory used in AI processors, earlier than planned. The first version stacks eight chips for 32GB and is more than 20% more power-efficient than HBM4, the company says.",
+   "matters": "Such memory chips are a key bottleneck for AI data centres; rival Samsung is expected to start production in 2027.",
+   "sources": [
+    {
+     "name": "SK hynix",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big"
+    }
+   ]
+  },
   {
    "section": "world",
    "serious": true,
    "developing": true,
    "published": "2026-12-26T20:00:00Z",
-   "title": "Israel says it struck Hezbollah's military chief near Beirut",
-   "why": "Israel's military says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in an air strike on an apartment in Dohat al-Hoss, just south of Lebanon's capital, on 26 December, and says he was likely killed. Hezbollah has not commented. It was the closest strike to Beirut since June's ceasefire.",
-   "matters": "Israel says it is on alert for retaliation from Hezbollah, Iran or allied groups.",
+   "title": "Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+   "why": "Hezbollah said on 27 December that a senior commander known as Abu Issa was killed in Israel's strike on Dohat al-Hoss, just south of Beirut, the day before. Israel says the target was Bilal Abu Issa, Hezbollah's chief of staff. It was the closest strike to Beirut since June's ceasefire.",
+   "matters": "Hezbollah paused its blockade of Beirut airport roads, which had halted flights, so supporters could attend the funeral.",
    "sources": [
     {
-     "name": "CBS News (AFP)",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
     },
     {
-     "name": "ABC Australia (Reuters)",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5357263-hezbollah-confirms-israel-killed-group%E2%80%99s-military-commander"
+    },
+    {
+     "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
-    },
+    }
+   ],
+   "changed": "Updated: Hezbollah confirmed the commander was killed"
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-26T19:30:00Z",
+   "title": "Missile debris kills two women in Saudi capital, Riyadh",
+   "why": "Debris from an intercepted cruise missile killed two women, an Egyptian and a Syrian, and injured 24 people in Riyadh on 26 December, Saudi Civil Defence said. Saudi authorities blame Yemen's Houthis, who said they targeted power stations. They were the first deaths in Riyadh from such attacks since October.",
+   "matters": "Fighting between Saudi-led forces and the Houthis has resumed since July, displacing about 440,000 people in Yemen, UN agencies say.",
+   "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
     }
    ]
   },
@@ -79,12 +144,12 @@
    "developing": true,
    "published": "2026-12-26T12:00:00Z",
    "title": "Serbia votes for a new president as ruling party sits out",
-   "why": "About 6.4 million Serbians can vote on 27 December, with polls closing at 19:00 GMT. The candidates are chemistry professor Radomir Saičić, backed by the student movement that won October's parliamentary election, interior minister Ivica Dačić and businessman Bogoljub Karić. The former ruling Progressive Party is boycotting the vote.",
+   "why": "Polls opened at 06:00 GMT on 27 December and close at 19:00 GMT, with about 6.4 million Serbians eligible. Candidates are chemistry professor Radomir Saičić, backed by the student movement that won October's parliamentary election, interior minister Ivica Dačić and businessman Bogoljub Karić. The former ruling Progressive Party is boycotting.",
    "matters": "If nobody wins more than half the vote, a run-off is likely on 10 January.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
     },
     {
      "name": "Euronews",
@@ -94,7 +159,8 @@
      "name": "CRTA",
      "url": "https://crta.plus/updates/ballot-order-presidential-election-27-december-2026/"
     }
-   ]
+   ],
+   "changed": "Updated: voting is under way"
   },
   {
    "section": "health",
@@ -122,23 +188,24 @@
   {
    "section": "sport",
    "published": "2026-12-26T06:30:00Z",
-   "title": "Rain cuts short first day of Boxing Day Test with Australia 81-3",
-   "why": "Only 29 overs were possible at the Melbourne Cricket Ground on 26 December before rain ended play, with Australia on 81 for three against New Zealand. Kyle Jamieson took two wickets and Matt Henry one.",
-   "matters": "New Zealand lead the four-Test series 1-0 after winning in Adelaide, and are chasing a rare series win in Australia.",
+   "title": "New Zealand 109-3 in reply to Australia's 228 in Boxing Day Test",
+   "why": "Rachin Ravindra took 4 for 14 as Australia were bowled out for 228 on day two at the Melbourne Cricket Ground on 27 December, with captain Pat Cummins top-scoring on 58. New Zealand closed on 109 for three, 119 runs behind.",
+   "matters": "New Zealand lead the four-Test series 1-0 and are chasing a rare series win in Australia.",
    "sources": [
     {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/sport/3362906/melbourne-rain-stalls-black-caps-progress-in-boxing-day-test"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261227-australia-stumble-to-195-7-at-lunch-on-day-two-of-3rd-new-zealand-test"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261226-australia-50-2-at-lunch-in-rain-affected-3rd-new-zealand-test"
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/sport/3371460/black-caps-v-australia-live-australia-all-out-for-228"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"
+     "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"
     }
-   ]
+   ],
+   "changed": "Updated: day two report"
   },
   {
    "section": "sport",
@@ -207,11 +274,11 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Kyiv officials say one person was killed and 13 injured",
+   "changed": "Updated: Ukraine says North Korean missiles were used",
    "published": "2026-12-25T22:05:00Z",
    "title": "Russian strikes on Kyiv after Christmas truce kill one, injure 13",
-   "why": "Russia fired ballistic missiles and 73 drones at Ukraine about an hour after a US-brokered 48-hour truce ended late on 25 December, Ukraine's air force said. Kyiv officials say one man was killed and 13 injured; a power plant was hit, cutting power and water.",
-   "matters": "More short truces are planned over New Year and Orthodox Christmas, but US-backed peace talks have produced little so far.",
+   "why": "Russia fired missiles and drones at Ukraine soon after a 48-hour truce ended late on 25 December. Kyiv officials say one man was killed and 13 injured. President Volodymyr Zelensky says North Korean missiles hit a Kyiv power plant; Russia says it targeted a plant supplying the military.",
+   "matters": "Zelensky says Russia is stockpiling missiles for a big strike before New Year; another short truce is planned from 30 December.",
    "sources": [
     {
      "name": "Kyiv Independent",
@@ -226,8 +293,8 @@
      "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+     "name": "Al Jazeera (power plant)",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
     }
    ]
   },
@@ -484,19 +551,19 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: thousands of her supporters protested ahead of her planned return",
+   "changed": "Updated: the chief prosecutor says she will be arrested on arrival",
    "published": "2026-12-25T09:00:00Z",
-   "title": "Thousands protest as exiled ex-leader Sheikh Hasina plans Monday return",
-   "why": "Police say about 15,000 supporters of Sheikh Hasina's banned Awami League rallied in Faridpur, southern Bangladesh, on 26 December, some throwing petrol bombs and blocking highways. She plans to cross from India at Benapole on 28 December; the government says she can return only through extradition.",
-   "matters": "Her return could inflame unrest that police say has killed at least 26 people since November.",
+   "title": "Bangladesh says Sheikh Hasina will be arrested if she returns Monday",
+   "why": "Bangladesh's chief prosecutor, Md Aminul Islam, said on 27 December that ousted prime minister Sheikh Hasina would be arrested immediately if she crosses from India at Benapole on 28 December, as her Awami League plans. She was sentenced to death in absentia in 2025; she rejects the charges.",
+   "matters": "Security has been tightened on both sides of the border, and her return could inflame unrest that has turned deadly since November.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261227-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
     },
     {
      "name": "bdnews24",
@@ -505,48 +572,6 @@
     {
      "name": "Dawn",
      "url": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-25T06:00:00Z",
-   "title": "South Korea says suspected AI-assisted hack exposed 860,000 travellers' data",
-   "why": "The Korea Customs Service said on 25 December that a suspected AI-assisted attack on its online traveller declaration site may have exposed data on about 860,000 people, including names, dates of birth and partial passport numbers. It detected the unusual access on 22 December.",
-   "matters": "The agency has not said why it suspects AI was used or who was behind the attack.",
-   "sources": [
-    {
-     "name": "Al Jazeera (Reuters)",
-     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
-    },
-    {
-     "name": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-25T06:00:00Z",
-   "title": "Japan agrees to pay 57% more towards hosting US troops",
-   "why": "Japan will pay up to 1.66 trillion yen (about $10.25bn) towards the cost of US forces in Japan from 2027 to 2031, up from about 1.06 trillion yen, Foreign Minister Toshimitsu Motegi said on 25 December. Washington had reportedly asked for more than 3 trillion yen.",
-   "matters": "About 55,000 US military personnel are based in Japan; a new treaty still needs approval from Japan's parliament.",
-   "sources": [
-    {
-     "name": "Nippon.com (Jiji)",
-     "url": "https://www.nippon.com/en/articles/-/59535"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/25/japan-agrees-to-record-10-25-billion-payment-for-hosting-us-troops/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
     }
    ]
   },
@@ -577,13 +602,13 @@
    "section": "science",
    "developing": true,
    "published": "2026-12-24T18:42:00Z",
-   "title": "Stuck clamp stalls spacewalk to fix space station's failed cooling pump",
-   "why": "On 24 December, NASA's Anil Menon and Canada's Joshua Kutryk spent 6 hours 20 minutes outside the International Space Station but disconnected only two of four ammonia lines from a pump that failed on 21 December. CBS News reports another attempt is planned for Sunday.",
+   "title": "Astronauts set for second spacewalk to fix space station cooling pump",
+   "why": "NASA cleared Anil Menon and Canada's Joshua Kutryk for a second spacewalk starting at 12:30 GMT on 27 December, to finish removing a pump that failed on 21 December. On their first, a stuck clamp let them disconnect only two of four ammonia lines.",
    "matters": "The crew is safe, but with one of two cooling loops down, some station systems have been powered off.",
    "sources": [
     {
      "name": "NASA",
-     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
     },
     {
      "name": "CBS News",
@@ -593,21 +618,22 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
     }
-   ]
+   ],
+   "changed": "Updated: NASA approved a second spacewalk for 27 December"
   },
   {
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: about 20 US refuelling aircraft were moved to Florida",
+   "changed": "Updated: Cuba's president said there would be no surrender",
    "published": "2026-12-24T18:38:00Z",
-   "title": "US moves tanker planes to Florida as Trump weighs action on Cuba",
-   "why": "About 20 US refuelling aircraft flew to bases in Florida within a day, AFP flight-data analysis shows, after a US warship was filmed off Cuba on 24 December. US Southern Command declined to explain, citing security. President Donald Trump says he will decide within weeks whether military action is needed.",
-   "matters": "Cuba's president says Havana does not want conflict but is ready; China and US lawmakers have warned against military action.",
+   "title": "Cuba vows 'no surrender' as US moves tanker planes to Florida",
+   "why": "At least 22 US refuelling aircraft flew to Florida within a day, AFP flight data shows, after a US warship was seen off Cuba. Cuban President Miguel Díaz-Canel said on 26 December there would be \"no surrender\". Donald Trump says he will decide within weeks on military action.",
+   "matters": "China and a growing number of US lawmakers have warned against military action against Cuba.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261227-cuban-president-says-will-not-surrender-in-face-of-us-aggression"
     },
     {
      "name": "ABC Australia",
@@ -620,48 +646,6 @@
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-24T18:00:00Z",
-   "title": "Trump says he will sign bill tightening AI chip exports to China",
-   "why": "US President Donald Trump told NBC News on 24 December he would sign the Export Controls Modernization Act, passed unanimously by Congress, though he said it \"can cause lots of problems\". It keeps a ban on Nvidia's most advanced chips going to China for at least 18 months.",
-   "matters": "China says it will respond with \"resolute countermeasures\", testing the newly extended US-China trade truce.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-24T18:00:00Z",
-   "title": "Libya reopens Tripoli International Airport after 12 years",
-   "why": "Prime Minister Abdul Hamid Dbeibah reopened the rebuilt airport in Libya's capital, Tripoli, on 24 December, Libya's independence day. It was badly damaged in fighting between armed groups in 2014. Its first terminal can handle about six million passengers a year.",
-   "matters": "Domestic flights were due to restart first; no international flights have been announced yet.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
-    },
-    {
-     "name": "Africanews (AFP)",
-     "url": "https://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261225/e52ed8d1482942f8a1a3710a836ab467/c.html"
     }
    ]
   },
