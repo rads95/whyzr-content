@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-26T13:44:12Z",
+ "updated": "2026-12-27T01:43:34Z",
  "items": [
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-26T20:00:00Z",
+   "title": "Israel says it struck Hezbollah's military chief near Beirut",
+   "why": "Israel's military says it targeted Bilal Abu Issa, Hezbollah's chief of staff, in an air strike on an apartment in Dohat al-Hoss, just south of Lebanon's capital, on 26 December, and says he was likely killed. Hezbollah has not commented. It was the closest strike to Beirut since June's ceasefire.",
+   "matters": "Israel says it is on alert for retaliation from Hezbollah, Iran or allied groups.",
+   "sources": [
+    {
+     "name": "CBS News (AFP)",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+    },
+    {
+     "name": "ABC Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-26T19:00:00Z",
+   "title": "Police officers hurt as Netanyahu-backed rally in Tel Aviv turns violent",
+   "why": "Thousands rallied in Tel Aviv on 26 December against Prime Minister Gadi Eisenkot's new minority government, at the call of opposition leader Benjamin Netanyahu. Police say 31 officers were injured and 29 people arrested after protesters broke through police lines and blocked a main highway.",
+   "matters": "Eisenkot called the intimidation a threat to Israeli society and has called a security meeting on incitement.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+    },
+    {
+     "name": "Arab News (Reuters/AFP)",
+     "url": "https://www.arabnews.com/middle-east/31-police-injured-29-rioters-arrested-as-protests-against-new-israeli-govt-turns-violent-3017840"
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261226-thousands-rally-in-tel-aviv-against-israel-s-new-govt"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-26T17:30:00Z",
+   "title": "Manchester City close on Arsenal as Liverpool held by Hull",
+   "why": "Erling Haaland and Jérémy Doku scored as Manchester City won 2-1 at Newcastle on 26 December to move three points behind Premier League leaders Arsenal. Brighton beat Fulham 4-0 to sit four points off the top, while Liverpool drew 1-1 at Hull.",
+   "matters": "Arsenal can restore their lead when they play at Crystal Palace on Sunday.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261226-brighton-hit-fulham-for-four-in-form-aston-villa-beat-leeds"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-26T12:00:00Z",
+   "title": "Serbia votes for a new president as ruling party sits out",
+   "why": "About 6.4 million Serbians can vote on 27 December, with polls closing at 19:00 GMT. The candidates are chemistry professor Radomir Saičić, backed by the student movement that won October's parliamentary election, interior minister Ivica Dačić and businessman Bogoljub Karić. The former ruling Progressive Party is boycotting the vote.",
+   "matters": "If nobody wins more than half the vote, a run-off is likely on 10 January.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+    },
+    {
+     "name": "CRTA",
+     "url": "https://crta.plus/updates/ballot-order-presidential-election-27-december-2026/"
+    }
+   ]
+  },
   {
    "section": "health",
    "serious": true,
@@ -110,7 +205,6 @@
   },
   {
    "section": "world",
-   "lead": true,
    "serious": true,
    "developing": true,
    "changed": "Updated: Kyiv officials say one person was killed and 13 injured",
@@ -292,18 +386,23 @@
   {
    "section": "world",
    "serious": true,
+   "changed": "Updated: a second crush, in Bauchi State, killed at least 20 people",
    "published": "2026-12-25T12:00:00Z",
-   "title": "Crush at Christmas charity event in Nigeria kills at least 19",
-   "why": "A crowd crush at a Christmas charity handout in Calabar, capital of Nigeria's Cross River State, killed at least 19 people and injured 12, police say. Most of the dead were women. Police are investigating the cause; the senator linked to the event was questioned and released.",
-   "matters": "Rights groups link deadly crushes at food handouts to growing hardship in Nigeria.",
+   "title": "Second Christmas crush in two days kills at least 20 in Nigeria",
+   "why": "At least 20 women died on 26 December when a crowd broke through the gate of Bauchi State's Government House, in northern Nigeria, during a Christmas gift handout, police and the governor say. A day earlier, a crush at a food handout in Calabar killed 19.",
+   "matters": "Rights groups link deadly crushes at handouts to Nigeria's cost-of-living crisis, weeks before January's presidential election.",
    "sources": [
     {
-     "name": "Al Jazeera (AP)",
-     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
     },
     {
-     "name": "GBC Ghana",
-     "url": "https://www.gbcghanaonline.com/africa/stampede-at-christmas-charity-event-in-nigeria-leaves-19-dead/2026/"
+     "name": "Arab News (AP)",
+     "url": "https://www.arabnews.com/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-3017853"
+    },
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/scores-feared-dead-in-stampede-at-bauchi-government-house"
     },
     {
      "name": "Vanguard",
@@ -356,27 +455,28 @@
   },
   {
    "section": "world",
-   "changed": "Updated: Finland summoned Russia's ambassador",
+   "developing": true,
+   "changed": "Updated: Poland reported a Russian drone in its airspace",
    "published": "2026-12-25T11:00:00Z",
-   "title": "Finland says downed object was highly likely a Russian cruise missile",
-   "why": "President Alexander Stubb said on 25 December that the object Finnish jets shot down over central Finland on 23 December was \"highly likely\" a Russian Kh-101 cruise missile. Finland summoned Russia's ambassador; Foreign Minister Elina Valtonen called it a \"serious and exceptional violation\" of Finnish airspace.",
-   "matters": "Stubb says there is no sign it was aimed at Finland, but NATO's chief called it another dangerous result of Russia's war.",
+   "title": "Poland says Russian drone crashed on its soil after Finland missile incident",
+   "why": "Poland's army says a Russian drone entered its airspace at 19:24 on 26 December and came down about 12km south of Hrubieszów, probably diverted by Ukrainian electronic jamming. Nobody was hurt. Finland, which shot down a likely Russian cruise missile on 23 December, is investigating a new suspected violation.",
+   "matters": "Repeated incursions are raising tension along NATO's eastern border as Russia resumes strikes on Ukraine.",
    "sources": [
     {
-     "name": "Yle",
-     "url": "https://yle.fi/a/74-20264001"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
     },
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/europe/object-shot-finland-was-likely-russian-cruise-missile-president-says-rcna616394"
+     "name": "The Moscow Times (Reuters)",
+     "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+     "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+     "name": "Yle",
+     "url": "https://yle.fi/a/74-20264001"
     }
    ]
   },
@@ -430,6 +530,27 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-25T06:00:00Z",
+   "title": "Japan agrees to pay 57% more towards hosting US troops",
+   "why": "Japan will pay up to 1.66 trillion yen (about $10.25bn) towards the cost of US forces in Japan from 2027 to 2031, up from about 1.06 trillion yen, Foreign Minister Toshimitsu Motegi said on 25 December. Washington had reportedly asked for more than 3 trillion yen.",
+   "matters": "About 55,000 US military personnel are based in Japan; a new treaty still needs approval from Japan's parliament.",
+   "sources": [
+    {
+     "name": "Nippon.com (Jiji)",
+     "url": "https://www.nippon.com/en/articles/-/59535"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/japan-agrees-to-record-10-25-billion-payment-for-hosting-us-troops/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
+    }
+   ]
+  },
+  {
    "section": "climate",
    "serious": true,
    "developing": true,
@@ -476,20 +597,25 @@
   },
   {
    "section": "world",
+   "lead": true,
    "developing": true,
-   "changed": "Updated: a US warship was filmed off Cuba's coast",
+   "changed": "Updated: about 20 US refuelling aircraft were moved to Florida",
    "published": "2026-12-24T18:38:00Z",
-   "title": "US warship filmed off Cuba as Trump weighs military action",
-   "why": "Reuters verified footage, filmed by cruise passengers on 24 December, of the US Navy ship Hershel \"Woody\" Williams about 12km off Cuba's coast. President Donald Trump says he will decide within weeks whether military action is needed. Havana has stepped up military preparations.",
-   "matters": "Trinidad and Tobago says it is withdrawing its diplomats from Cuba over fears of a US strike.",
+   "title": "US moves tanker planes to Florida as Trump weighs action on Cuba",
+   "why": "About 20 US refuelling aircraft flew to bases in Florida within a day, AFP flight-data analysis shows, after a US warship was filmed off Cuba on 24 December. US Southern Command declined to explain, citing security. President Donald Trump says he will decide within weeks whether military action is needed.",
+   "matters": "Cuba's president says Havana does not want conflict but is ready; China and US lawmakers have warned against military action.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
     },
     {
      "name": "NBC News",
@@ -617,38 +743,6 @@
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the local mayor puts the toll at 73",
-   "published": "2026-12-22T21:21:00Z",
-   "title": "Mudslide in Peru's Puno region kills at least 61, officials say",
-   "why": "A mudslide on the night of 21 December near San Gabán, in Peru's southern Puno region, swept vehicles including two buses off a highway. Civil defence officials reported at least 61 dead; San Gabán's mayor told AFP on 25 December the toll was 73, with about 60 missing.",
-   "matters": "President Keiko Fujimori cancelled a trip to the US to lead relief; officials link the rains to the record El Niño.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino"
-    },
-    {
-     "name": "Infobae",
-     "url": "https://www.infobae.com/peru/2026/12/22/tragedia-en-puno-huaico-sepulta-vehiculos-y-deja-pasajeros-muertos-y-heridos-en-la-carretera-interoceanica/"
-    },
-    {
-     "name": "La República",
-     "url": "https://larepublica.pe/sociedad/2026/12/24/huaico-puno-muertos-se-elevan-a-70-y-rescatistas-buscan-a-otras-50-personas-771456"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     }
    ]
   }
