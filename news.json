@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T07:42:48Z",
+ "updated": "2026-12-27T13:42:25Z",
  "items": [
+  {
+   "section": "world",
+   "developing": true,
+   "published": "2026-12-27T07:40:00Z",
+   "title": "Tanker hit off Saudi Arabia as Iran says two more struck mines",
+   "why": "A tanker was hit by an unknown projectile about 69 nautical miles north-east of Jubail, Saudi Arabia, on 27 December, starting a fire, UK agency UKMTO said; all crew are safe. Iran's navy says two tankers hit mines and caught fire after entering a banned zone near Hormuz.",
+   "matters": "Repeated attacks on Gulf shipping can push up fuel prices worldwide.",
+   "sources": [
+    {
+     "name": "Times of Israel (Reuters)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-27T01:30:00Z",
@@ -48,28 +70,28 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-26T20:00:00Z",
-   "title": "Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-   "why": "Hezbollah said on 27 December that a senior commander known as Abu Issa was killed in Israel's strike on Dohat al-Hoss, just south of Beirut, the day before. Israel says the target was Bilal Abu Issa, Hezbollah's chief of staff. It was the closest strike to Beirut since June's ceasefire.",
-   "matters": "Hezbollah paused its blockade of Beirut airport roads, which had halted flights, so supporters could attend the funeral.",
+   "title": "Israel strikes Lebanon's Bekaa after killing Hezbollah's military chief",
+   "why": "Hezbollah confirmed that its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in Israel's strike south of Beirut on 26 December; Lebanon's health ministry says three people died. On 27 December Israel struck the eastern Bekaa Valley after its first evacuation warning in Lebanon since September.",
+   "matters": "Lebanon's President Joseph Aoun called the strikes a \"dangerous escalation\"; Israel says it hit Hezbollah facilities.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-    },
-    {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5357263-hezbollah-confirms-israel-killed-group%E2%80%99s-military-commander"
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261227-lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"
     }
    ],
-   "changed": "Updated: Hezbollah confirmed the commander was killed"
+   "changed": "Updated: Israel struck the Bekaa Valley a day after the Beirut strike"
   },
   {
    "section": "world",
@@ -431,97 +453,6 @@
   },
   {
    "section": "world",
-   "published": "2026-12-25T14:00:00Z",
-   "title": "Pakistan orders Al Jazeera to close its Islamabad bureau",
-   "why": "Pakistan withdrew Al Jazeera's permission to operate, a government letter dated 24 December shows. Officials cite missing paperwork and object to the network calling those behind a deadly attack on a mining project in Balochistan \"fighters\" and \"separatists\". Al Jazeera condemned the move.",
-   "matters": "Al Jazeera calls it a serious escalation against press freedom and has asked Pakistan to reverse it.",
-   "sources": [
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "changed": "Updated: a second crush, in Bauchi State, killed at least 20 people",
-   "published": "2026-12-25T12:00:00Z",
-   "title": "Second Christmas crush in two days kills at least 20 in Nigeria",
-   "why": "At least 20 women died on 26 December when a crowd broke through the gate of Bauchi State's Government House, in northern Nigeria, during a Christmas gift handout, police and the governor say. A day earlier, a crush at a food handout in Calabar killed 19.",
-   "matters": "Rights groups link deadly crushes at handouts to Nigeria's cost-of-living crisis, weeks before January's presidential election.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
-    },
-    {
-     "name": "Arab News (AP)",
-     "url": "https://www.arabnews.com/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-3017853"
-    },
-    {
-     "name": "Daily Trust",
-     "url": "https://dailytrust.com/scores-feared-dead-in-stampede-at-bauchi-government-house"
-    },
-    {
-     "name": "Vanguard",
-     "url": "https://www.vanguardngr.com/2026/12/igp-orders-probe-into-calabar-christmas-day-stampede-mourns-19-victims/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "serious": true,
-   "published": "2026-12-25T12:00:00Z",
-   "title": "South African 200m record holder Clarence Munyai dies aged 28",
-   "why": "Sprinter Clarence Munyai died on 24 December, his family and Athletics South Africa said. No cause was given. His 19.69-second 200m run in Pretoria in 2018 is still the national record, and he competed at the Rio and Tokyo Olympics.",
-   "matters": "He was part of the relay team that set an African 4x100m record at the 2019 World Championships.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead"
-    },
-    {
-     "name": "News24",
-     "url": "https://www.news24.com/southafrica/news/south-african-sprint-star-clarence-munyai-dies-20261225/"
-    },
-    {
-     "name": "TimesLIVE",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-athlete-clarence-munyai-dies-on-christmas-eve-aged-28/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-25T11:00:00Z",
-   "title": "Pope Leo prays for peace in Ukraine, Gaza and Sudan at Christmas",
-   "why": "In his Christmas Day \"Urbi et Orbi\" blessing in Rome, Pope Leo XIV said civilian victims in Ukraine were \"ever more numerous\", aid to Gaza was \"insufficient\" and Sudan's war \"seemingly endless\". He prayed for an end to the \"darkness of humanity\" behind such conflicts.",
-   "matters": "In his homily he warned against putting economic interests above human dignity and spoke of urgent challenges posed by AI.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "developing": true,
    "changed": "Updated: Poland reported a Russian drone in its airspace",
    "published": "2026-12-25T11:00:00Z",
@@ -602,13 +533,13 @@
    "section": "science",
    "developing": true,
    "published": "2026-12-24T18:42:00Z",
-   "title": "Astronauts set for second spacewalk to fix space station cooling pump",
-   "why": "NASA cleared Anil Menon and Canada's Joshua Kutryk for a second spacewalk starting at 12:30 GMT on 27 December, to finish removing a pump that failed on 21 December. On their first, a stuck clamp let them disconnect only two of four ammonia lines.",
+   "title": "Astronauts begin second spacewalk to fix space station cooling pump",
+   "why": "NASA's Anil Menon and Canada's Joshua Kutryk began a second spacewalk at 12:14 GMT on 27 December, NASA said, to finish removing a pump that failed on 21 December. On their first, a stuck clamp let them disconnect only two of four ammonia lines.",
    "matters": "The crew is safe, but with one of two cooling loops down, some station systems have been powered off.",
    "sources": [
     {
      "name": "NASA",
-     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+     "url": "https://www.nasa.gov/blogs/spacestation/"
     },
     {
      "name": "CBS News",
@@ -619,7 +550,7 @@
      "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
     }
    ],
-   "changed": "Updated: NASA approved a second spacewalk for 27 December"
+   "changed": "Updated: the second spacewalk is under way"
   },
   {
    "section": "world",
@@ -696,37 +627,6 @@
     {
      "name": "1News",
      "url": "https://www.1news.co.nz/2026/12/26/canterbury-fire-16-properties-destroyed-as-crews-halt-spread-of-blaze/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "developing": true,
-   "changed": "Updated: two Indian crew missing after a tanker was hit off Oman",
-   "published": "2026-12-23T12:00:00Z",
-   "title": "Tanker crew missing off Oman as Iran claims more Hormuz mine strikes",
-   "why": "India says a projectile hit the tanker Al Tarf off Shinas, Oman, on 24 December, injuring three crew and leaving two missing; UK agency UKMTO later said a tug beside it was hit. Iran claims more tankers struck mines near Hormuz; the US calls such claims false.",
-   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
     }
    ]
   }
