@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2474,6 +2474,28 @@
         {
           "name": "Scientific American",
           "url": "https://www.scientificamerican.com/article/chameleons-talk-tough-by-changing-colors/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "category": "Everyday",
+      "emoji": "🛒",
+      "title": "The first barcode scanned was gum",
+      "text": "The beep at every checkout started with chewing gum. On 26 June 1974, just after 8am, a 10-pack of Wrigley’s Juicy Fruit became the first product ever rung up by scanning its barcode, at a Marsh supermarket in Troy, Ohio.",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/innovation/history-of-bar-code-180956704/"
+        },
+        {
+          "name": "HISTORY.com",
+          "url": "https://www.history.com/this-day-in-history/barcode-scanner-invention-first-use"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/say-happy-40th-birthday-to-the-upc-code"
         }
       ]
     }
