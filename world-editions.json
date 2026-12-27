@@ -12896,5 +12896,179 @@
         ]
       }
     ]
+  },
+  {
+    "id": "098",
+    "published": "2026-12-29",
+    "title": "A king’s message from home, Jake Paul knocked out in Dubai and Britain’s mildest Christmas night",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Christmas Day, King Charles III’s yearly Christmas message was filmed for the first time at Highgrove, his private country home in Gloucestershire, and in it he warned that fast-moving technology must never outshine human kindness.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. The King’s fifth Christmas message since becoming king was recorded beside a fireplace and Christmas tree at Highgrove, his home for more than 40 years. He said the power of new technology is “almost limitless, both for tremendous good and also for great harm”, and that compassion and selflessness are “what sets man apart from machine”. He also looked back to the first royal Christmas broadcast, made on the radio by his great-grandfather King George V in 1932.",
+        "sources": [
+          [
+            "WCAX (AP) · King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+            "https://www.wcax.com/2026/12/25/king-charless-christmas-speech-calls-compassion-an-age-rapid-tech-advances/"
+          ],
+          [
+            "Khaleej Times (Reuters) · King Charles warns AI must not eclipse humanity in Christmas message",
+            "https://www.khaleejtimes.com/world/europe/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message"
+          ],
+          [
+            "The National · King Charles hails compassion and selflessness of all the world’s great religions",
+            "https://thenationalnews.com/news/uk/2026/12/25/king-charles-hails-compassion-and-selflessness-of-all-the-worlds-great-religions"
+          ],
+          [
+            "Global News · King’s Christmas message focuses on shared humanity amid scientific change",
+            "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "In the early hours of Friday 25 December – still Christmas Eve in America – the YouTube star turned boxer Jake Paul was knocked out in the sixth round of his fight. Find the partners.",
+        "pairs": [
+          [
+            "Cédric Doumbe",
+            "The Cameroon-born French former kickboxing world champion who won the fight"
+          ],
+          [
+            "Jake Paul",
+            "The YouTuber-turned-boxer who had said he would retire if he lost"
+          ],
+          [
+            "Dubai",
+            "The city where the fight took place, at the Coca-Cola Arena"
+          ],
+          [
+            "Anthony Joshua",
+            "The former heavyweight champion who had knocked Paul out a year earlier, breaking his jaw"
+          ]
+        ],
+        "why": "The pairs are: Cédric Doumbe – the French former kickboxing champion who won; Jake Paul – the YouTuber-turned-boxer who lost; Dubai – where the fight was held; Anthony Joshua – who beat Paul a year ago. Doumbe, 34, who now fights mainly in mixed martial arts (MMA) rather than boxing, ended the fight with a powerful left hook in the sixth round. It was Paul’s first fight since Joshua also knocked him out in the sixth round in December 2025 and broke his jaw. Paul had promised to retire if he lost, but in the ring afterwards he was challenged by another YouTube star, KSI, and seemed open to fighting him next.",
+        "sources": [
+          [
+            "Al Jazeera · Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+            "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi"
+          ],
+          [
+            "Boston 25 News (AP) · Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
+            "https://www.boston25news.com/entertainment/cedric-doumbe-knocks/62VO2RB67EYIBPAP6ZVPK6QQJM/"
+          ],
+          [
+            "The National (Reuters) · Jake Paul knocked out by Doumbe in Dubai",
+            "https://thenationalnews.com/sport/2026/12/25/jake-paul-doumbe-knockout-dubai-fight-coca-cola-arena"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "Not a single member of the US Congress voted against it",
+          "It means the most powerful chips that run artificial intelligence (AI) must carry tracking technology",
+          "Donald Trump said it “can cause lots of problems” – but that he will sign it"
+        ],
+        "options": [
+          "The USA banned all sales of computers and phones to China",
+          "The US Congress passed a law tightening limits on selling advanced AI chips to China, and President Trump said he would sign it",
+          "The USA and China agreed to build AI chips together",
+          "China banned American AI apps"
+        ],
+        "correct": 1,
+        "why": "It was the US Congress passing a law to tighten limits on selling advanced AI chips to China and other “countries of concern”, which President Trump said this week he would sign. The bill, called the Export Controls Modernization Act, passed both the Senate and the House of Representatives without a vote against. It would stop sales of the most powerful AI chips to those countries, make exporters track where their advanced chips end up so they are not smuggled, and raise fines for breaking the rules. Trump warned it could hurt chip companies and trade with China but said he would not veto (block) it; China’s foreign ministry called it damaging to relations and promised “countermeasures”.",
+        "sources": [
+          [
+            "Al Jazeera · Trump set to sign bill seeking AI chip curbs on China: What we know",
+            "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          ],
+          [
+            "Arab News (Reuters) · Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
+            "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+          ],
+          [
+            "The Week · Trump decides to yield to Congress on semiconductor curbs",
+            "https://www.theweek.in/news/world/2026/12/25/trump-decides-to-yield-to-congress-on-semiconductor-curbs.amp.html"
+          ],
+          [
+            "SiliconANGLE · Trump says he will sign chip-focused Export Controls Modernization Act",
+            "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Christmas Day the San Antonio Spurs’ French star Victor Wembanyama scored 41 points as his team beat the New York Knicks 93-91 at Madison Square Garden. Put these Spurs v Knicks moments in order, earliest first.",
+        "items": [
+          "Wembanyama scores 41 and the Spurs beat the Knicks on Christmas Day in New York",
+          "Wembanyama scores 42 in his first Christmas Day game – but the Spurs lose to the Knicks",
+          "The Knicks beat the Spurs four games to one to win the NBA Finals, basketball’s biggest prize",
+          "The Knicks come back from 29 points behind to win Game 4 of the NBA Finals against the Spurs"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: Wembanyama’s first Christmas game, a loss in New York (December 2024); the Knicks’ 29-point comeback in Game 4 of the Finals (June 2026); the Knicks winning the Finals 4-1 in the next game (June 2026); the Spurs’ Christmas win (25 December 2026). Game 4 has to come before the series was won, because the Knicks needed that win to go 3-1 up before clinching it in Game 5. This Christmas, the 22-year-old Wembanyama scored 18 of his 41 points in the last quarter, making him only the fifth player ever with more than one 40-point game on Christmas Day. The win left the Spurs with the best record in the league so far this season.",
+        "sources": [
+          [
+            "Fox Sports (AP) · Wembanyama uses another huge game on Christmas to make sure the Spurs finish the Knicks this time",
+            "https://www.foxsports.com/articles/nba/wembanyama-uses-another-huge-game-on-christmas-to-make-sure-the-spurs-finish-the-knicks-this-time"
+          ],
+          [
+            "Bleacher Report · Spurs beat Knicks in NBA Finals rematch on Christmas Day 2026",
+            "https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026"
+          ],
+          [
+            "Eurohoops · Wemby drops 41, the Spurs beat the Knicks in a Christmas day classic",
+            "https://www.eurohoops.net/en/nba-news/2055444/wemby-drops-41-the-spurs-beat-the-knicks-in-a-christmas-day-classic/"
+          ],
+          [
+            "theScore · Wemby leads Spurs past Knicks in Christmas Day NBA Finals rematch",
+            "https://thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "Christmas Day 2026 was one of the mildest the UK has ever had, as south-westerly winds carried warm air over the country. Which record did it break?",
+        "options": [
+          "The hottest Christmas afternoon ever recorded in the UK",
+          "The warmest Christmas Day low – in one Welsh village the temperature never dropped below 12.8°C",
+          "The first Christmas Day without frost anywhere in Europe",
+          "The most rain ever to fall in the UK on a Christmas Day"
+        ],
+        "correct": 1,
+        "why": "It was the record for the warmest Christmas Day low, or “minimum” – the coldest it got all day. At Abergwyngregyn in North Wales the temperature never fell below 12.8°C, beating the old record of 12.4°C from 2023, and Northern Ireland set its own record too. The record for the hottest Christmas afternoon was not quite broken: the highest temperature was 15.5°C in North Yorkshire, just 0.1°C short of the 15.6°C measured in Devon in 1920. The Met Office called it one of the mildest Christmas Days since 1920.",
+        "sources": [
+          [
+            "The Irish News (PA) · Christmas Day one of the mildest on record, forecasters say",
+            "https://www.irishnews.com/news/uk/christmas-day-one-of-the-mildest-on-record-forecasters-say-5BPTSRTZ6JM4PH2I6CDC5OP7WU/"
+          ],
+          [
+            "LBC · UK sees record-breaking warm temperatures on Christmas Day",
+            "https://www.lbc.co.uk/article/uk-record-breaking-warm-temperatures-christmas-day-5Hjdptb_2/"
+          ],
+          [
+            "Met Office · Deep dive: Could Christmas 2026 be the warmest on record?",
+            "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record"
+          ]
+        ]
+      }
+    ]
   }
 ]
