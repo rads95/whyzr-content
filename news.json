@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-28T07:43:47Z",
+ "updated": "2026-12-28T13:42:27Z",
  "items": [
+  {
+   "section": "world",
+   "lead": true,
+   "developing": true,
+   "changed": "Updated: details of the strike, casualties and world reaction",
+   "published": "2026-12-28T07:00:00Z",
+   "title": "US jets strike military warehouses in Cuba's capital, Havana",
+   "why": "US F-35 jets struck a naval site in Havana's port at about 07:00 GMT on 28 December, the US says, to destroy drones it claims Cuba was building. President Miguel Díaz-Canel says one person was injured and calls the US claims \"utterly slanderous and false\".",
+   "matters": "Russia, China, Mexico, Spain and France condemned the strike; US officials say no further strikes are planned for now.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/28/trump-says-us-destroyed-cuban-military-facility-and-naval-shipyard-in-precision-strike-on-havana/"
+    }
+   ],
+   "serious": true
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: Russia launched 197 drones overnight into 28 December",
+   "published": "2026-12-28T06:00:00Z",
+   "title": "Russia fires nearly 200 drones at Ukraine as attacks continue",
+   "why": "Ukraine's air force says Russia launched 197 drones overnight into 28 December and 165 were shot down or jammed. Regional officials say attacks over 27 and 28 December killed at least 10 people and injured 66, including one person killed in Kyiv. Power was cut in seven regions.",
+   "matters": "President Zelensky warns of a massive Russian attack before New Year; the next short truce is planned from 31 December.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: Hasina was turned back and at least seven died in clashes",
+   "published": "2026-12-28T06:00:00Z",
+   "title": "Sheikh Hasina blocked at Bangladesh border as clashes kill at least seven",
+   "why": "Ousted prime minister Sheikh Hasina reached the zero line at the Benapole crossing on 28 December but was escorted back into India, a Bangladeshi border commander said. At least seven people were killed and more than 60 injured in clashes near Gopalganj, police and hospital officials told Reuters.",
+   "matters": "Her son says she is unlikely to try again soon; the government says she faces arrest and her death sentence.",
+   "sources": [
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
+    },
+    {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/world/bangladesh-on-high-alert-amid-fresh-violence-as-hasinas-return-bid-fails-10-killed-in-3-days/3138244/"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://businesstoday.in/world/story/this-was-her-main-attempt-sheikh-hasina-unlikely-to-try-to-return-to-bangladesh-anytime-soon-says-son-575968-2026-12-28"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-28T01:30:00Z",
+   "title": "Japan hangs two prisoners, including the man behind a 2016 care-home attack",
+   "why": "Japan executed two men on 28 December, Justice Minister Takashi Yamashita said: one convicted of killing 19 disabled residents at a care home near Tokyo in 2016, the other of a 1992 murder during a robbery. They are the second executions under Prime Minister Sanae Takaichi.",
+   "matters": "Japan has 97 people on death row; the national bar federation protested and called for abolition.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
+    },
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-28T00:58:00Z",
@@ -18,6 +125,27 @@
     {
      "name": "Japan Today (Kyodo)",
      "url": "https://japantoday.com/category/politics/japanese-education-minister-resigns-over-fundraising-scandal"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-27T22:30:00Z",
+   "title": "Beau Greaves becomes first woman in World Darts Championship last 16",
+   "why": "England's Beau Greaves, 22, came from 2-1 down to beat Jack Drayton 4-2 at London's Alexandra Palace on 27 December, hitting ten 180s. No woman had reached the fourth round of the PDC World Championship before. She plays 2018 champion Rob Cross next.",
+   "matters": "She has now won more matches at the tournament than any woman before her.",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"
+    },
+    {
+     "name": "The Independent (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/beau-greaves-makes-history-yet-221048572.html"
     }
    ]
   },
@@ -125,6 +253,34 @@
     {
      "name": "NBC Sports",
      "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: Sudan recalled its ambassador to Ethiopia",
+   "published": "2026-12-27T15:00:00Z",
+   "title": "Sudan recalls its ambassador to Ethiopia, calling it an 'aggressor state'",
+   "why": "Sudan recalled its ambassador from Addis Ababa on 27 December, Foreign Minister Mohieldin Salem said, a day after declaring Ethiopia an \"aggressor state\". Sudan says Rapid Support Forces paramilitaries attacked from Ethiopian soil with aircraft and drones. Ethiopia denies supporting the RSF and calls for a ceasefire.",
+   "matters": "Sudan has closed the Gallabat-Metema crossing and complained to the UN Security Council; more than 6,000 people have fled, the UN says.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975"
+    },
+    {
+     "name": "Radio Tamazuj",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
     }
    ]
   },
@@ -446,35 +602,8 @@
      "name": "Stuff",
      "url": "https://www.stuff.co.nz/sport/361075070/black-caps-verge-breaking-australia-after-tom-blundell-ton-day-three-boxing-day-test"
     }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: at least 12 killed in strikes across Ukraine on 27 December",
-   "published": "2026-12-25T22:05:00Z",
-   "title": "Russian strikes kill at least 12 across Ukraine after Christmas truce",
-   "why": "Regional officials say Russian attacks on 27 December killed at least 12 people, including four in Donetsk, four in Kharkiv and one each in Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk. Strikes resumed soon after a 48-hour truce ended on 25 December. Moldova and Poland reported drones crashing on their soil.",
-   "matters": "President Zelensky warns of a massive Russian attack before New Year; the next short truce is planned from 31 December.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
-    }
-   ]
+   ],
+   "developing": true
   },
   {
    "section": "climate",
@@ -496,34 +625,6 @@
     {
      "name": "El Universo",
      "url": "https://www.eluniverso.com/comunidad/ecuador/ministro-luque-confirma-que-17-personas-fallecieron-tras-deslizamientos-en-esmeraldas-nota/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Sudan formally declared Ethiopia an aggressor state",
-   "published": "2026-12-25T18:49:00Z",
-   "title": "Sudan declares Ethiopia an 'aggressor state' after cross-border attack",
-   "why": "Sudan's Security and Defence Council, led by army chief Abdel Fattah al-Burhan, declared Ethiopia an \"aggressor state\" on 27 December, saying Rapid Support Forces (RSF) paramilitaries attacked from Ethiopian soil near Gallabat. Ethiopia denies helping the RSF. About 5,000 people fled Gallabat on 25 December, the UN says.",
-   "matters": "Sudan has asked the UN Security Council and African Union to act; several Arab states and Turkey warn of escalation.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/africa/sudan-declares-ethiopia-aggressor-state-amid-escalating-border-tensions/4172636"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
     }
    ]
   },
@@ -551,38 +652,6 @@
     {
      "name": "Yle",
      "url": "https://yle.fi/a/74-20264001"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Hasina reached the border but did not cross",
-   "published": "2026-12-25T09:00:00Z",
-   "title": "Sheikh Hasina turned back at India border, says she will try again",
-   "why": "Ousted Bangladeshi prime minister Sheikh Hasina appeared at India's Petrapole crossing on 28 December, her first public appearance since 2024, but did not enter Bangladesh. She said the gates were locked and she would try again. Clashes near Gopalganj killed at least one person, a hospital official said.",
-   "matters": "The government says she faces arrest and her death sentence on return; at least 26 have died in related unrest since November.",
-   "sources": [
-    {
-     "name": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
-    },
-    {
-     "name": "The Tribune (PTI)",
-     "url": "https://www.tribuneindia.com/liveblog/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border"
-    },
-    {
-     "name": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/iedr5sd81y"
-    },
-    {
-     "name": "France 24 (Reuters)",
-     "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
     }
    ]
   },
@@ -637,35 +706,6 @@
    ]
   },
   {
-   "section": "world",
-   "lead": true,
-   "developing": true,
-   "changed": "Updated: Trump says the US has struck a military site in Havana",
-   "published": "2026-12-24T18:38:00Z",
-   "title": "US strikes military site in Cuba's capital, Havana, Trump says",
-   "why": "Donald Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana on 28 December, calling it a precision strike on Cuban attack-drone production. US officials told CBS News the limited operation began at 2am US Eastern time. No casualty figures have been given.",
-   "matters": "Lawmakers from both parties had warned that action without Congress's approval would be unconstitutional; Cuba says it will defend itself.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/2026/12/28/trump-says-us-destroyed-cuban-military-facility-and-naval-shipyard-in-precision-strike-on-havana/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-    }
-   ],
-   "serious": true
-  },
-  {
    "section": "climate",
    "developing": true,
    "changed": "Updated: the river passed its 1983 record",
@@ -689,29 +729,6 @@
     {
      "name": "UPI",
      "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-24T11:30:00Z",
-   "title": "Wildfire near Christchurch, New Zealand, destroys 16 homes",
-   "why": "A fire that broke out over Christmas in West Melton, just west of Christchurch on New Zealand's South Island, has burned about 2,900 hectares and destroyed 16 properties, fire officials say. More than 600 people were evacuated; no one has been reported seriously hurt.",
-   "matters": "Christchurch and Selwyn are under a state of emergency, and officials say crews may need weeks to bring it under control.",
-   "sources": [
-    {
-     "name": "Al Jazeera (AFP)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
-    },
-    {
-     "name": "1News",
-     "url": "https://www.1news.co.nz/2026/12/26/canterbury-fire-16-properties-destroyed-as-crews-halt-spread-of-blaze/"
     }
    ]
   }
