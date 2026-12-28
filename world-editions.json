@@ -13070,5 +13070,187 @@
         ]
       }
     ]
+  },
+  {
+    "id": "099",
+    "published": "2026-12-30",
+    "title": "Father v son on Christmas Day, Serbia picks a professor and Kim Jong Un opens the ski slopes",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Sunday 27 December, the English darts player Beau Greaves, 22, became the first woman ever to reach the last 16 of the PDC World Darts Championship at London’s Alexandra Palace.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Greaves came from 2-1 down to beat Jack Drayton 4-2, which put her into the fourth round – the last 16 players left in the tournament. No woman had got that far before: the previous best was Fallon Sherrock, who won two matches at the 2019–20 championship before going out in the third round. Greaves, who earlier in the tournament also beat the former top player James Wade, called her run “just mind-blowing”, and her next opponent is the former world champion Rob Cross.",
+        "sources": [
+          [
+            "Sky Sports · Beau Greaves continues ‘mind-blowing’ run and becomes first woman to reach fourth round at Alexandra Palace",
+            "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+          ],
+          [
+            "LBC · The new Queen of Ally Pally: Beau Greaves, 22, becomes first woman to reach last-16 of World Darts Championship",
+            "https://www.lbc.co.uk/article/beau-greaves-world-darts-championships-alexandra-palace-5Hjdpxf_2/"
+          ],
+          [
+            "AOL (The Guardian) · Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+            "https://www.aol.co.uk/articles/beau-greaves-holds-off-jack-235950000.html"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Christmas Day, LeBron James and his son Bronny became the first father and son ever to play against each other in an NBA basketball game. Find the partners.",
+        "pairs": [
+          [
+            "LeBron James",
+            "The father, who left the Lakers in July to join the Philadelphia 76ers"
+          ],
+          [
+            "Bronny James",
+            "The son, who stayed with the Los Angeles Lakers and scored a season-high 7 points"
+          ],
+          [
+            "Philadelphia 76ers",
+            "The team that won the game 126-104"
+          ],
+          [
+            "Los Angeles",
+            "The city where the game was played, at the Lakers’ home arena"
+          ]
+        ],
+        "why": "The pairs are: LeBron James – the father, now with the 76ers; Bronny James – the son, still with the Lakers; Philadelphia 76ers – the winners, 126-104; Los Angeles – where the game was played. LeBron and Bronny had been teammates at the Lakers for the previous two seasons, until LeBron moved to Philadelphia in the summer after eight years in Los Angeles. Late in the game Bronny came on, LeBron was sent back on to guard him, and they faced each other for a few possessions – with Bronny guarding him, LeBron missed his shot. LeBron, who turns 42 on 30 December, scored 24 points and said afterwards it was “pretty special”.",
+        "sources": [
+          [
+            "NBA.com · Father-son duel: LeBron faces off against Bronny",
+            "https://www.nba.com/news/lebron-bronny-father-son-history"
+          ],
+          [
+            "Sky Sports · LeBron James plays against son Bronny in historic NBA first as Philadelphia 76ers beat Los Angeles Lakers 126-104",
+            "https://www.skysports.com/nba/news/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104"
+          ],
+          [
+            "CBS Sports · LeBron James, Bronny make history in first NBA matchup against each other",
+            "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
+          ],
+          [
+            "CBS Los Angeles (AP) · LeBron James leads 76ers to win over Lakers 126-104 on Christmas in his LA return",
+            "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "It is heading for the Moon’s south pole, a region scientists are very keen to explore",
+          "It will hunt for frozen water hidden in dark, shadowy craters",
+          "Its launch was called off in August – and on Christmas Eve a new date was set: 2027"
+        ],
+        "options": [
+          "NASA’s plan to send astronauts back to the Moon",
+          "China’s Chang’e-7 robot Moon mission, now planned for 2027",
+          "India’s first space station",
+          "A European telescope that will study Mars"
+        ],
+        "correct": 1,
+        "why": "It is China’s Chang’e-7 Moon mission. On Thursday 24 December, China’s space agency listed it among eight space missions planned for 2027, after its launch was postponed in August. The robot explorer – an orbiter, a lander, a rover and a small “hopping” probe – will search the Moon’s south pole for water ice, which future visitors could one day use. The same 2027 list includes the first test of Lanyue, the lander China is building to carry astronauts to the Moon, which it hopes to do by 2030.",
+        "sources": [
+          [
+            "Phys.org (AFP) · China’s delayed uncrewed moon mission scheduled for 2027",
+            "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+          ],
+          [
+            "Global Times · China plans eight 2027 spaceflight missions, including crewed spacecraft, rocket and lunar lander tests",
+            "https://www.globaltimes.cn/page/202612/1376873.shtml"
+          ],
+          [
+            "The Star · China plans eight space missions in 2027, including crewed spacecraft and lunar lander tests",
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/china-plans-eight-space-missions-in-2027-including-crewed-spacecraft-and-lunar-lander-tests"
+          ],
+          [
+            "Scientific American · China delays ambitious Chang’e-7 Moon mission until 2027",
+            "https://scientificamerican.com/article/china-delays-ambitious-change-7-moon-mission-until-2027"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Sunday 27 December, Serbia elected Radomir Saičić, a 65-year-old chemistry professor backed by a student-led movement, as its new president. Put these steps on the road to that vote in order, earliest first.",
+        "items": [
+          "Saičić wins the presidential election with more than 80% of the vote",
+          "President Aleksandar Vučić resigns before the end of his term",
+          "The student-backed Student List wins a majority in parliament",
+          "The Student List names Saičić as its candidate for president"
+        ],
+        "correctOrder": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "why": "The right order is: Vučić resigns (27 September); the Student List wins the parliamentary election (25 October); Saičić is named as its candidate (27 November); Saičić wins the presidency (27 December). Vučić stepped down as president to run for prime minister, but his party lost the October election to the Student List, a movement that grew out of student-led anti-corruption protests that began in 2024. By law a new president had to be chosen within three months, and Saičić won easily, though turnout was low – about a third of voters – after Vučić’s party boycotted the vote. In Serbia the government runs the country day to day; the president’s powers are more limited.",
+        "sources": [
+          [
+            "Al Jazeera · Serbia after Vucic: Who will be PM and when will a government be formed?",
+            "https://www.aljazeera.com/news/2026/10/26/serbia-after-vucic-who-will-be-pm-and-when-will-a-government-be-formed"
+          ],
+          [
+            "Al Jazeera · Serbia’s student-led movement nominates chemistry professor for presidency",
+            "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency"
+          ],
+          [
+            "Balkan Insight · Serbia’s Student List names university professor as presidential candidate",
+            "https://balkaninsight.com/2026/11/27/serbias-student-list-names-university-professor-as-presidential-candidate/bi/"
+          ],
+          [
+            "PBS NewsHour (AP) · Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+            "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+          ],
+          [
+            "RTÉ (Reuters) · Saicic wins Serbian presidential election in low turnout",
+            "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"
+          ],
+          [
+            "Euronews · Serbia: Saičić vows to be president for all after election win",
+            "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Christmas Eve, North Korea’s leader Kim Jong Un opened something new in the snowy mountains near Mount Paektu, close to the border with China – and state media showed his daughter Ju Ae enjoying it. What was it?",
+        "options": [
+          "A new international airport",
+          "A ski resort, with ski runs and hotels",
+          "A football stadium for the World Cup",
+          "A theme park with roller coasters"
+        ],
+        "correct": 1,
+        "why": "It was a ski resort. Kim opened it on Thursday 24 December in the Mount Pukphothae area of Samjiyon, in the far north of the country, and state media reported it two days later with photos of his daughter skiing down a slope. The resort has ski runs, hotels, a ski service centre and restaurants, and completes a project begun more than two years ago. Experts think North Korea hopes it will attract foreign tourists, mainly from China and Russia, and bring in much-needed money.",
+        "sources": [
+          [
+            "The Korea Times (Yonhap) · N. Korean leader attends opening ceremony of new ski resort",
+            "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
+          ],
+          [
+            "The Manila Times (AFP) · North Korea’s Kim opens ski resort as daughter hits slopes",
+            "https://www.manilatimes.net/2026/12/27/world/asia-oceania/north-koreas-kim-opens-ski-resort-as-daughter-hits-slopes/2497717"
+          ],
+          [
+            "NK News · Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive",
+            "https://www.nknews.org/2026/12/kim-jong-un-opens-ski-resort-on-china-border-a-centerpiece-of-his-tourism-drive/"
+          ]
+        ]
+      }
+    ]
   }
 ]
