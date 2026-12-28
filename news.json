@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-27T13:42:25Z",
+ "updated": "2026-12-28T01:45:57Z",
  "items": [
+  {
+   "section": "tech",
+   "published": "2026-12-27T21:00:00Z",
+   "title": "Trump lets AI chip export bill become law without signing it",
+   "why": "Donald Trump said on 27 December he would let the Export Controls Modernization Act, passed unanimously by Congress, take effect without his signature. It tightens checks to stop AI chips reaching China. Trump called it harmful to US-China ties and farmers; it becomes law on 2 January.",
+   "matters": "China has threatened countermeasures, and the law follows a scandal over Nvidia chips allegedly diverted to China.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604146-trump-chips-law/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-27T19:00:00Z",
+   "title": "Trump says he will ban money transfers from the US to Somalia",
+   "why": "Donald Trump said on social media on 27 December that he will order a ban on remittances from the United States to Somalia, claiming without evidence that the money reaches criminals and terrorists. He said an executive order would follow. No order had been issued by publication.",
+   "matters": "Money from relatives abroad is worth about a quarter of Somalia's economy, a US State Department report estimates.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
+    },
+    {
+     "name": "USA Today (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-plans-executive-order-ban-191119227.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "changed": "Updated: Arsenal drew at Crystal Palace",
+   "published": "2026-12-27T16:00:00Z",
+   "title": "Arsenal held 1-1 at Crystal Palace as lead over Manchester City shrinks",
+   "why": "Kai Havertz put Arsenal ahead in the 71st minute at Selhurst Park on 27 December, but Axel Disasi headed in an 80th-minute equaliser for Crystal Palace. Arsenal stay top, four points clear of Manchester City. Manchester United beat Nottingham Forest 2-0 to climb out of the relegation zone.",
+   "matters": "Palace's point lifted them off the bottom of the table.",
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261227-man-utd-pull-clear-of-relegation-danger-arsenal-stumble-at-palace"
+    },
+    {
+     "name": "NBC Sports",
+     "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-27T13:10:00Z",
+   "title": "Bank of Israel governor Amir Yaron announces resignation",
+   "why": "Israel's central bank governor, Amir Yaron, said on 27 December he will step down in March 2027, almost two years early, after eight years in office. In a letter to Prime Minister Gadi Eisenkot he urged that the bank's independence be protected.",
+   "matters": "Yaron has warned the government's planned rise in defence spending would require steep tax increases.",
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196"
+    },
+    {
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/article-919494"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-27T10:00:00Z",
+   "title": "Malaysia's Barisan Nasional stays in government after the king's order",
+   "why": "Coalition leader Ahmad Zahid Hamidi said Barisan Nasional ministers will stay in Prime Minister Anwar Ibrahim's government after King Sultan Ibrahim ordered them to remain. The coalition had announced on 21 December that it was withdrawing support. Zahid says an election must be held by June 2027.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
+    },
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"
+    }
+   ]
+  },
   {
    "section": "world",
    "developing": true,
@@ -66,9 +171,32 @@
    ]
   },
   {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-26T21:00:00Z",
+   "title": "Heatwave linked to El Niño kills 13 in southern Bolivia",
+   "why": "Thirteen people died over three days in Bermejo and Villa Montes, in Bolivia's Tarija region near Argentina, health officials and President Rodrigo Paz said on 26 December. Many were homeless or elderly people with health problems. Temperatures reached about 40C.",
+   "matters": "Paz linked the deaths to the strong El Niño, which is also causing deadly floods across South America.",
+   "sources": [
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/el-ni-o-linked-heatwave-133443094.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+    },
+    {
+     "name": "Unitel",
+     "url": "https://unitel.bo/noticias/sociedad/ola-de-calor-deja-13-muertos-en-bermejo-y-villa-montes-confirma-el-sedes-de-tarija-NE25742258"
+    }
+   ]
+  },
+  {
    "section": "world",
    "serious": true,
    "developing": true,
+   "changed": "Updated: Israel struck the Bekaa Valley a day after the Beirut strike",
    "published": "2026-12-26T20:00:00Z",
    "title": "Israel strikes Lebanon's Bekaa after killing Hezbollah's military chief",
    "why": "Hezbollah confirmed that its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in Israel's strike south of Beirut on 26 December; Lebanon's health ministry says three people died. On 27 December Israel struck the eastern Bekaa Valley after its first evacuation warning in Lebanon since September.",
@@ -90,8 +218,7 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/live-news/20261227-lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"
     }
-   ],
-   "changed": "Updated: Israel struck the Bekaa Valley a day after the Beirut strike"
+   ]
   },
   {
    "section": "world",
@@ -141,48 +268,72 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-26T17:30:00Z",
-   "title": "Manchester City close on Arsenal as Liverpool held by Hull",
-   "why": "Erling Haaland and Jérémy Doku scored as Manchester City won 2-1 at Newcastle on 26 December to move three points behind Premier League leaders Arsenal. Brighton beat Fulham 4-0 to sit four points off the top, while Liverpool drew 1-1 at Hull.",
-   "matters": "Arsenal can restore their lead when they play at Crystal Palace on Sunday.",
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-26T18:00:00Z",
+   "title": "Crowd crush before concert in Cameroon's capital kills at least 21",
+   "why": "At least 21 people died and 31 were injured in a crush at the entrance to the Ngoa-Ekelle stadium in Yaoundé, Cameroon's capital, on the evening of 26 December, before a concert by French rapper Tiakola, the government said. Witnesses say crowds surged at narrow gates.",
+   "matters": "Authorities have opened an investigation, and the rapper's team has cancelled the rest of his African tour.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261226-brighton-hit-fulham-for-four-in-form-aston-villa-beat-leeds"
-    },
-    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again"
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+    },
+    {
+     "name": "ABC Australia (AP)",
+     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866"
     }
    ]
   },
   {
    "section": "world",
    "developing": true,
+   "changed": "Updated: Saičić claims a first-round win; official results pending",
    "published": "2026-12-26T12:00:00Z",
-   "title": "Serbia votes for a new president as ruling party sits out",
-   "why": "Polls opened at 06:00 GMT on 27 December and close at 19:00 GMT, with about 6.4 million Serbians eligible. Candidates are chemistry professor Radomir Saičić, backed by the student movement that won October's parliamentary election, interior minister Ivica Dačić and businessman Bogoljub Karić. The former ruling Progressive Party is boycotting.",
-   "matters": "If nobody wins more than half the vote, a run-off is likely on 10 January.",
+   "title": "Student-backed Radomir Saičić claims victory in Serbia's presidential election",
+   "why": "Chemistry professor Radomir Saičić, backed by the student movement, declared victory on 27 December. The Student List says he won 86.6%; monitor CRTA projected 83.7%, with Ivica Dačić on about 9%. Turnout was about a third, as the former ruling Progressive Party boycotted the vote. Official results are pending.",
+   "matters": "Former president Aleksandar Vučić congratulated him; the students' government is expected to take office in mid-January.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
     },
     {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
     },
     {
-     "name": "CRTA",
-     "url": "https://crta.plus/updates/ballot-order-presidential-election-27-december-2026/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
     }
-   ],
-   "changed": "Updated: voting is under way"
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-26T12:00:00Z",
+   "title": "Heaviest snow in a decade kills at least nine in Indian-administered Kashmir",
+   "why": "Police say at least nine people died on 26 December as snow collapsed homes in Kupwara, a boulder hit a taxi near Banihal and an avalanche struck in Drass, Ladakh. Local media report two more deaths on 27 December. All Srinagar flights were cancelled for a third day.",
+   "matters": "India's weather office says snow should ease from 28 December, with dry weather forecast from 29 December.",
+   "sources": [
+    {
+     "name": "AP (via CP24)",
+     "url": "https://www.cp24.com/news/world/2026/12/27/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir/"
+    },
+    {
+     "name": "Rising Kashmir",
+     "url": "https://risingkashmir.com/top-stories/kashmir-at-standstill-as-snowfall-continues-12955014"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://businesstoday.in/india/story/kashmir-records-heaviest-snowfall-since-2021-srinagar-airport-area-buried-under-a-foot-of-snow-575776-2026-12-27"
+    }
+   ]
   },
   {
    "section": "health",
@@ -209,6 +360,7 @@
   },
   {
    "section": "sport",
+   "changed": "Updated: day two report",
    "published": "2026-12-26T06:30:00Z",
    "title": "New Zealand 109-3 in reply to Australia's 228 in Boxing Day Test",
    "why": "Rachin Ravindra took 4 for 14 as Australia were bowled out for 228 on day two at the Melbourne Cricket Ground on 27 December, with captain Pat Cummins top-scoring on 58. New Zealand closed on 109 for three, 119 runs behind.",
@@ -226,140 +378,33 @@
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"
     }
-   ],
-   "changed": "Updated: day two report"
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-26T00:30:00Z",
-   "title": "LeBron James faces his son Bronny as 76ers beat Lakers",
-   "why": "LeBron James scored 24 points with 12 rebounds as the Philadelphia 76ers beat the Los Angeles Lakers 126-104 on 25 December, his first game back in Los Angeles since leaving the Lakers. Late on, he briefly guarded his son Bronny, a Lakers guard.",
-   "matters": "It was the first time a father and son have played against each other in an NBA game.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261226-wembanyama-leads-spurs-past-knicks-lebron-makes-triumphant-return-to-la"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802"
-    },
-    {
-     "name": "theScore",
-     "url": "https://www.thescore.com/nba/news/3692892/le-bron-leads-76-ers-past-lakers-in-return-to-l-a"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-26T00:00:00Z",
-   "title": "Kim Jong Un opens North Korean ski resort as daughter skis",
-   "why": "North Korean leader Kim Jong Un opened a new ski resort in Samjiyon, near Mount Paektu and the Chinese border, on 24 December, state news agency KCNA reported. Photos showed his daughter, Kim Ju Ae, skiing without a helmet or goggles.",
-   "matters": "North Korea is building up tourism to earn money despite UN sanctions.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261226-north-korea-s-kim-opens-ski-resort-as-daughter-hits-slopes"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-25T22:24:00Z",
-   "title": "Fire at a care home in southern Brazil kills 14",
-   "why": "A fire broke out on the evening of 25 December at a care home in Porto Belo, in Brazil's Santa Catarina state, killing 14 people, most of them elderly residents, officials say. Seven people were taken to hospital. Forensic police are investigating the cause.",
-   "sources": [
-    {
-     "name": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc"
-    },
-    {
-     "name": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/santa-catarina-decreto-luto-oficial-mortes-casa-repouso/"
-    },
-    {
-     "name": "Correio Braziliense",
-     "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559734-bombeiros-encerram-operacao-em-incendio-que-deixou-14-mortos-em-casa-de-repouso.html"
-    }
    ]
   },
   {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Ukraine says North Korean missiles were used",
+   "changed": "Updated: at least 12 killed in strikes across Ukraine on 27 December",
    "published": "2026-12-25T22:05:00Z",
-   "title": "Russian strikes on Kyiv after Christmas truce kill one, injure 13",
-   "why": "Russia fired missiles and drones at Ukraine soon after a 48-hour truce ended late on 25 December. Kyiv officials say one man was killed and 13 injured. President Volodymyr Zelensky says North Korean missiles hit a Kyiv power plant; Russia says it targeted a plant supplying the military.",
-   "matters": "Zelensky says Russia is stockpiling missiles for a big strike before New Year; another short truce is planned from 30 December.",
+   "title": "Russian strikes kill at least 12 across Ukraine after Christmas truce",
+   "why": "Regional officials say Russian attacks on 27 December killed at least 12 people, including four in Donetsk, four in Kharkiv and one each in Kyiv, Mykolaiv, Zaporizhzhia and Ivano-Frankivsk. Strikes resumed soon after a 48-hour truce ended on 25 December. Moldova and Poland reported drones crashing on their soil.",
+   "matters": "President Zelensky warns of a massive Russian attack before New Year; the next short truce is planned from 31 December.",
    "sources": [
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
     },
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
-    },
-    {
-     "name": "Al Jazeera (power plant)",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-25T21:00:00Z",
-   "title": "Chad's army says Boko Haram attack killed 56 soldiers",
-   "why": "Chad's army says Boko Haram fighters attacked a patrol in the Lake Chad region, near the border with Niger, on 24 December, killing 56 soldiers and wounding 145. An army spokesman said more than 200 attackers were killed. The figures could not be independently verified.",
-   "matters": "Armed groups have stepped up attacks across the Lake Chad basin, which spans Chad, Niger, Nigeria and Cameroon.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
-    },
-    {
-     "name": "Alwihda Info",
-     "url": "https://www.alwihdainfo.com/tchad-56-soldats-tues-dans-de-violents-combats-contre-boko-haram/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-25T20:30:00Z",
-   "title": "Wembanyama scores 41 as Spurs beat Knicks in Christmas Finals rematch",
-   "why": "Victor Wembanyama scored 41 points, 18 of them in the fourth quarter, as the San Antonio Spurs beat the New York Knicks 93-91 at Madison Square Garden on 25 December. It was the teams' first meeting since June's NBA Finals.",
-   "matters": "The French star is the youngest player to score 40 or more points in two Christmas Day games, the NBA says.",
-   "sources": [
-    {
-     "name": "France 24 (AP)",
-     "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
-    },
-    {
-     "name": "NBA.com",
-     "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time"
-    },
-    {
-     "name": "theScore",
-     "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
     }
    ]
   },
@@ -390,64 +435,27 @@
    "section": "world",
    "serious": true,
    "developing": true,
+   "changed": "Updated: Sudan formally declared Ethiopia an aggressor state",
    "published": "2026-12-25T18:49:00Z",
-   "title": "Sudan calls cross-border attack from Ethiopia a 'declaration of war'",
-   "why": "Sudan's army says Rapid Support Forces (RSF) paramilitaries attacked from Ethiopian territory near the Gallabat crossing in Gedaref state on 25 December. Foreign Minister Mohieddin Salem called it Ethiopian aggression and a \"declaration of war\". Ethiopia denies any role and calls for a ceasefire.",
-   "matters": "Sudan says the UN Security Council will hold an emergency meeting on Monday over the fighting.",
+   "title": "Sudan declares Ethiopia an 'aggressor state' after cross-border attack",
+   "why": "Sudan's Security and Defence Council, led by army chief Abdel Fattah al-Burhan, declared Ethiopia an \"aggressor state\" on 27 December, saying Rapid Support Forces (RSF) paramilitaries attacked from Ethiopian soil near Gallabat. Ethiopia denies helping the RSF. About 5,000 people fled Gallabat on 25 December, the UN says.",
+   "matters": "Sudan has asked the UN Security Council and African Union to act; several Arab states and Turkey warn of escalation.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/africa/sudan-declares-ethiopia-aggressor-state-amid-escalating-border-tensions/4172636"
     },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-25T15:00:00Z",
-   "title": "King Charles warns technology must not eclipse humanity in Christmas message",
-   "why": "In his Christmas Day broadcast, recorded for the first time at his private home, Highgrove, in south-west England, King Charles III said technology's potential was \"almost limitless, both for tremendous good and also for great harm\". He did not name AI directly.",
-   "matters": "He said compassion and selflessness are \"what sets man apart from machine\".",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "published": "2026-12-25T15:00:00Z",
-   "title": "Rio de Janeiro on highest heat alert as Brazil swelters through Christmas",
-   "why": "Rio de Janeiro is on level 5 of 5 of its heat alert scale, the highest since it began in 2024, and reached 36.7C on 25 December, Brazil's weather institute said. The city says 4,086 people were treated for possible heat-related illness in six days.",
-   "matters": "A Brazilian meteorologist says a strong El Niño and global warming mean 2026 will likely beat the national heat record.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261226-brazil-swelters-under-intense-christmas-day-heat-wave"
-    },
-    {
-     "name": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/brasil/natal-segue-com-calor-extremo-em-cinco-capitais-temperatura-maxima-deve-chegar-a-40oc/"
     }
    ]
   },
@@ -482,19 +490,23 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the chief prosecutor says she will be arrested on arrival",
+   "changed": "Updated: a police officer was killed as unrest spread before her return",
    "published": "2026-12-25T09:00:00Z",
-   "title": "Bangladesh says Sheikh Hasina will be arrested if she returns Monday",
-   "why": "Bangladesh's chief prosecutor, Md Aminul Islam, said on 27 December that ousted prime minister Sheikh Hasina would be arrested immediately if she crosses from India at Benapole on 28 December, as her Awami League plans. She was sentenced to death in absentia in 2025; she rejects the charges.",
-   "matters": "Security has been tightened on both sides of the border, and her return could inflame unrest that has turned deadly since November.",
+   "title": "Deadly unrest in Bangladesh ahead of Sheikh Hasina's planned return",
+   "why": "A police officer was shot dead in Jessore, near the Indian border, on 27 December as violence spread ahead of ousted prime minister Sheikh Hasina's planned return through the Benapole crossing on 28 December. Police and rights groups say at least 26 people have died in political clashes since November.",
+   "matters": "The chief prosecutor says she will be arrested on arrival; she was sentenced to death in absentia and rejects the charges.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261227-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
+    },
+    {
+     "name": "France 24 (prosecutor)",
+     "url": "https://www.france24.com/en/live-news/20261227-ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor"
     },
     {
      "name": "bdnews24",
@@ -532,14 +544,19 @@
   {
    "section": "science",
    "developing": true,
+   "changed": "Updated: the spare pump is in place; one more spacewalk is needed",
    "published": "2026-12-24T18:42:00Z",
-   "title": "Astronauts begin second spacewalk to fix space station cooling pump",
-   "why": "NASA's Anil Menon and Canada's Joshua Kutryk began a second spacewalk at 12:14 GMT on 27 December, NASA said, to finish removing a pump that failed on 21 December. On their first, a stuck clamp let them disconnect only two of four ammonia lines.",
-   "matters": "The crew is safe, but with one of two cooling loops down, some station systems have been powered off.",
+   "title": "Spacewalkers install spare cooling pump on the space station",
+   "why": "NASA's Anil Menon and Canada's Joshua Kutryk removed a failed pump and bolted a spare into place during a six-hour spacewalk on 27 December, NASA said, after freeing a stuck clamp. Four coolant lines still need connecting on a third spacewalk, planned for no earlier than 29 December.",
+   "matters": "The crew is safe, but the station runs on one of its two external cooling loops until the work is finished.",
    "sources": [
     {
      "name": "NASA",
-     "url": "https://www.nasa.gov/blogs/spacestation/"
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+    },
+    {
+     "name": "SpaceQ",
+     "url": "https://spaceq.ca/iss-cooling-pump-spare-installed-kutryk-spacewalk/"
     },
     {
      "name": "CBS News",
@@ -549,30 +566,29 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
     }
-   ],
-   "changed": "Updated: the second spacewalk is under way"
+   ]
   },
   {
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Cuba's president said there would be no surrender",
+   "changed": "Updated: lawmakers' warnings and a CARICOM mediation offer",
    "published": "2026-12-24T18:38:00Z",
-   "title": "Cuba vows 'no surrender' as US moves tanker planes to Florida",
-   "why": "At least 22 US refuelling aircraft flew to Florida within a day, AFP flight data shows, after a US warship was seen off Cuba. Cuban President Miguel Díaz-Canel said on 26 December there would be \"no surrender\". Donald Trump says he will decide within weeks on military action.",
-   "matters": "China and a growing number of US lawmakers have warned against military action against Cuba.",
+   "title": "US lawmakers warn against attacking Cuba as Caribbean leaders offer mediation",
+   "why": "Democratic senators including Cory Booker and Chris Van Hollen, and Republican Rand Paul, warned on 27 December against military action against Cuba, saying Congress has not authorised it. Most Caribbean Community (CARICOM) leaders offered to mediate. At least 22 US tanker planes have moved to Florida, AFP flight data shows.",
+   "matters": "Donald Trump says he will decide within weeks on military action; Cuba says it has the right to defend itself.",
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261227-cuban-president-says-will-not-surrender-in-face-of-us-aggression"
+     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
     },
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
     },
     {
      "name": "NBC News",
