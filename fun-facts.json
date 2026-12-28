@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2496,6 +2496,28 @@
         {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/news/say-happy-40th-birthday-to-the-upc-code"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "category": "Weird but true",
+      "emoji": "🎆",
+      "title": "The ball drop replaced fireworks",
+      "text": "Times Square welcomed 1905 with fireworks launched from the brand-new New York Times building. They lasted only a couple more years, so in 1907 a glowing iron-and-wood ball was lowered instead. The idea borrowed from old \"time balls\", dropped at noon so people could set their clocks.",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/"
+        },
+        {
+          "name": "CBS News New York",
+          "url": "https://www.cbsnews.com/newyork/news/a-look-back-at-the-history-of-the-times-square-ball-drop"
+        },
+        {
+          "name": "WNYC",
+          "url": "https://wnyc.org/story/storied-history-new-years-eve-ball-drop/"
         }
       ]
     }
