@@ -1,31 +1,186 @@
 {
- "updated": "2026-12-28T13:42:27Z",
+ "updated": "2026-12-29T01:46:24Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Asian shares rise as Cuba holds back from retaliating",
+   "why": "Japan's Nikkei rose 0.8% and South Korean shares 1.1% early on 29 December, Reuters reported, as traders took comfort that Cuba had not hit back after the US strike. Wall Street dipped on 28 December. Gold was near $3,600 an ounce and Brent oil about $90.",
+   "sources": [
+    {
+     "name": "FMT (Reuters)",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief"
+    },
+    {
+     "name": "Swissinfo (Bloomberg)",
+     "url": "https://swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "developing": true,
+   "published": "2026-12-29T00:00:00Z",
+   "title": "South-eastern Australia faces 'catastrophic' bushfire danger in extreme heat",
+   "why": "Parts of western Victoria and south-eastern South Australia were rated \"catastrophic\", the highest fire danger level, on 29 December, with temperatures in the mid-40s Celsius and wind gusts up to 100km/h. Melbourne faces \"extreme\" danger. People in the riskiest areas were told to leave early.",
+   "matters": "Trains, festivals and holiday programmes were cancelled; officials warn fires that start may be impossible to control.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/leaving-early-will-save-your-life-victoria-and-sa-brace-for-catastrophic-fire-danger/3vkud5383"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/world/3381510/swathes-of-south-australia-under-catastrophic-bushfire-warnings"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-28T22:00:00Z",
+   "title": "Gaza health ministry says war death toll has reached 75,000",
+   "why": "Gaza's health ministry said on 28 December that 75,000 Palestinians have been killed since the war began in October 2023. It says at least 1,849 have died since the October 2025 ceasefire. Its count leaves out deaths from cold, hunger and disease; the UN considers its figures reliable.",
+   "matters": "Thousands more are missing under rubble, and hospitals report fuel shortages as winter storms hit tents.",
+   "sources": [
+    {
+     "name": "AP (via PBS)",
+     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-28T16:00:00Z",
+   "title": "Putin tells Finland a Russian missile strayed into its airspace",
+   "why": "Russian President Vladimir Putin told Finland's President Alexander Stubb in a 28 December phone call that a Russian cruise missile entered Finland because of a \"technical malfunction\", Stubb's office said. Finnish jets shot down the Kh-101 missile on 23 December. Putin said Russia would investigate.",
+   "matters": "Finland says it is likely the first time since World War Two it has fired on a hostile target at home.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-28T12:00:00Z",
+   "title": "Gunmen kill at least 18 in a village in north-western Nigeria",
+   "why": "Gunmen on motorcycles attacked Tungar Sakke village in Zamfara state on the evening of 27 December, burning homes and shops, a local lawmaker and residents say. Reuters puts the toll at at least 18; AFP reports 21, citing residents and the village chief. Nigeria votes on 16 January.",
+   "sources": [
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261229/1ab582cf79c948e293c8ba715015744e/c.html"
+    }
+   ]
+  },
+  {
+   "section": "science",
+   "published": "2026-12-28T09:44:00Z",
+   "title": "Europe's Vega C rocket launches six Italian radar satellites",
+   "why": "A Vega C rocket lifted off from Kourou, French Guiana, at 09:44 GMT on 28 December carrying six Nimbus radar satellites for Italy's IRIDE Earth-observation system. Radar can image the ground at night and through cloud. IRIDE now has 45 satellites in orbit, with 68 planned.",
+   "matters": "The satellites will help track floods, landslides and ground movement across Italy.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou"
+    },
+    {
+     "name": "SatNews",
+     "url": "https://satnews.com/2026/12/28/vega-c-deploys-six-nimbus-sar-satellites-for-italys-iride-constellation/"
+    },
+    {
+     "name": "Clubic",
+     "url": "https://clubic.com/actualite-645931-vega-c-a-reussi-son-decollage-avec-six-satellites-radar-pendant-qu-ariane-6-attend-toujours-son-tour.html"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-28T07:46:00Z",
+   "title": "Tribeca Loyal wins line honours in the Sydney to Hobart yacht race",
+   "why": "The 100-foot supermaxi Tribeca Loyal, skippered by Anthony Bell, was first to finish in Hobart on 28 December, in 2 days, 5 hours, 46 minutes and 28 seconds. InfoTrack came second, about 1.5 hours behind. 91 boats started; the overall handicap winner is decided later.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/tribeca-loyal-wins-line-honors-81st-sydney-hobart-139205214"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: details of the strike, casualties and world reaction",
+   "changed": "Updated: Cuba cut diplomatic ties and ordered US diplomats out",
    "published": "2026-12-28T07:00:00Z",
-   "title": "US jets strike military warehouses in Cuba's capital, Havana",
-   "why": "US F-35 jets struck a naval site in Havana's port at about 07:00 GMT on 28 December, the US says, to destroy drones it claims Cuba was building. President Miguel Díaz-Canel says one person was injured and calls the US claims \"utterly slanderous and false\".",
-   "matters": "Russia, China, Mexico, Spain and France condemned the strike; US officials say no further strikes are planned for now.",
+   "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
+   "why": "US F-35 jets struck a naval site in Havana's port on 28 December; the US says Cuba was building attack drones there, which Cuba denies. Cuba's foreign minister, Bruno Rodríguez, then announced the end of diplomatic relations and ordered US diplomats to leave. Cuba says one person was injured.",
+   "matters": "UN chief António Guterres and the EU urged restraint; several airlines have suspended flights to Cuba.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
     },
     {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+     "name": "NBC Miami",
+     "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-919589"
     },
     {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/2026/12/28/trump-says-us-destroyed-cuban-military-facility-and-naval-shipyard-in-precision-strike-on-havana/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261228-us-strikes-cross-rubicon-in-cuba-pressure-as-uncertainty-grows"
+    },
+    {
+     "name": "Al Jazeera (flights)",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
     }
    ],
    "serious": true
@@ -34,27 +189,23 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Russia launched 197 drones overnight into 28 December",
+   "changed": "Updated: at least eight killed on 28 December; next holiday pause from 31 December",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Russia fires nearly 200 drones at Ukraine as attacks continue",
-   "why": "Ukraine's air force says Russia launched 197 drones overnight into 28 December and 165 were shot down or jammed. Regional officials say attacks over 27 and 28 December killed at least 10 people and injured 66, including one person killed in Kyiv. Power was cut in seven regions.",
-   "matters": "President Zelensky warns of a massive Russian attack before New Year; the next short truce is planned from 31 December.",
+   "title": "Russian strikes kill at least eight in Ukraine before New Year truce",
+   "why": "Russian attacks on 28 December killed at least eight people, Ukrainian officials say: four in two cars hit by drones in Barvinkove, Kharkiv region, three in a house in Zaporizhzhia and one in Zhytomyr region. Parts of Kyiv lost power. Holiday pauses are planned for 31 December to 2 January.",
+   "matters": "Ukraine's military warns Russia may launch up to 70 missiles at energy sites before the truce.",
    "sources": [
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
     },
     {
      "name": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+     "url": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html"
     }
    ]
   },
@@ -62,27 +213,47 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Hasina was turned back and at least seven died in clashes",
+   "changed": "Updated: the death toll rose and Hasina says she will try again",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Sheikh Hasina blocked at Bangladesh border as clashes kill at least seven",
-   "why": "Ousted prime minister Sheikh Hasina reached the zero line at the Benapole crossing on 28 December but was escorted back into India, a Bangladeshi border commander said. At least seven people were killed and more than 60 injured in clashes near Gopalganj, police and hospital officials told Reuters.",
+   "title": "Hasina turned back at border as Bangladesh clashes kill at least nine",
+   "why": "Ousted prime minister Sheikh Hasina was stopped at the Benapole crossing from India on 28 December and says she will \"try again next month\". Clashes between her supporters, rival activists and police killed at least nine people, Al Jazeera reports; local news agency UNB counts 12.",
    "matters": "Her son says she is unlikely to try again soon; the government says she faces arrest and her death sentence.",
    "sources": [
     {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+    },
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586"
     },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
     },
     {
-     "name": "ThePrint (PTI)",
-     "url": "https://theprint.in/world/bangladesh-on-high-alert-amid-fresh-violence-as-hasinas-return-bid-fails-10-killed-in-3-days/3138244/"
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-28T05:00:00Z",
+   "title": "Taiwan rejects Trump's post suggesting the island is part of China",
+   "why": "Writing about a chip export law, Donald Trump posted that \"almost all Chips are made in China (Taiwan!)\". On 28 December Taiwan's foreign ministry called such remarks \"erroneous\", saying \"Taiwan is Taiwan\". China said Taiwan is part of China; a US official said US policy has not changed.",
+   "sources": [
+    {
+     "name": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/politics/202612280007"
     },
     {
-     "name": "Business Today",
-     "url": "https://businesstoday.in/world/story/this-was-her-main-attempt-sheikh-hasina-unlikely-to-try-to-return-to-bangladesh-anytime-soon-says-son-575968-2026-12-28"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
     }
    ]
   },
@@ -188,6 +359,28 @@
     {
      "name": "USA Today (via Yahoo)",
      "url": "https://www.yahoo.com/news/politics/articles/trump-plans-executive-order-ban-191119227.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "changed": "Updated: preliminary official results confirm Saičić's win",
+   "published": "2026-12-27T19:00:00Z",
+   "title": "Student-backed Radomir Saičić wins Serbia's presidential election",
+   "why": "Chemistry professor Radomir Saičić won 84.75% in Serbia's 27 December presidential vote, preliminary results from the electoral commission show, with 98.5% of polling stations counted. Ivica Dačić got 8.5%. Turnout was about 33%, as the former ruling Progressive Party boycotted the vote.",
+   "matters": "Saičić, backed by the student protest movement, says he will be a president for all Serbians.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    },
+    {
+     "name": "IntelliNews (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/saicic-wins-serbias-presidency-84-170613358.html"
     }
    ]
   },
@@ -353,70 +546,6 @@
    "changed": "Updated: Iran reported three more tankers hit overnight"
   },
   {
-   "section": "money",
-   "published": "2026-12-27T01:30:00Z",
-   "title": "China's factory profit growth slows sharply in November",
-   "why": "Profits at China's larger industrial firms rose 4.9% in November from a year earlier, down from 20.1% in October, the National Bureau of Statistics said on 27 December. Profits for January to November rose 14.8%, with electronics makers' profits roughly doubling on AI-related demand.",
-   "matters": "Weak demand in much of China's economy affects global trade, commodity prices and the cost of goods made there.",
-   "sources": [
-    {
-     "name": "Reuters (via Free Malaysia Today)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
-    },
-    {
-     "name": "Xinhua (via China Daily)",
-     "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b307088e4b03ebf851a494b.html"
-    },
-    {
-     "name": "CGTN",
-     "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-27T00:00:00Z",
-   "title": "SK hynix starts early mass production of next-generation AI memory chips",
-   "why": "South Korea's SK hynix said on 27 December it has begun mass-producing HBM4E, a high-bandwidth memory used in AI processors, earlier than planned. The first version stacks eight chips for 32GB and is more than 20% more power-efficient than HBM4, the company says.",
-   "matters": "Such memory chips are a key bottleneck for AI data centres; rival Samsung is expected to start production in 2027.",
-   "sources": [
-    {
-     "name": "SK hynix",
-     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-26T21:00:00Z",
-   "title": "Heatwave linked to El Niño kills 13 in southern Bolivia",
-   "why": "Thirteen people died over three days in Bermejo and Villa Montes, in Bolivia's Tarija region near Argentina, health officials and President Rodrigo Paz said on 26 December. Many were homeless or elderly people with health problems. Temperatures reached about 40C.",
-   "matters": "Paz linked the deaths to the strong El Niño, which is also causing deadly floods across South America.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/el-ni-o-linked-heatwave-133443094.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
-    },
-    {
-     "name": "Unitel",
-     "url": "https://unitel.bo/noticias/sociedad/ola-de-calor-deja-13-muertos-en-bermejo-y-villa-montes-confirma-el-sedes-de-tarija-NE25742258"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
@@ -441,98 +570,6 @@
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/live-news/20261227-lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-26T19:30:00Z",
-   "title": "Missile debris kills two women in Saudi capital, Riyadh",
-   "why": "Debris from an intercepted cruise missile killed two women, an Egyptian and a Syrian, and injured 24 people in Riyadh on 26 December, Saudi Civil Defence said. Saudi authorities blame Yemen's Houthis, who said they targeted power stations. They were the first deaths in Riyadh from such attacks since October.",
-   "matters": "Fighting between Saudi-led forces and the Houthis has resumed since July, displacing about 440,000 people in Yemen, UN agencies say.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-26T19:00:00Z",
-   "title": "Police officers hurt as Netanyahu-backed rally in Tel Aviv turns violent",
-   "why": "Thousands rallied in Tel Aviv on 26 December against Prime Minister Gadi Eisenkot's new minority government, at the call of opposition leader Benjamin Netanyahu. Police say 31 officers were injured and 29 people arrested after protesters broke through police lines and blocked a main highway.",
-   "matters": "Eisenkot called the intimidation a threat to Israeli society and has called a security meeting on incitement.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
-    },
-    {
-     "name": "Arab News (Reuters/AFP)",
-     "url": "https://www.arabnews.com/middle-east/31-police-injured-29-rioters-arrested-as-protests-against-new-israeli-govt-turns-violent-3017840"
-    },
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261226-thousands-rally-in-tel-aviv-against-israel-s-new-govt"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-26T18:00:00Z",
-   "title": "Crowd crush before concert in Cameroon's capital kills at least 21",
-   "why": "At least 21 people died and 31 were injured in a crush at the entrance to the Ngoa-Ekelle stadium in Yaoundé, Cameroon's capital, on the evening of 26 December, before a concert by French rapper Tiakola, the government said. Witnesses say crowds surged at narrow gates.",
-   "matters": "Authorities have opened an investigation, and the rapper's team has cancelled the rest of his African tour.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
-    },
-    {
-     "name": "ABC Australia (AP)",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Saičić claims a first-round win; official results pending",
-   "published": "2026-12-26T12:00:00Z",
-   "title": "Student-backed Radomir Saičić claims victory in Serbia's presidential election",
-   "why": "Chemistry professor Radomir Saičić, backed by the student movement, declared victory on 27 December. The Student List says he won 86.6%; monitor CRTA projected 83.7%, with Ivica Dačić on about 9%. Turnout was about a third, as the former ruling Progressive Party boycotted the vote. Official results are pending.",
-   "matters": "Former president Aleksandar Vučić congratulated him; the students' government is expected to take office in mid-January.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
     }
    ]
   },
@@ -584,23 +621,23 @@
   },
   {
    "section": "sport",
-   "changed": "Updated: day three report",
+   "changed": "Updated: day four, New Zealand all out for 374",
    "published": "2026-12-26T06:30:00Z",
-   "title": "Blundell century puts New Zealand 118 ahead in Boxing Day Test",
-   "why": "Tom Blundell made an unbeaten 111, his third Test century in Australia, as New Zealand reached 346 for seven at stumps on day three at the Melbourne Cricket Ground on 28 December. That is a lead of 118 over Australia's first-innings 228.",
+   "title": "New Zealand lead Australia by 146 after Blundell's 112 in Melbourne",
+   "why": "New Zealand were bowled out for 374 before lunch on day four at the Melbourne Cricket Ground on 29 December, a first-innings lead of 146. Tom Blundell made 112. Australia reached 91 for one at lunch, 55 behind. New Zealand lead the four-Test series 1-0.",
    "matters": "New Zealand lead the four-Test series 1-0 and are chasing a rare series win in Australia.",
    "sources": [
     {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/sport/3377286/tom-blundell-century-extends-black-caps-lead-over-australia-beyond"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261229-blundell-out-for-112-as-new-zealand-lead-australia-by-146-in-third-test"
     },
     {
      "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726"
+     "url": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"
     },
     {
-     "name": "Stuff",
-     "url": "https://www.stuff.co.nz/sport/361075070/black-caps-verge-breaking-australia-after-tom-blundell-ton-day-three-boxing-day-test"
+     "name": "Otago Daily Times",
+     "url": "https://odt.co.nz/sport/cricket/black-caps-bowled-out-for-374-before-lunch-i8b6rejn"
     }
    ],
    "developing": true
@@ -625,110 +662,6 @@
     {
      "name": "El Universo",
      "url": "https://www.eluniverso.com/comunidad/ecuador/ministro-luque-confirma-que-17-personas-fallecieron-tras-deslizamientos-en-esmeraldas-nota/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "developing": true,
-   "changed": "Updated: Poland reported a Russian drone in its airspace",
-   "published": "2026-12-25T11:00:00Z",
-   "title": "Poland says Russian drone crashed on its soil after Finland missile incident",
-   "why": "Poland's army says a Russian drone entered its airspace at 19:24 on 26 December and came down about 12km south of Hrubieszów, probably diverted by Ukrainian electronic jamming. Nobody was hurt. Finland, which shot down a likely Russian cruise missile on 23 December, is investigating a new suspected violation.",
-   "matters": "Repeated incursions are raising tension along NATO's eastern border as Russia resumes strikes on Ukraine.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
-    },
-    {
-     "name": "The Moscow Times (Reuters)",
-     "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
-    },
-    {
-     "name": "Yle",
-     "url": "https://yle.fi/a/74-20264001"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-24T20:30:00Z",
-   "title": "Floods in DR Congo's capital, Kinshasa, kill at least 115",
-   "why": "Four days of heavy rain from 21 to 24 December flooded Kinshasa, the capital of the Democratic Republic of Congo. A provincial health report and the city's governor say at least 115 people died and 12 are missing; at least 5,600 households were affected.",
-   "matters": "Health officials warn of a cholera risk after wells, latrines and at least 10 health centres were damaged.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
-    },
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "developing": true,
-   "changed": "Updated: the spare pump is in place; one more spacewalk is needed",
-   "published": "2026-12-24T18:42:00Z",
-   "title": "Spacewalkers install spare cooling pump on the space station",
-   "why": "NASA's Anil Menon and Canada's Joshua Kutryk removed a failed pump and bolted a spare into place during a six-hour spacewalk on 27 December, NASA said, after freeing a stuck clamp. Four coolant lines still need connecting on a third spacewalk, planned for no earlier than 29 December.",
-   "matters": "The crew is safe, but the station runs on one of its two external cooling loops until the work is finished.",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
-    },
-    {
-     "name": "SpaceQ",
-     "url": "https://spaceq.ca/iss-cooling-pump-spare-installed-kutryk-spacewalk/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "developing": true,
-   "changed": "Updated: the river passed its 1983 record",
-   "published": "2026-12-24T16:00:00Z",
-   "title": "Paraguay River breaks its 1983 flood record in the capital, Asunción",
-   "why": "The Paraguay River reached 9.02 metres at Asunción's port at 9pm on 24 December, passing the 9.01-metre record set in 1983, the ports authority said. More than 41,000 people have been displaced in the city, and at least 26 have died in storms and floods nationwide, EFE reports.",
-   "matters": "The government has declared a 120-day climate disaster and links the floods to the strong El Niño.",
-   "sources": [
-    {
-     "name": "Última Hora",
-     "url": "https://www.ultimahora.com/el-rio-paraguay-sube-en-asuncion-a-9-02-metros-y-supera-record-de-1983"
-    },
-    {
-     "name": "ABC Color",
-     "url": "https://www.abc.com.py/nacionales/2026/12/24/record-historico-rio-paraguay-supera-la-marca-de-1983-y-asuncion-esta-bajo-agua/"
-    },
-    {
-     "name": "Infobae (EFE)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/24/el-rio-paraguay-sube-en-asuncion-a-901-metros-nivel-record-de-1983-en-medio-de-el-nino/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/latam-paraguay-river-flood-record/1011798122936"
     }
    ]
   }
