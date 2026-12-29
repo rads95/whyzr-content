@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:46:24Z",
+ "updated": "2026-12-29T07:41:50Z",
  "items": [
   {
    "section": "money",
@@ -25,9 +25,9 @@
    "section": "climate",
    "developing": true,
    "published": "2026-12-29T00:00:00Z",
-   "title": "South-eastern Australia faces 'catastrophic' bushfire danger in extreme heat",
-   "why": "Parts of western Victoria and south-eastern South Australia were rated \"catastrophic\", the highest fire danger level, on 29 December, with temperatures in the mid-40s Celsius and wind gusts up to 100km/h. Melbourne faces \"extreme\" danger. People in the riskiest areas were told to leave early.",
-   "matters": "Trains, festivals and holiday programmes were cancelled; officials warn fires that start may be impossible to control.",
+   "title": "No homes lost as south-eastern Australia endures 'catastrophic' fire day",
+   "why": "Parts of Victoria and South Australia were rated \"catastrophic\" on 29 December as temperatures passed 44C. Several fires prompted emergency warnings, including one of about 1,000 hectares at Swan Reach, South Australia, but no homes were reported lost, ABC Australia said. About 31,000 Victorian customers lost power.",
+   "matters": "A cool change brought gusts over 100km/h and lowered temperatures; officials warned of dry lightning overnight.",
    "sources": [
     {
      "name": "ABC Australia",
@@ -45,7 +45,8 @@
      "name": "RNZ",
      "url": "https://www.rnz.co.nz/news/world/3381510/swathes-of-south-australia-under-catastrophic-bushfire-warnings"
     }
-   ]
+   ],
+   "changed": "Updated: fires broke out but warnings were downgraded as a cool change arrived"
   },
   {
    "section": "world",
@@ -66,6 +67,26 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-28T17:00:00Z",
+   "title": "India's Pranav Venkatesh, 20, wins the World Rapid Chess Championship",
+   "why": "Pranav Venkatesh won the open title in Istanbul on 28 December with 10 points from 13 rounds, unbeaten and half a point clear. Magnus Carlsen finished second on tiebreak. He is the second Indian champion after Viswanathan Anand. China's Lei Tingjie won the women's title.",
+   "sources": [
+    {
+     "name": "IANS",
+     "url": "https://ianslive.in/pranav-makes-history-becomes-second-indian-to-win-world-rapid-chess-championship-ld--20261229001954"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/sports/indias-pranav-venkatesh-wins-world-rapid-chess-championship-in-istanbul-3235460"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
     }
    ]
   },
@@ -108,6 +129,47 @@
     {
      "name": "Xinhua",
      "url": "https://english.news.cn/20261229/1ab582cf79c948e293c8ba715015744e/c.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-28T12:00:00Z",
+   "title": "China will cut import taxes on 936 goods from 1 January",
+   "why": "China's State Council tariff commission said on 28 December that 936 imported goods, including some medicines, minerals and fuel-cell parts, will be taxed below normal rates in 2027. Duties on whisky and olive oil fall from 10% to 5%. Some items, such as LCD glass, return to standard rates.",
+   "sources": [
+    {
+     "name": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1377047.shtml"
+    },
+    {
+     "name": "China Briefing",
+     "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-28T10:00:00Z",
+   "title": "Slovakia's Robert Fico meets Putin in Moscow and criticises EU sanctions",
+   "why": "Slovak Prime Minister Robert Fico met Russian President Vladimir Putin at the Kremlin on 28 December, his fifth meeting with Putin since 2022. Fico said EU sanctions were wrong and that he urged more frequent ceasefires in Ukraine. Slovakia's opposition said he had no mandate for the trip.",
+   "matters": "Slovakia still buys Russian gas and oil as the EU moves to phase out Russian energy imports.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/slovak-pm-fico-putin-discuss-100431643.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year"
     }
    ]
   },
@@ -156,12 +218,28 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Cuba cut diplomatic ties and ordered US diplomats out",
+   "changed": "Updated: UN Security Council meets on 29 December; Latin America is divided",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US F-35 jets struck a naval site in Havana's port on 28 December; the US says Cuba was building attack drones there, which Cuba denies. Cuba's foreign minister, Bruno Rodríguez, then announced the end of diplomatic relations and ordered US diplomats to leave. Cuba says one person was injured.",
-   "matters": "UN chief António Guterres and the EU urged restraint; several airlines have suspended flights to Cuba.",
+   "why": "US jets struck a naval site in Havana's port on 28 December; the US says Cuba was building attack drones there, which Cuba denies. Cuba then cut diplomatic ties. The UN Security Council holds an emergency meeting at 15:00 GMT on 29 December, requested by Russia and China.",
+   "matters": "Brazil and Mexico condemned the strike while Argentina and Colombia backed it; UN chief António Guterres called it illegal.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    },
+    {
+     "name": "TimesLIVE (Reuters)",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
@@ -169,18 +247,6 @@
     {
      "name": "NBC Miami",
      "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
-    },
-    {
-     "name": "Jerusalem Post",
-     "url": "https://www.jpost.com/international/article-919589"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261228-us-strikes-cross-rubicon-in-cuba-pressure-as-uncertainty-grows"
-    },
-    {
-     "name": "Al Jazeera (flights)",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
     }
    ],
    "serious": true
@@ -254,6 +320,27 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-28T03:00:00Z",
+   "title": "Singapore charges Megaspeed over $161m of Nvidia chip servers",
+   "why": "Singapore prosecutors charged cloud company Megaspeed on 28 December with two counts under its law on proceeds of crime, over 576 servers with Nvidia H800 chips worth about $161.8 million. Police say they were passed to another firm, Superphi. Megaspeed denies wrongdoing; the case returns on 22 February.",
+   "matters": "It is the first criminal case against the firm, amid a wider US push to stop advanced AI chips reaching China.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+    },
+    {
+     "name": "Jerusalem Post (Reuters)",
+     "url": "https://www.jpost.com/business-and-innovation/article-919621"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/"
     }
    ]
   },
@@ -522,13 +609,21 @@
    "section": "world",
    "developing": true,
    "published": "2026-12-27T07:40:00Z",
-   "title": "Iran says three more tankers hit mines near the Strait of Hormuz",
-   "why": "Iran's army says three more tankers hit mines and caught fire east of the Strait of Hormuz overnight into 28 December, after four it reported on 27 December. The US says Iran's mine claims are false. A tanker was also hit off Saudi Arabia on 27 December, UKMTO said.",
+   "title": "Qatari gas tanker damaged in Strait of Hormuz as mine claims continue",
+   "why": "Qatar's Nakilat says its gas tanker Bu Samra was hit by \"multiple unidentified objects\" in the Strait of Hormuz on 28 December; the crew were unharmed. Iran says several tankers struck mines; the US denies this and says it destroyed an Iranian mine-laying drone boat.",
    "matters": "Repeated attacks on Gulf shipping can push up fuel prices worldwide.",
    "sources": [
     {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
+    },
+    {
+     "name": "TASS",
+     "url": "https://tass.com/world/2242643"
+    },
+    {
      "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
     },
     {
      "name": "Gulf News",
@@ -537,13 +632,9 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
-    },
-    {
-     "name": "Times of Israel (Reuters)",
-     "url": "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/"
     }
    ],
-   "changed": "Updated: Iran reported three more tankers hit overnight"
+   "changed": "Updated: Qatar's Nakilat says its tanker Bu Samra was hit on 28 December"
   },
   {
    "section": "world",
@@ -621,23 +712,27 @@
   },
   {
    "section": "sport",
-   "changed": "Updated: day four, New Zealand all out for 374",
+   "changed": "Updated: Australia 233 for four at stumps on day four, 87 ahead",
    "published": "2026-12-26T06:30:00Z",
-   "title": "New Zealand lead Australia by 146 after Blundell's 112 in Melbourne",
-   "why": "New Zealand were bowled out for 374 before lunch on day four at the Melbourne Cricket Ground on 29 December, a first-innings lead of 146. Tom Blundell made 112. Australia reached 91 for one at lunch, 55 behind. New Zealand lead the four-Test series 1-0.",
-   "matters": "New Zealand lead the four-Test series 1-0 and are chasing a rare series win in Australia.",
+   "title": "Steve Smith leads Australian fightback against New Zealand in Melbourne",
+   "why": "After New Zealand made 374 for a first-innings lead of 146, Australia reached 233 for four at stumps on day four at the Melbourne Cricket Ground on 29 December, 87 runs ahead. Steve Smith is unbeaten on 64. The final day follows on 30 December.",
+   "matters": "New Zealand lead the series 1-0; a win would seal their first Test series victory in Australia in 41 years.",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261229-blundell-out-for-112-as-new-zealand-lead-australia-by-146-in-third-test"
+     "name": "AP (via Medicine Hat News)",
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/29/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-cricket-test-at-the-mcg/"
+    },
+    {
+     "name": "RNZ",
+     "url": "https://www.rnz.co.nz/news/sport/3380907/live-black-caps-v-australia-third-test-day-4"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "url": "https://www.espn.com.au/cricket/series/24270/game/1528713/australia-vs-new-zealand-3rd-test-24270"
     },
     {
      "name": "ABC Australia",
      "url": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"
-    },
-    {
-     "name": "Otago Daily Times",
-     "url": "https://odt.co.nz/sport/cricket/black-caps-bowled-out-for-374-before-lunch-i8b6rejn"
     }
    ],
    "developing": true
