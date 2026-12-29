@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2518,6 +2518,32 @@
         {
           "name": "WNYC",
           "url": "https://wnyc.org/story/storied-history-new-years-eve-ball-drop/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "tale",
+      "emoji": "🚪",
+      "title": "Janus, the two-faced god",
+      "story": "Janus was Rome’s god of doorways and beginnings, and he had two faces: one looking back, one looking forward. The doors of his shrine in Rome stood open in wartime and were closed in peace. Fittingly, January, the doorway into each new year, carries his name.",
+      "origin": "Janus was a real god worshipped in ancient Rome, usually shown with two bearded heads. Most references say January (Latin Ianuarius) is named after him, though some historians call the link likely rather than certain.",
+      "sources": [
+        {
+          "name": "The Conversation (Caillan Davenport, Macquarie University)",
+          "url": "https://theconversation.com/who-was-janus-the-roman-god-of-beginnings-and-endings-86853"
+        },
+        {
+          "name": "U*X*L Encyclopedia of World Mythology via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/janus"
+        },
+        {
+          "name": "Livius.org",
+          "url": "https://livius.org/articles/religion/janus"
+        },
+        {
+          "name": "Minerva magazine (The Past)",
+          "url": "https://the-past.com/minerva/199/comment/janus-two-faced-god-of-beginnings/"
         }
       ]
     }
