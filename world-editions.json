@@ -13252,5 +13252,167 @@
         ]
       }
     ]
+  },
+  {
+    "id": "100",
+    "published": "2026-12-31",
+    "title": "A 15-year-old’s sixes, the eclipse of the century and gold’s worst year since 2013",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Sunday 27 December, India’s 15-year-old batter Vaibhav Sooryavanshi hit 66 runs off just 25 balls – including seven sixes – as India beat Sri Lanka in a T20 cricket match in Pune.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. In the third and final T20 match of the series, the teenager’s 66 from 25 balls helped India to a huge 259 for 6. Sri Lanka fought back strongly and made 242, but India won by 17 runs to take the series 3-0. T20 is cricket’s shortest international format, with 20 overs per side, so fast scoring like this wins matches – and Sooryavanshi did it at an age when most players are still in school teams.",
+        "sources": [
+          [
+            "Reuters (via The Star) · India sweep Sri Lanka T20 series as Sooryavanshi shines in Pune runfest",
+            "https://www.thestar.com.my/sport/cricket/2026/12/28/cricket-india-sweep-sri-lanka-t20-series-as-sooryavanshi-shines-in-pune-runfest"
+          ],
+          [
+            "ABC News (AP) · India wins high-scoring 3rd T20 to sweep cricket series against Sri Lanka",
+            "https://abcnews.com/Sports/wireStory/india-wins-high-scoring-3rd-t20-sweep-cricket-139197726"
+          ],
+          [
+            "ICC · Sooryavanshi, Iyer star as India complete 3-0 sweep",
+            "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Monday 28 December the supermaxi yacht Tribeca Loyal was first to finish the Sydney to Hobart race, one of the world’s most famous ocean races, which starts every year on Boxing Day. Find the partners.",
+        "pairs": [
+          [
+            "Tribeca Loyal",
+            "The winning yacht, which until this year was called Comanche"
+          ],
+          [
+            "Anthony Bell",
+            "Its skipper and owner, winning the race for the third time"
+          ],
+          [
+            "InfoTrack",
+            "The yacht that came second, chasing hard all the way"
+          ],
+          [
+            "Hobart",
+            "The finish line, in Tasmania, reached by sailing up the River Derwent"
+          ]
+        ],
+        "why": "The pairs are: Tribeca Loyal – the winner, formerly Comanche; Anthony Bell – its skipper, now a three-time winner; InfoTrack – second place; Hobart – the finish, in Tasmania. The race from Sydney took Tribeca Loyal 2 days, 5 hours and 46 minutes, because very light winds slowed the whole fleet. That was nowhere near the race record, which is still held by the very same boat, set under its old name Comanche in 2017. Bell bought and renamed the boat this year; as Master Lock Comanche it had also won the 2025 race.",
+        "sources": [
+          [
+            "Rolex Sydney Hobart (official) · Bell holds off his old boat to win Rolex Sydney Hobart Line Honours",
+            "https://www.rolexsydneyhobart.com/race/2026/news/day-3/bell-holds-off-his-old-boat-to-win-rolex-sydney-hobart-line-honours/"
+          ],
+          [
+            "Al Jazeera · Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+            "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia"
+          ],
+          [
+            "ABC News (Australia) · Sydney Hobart Yacht Race 2026: Tribeca Loyal wins Line Honours ahead of InfoTrack",
+            "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "It is about 2,300 years old and is written and painted on silk",
+          "Tomb robbers took it from an ancient grave in Changsha, China, in 1942, and four years later it was taken to the USA",
+          "On Saturday 26 December China announced that its last missing part was home"
+        ],
+        "options": [
+          "A terracotta warrior sold at auction in London",
+          "The Zidanku silk manuscript, the oldest known Chinese writing on silk, returned to China from the USA",
+          "A Ming dynasty vase found in a car-boot sale",
+          "A dinosaur egg returned to Mongolia"
+        ],
+        "correct": 1,
+        "why": "It is the Zidanku silk manuscript. China’s National Cultural Heritage Administration announced on 26 December that Volume I – the best-preserved of the manuscript’s three parts – is now back in China, after a US foundation set up by the art collector Arthur M. Sackler gave it back in November. The other two parts, mostly fragments, had been returned from a Smithsonian museum in Washington in May 2025, so all three are now together in the Hunan Museum in Changsha. Experts call it the earliest known Chinese text on silk; it has more than 900 characters and paintings about myths, the heavens and lucky and unlucky days.",
+        "sources": [
+          [
+            "CGTN · China regains 2,300-year-old silk manuscript volume from US",
+            "https://news.cgtn.com/news/2026-12-26/China-regains-2-300-year-old-silk-manuscript-volume-from-US-1TbFuodShsk/p.html"
+          ],
+          [
+            "China Daily · US returns 2,300-year-old silk manuscript volume to China",
+            "https://global.chinadaily.com.cn/a/202612/26/WS6b2f3ff6e4b03ebf851a4877.html"
+          ],
+          [
+            "The Star (Asia News Network) · US returns 2,300-year-old silk manuscript to China after 80 years overseas",
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/us-returns-2300-year-old-silk-manuscript-to-china-after-80-years-overseas"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Looking ahead to 2027’s sky shows, the AP news agency this week picked out the “eclipse of the century” on 2 August 2027, when day will turn to night for up to six minutes and 23 seconds. The Moon’s shadow will race from the Atlantic to the Indian Ocean. Put these places in the order the shadow reaches them, first to last.",
+        "items": [
+          "Saudi Arabia",
+          "Spain",
+          "Somalia",
+          "Egypt, around the ancient city of Luxor"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Spain, Egypt, Saudi Arabia, Somalia. The shadow sweeps from west to east: it starts over the Atlantic, crosses southern Spain and the Strait of Gibraltar into North Africa, passes Morocco, Algeria, Tunisia and Libya, and reaches Egypt, where totality is longest – Luxor gets over six minutes of darkness. It then crosses Sudan and the Red Sea to Saudi Arabia and Yemen, and ends in Somalia before heading out over the Indian Ocean.",
+        "sources": [
+          [
+            "Phys.org (AP) · The moon and sun team up for another banner year of space spectaculars in 2027",
+            "https://phys.org/news/2026-12-moon-sun-team-banner-year.html"
+          ],
+          [
+            "Gulf News · Mark your calendar: Total solar eclipse to stun millions on August 2, 2027",
+            "https://gulfnews.com/uae/environment/mark-your-calendar-total-solar-eclipse-to-stun-millions-on-august-2-2027-1.500204509"
+          ],
+          [
+            "Astronomy · The greatest eclipse for the rest of our lives",
+            "https://astronomy.com/observing/the-greatest-eclipse-for-the-rest-of-our-lives"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "In January 2026 the price of gold hit an all-time record, above $5,500 an ounce. With the year ending this week, how has gold done over 2026 as a whole?",
+        "options": [
+          "It is ending the year at another record high",
+          "It has fallen by about a sixth – its worst year since 2013",
+          "It is ending the year almost exactly where it started",
+          "Its price has doubled"
+        ],
+        "correct": 1,
+        "why": "It has fallen by about a sixth. By 28 December gold was around $3,600 an ounce – down more than 16% since January 1 and about 35% below its late-January peak – heading for its worst year since 2013, when it fell 27%. The main reason is interest rates: the US central bank raised rates, which makes gold (which pays no interest) less attractive than savings that do, and a stronger dollar made it pricier for buyers using other currencies. So a year that began with a record ended as gold’s weakest in more than a decade.",
+        "sources": [
+          [
+            "Open Magazine · Explained: Gold prices are heading for their worst year since 2013",
+            "https://openthemagazine.com/business/explained-gold-prices-are-heading-for-their-worst-year-since-2013-why-has-the-fall-been-smaller-in-india"
+          ],
+          [
+            "The Nation (Thailand) · Gold faces worst year since 2013 after steep fall from record high",
+            "https://www.nationthailand.com/business/economy/40074491"
+          ],
+          [
+            "Admiral Markets · Gold’s worst year since 2013: what drove the 2026 drop",
+            "https://admiralmarkets.com/analytics/traders-blog/gold-worst-year-since-2013"
+          ]
+        ]
+      }
+    ]
   }
 ]
