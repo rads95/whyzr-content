@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-29T07:41:50Z",
+ "updated": "2026-12-29T13:45:25Z",
  "items": [
+  {
+   "section": "curious",
+   "published": "2026-12-29T10:29:00Z",
+   "title": "Vatican confirms Pope Leo's household has a chow chow puppy named Max",
+   "why": "The Vatican says Max, a six-month-old chow chow, was an anonymous gift and is looked after by the papal household. Popes rarely keep pets: Paul VI banned them from official Vatican buildings. The Vatican says its rules on pets have not changed.",
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
+    },
+    {
+     "name": "La República",
+     "url": "https://larepublica.pe/mundo/2026/12/27/leon-xiv-recibe-un-perro-de-aspecto-leonino-tras-su-regreso-de-peru-ahora-vive-en-el-apartamento-del-papa-1062126"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2026-12-29T06:00:00Z",
+   "title": "Climate change worsened 19 of 24 extreme weather events studied, scientists say",
+   "why": "World Weather Attribution's year-end review found climate change played a role in 19 of the 24 disasters it studied in depth in 2026, from heatwaves to wildfires. Heat showed the clearest signal. Two cases were inconclusive and three showed no evidence of change.",
+   "matters": "It suggests warming, not only this year's strong El Niño, drove many of 2026's worst disasters.",
+   "sources": [
+    {
+     "name": "World Weather Attribution",
+     "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+    },
+    {
+     "name": "The Independent (via Yahoo)",
+     "url": "https://www.yahoo.com/news/science/articles/four-five-extreme-weather-events-120328470.html"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-29T04:00:00Z",
+   "title": "Mongolia enthrones 11-year-old boy as its top Buddhist leader",
+   "why": "An 11-year-old boy was enthroned on 29 December in Mongolia's capital, Ulaanbaatar, as the 10th Jebtsundamba Khutuktu, the country's leading Tibetan Buddhist figure. The Dalai Lama backed his selection. China, which claims authority over such successions, urged Mongolia to resist \"external forces\".",
+   "matters": "The ceremony tests Mongolia's balance between its religious traditions and its giant neighbour, China.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261229-mongolia-enthrones-boy-as-buddhist-leader-risking-china-ire"
+    },
+    {
+     "name": "ABC Australia (AP)",
+     "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-29T01:00:00Z",
@@ -67,6 +129,26 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-28T19:00:00Z",
+   "title": "Mbappé named best men's player at the Globe Soccer Awards in Dubai",
+   "why": "Real Madrid's Kylian Mbappé won best men's player and best forward at the Globe Soccer Awards in Dubai on 28 December, receiving his trophy from Cristiano Ronaldo. Paris Saint-Germain won best men's club; Alexia Putellas was named best women's player.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo"
+    },
+    {
+     "name": "beIN Sports",
+     "url": "https://www.beinsports.com/en-mena/football/articles-video/mbapp%C3%A9-named-best-player-at-globe-soccer-awards-2026-12-29"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.goal.com/en/news/globe-soccer-awards-2026-mbappe-steals-the-show-as-hakimi-yamal-and-al-nassr-star-also-shine/bltdf7abf1b8b292e1e"
     }
    ]
   },
@@ -154,6 +236,28 @@
   },
   {
    "section": "world",
+   "serious": true,
+   "published": "2026-12-28T11:00:00Z",
+   "title": "Ambush kills seven Naga men in India's Manipur state",
+   "why": "Gunmen ambushed two vehicles in Kamjong district of Manipur, in north-east India near the Myanmar border, on 28 December, killing seven men and wounding two, police say. A Naga group blamed Kuki militants; nobody has claimed the attack. Security forces have launched searches.",
+   "matters": "Ethnic violence in Manipur has killed more than 250 people since 2023, with state elections due in 2027.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
+    },
+    {
+     "name": "The Wire",
+     "url": "https://m.thewire.in/article/security/no-end-in-sight-to-manipur-violence-seven-nagas-killed-in-latest-ambush"
+    },
+    {
+     "name": "National Herald",
+     "url": "https://www.nationalheraldindia.com/national/seven-naga-men-killed-suspected-militant-ambush-manipur-kamjong-district"
+    }
+   ]
+  },
+  {
+   "section": "world",
    "published": "2026-12-28T10:00:00Z",
    "title": "Slovakia's Robert Fico meets Putin in Moscow and criticises EU sanctions",
    "why": "Slovak Prime Minister Robert Fico met Russian President Vladimir Putin at the Kremlin on 28 December, his fifth meeting with Putin since 2022. Fico said EU sanctions were wrong and that he urged more frequent ceasefires in Ukraine. Slovakia's opposition said he had no mandate for the trip.",
@@ -170,6 +274,27 @@
     {
      "name": "Meduza",
      "url": "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-28T10:00:00Z",
+   "title": "Storm kills at least three on US East Coast, bringing heavy snow",
+   "why": "Falling trees killed two people in Rockbridge County, Virginia, and a driver north of New York City on 28 December, officials say. Parts of western Virginia and West Virginia got up to 51cm (20in) of snow, and more than 650,000 customers lost power.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
+    },
+    {
+     "name": "AP (via WRAL)",
+     "url": "https://www.wral.com/news/ap/3c6b6-powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/"
+    },
+    {
+     "name": "Fox Weather",
+     "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
     }
    ]
   },
@@ -218,15 +343,19 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: UN Security Council meets on 29 December; Latin America is divided",
+   "changed": "Updated: Cuba says one person was wounded and it will not retaliate for now",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck a naval site in Havana's port on 28 December; the US says Cuba was building attack drones there, which Cuba denies. Cuba then cut diplomatic ties. The UN Security Council holds an emergency meeting at 15:00 GMT on 29 December, requested by Russia and China.",
+   "why": "US jets struck a naval shipyard in Havana's port on 28 December; the US says Cuba was building attack drones, which Cuba denies. President Miguel Díaz-Canel says one person was wounded. Cuba cut ties but will not retaliate for now. The UN Security Council meets on 29 December.",
    "matters": "Brazil and Mexico condemned the strike while Argentina and Colombia backed it; UN chief António Guterres called it illegal.",
    "sources": [
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    },
+    {
+     "name": "ABC7 New York",
+     "url": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
     },
     {
      "name": "TimesLIVE (Reuters)",
@@ -255,12 +384,24 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: at least eight killed on 28 December; next holiday pause from 31 December",
+   "changed": "Updated: a 700-for-700 prisoner swap is set for 30–31 December",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Russian strikes kill at least eight in Ukraine before New Year truce",
-   "why": "Russian attacks on 28 December killed at least eight people, Ukrainian officials say: four in two cars hit by drones in Barvinkove, Kharkiv region, three in a house in Zaporizhzhia and one in Zhytomyr region. Parts of Kyiv lost power. Holiday pauses are planned for 31 December to 2 January.",
-   "matters": "Ukraine's military warns Russia may launch up to 70 missiles at energy sites before the truce.",
+   "title": "Russia and Ukraine to swap 700 prisoners each as attacks continue",
+   "why": "Kremlin aide Vladimir Medinsky says the two sides will exchange 700 prisoners each on 30–31 December; Ukrainian negotiator David Arakhamia says the lists are agreed. Ukrainian police say Russian attacks killed three people in Zaporizhzhia on 29 December, after at least eight deaths the day before.",
+   "matters": "Prisoner swaps are one of the few areas where the two sides still cooperate.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+    },
+    {
+     "name": "UNN",
+     "url": "https://unn.ua/en/news/moscow-announced-a-prisoner-exchange-under-the-700-for-700-formula-on-december-30-31"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
@@ -279,12 +420,24 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the death toll rose and Hasina says she will try again",
+   "changed": "Updated: Bangladesh accuses India of a role in a 'staged' return bid",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Hasina turned back at border as Bangladesh clashes kill at least nine",
-   "why": "Ousted prime minister Sheikh Hasina was stopped at the Benapole crossing from India on 28 December and says she will \"try again next month\". Clashes between her supporters, rival activists and police killed at least nine people, Al Jazeera reports; local news agency UNB counts 12.",
-   "matters": "Her son says she is unlikely to try again soon; the government says she faces arrest and her death sentence.",
+   "title": "Bangladesh summons India's envoy over Hasina's failed return",
+   "why": "Bangladesh summoned India's High Commissioner on 29 December after ousted prime minister Sheikh Hasina was turned back at the Benapole border the day before. Its foreign ministry called it a \"carefully staged event\" and questioned India's role. India says Dhaka's extradition request is under legal review.",
+   "matters": "Hasina's return bid set off deadly unrest and is straining ties between the two neighbours.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
+    },
+    {
+     "name": "Dawn (Anadolu)",
+     "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid"
+    },
+    {
+     "name": "Siasat (PTI)",
+     "url": "https://siasat.com/bangladesh-summons-indian-envoy-over-hasinas-bid-to-return-home-3610094"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
@@ -341,6 +494,28 @@
     {
      "name": "SiliconANGLE",
      "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-28T02:33:00Z",
+   "title": "Two dead and 10 missing after apartment block collapses in Germany",
+   "why": "A four-storey residential building collapsed early on 28 December in Leverkusen, near Cologne in western Germany. City officials say two people were found dead and 10 are missing; four people survived. The cause is unclear, and investigators are examining whether an explosion was involved.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/germany-rescue-underway-missing-fatal-building-collapse/1031798531889"
     }
    ]
   },
@@ -565,104 +740,32 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-27T13:10:00Z",
-   "title": "Bank of Israel governor Amir Yaron announces resignation",
-   "why": "Israel's central bank governor, Amir Yaron, said on 27 December he will step down in March 2027, almost two years early, after eight years in office. In a letter to Prime Minister Gadi Eisenkot he urged that the bank's independence be protected.",
-   "matters": "Yaron has warned the government's planned rise in defence spending would require steep tax increases.",
-   "sources": [
-    {
-     "name": "Reuters (via Investing.com)",
-     "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196"
-    },
-    {
-     "name": "Jerusalem Post",
-     "url": "https://www.jpost.com/israel-news/article-919494"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-27T10:00:00Z",
-   "title": "Malaysia's Barisan Nasional stays in government after the king's order",
-   "why": "Coalition leader Ahmad Zahid Hamidi said Barisan Nasional ministers will stay in Prime Minister Anwar Ibrahim's government after King Sultan Ibrahim ordered them to remain. The coalition had announced on 21 December that it was withdrawing support. Zahid says an election must be held by June 2027.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
-    },
-    {
-     "name": "The Star",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"
-    }
-   ]
-  },
-  {
    "section": "world",
    "developing": true,
    "published": "2026-12-27T07:40:00Z",
-   "title": "Qatari gas tanker damaged in Strait of Hormuz as mine claims continue",
-   "why": "Qatar's Nakilat says its gas tanker Bu Samra was hit by \"multiple unidentified objects\" in the Strait of Hormuz on 28 December; the crew were unharmed. Iran says several tankers struck mines; the US denies this and says it destroyed an Iranian mine-laying drone boat.",
+   "title": "Indian sailor killed as more ships are hit near Strait of Hormuz",
+   "why": "India says one of its seafarers died after a drone hit the Antigua and Barbuda-flagged bulk carrier Ocean Freedom in the Strait of Hormuz on 28 December. Qatar's Nakilat says its gas carrier Bu Samra was struck by unidentified objects the same day, with no injuries. Nobody has claimed responsibility.",
    "matters": "Repeated attacks on Gulf shipping can push up fuel prices worldwide.",
    "sources": [
     {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
+     "name": "Kuwait Times (AFP)",
+     "url": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"
     },
     {
-     "name": "TASS",
-     "url": "https://tass.com/world/2242643"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
     },
     {
      "name": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626"
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
     }
    ],
-   "changed": "Updated: Qatar's Nakilat says its tanker Bu Samra was hit on 28 December"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Israel struck the Bekaa Valley a day after the Beirut strike",
-   "published": "2026-12-26T20:00:00Z",
-   "title": "Israel strikes Lebanon's Bekaa after killing Hezbollah's military chief",
-   "why": "Hezbollah confirmed that its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in Israel's strike south of Beirut on 26 December; Lebanon's health ministry says three people died. On 27 December Israel struck the eastern Bekaa Valley after its first evacuation warning in Lebanon since September.",
-   "matters": "Lebanon's President Joseph Aoun called the strikes a \"dangerous escalation\"; Israel says it hit Hezbollah facilities.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
-    },
-    {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/live-news/20261227-lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"
-    }
-   ]
+   "changed": "Updated: India says one of its sailors died in a drone attack",
+   "serious": true
   },
   {
    "section": "climate",
@@ -736,29 +839,6 @@
     }
    ],
    "developing": true
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-25T20:00:00Z",
-   "title": "Landslides kill at least 17 in Ecuador's Esmeraldas province",
-   "why": "Heavy rain from 25 December caused landslides and floods in Esmeraldas and Atacames, on Ecuador's northern Pacific coast. Infrastructure minister Roberto Luque says at least 17 people died; troops have been sent to help, and three shelters have opened.",
-   "matters": "Officials link the rains to the strong El Niño, which has also caused deadly floods in Peru and Paraguay.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
-    },
-    {
-     "name": "Primicias",
-     "url": "https://www.primicias.ec/sociedad/esmeraldas-fenomeno-nino-inundaciones-deslizamientos-140301/"
-    },
-    {
-     "name": "El Universo",
-     "url": "https://www.eluniverso.com/comunidad/ecuador/ministro-luque-confirma-que-17-personas-fallecieron-tras-deslizamientos-en-esmeraldas-nota/"
-    }
-   ]
   }
  ]
 }
