@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-30T07:45:30Z",
+ "updated": "2026-12-30T13:43:03Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-30T10:00:00Z",
+   "title": "Turkey says its Russian-made S-400 air defence systems have left the country",
+   "why": "Turkey's defence ministry said on 30 December that the S-400 systems it agreed to buy from Russia in 2017 have left the country, without saying where they went. The purchase led to Turkey's removal from the US F-35 fighter jet programme in 2019.",
+   "matters": "The US must still certify that Turkey no longer has the systems before it can sell Turkey F-35 jets.",
+   "sources": [
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/turkiye-confirms-s-400s-have-left-the-country-231187"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/turkey-s-400-exit/"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/turkey-says-its-russian-s-400-defence-systems-have-left"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-30T09:00:00Z",
+   "title": "Gucci owner Kering's shares fall after boss's leaked remarks about clients",
+   "why": "Shares in French luxury group Kering fell almost 4% in Paris on 30 December, to their lowest since 2016, after a leaked video showed chief executive Luca de Meo comparing top-spending clients to cows being milked. Kering says the remarks, taken in isolation, do not reflect the discussion.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
+    },
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-action-kering-chute-apres-les-propos-controverses-du-dg-luca-de-meo-58efd9949ef2b8e90321af96d3a8ba54"
+    },
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/kering-FR0000121485/actualites/kering-luca-de-meo-compare-ses-clients-fortunes-a-des-vaches-que-l-on-trait-apres-les-declarations-choc-de-son-dg-kering-se-retrouve-sous-pression-en-bourse-4-1176377.html"
+    }
+   ]
+  },
   {
    "section": "sport",
    "changed": "Updated: rain forced a draw on the final day",
@@ -44,6 +85,27 @@
    ]
   },
   {
+   "section": "sport",
+   "serious": true,
+   "published": "2026-12-29T22:00:00Z",
+   "title": "Santos goalkeeper Diógenes dies in speedboat crash off Brazil",
+   "why": "The body of Santos goalkeeper Diógenes Vinicius, 25, was found on 30 December off Búzios, in Brazil's Rio de Janeiro state, a day after two speedboats collided. His baby son, his mother and the family's nanny also died, officials and his agent say. Police are investigating.",
+   "sources": [
+    {
+     "name": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Sports_News/Soccer/2026/12/30/latam-Santos-Diogenes-missing-boat/9741798633395"
+    }
+   ]
+  },
+  {
    "section": "tech",
    "published": "2026-12-29T16:11:00Z",
    "title": "Google says a hacker stole code from two Gemini AI models",
@@ -61,6 +123,26 @@
     {
      "name": "Arab News (Reuters)",
      "url": "https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-29T15:00:00Z",
+   "title": "Meta's AI chief apologises for leaked remarks calling humans 'stupid'",
+   "why": "Alexandr Wang, Meta's chief AI officer, apologised on 29 December after The New York Times published audio of a private talk in which he called humans \"so stupid\" and used an ableist slur. He called his language \"totally dumb and wrong\" but says it was taken out of context.",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
     }
    ]
   },
@@ -101,6 +183,27 @@
     {
      "name": "cricket.com.au",
      "url": "https://www.cricket.com.au/news/4629200/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-root-rabada-nortje"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-29T12:00:00Z",
+   "title": "Dutch and Belgian banks take online services offline over cyber threats",
+   "why": "Several smaller banks in the Netherlands and Belgium, including NIBC, Ayvens, BNG, Nagelmackers and Degroof Petercam, shut websites, apps or savings platforms on 29 December as a precaution. The Dutch cyber security centre says it is unclear whether the cases are linked. Nagelmackers says no customer data leaked.",
+   "matters": "Regulators say AI tools are making it easier for attackers to find weaknesses in banks' software.",
+   "sources": [
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168"
+    },
+    {
+     "name": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/business/cyberthreat-fears-disrupt-banks-in-netherlands-belgium-germany-3235515"
     }
    ]
   },
@@ -209,7 +312,7 @@
   },
   {
    "section": "climate",
-   "developing": true,
+   "changed": "Updated: fires broke out but warnings were downgraded as a cool change arrived",
    "published": "2026-12-29T00:00:00Z",
    "title": "No homes lost as south-eastern Australia endures 'catastrophic' fire day",
    "why": "Parts of Victoria and South Australia were rated \"catastrophic\" on 29 December as temperatures passed 44C. Several fires prompted emergency warnings, including one of about 1,000 hectares at Swan Reach, South Australia, but no homes were reported lost, ABC Australia said. About 31,000 Victorian customers lost power.",
@@ -231,8 +334,7 @@
      "name": "RNZ",
      "url": "https://www.rnz.co.nz/news/world/3381510/swathes-of-south-australia-under-catastrophic-bushfire-warnings"
     }
-   ],
-   "changed": "Updated: fires broke out but warnings were downgraded as a cool change arrived"
+   ]
   },
   {
    "section": "world",
@@ -360,147 +462,30 @@
   },
   {
    "section": "world",
-   "serious": true,
-   "published": "2026-12-28T12:00:00Z",
-   "title": "Gunmen kill at least 18 in a village in north-western Nigeria",
-   "why": "Gunmen on motorcycles attacked Tungar Sakke village in Zamfara state on the evening of 27 December, burning homes and shops, a local lawmaker and residents say. Reuters puts the toll at at least 18; AFP reports 21, citing residents and the village chief. Nigeria votes on 16 January.",
-   "sources": [
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261229/1ab582cf79c948e293c8ba715015744e/c.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-28T12:00:00Z",
-   "title": "China will cut import taxes on 936 goods from 1 January",
-   "why": "China's State Council tariff commission said on 28 December that 936 imported goods, including some medicines, minerals and fuel-cell parts, will be taxed below normal rates in 2027. Duties on whisky and olive oil fall from 10% to 5%. Some items, such as LCD glass, return to standard rates.",
-   "sources": [
-    {
-     "name": "Global Times",
-     "url": "https://www.globaltimes.cn/page/202612/1377047.shtml"
-    },
-    {
-     "name": "China Briefing",
-     "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-28T11:00:00Z",
-   "title": "Ambush kills seven Naga men in India's Manipur state",
-   "why": "Gunmen ambushed two vehicles in Kamjong district of Manipur, in north-east India near the Myanmar border, on 28 December, killing seven men and wounding two, police say. A Naga group blamed Kuki militants; nobody has claimed the attack. Security forces have launched searches.",
-   "matters": "Ethnic violence in Manipur has killed more than 250 people since 2023, with state elections due in 2027.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
-    },
-    {
-     "name": "The Wire",
-     "url": "https://m.thewire.in/article/security/no-end-in-sight-to-manipur-violence-seven-nagas-killed-in-latest-ambush"
-    },
-    {
-     "name": "National Herald",
-     "url": "https://www.nationalheraldindia.com/national/seven-naga-men-killed-suspected-militant-ambush-manipur-kamjong-district"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-28T10:00:00Z",
-   "title": "Slovakia's Robert Fico meets Putin in Moscow and criticises EU sanctions",
-   "why": "Slovak Prime Minister Robert Fico met Russian President Vladimir Putin at the Kremlin on 28 December, his fifth meeting with Putin since 2022. Fico said EU sanctions were wrong and that he urged more frequent ceasefires in Ukraine. Slovakia's opposition said he had no mandate for the trip.",
-   "matters": "Slovakia still buys Russian gas and oil as the EU moves to phase out Russian energy imports.",
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/slovak-pm-fico-putin-discuss-100431643.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "serious": true,
-   "published": "2026-12-28T10:00:00Z",
-   "title": "Storm kills at least three on US East Coast, bringing heavy snow",
-   "why": "Falling trees killed two people in Rockbridge County, Virginia, and a driver north of New York City on 28 December, officials say. Parts of western Virginia and West Virginia got up to 51cm (20in) of snow, and more than 650,000 customers lost power.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
-    },
-    {
-     "name": "AP (via WRAL)",
-     "url": "https://www.wral.com/news/ap/3c6b6-powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/"
-    },
-    {
-     "name": "Fox Weather",
-     "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
-    }
-   ]
-  },
-  {
-   "section": "science",
-   "published": "2026-12-28T09:44:00Z",
-   "title": "Europe's Vega C rocket launches six Italian radar satellites",
-   "why": "A Vega C rocket lifted off from Kourou, French Guiana, at 09:44 GMT on 28 December carrying six Nimbus radar satellites for Italy's IRIDE Earth-observation system. Radar can image the ground at night and through cloud. IRIDE now has 45 satellites in orbit, with 68 planned.",
-   "matters": "The satellites will help track floods, landslides and ground movement across Italy.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou"
-    },
-    {
-     "name": "SatNews",
-     "url": "https://satnews.com/2026/12/28/vega-c-deploys-six-nimbus-sar-satellites-for-italys-iride-constellation/"
-    },
-    {
-     "name": "Clubic",
-     "url": "https://clubic.com/actualite-645931-vega-c-a-reussi-son-decollage-avec-six-satellites-radar-pendant-qu-ariane-6-attend-toujours-son-tour.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "lead": true,
+   "serious": true,
    "developing": true,
-   "changed": "Updated: the UN chief condemned the strike and Trump says talks with Cuba are under way",
+   "changed": "Updated: Trump says some of Cuba's weapons technology may have come from Iran",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck a naval shipyard in Havana on 28 December, saying Cuba was building attack drones, which Cuba denies. Cuba cut diplomatic ties. UN chief António Guterres called the strike a violation of international law. On 29 December Donald Trump said the US was in talks with Cuba.",
+   "why": "US jets struck a naval shipyard in Havana on 28 December, saying Cuba was building attack drones, which Cuba denies; Cuba then cut diplomatic ties. On 29 December Donald Trump said some Cuban weapons technology \"could have been\" Iranian, and that the US is passing its terms to Cuban officials.",
    "matters": "UN chief António Guterres urged all sides to step back, and Russia's Vladimir Putin phoned Cuba's president to express solidarity.",
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+     "name": "Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-919760"
+    },
+    {
+     "name": "NBC Miami",
+     "url": "https://www.nbcmiami.com/news/local/trump-says-cuba-could-have-obtained-weapons-from-iran-during-shield-of-the-americas-meeting/3905491/"
     },
     {
      "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/un-chief-condemns-us-military-strikes-against-cuba-urges-restraint/4173784"
+     "url": "https://aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     },
     {
      "name": "AP (via Washington Times)",
@@ -530,19 +515,30 @@
      "name": "MercoPress",
      "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
     }
-   ],
-   "serious": true
+   ]
   },
   {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: missiles hit Kyiv hours before the New Year ceasefire",
+   "changed": "Updated: the first 350-for-350 swap took place and a strike killed 10 in Russia's Kursk region",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Russia and Ukraine to swap 700 prisoners each as attacks continue",
-   "why": "Russia and Ukraine are exchanging 700 prisoners each on 30–31 December. Russian missiles hit Kyiv early on 30 December, damaging a social services building, the mayor says, hours before a US-brokered 48-hour New Year ceasefire due to start at 21:01 GMT.",
+   "title": "Russia and Ukraine swap prisoners as attacks continue before New Year truce",
+   "why": "Russia and Ukraine swapped 350 prisoners each on 30 December, with more due on 31 December, Russia's defence ministry says. Russian strikes overnight killed four people in Ukraine, officials say, and Kursk's governor says a Ukrainian strike killed 10 in the Russian town of Lgov. A 48-hour truce begins tonight.",
    "matters": "The pause is due to start at 21:01 GMT on 30 December, the second of three US-brokered holiday ceasefires.",
    "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ukraine/2026/1230/1604305-ukraine-russia/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
@@ -550,18 +546,6 @@
     {
      "name": "Kyiv Post",
      "url": "https://www.kyivpost.com/post/94190"
-    },
-    {
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
-    },
-    {
-     "name": "UNN",
-     "url": "https://unn.ua/en/news/moscow-announced-a-prisoner-exchange-under-the-700-for-700-formula-on-december-30-31"
     }
    ]
   },
@@ -607,30 +591,47 @@
   },
   {
    "section": "world",
-   "serious": true,
    "developing": true,
-   "published": "2026-12-28T02:33:00Z",
-   "title": "Eight dead in German building collapse; police suspect a resident",
-   "why": "The death toll from the collapse of a four-storey block of flats in Leverkusen, near Cologne in western Germany, has risen to eight, and nobody is now thought missing, officials say. Police say a seriously injured 56-year-old resident is suspected of deliberately causing an explosion.",
+   "published": "2026-12-28T06:00:00Z",
+   "title": "Taiwan rejects Trump's remark that its chips are made 'in China'",
+   "why": "In a 27 December post, Donald Trump wrote that \"almost all Chips are made in China (Taiwan!)\". Taiwan's foreign ministry called the remarks erroneous, saying \"made in Taiwan means made in Taiwan\". China says Taiwan is its internal affair. The US State Department says its Taiwan policy is unchanged.",
    "sources": [
     {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    },
+    {
      "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+     "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
     },
     {
-     "name": "RNZ (Reuters)",
-     "url": "https://www.rnz.co.nz/news/world/3382942/german-police-suspect-deliberate-blast-after-deadly-building-collapse"
-    },
-    {
-     "name": "dpa (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/fifth-body-found-rubble-collapsed-004842954.html"
-    },
-    {
-     "name": "blue News (dpa)",
-     "url": "https://www.bluewin.ch/en/news/all-missing-persons-recovered-dead-from-collapsed-building-li.3734459"
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
     }
-   ],
-   "changed": "Updated: the toll rose to eight and police suspect a resident"
+   ]
+  },
+  {
+   "section": "health",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-27T19:08:00Z",
+   "title": "Confirmed Ebola cases in DR Congo pass 14,000, with over 7,000 deaths",
+   "why": "Congo's health ministry says the Bundibugyo Ebola outbreak declared in May has reached 14,001 confirmed cases and 7,066 deaths, with Ituri province worst hit. There is no approved vaccine. Officials in rebel-held areas have recorded far more cases than the government, Reuters reports.",
+   "matters": "The US CDC calls it the second-largest Ebola outbreak on record; cases have also been confirmed in Uganda and Kenya.",
+   "sources": [
+    {
+     "name": "PBS (AP)",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
+    {
+     "name": "CIDRAP",
+     "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-near-7100-dr-congo-healthcare-professionals-work-stem-flood-related-cholera"
+    },
+    {
+     "name": "Contagion Live",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
+    }
+   ]
   },
   {
    "section": "world",
@@ -662,31 +663,35 @@
   },
   {
    "section": "world",
+   "serious": true,
    "developing": true,
+   "changed": "Updated: Iran's Revolutionary Guards say two more tankers exploded and caught fire",
    "published": "2026-12-27T07:40:00Z",
-   "title": "Indian sailor killed as more ships are hit near Strait of Hormuz",
-   "why": "India says one of its seafarers died after a drone hit the Antigua and Barbuda-flagged bulk carrier Ocean Freedom in the Strait of Hormuz on 28 December. Qatar's Nakilat says its gas carrier Bu Samra was struck by unidentified objects the same day, with no injuries. Nobody has claimed responsibility.",
+   "title": "Iran says two more tankers caught fire in the Strait of Hormuz",
+   "why": "Iran's Revolutionary Guards said two tankers exploded and caught fire in the Strait of Hormuz on 30 December, accusing them of smuggling oil, without naming the ships or giving a cause. India says one of its sailors died in a drone attack on a ship there on 28 December.",
    "matters": "Repeated attacks on Gulf shipping can push up fuel prices worldwide.",
    "sources": [
     {
-     "name": "Kuwait Times (AFP)",
-     "url": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"
+     "name": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
     },
     {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+     "name": "Tasnim",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/30/3784614/irgc-reports-explosion-of-two-tankers-smuggling-oil-through-hormuz-strait"
+    },
+    {
+     "name": "Kuwait Times",
+     "url": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"
     },
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
     }
-   ],
-   "changed": "Updated: India says one of its sailors died in a drone attack",
-   "serious": true
+   ]
   }
  ]
 }
