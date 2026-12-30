@@ -13414,5 +13414,171 @@
         ]
       }
     ]
+  },
+  {
+    "id": "101",
+    "published": "2027-01-01",
+    "title": "A puppy at the Vatican, a Moon rocket on the move and the island that saw 2027 first",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Monday 28 December, NASA’s Artemis III rocket blasted off from Florida carrying four astronauts on their way to land on the Moon.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 1,
+        "why": "No, that is made up. On 28 December NASA did move its giant Artemis III rocket, but only slowly, on a huge tracked vehicle called a crawler, about 4 miles (7 km) from its assembly building to the launch pad at the Kennedy Space Center in Florida – a trip of up to 12 hours. It went without its top section or its Orion crew capsule, for a fuelling test: engineers will fill it with super-cold fuel to check that new fittings stop the hydrogen leaks that delayed the last two Artemis missions. Artemis III itself is planned for 2027, and it will not land on the Moon – its four astronauts will stay in orbit around Earth to practise docking with moon landers. NASA hopes to land astronauts on the Moon with Artemis IV in 2028.",
+        "sources": [
+          [
+            "NASA · Artemis III SLS short stack rolls to pad for tanking test",
+            "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/"
+          ],
+          [
+            "CBS News · NASA moves moon rocket to the pad for a fueling test",
+            "https://cbsnews.com/news/nasa-moon-rocket-fueling-test"
+          ],
+          [
+            "The Spokesman-Review (Orlando Sentinel) · NASA’s big rocket begins to roll: Artemis III pushes toward summer launch with 1st trip to the pad",
+            "https://www.spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Tuesday 29 December South Africa beat England by 191 runs in the second cricket Test, levelling the three-match series at 1-1. Find the partners.",
+        "pairs": [
+          [
+            "Centurion",
+            "The ground near Pretoria where South Africa won the second Test"
+          ],
+          [
+            "David Bedingham",
+            "The South African batter whose 182 was his highest Test score"
+          ],
+          [
+            "Kagiso Rabada and Anrich Nortje",
+            "The fast bowlers who took four wickets each as England were bowled out for 217"
+          ],
+          [
+            "Cape Town",
+            "Where the deciding third Test starts on 3 January"
+          ]
+        ],
+        "why": "The pairs are: Centurion – the ground where South Africa won; David Bedingham – his 182, a career best, was the big difference between the teams; Rabada and Nortje – four wickets each for 59 runs in England’s second innings; Cape Town – home of the series decider at Newlands. England had won the first Test in Johannesburg by 218 runs, so this win kept South Africa in the series. Chasing a huge target of 409, England were 81 for 5 at lunch on the fourth day and were all out for 217.",
+        "sources": [
+          [
+            "Al Jazeera · South Africa beat England by 191 runs in second Test to level the series",
+            "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series"
+          ],
+          [
+            "ICC · South Africa bounce back with a stellar win in Centurion",
+            "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion"
+          ],
+          [
+            "Sky Sports · David Bedingham’s monster knock spurs South Africa to commanding 385-run lead over England",
+            "https://www.skysports.com/cricket/news/12123/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test"
+          ],
+          [
+            "VAVEL · South Africa vs England 2nd Test: Proteas won by 191 runs",
+            "https://www.vavel.com/en/cricket/2026/12/29/1285396-south-africa-vs-england-2nd-test-day-4-live-proteas-cricket-scorecard-wickets-and-centurion-upd.html"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "What connects these three clues?",
+        "clues": [
+          "Britain’s money watchdog, the Financial Conduct Authority, gave this warning on Tuesday 29 December",
+          "Its research found that one in eight adults would let one invest £100 for them without approving each trade",
+          "Nearly a third of 18- to 24-year-olds in the UK have already used one"
+        ],
+        "options": [
+          "A warning not to keep savings in gold",
+          "A warning not to share your banking passwords with AI agents",
+          "A warning not to use contactless cards abroad",
+          "A warning not to pay for things in cash"
+        ],
+        "correct": 1,
+        "why": "It was a warning not to share your banking passwords with AI agents. An AI agent is a computer assistant that doesn’t just answer questions but can act for you – for example, shopping, paying bills or moving money. The Financial Conduct Authority (FCA) said there is “a big difference between asking AI for help and giving it permission to act”, and advised people to give an agent only the access it needs and to set clear limits. Some banks have already blocked AI agents from customers’ accounts or warned that customers may have to pay for an agent’s mistakes.",
+        "sources": [
+          [
+            "Al Jazeera (with Reuters) · UK watchdog warns consumers against sharing bank logins with AI agents",
+            "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+          ],
+          [
+            "Financial Conduct Authority · Using personal AI agents",
+            "https://www.fca.org.uk/consumers/using-personal-ai-agents"
+          ],
+          [
+            "AML Intelligence · UK watchdog warns of scams linked to sharing bank details with AI agents",
+            "https://www.amlintelligence.com/2026/11/news-uk-watchdog-warns-of-scams-linked-to-sharing-bank-details-with-ai-agents/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "Midnight took more than a day to travel around the world as 2027 arrived. Put these places in the order they reached the new year, first to last.",
+        "items": [
+          "Sydney, Australia",
+          "Kiritimati (Christmas Island), Kiribati",
+          "New Delhi, India",
+          "Auckland, New Zealand"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Kiritimati, Auckland, Sydney, New Delhi. Kiritimati, a coral island in the Pacific nation of Kiribati, uses the world’s earliest time zone (14 hours ahead of London), so it reached midnight first – at 10:00 GMT on 31 December, which was 3:30 pm in India. Auckland followed an hour later and Sydney, with its famous harbour fireworks, two hours after that. New Delhi reached midnight 8½ hours after Kiritimati. The last inhabited places, such as American Samoa, welcomed 2027 about a day after Kiritimati.",
+        "sources": [
+          [
+            "timeanddate.com · When year 2027 starts around the world",
+            "https://www.timeanddate.com/counters/firstnewyear.html?p0=54"
+          ],
+          [
+            "Mental Floss · The first and last places in the world to celebrate New Year’s 2027",
+            "https://www.mentalfloss.com/geography/cities/first-last-places-world-celebrate-new-year-s-2027"
+          ],
+          [
+            "News 1st (Sri Lanka) · Kiritimati becomes first to welcome 2026",
+            "https://english.newsfirst.lk/2025/12/31/kiritimati-becomes-first-to-welcome-2026"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "This week Italian media revealed a new, very fluffy resident of the Apostolic Palace, where Pope Leo XIV lives in the Vatican. What is it?",
+        "options": [
+          "A grey parrot that can say “Amen”",
+          "A white chow chow puppy called Max",
+          "A tortoise from the Galápagos Islands",
+          "A black cat called Peter"
+        ],
+        "correct": 1,
+        "why": "It is a white chow chow puppy called Max. He was given to the Pope as a gift and is looked after by the nuns who live in the papal apartments; he can also visit the papal gardens at Castel Gandolfo. Many people noticed the joke: chow chows grow a mane like a lion, and “Leo” means lion in Latin. The Vatican said Max belongs to the whole papal household rather than being the Pope’s personal pet, and that the old rules against keeping pets in papal homes have not changed.",
+        "sources": [
+          [
+            "The Philadelphia Inquirer · Pope Leo XIV has a new chow chow puppy named Max",
+            "https://www.inquirer.com/news/nation-world/pope-leo-xiv-chow-chow-puppy-new-dog-max-20261228.html"
+          ],
+          [
+            "Catholic World Report · Does the pope have a dog? Meet Max, the chow chow living in the Apostolic Palace",
+            "https://www.catholicworldreport.com/2026/12/28/does-the-pope-have-a-dog-meet-max-the-chow-chow-living-in-the-apostolic-palace/"
+          ],
+          [
+            "Newsweek · Pope Leo’s new chow chow puppy Max melts hearts",
+            "https://newsweek.com/pope-leo-new-chow-chow-puppy-max-melts-hearts-12879787"
+          ]
+        ]
+      }
+    ]
   }
 ]
