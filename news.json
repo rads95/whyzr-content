@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-29T13:45:25Z",
+ "updated": "2026-12-30T01:44:32Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-29T22:10:00Z",
+   "title": "Manchester City held 0-0 at Everton, staying three points behind Arsenal",
+   "why": "Everton held Manchester City to a goalless draw at Hill Dickinson Stadium in Liverpool on 29 December, with City goalkeeper Geronimo Rulli making key saves on his Premier League debut. City stay second, three points behind leaders Arsenal, who play Fulham on 30 December with a game in hand.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261229-man-city-stumble-in-everton-stalemate-brighton-held-by-spurs"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+    },
+    {
+     "name": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4803554/report"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2026-12-29T16:11:00Z",
+   "title": "Google says a hacker stole code from two Gemini AI models",
+   "why": "Alphabet told US regulators on 29 December that an attacker used a weakness involving an employee's login to reach a cloud testing system and copy code from its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24–25 December. Google says user data was not accessed.",
+   "matters": "Experts say it may be the first publicly known theft of code from a leading AI company.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-29T14:42:00Z",
+   "title": "Spain's king asks conservative leader Feijóo to form a government",
+   "why": "King Felipe VI on 29 December nominated Alberto Núñez Feijóo, whose People's Party won 132 of 350 seats in November's election, to seek parliament's backing as prime minister. The far-right Vox party, with 52 seats, says it will vote for him. The debate is set for 12–13 January.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261229-spanish-king-asks-conservative-leader-to-form-government"
+    },
+    {
+     "name": "Catalan News",
+     "url": "https://www.catalannews.com/politics/item/king-felipe-vi-proposes-pp-leader-feijoo-as-candidate-for-the-spanish-premiership"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-29T13:00:00Z",
+   "title": "South Africa beat England by 191 runs to level the Test series",
+   "why": "Kagiso Rabada and Anrich Nortje took four wickets each as England, chasing 409, were bowled out for 217 on day four in Centurion, South Africa, on 29 December. David Bedingham's 182 set up the win. The series is 1-1, with the decider in Cape Town from 3 January.",
+   "sources": [
+    {
+     "name": "News24",
+     "url": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/"
+    },
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/paceman-rabada-wrecks-england-top-order-after-south-139230464"
+    },
+    {
+     "name": "cricket.com.au",
+     "url": "https://www.cricket.com.au/news/4629200/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-root-rabada-nortje"
+    }
+   ]
+  },
   {
    "section": "curious",
    "published": "2026-12-29T10:29:00Z",
@@ -18,6 +99,27 @@
     {
      "name": "La República",
      "url": "https://larepublica.pe/mundo/2026/12/27/leon-xiv-recibe-un-perro-de-aspecto-leonino-tras-su-regreso-de-peru-ahora-vive-en-el-apartamento-del-papa-1062126"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-29T08:00:00Z",
+   "title": "Ivory Coast to send 750 troops to help fight gangs in Haiti",
+   "why": "Ivory Coast's first soldiers were due to leave on 29 December for Haiti, where they will join the UN-authorised Gang Suppression Force supporting Haiti's police, the Ivorian press agency AIP says. It is the Ivorian army's first deployment outside Africa, after nine months of training.",
+   "matters": "The UN says more than 30,000 people have fled Carrefour, near Haiti's capital, since 30 November.",
+   "sources": [
+    {
+     "name": "AIP",
+     "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
+    },
+    {
+     "name": "Diario Libre (EFE)",
+     "url": "https://diariolibre.com/mundo/america-latina/2026/12/27/intervencion-militar-en-haiti-contra-pandillas/3759310"
+    },
+    {
+     "name": "Le360 Afrique",
+     "url": "https://afrique.le360.ma/politique/750-soldats-9-mois-de-preparation-et-un-mandat-sous-tension-en-haiti-premier-deploiement-hors-du_GZD5JWFLWFG7TNEBMGR75GE4GE/"
     }
    ]
   },
@@ -129,6 +231,27 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-28T22:00:00Z",
+   "title": "Four crew die as a plane crashes near Owerri airport in Nigeria",
+   "why": "An XEJet Embraer ERJ-145 crashed on approach to Owerri, in south-eastern Nigeria's Imo state, on the night of 28 December, killing four of the five crew, airport authorities say. It was flying without passengers from Abuja. One crew member survived. Investigators are examining the cause.",
+   "sources": [
+    {
+     "name": "This Day (via allAfrica)",
+     "url": "https://allafrica.com/stories/202612290166.html"
+    },
+    {
+     "name": "Voice of Nigeria",
+     "url": "https://von.gov.ng/nsib-begins-investigation-into-xejet-aircraft-crash-in-owerri/"
+    },
+    {
+     "name": "Simple Flying",
+     "url": "https://simpleflying.com/embraer-erj-145-crash-4-dead-first-officer-survivor/"
     }
    ]
   },
@@ -343,39 +466,35 @@
    "section": "world",
    "lead": true,
    "developing": true,
-   "changed": "Updated: Cuba says one person was wounded and it will not retaliate for now",
+   "changed": "Updated: the UN Security Council met but took no action",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck a naval shipyard in Havana's port on 28 December; the US says Cuba was building attack drones, which Cuba denies. President Miguel Díaz-Canel says one person was wounded. Cuba cut ties but will not retaliate for now. The UN Security Council meets on 29 December.",
-   "matters": "Brazil and Mexico condemned the strike while Argentina and Colombia backed it; UN chief António Guterres called it illegal.",
+   "why": "US jets struck a naval shipyard in Havana on 28 December; the US says Cuba was building attack drones, which Cuba denies. Cuba then cut diplomatic ties. At an emergency UN Security Council meeting on 29 December, US envoy Mike Waltz defended the strike; the council took no action.",
+   "matters": "UN chief António Guterres urged all sides to step back, and Russia's Vladimir Putin phoned Cuba's president to express solidarity.",
    "sources": [
+    {
+     "name": "AP (via PBS)",
+     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+    },
+    {
+     "name": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
     },
     {
-     "name": "ABC7 New York",
-     "url": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
-    },
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
-    },
-    {
      "name": "MercoPress",
      "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-    },
-    {
-     "name": "NBC Miami",
-     "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
     }
    ],
    "serious": true
@@ -384,35 +503,27 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: a 700-for-700 prisoner swap is set for 30–31 December",
+   "changed": "Updated: Kyiv was hit hours before a New Year ceasefire",
    "published": "2026-12-28T06:00:00Z",
    "title": "Russia and Ukraine to swap 700 prisoners each as attacks continue",
-   "why": "Kremlin aide Vladimir Medinsky says the two sides will exchange 700 prisoners each on 30–31 December; Ukrainian negotiator David Arakhamia says the lists are agreed. Ukrainian police say Russian attacks killed three people in Zaporizhzhia on 29 December, after at least eight deaths the day before.",
-   "matters": "Prisoner swaps are one of the few areas where the two sides still cooperate.",
+   "why": "Kremlin aide Vladimir Medinsky says the two sides will exchange 700 prisoners each on 30–31 December. Officials say Russian attacks killed at least five civilians on 29 December, and AFP reported explosions in Kyiv early on 30 December, hours before a 48-hour New Year ceasefire begins.",
+   "matters": "The pause is due to start at 21:01 GMT on 30 December, the second of three US-brokered holiday ceasefires.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    },
+    {
+     "name": "The Standard (Hong Kong)",
+     "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
-    },
-    {
      "name": "UNN",
      "url": "https://unn.ua/en/news/moscow-announced-a-prisoner-exchange-under-the-700-for-700-formula-on-december-30-31"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-    },
-    {
-     "name": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html"
     }
    ]
   },
@@ -522,198 +633,6 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-28T01:30:00Z",
-   "title": "Japan hangs two prisoners, including the man behind a 2016 care-home attack",
-   "why": "Japan executed two men on 28 December, Justice Minister Takashi Yamashita said: one convicted of killing 19 disabled residents at a care home near Tokyo in 2016, the other of a 1992 murder during a robbery. They are the second executions under Prime Minister Sanae Takaichi.",
-   "matters": "Japan has 97 people on death row; the national bar federation protested and called for abolition.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
-    },
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-28T00:58:00Z",
-   "title": "Japan's education minister resigns over fundraising party controversy",
-   "why": "Yoshihiro Seki resigned on 28 December after admitting he invited civil servants to explain policy to company representatives who paid to attend his fundraising parties. He says he broke no law. He is the second minister to leave Prime Minister Sanae Takaichi's cabinet; Emiko Takagai replaces him.",
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet"
-    },
-    {
-     "name": "AsiaOne (Reuters)",
-     "url": "https://www.asiaone.com/asia/japanese-education-minister-seki-submits-resignation"
-    },
-    {
-     "name": "Japan Today (Kyodo)",
-     "url": "https://japantoday.com/category/politics/japanese-education-minister-resigns-over-fundraising-scandal"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-27T22:30:00Z",
-   "title": "Beau Greaves becomes first woman in World Darts Championship last 16",
-   "why": "England's Beau Greaves, 22, came from 2-1 down to beat Jack Drayton 4-2 at London's Alexandra Palace on 27 December, hitting ten 180s. No woman had reached the fourth round of the PDC World Championship before. She plays 2018 champion Rob Cross next.",
-   "matters": "She has now won more matches at the tournament than any woman before her.",
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476"
-    },
-    {
-     "name": "The Independent (via Yahoo)",
-     "url": "https://uk.news.yahoo.com/beau-greaves-makes-history-yet-221048572.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-27T21:00:00Z",
-   "title": "Trump lets AI chip export bill become law without signing it",
-   "why": "Donald Trump said on 27 December he would let the Export Controls Modernization Act, passed unanimously by Congress, take effect without his signature. It tightens checks to stop AI chips reaching China. Trump called it harmful to US-China ties and farmers; it becomes law on 2 January.",
-   "matters": "China has threatened countermeasures, and the law follows a scandal over Nvidia chips allegedly diverted to China.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
-    },
-    {
-     "name": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/world/2026/1228/1604146-trump-chips-law/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-27T19:00:00Z",
-   "title": "Trump says he will ban money transfers from the US to Somalia",
-   "why": "Donald Trump said on social media on 27 December that he will order a ban on remittances from the United States to Somalia, claiming without evidence that the money reaches criminals and terrorists. He said an executive order would follow. No order had been issued by publication.",
-   "matters": "Money from relatives abroad is worth about a quarter of Somalia's economy, a US State Department report estimates.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism"
-    },
-    {
-     "name": "USA Today (via Yahoo)",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-plans-executive-order-ban-191119227.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "changed": "Updated: preliminary official results confirm Saičić's win",
-   "published": "2026-12-27T19:00:00Z",
-   "title": "Student-backed Radomir Saičić wins Serbia's presidential election",
-   "why": "Chemistry professor Radomir Saičić won 84.75% in Serbia's 27 December presidential vote, preliminary results from the electoral commission show, with 98.5% of polling stations counted. Ivica Dačić got 8.5%. Turnout was about 33%, as the former ruling Progressive Party boycotted the vote.",
-   "matters": "Saičić, backed by the student protest movement, says he will be a president for all Serbians.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
-    },
-    {
-     "name": "IntelliNews (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/saicic-wins-serbias-presidency-84-170613358.html"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-27T18:00:00Z",
-   "title": "Christmas crowd crushes in Nigeria kill at least 50 people",
-   "why": "Three crushes at gift and food gatherings over Christmas killed at least 50 people in Nigeria, police and officials say: at least 19 in Calabar on 25 December, about 20 at Bauchi's Government House and 12 in Ebonyi state on 26 December. President Bola Tinubu ordered investigations.",
-   "matters": "Amnesty International Nigeria links the crushes to the country's economic crisis.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
-    },
-    {
-     "name": "BusinessDay",
-     "url": "https://businessday.ng/business-economy/article/ebonyi-stampede-brings-death-toll-from-festive-tragedies-to-50/"
-    },
-    {
-     "name": "Vanguard (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612280133.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-27T17:00:00Z",
-   "title": "Avengers: Doomsday tops Christmas box office as Jumanji opens second",
-   "why": "Avengers: Doomsday took an estimated $118m in North America over the Christmas weekend, taking its worldwide total to about $1.54bn, studio estimates showed on 27 December. Jumanji: Open World opened second with $56m. Weekend takings were estimated at about $275m to $279m.",
-   "matters": "That would be the biggest Christmas weekend since 2015, AP reports.",
-   "sources": [
-    {
-     "name": "ABC News (AP)",
-     "url": "https://abcnews.com/Entertainment/wireStory/avengers-doomsday-fights-off-newcomers-jumanji-werwulf-box-139197586"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-crosses-1-5-billion/"
-    },
-    {
-     "name": "Variety (via Yahoo)",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-dominates-162613092.html"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "changed": "Updated: Arsenal drew at Crystal Palace",
-   "published": "2026-12-27T16:00:00Z",
-   "title": "Arsenal held 1-1 at Crystal Palace as lead over Manchester City shrinks",
-   "why": "Kai Havertz put Arsenal ahead in the 71st minute at Selhurst Park on 27 December, but Axel Disasi headed in an 80th-minute equaliser for Crystal Palace. Arsenal stay top, four points clear of Manchester City. Manchester United beat Nottingham Forest 2-0 to climb out of the relegation zone.",
-   "matters": "Palace's point lifted them off the bottom of the table.",
-   "sources": [
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261227-man-utd-pull-clear-of-relegation-danger-arsenal-stumble-at-palace"
-    },
-    {
-     "name": "NBC Sports",
-     "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
    "developing": true,
    "changed": "Updated: Sudan recalled its ambassador to Ethiopia",
    "published": "2026-12-27T15:00:00Z",
@@ -768,29 +687,6 @@
    "serious": true
   },
   {
-   "section": "climate",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-26T12:00:00Z",
-   "title": "Heaviest snow in a decade kills at least nine in Indian-administered Kashmir",
-   "why": "Police say at least nine people died on 26 December as snow collapsed homes in Kupwara, a boulder hit a taxi near Banihal and an avalanche struck in Drass, Ladakh. Local media report two more deaths on 27 December. All Srinagar flights were cancelled for a third day.",
-   "matters": "India's weather office says snow should ease from 28 December, with dry weather forecast from 29 December.",
-   "sources": [
-    {
-     "name": "AP (via CP24)",
-     "url": "https://www.cp24.com/news/world/2026/12/27/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir/"
-    },
-    {
-     "name": "Rising Kashmir",
-     "url": "https://risingkashmir.com/top-stories/kashmir-at-standstill-as-snowfall-continues-12955014"
-    },
-    {
-     "name": "Business Today",
-     "url": "https://businesstoday.in/india/story/kashmir-records-heaviest-snowfall-since-2021-srinagar-airport-area-buried-under-a-foot-of-snow-575776-2026-12-27"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
@@ -815,12 +711,16 @@
   },
   {
    "section": "sport",
-   "changed": "Updated: Australia 233 for four at stumps on day four, 87 ahead",
+   "changed": "Updated: the final day is under way in Melbourne",
    "published": "2026-12-26T06:30:00Z",
    "title": "Steve Smith leads Australian fightback against New Zealand in Melbourne",
-   "why": "After New Zealand made 374 for a first-innings lead of 146, Australia reached 233 for four at stumps on day four at the Melbourne Cricket Ground on 29 December, 87 runs ahead. Steve Smith is unbeaten on 64. The final day follows on 30 December.",
+   "why": "After New Zealand made 374 for a first-innings lead of 146, Australia batted on into the final day at the Melbourne Cricket Ground on 30 December and were 323 for seven, 177 runs ahead, ABC Australia reported. All three results remained possible.",
    "matters": "New Zealand lead the series 1-0; a win would seal their first Test series victory in Australia in 41 years.",
    "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"
+    },
     {
      "name": "AP (via Medicine Hat News)",
      "url": "https://medicinehatnews.com/sports/national-sports/2026/12/29/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-cricket-test-at-the-mcg/"
@@ -832,10 +732,6 @@
     {
      "name": "ESPNcricinfo",
      "url": "https://www.espn.com.au/cricket/series/24270/game/1528713/australia-vs-new-zealand-3rd-test-24270"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326"
     }
    ],
    "developing": true
