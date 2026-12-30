@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2544,6 +2544,28 @@
         {
           "name": "Minerva magazine (The Past)",
           "url": "https://the-past.com/minerva/199/comment/janus-two-faced-god-of-beginnings/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "category": "Animals",
+      "emoji": "🦌",
+      "title": "Reindeer eyes turn blue in winter",
+      "text": "Arctic reindeer have golden eyes in summer and deep blue ones in winter. The colour change happens in a mirror-like layer behind the retina, not the iris. In the long polar night, the blue layer scatters more light inside the eye, helping reindeer see in the gloom, though less sharply.",
+      "sources": [
+        {
+          "name": "The Royal Society",
+          "url": "https://royalsociety.org/news/2013/arctic-reindeer-eyesight-adaption"
+        },
+        {
+          "name": "ScienceDaily (University College London)",
+          "url": "https://www.sciencedaily.com/releases/2013/10/131029220802.htm"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/sciencemain/why-reindeer-eyes-turn-blue-dark-arctic-winter-8c11497827"
         }
       ]
     }
