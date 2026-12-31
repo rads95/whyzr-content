@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2566,6 +2566,28 @@
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/sciencemain/why-reindeer-eyes-turn-blue-dark-arctic-winter-8c11497827"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "fact",
+      "category": "Records",
+      "emoji": "🌳",
+      "title": "This whole forest is one tree",
+      "text": "A grove of quaking aspens in Utah called Pando looks like a forest, but DNA tests show its more than 40,000 trunks are all one single plant. Spread over 106 acres and weighing around 6,000 tonnes, it is thought to be the heaviest living thing on Earth.",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/the-worlds-largest-organism-is-slowly-being-eaten-by-deer-172294"
+        },
+        {
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/environment/article/the-biggest-living-thing-on-earth-is-being-nibbled-to-death"
+        },
+        {
+          "name": "Natural History Museum of Utah",
+          "url": "https://nhmu.utah.edu/articles/what-oldest-tree-world"
         }
       ]
     }
