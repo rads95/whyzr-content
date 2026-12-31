@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-31T07:46:43Z",
+ "updated": "2026-12-31T13:42:48Z",
  "items": [
+  {
+   "section": "world",
+   "published": "2026-12-31T10:17:00Z",
+   "title": "UN peacekeeping mission in Lebanon ends after nearly 50 years",
+   "why": "The UN force in southern Lebanon, UNIFIL, deployed in 1978 as a buffer with Israel, ended its mandate on 31 December. About 7,500 peacekeepers will now withdraw over a year, with some tasks such as mine clearance continuing. Secretary-General António Guterres, also leaving office, praised it for saving \"countless lives\".",
+   "matters": "The Security Council has until 31 March to decide what, if anything, replaces the force on the Israel-Lebanon border.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-guterres-praises-un-force-in-lebanon-as-its-mandate-ends"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-peacekeepers-as-un-ends-lebanon-mission-after-nearly-50-years/"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/"
+    }
+   ]
+  },
   {
    "section": "money",
    "published": "2026-12-31T02:00:00Z",
@@ -19,6 +40,27 @@
     {
      "name": "The National",
      "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-31T00:45:00Z",
+   "title": "Australia's Woolworths says cyberattack cost it A$1 billion in sales",
+   "why": "Woolworths, Australia's biggest supermarket chain, told the stock exchange on 31 December that hacking had cut sales by about A$1 billion (US$647 million) between 8 and 30 December. The attack disrupted its distribution systems, leaving shelves empty before Christmas. Online shopping should return by the end of January.",
+   "matters": "The government says more than 90 Australian organisations were hit in a December wave of attacks it links to AI tools.",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-australia-s-woolworths-reveals-massive-sales-hit-after-cyberattack"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397"
     }
    ]
   },
@@ -106,6 +148,48 @@
    ]
   },
   {
+   "section": "world",
+   "published": "2026-12-30T22:00:00Z",
+   "title": "Trump bans money transfers from the US to Somalia",
+   "why": "President Trump signed an order on 30 December banning money transfers to Somalia from or through the US, or by any US person, with exemptions for aid and licensed trade. The White House says the money helps the armed group al-Shabaab. Somalia's government urged Washington to drop the ban.",
+   "matters": "Remittances from abroad were worth $3.13 billion to Somalia in 2025, about a quarter of its economy, its central bank says.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
+    },
+    {
+     "name": "CBS News Minnesota",
+     "url": "https://www.cbsnews.com/minnesota/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+    },
+    {
+     "name": "Somali Guardian",
+     "url": "https://www.somaliguardian.com/news/somalia-news/trump-executive-order-bans-us-money-transfers-somalia-somali-remittance-lifeline/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-30T22:00:00Z",
+   "title": "Panama's ex-president Martinelli sentenced to 10 years in Odebrecht case",
+   "why": "A court in Panama sentenced former president Ricardo Martinelli, 74, in his absence to 10 years in prison and an $11.2 million fine for money laundering linked to bribes from Brazilian builder Odebrecht, the judiciary announced on 30 December. He lives under asylum in Colombia and says he is innocent.",
+   "matters": "Odebrecht's bribery scandal has implicated leaders across Latin America, including in Peru, Argentina and Mexico.",
+   "sources": [
+    {
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/Business/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273590"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-ex-panama-president-hit-with-10-year-jail-term-for-money-laundering"
+    },
+    {
+     "name": "El Comercio (EFE)",
+     "url": "https://www.elcomercio.com/actualidad/mundo/ricardo-martinelli-condenado-caso-odebrecht-panama-2026/"
+    }
+   ]
+  },
+  {
    "section": "sport",
    "published": "2026-12-30T21:30:00Z",
    "title": "Arsenal beat Fulham 2-1 to end 2026 six points clear",
@@ -122,6 +206,26 @@
     {
      "name": "The Analyst (Opta)",
      "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-30T21:05:00Z",
+   "title": "Magnus Carlsen wins a record tenth world blitz chess title",
+   "why": "Norway's Magnus Carlsen beat Turkey's Ediz Gurel 2.5-0.5 in the final in Istanbul on 30 December. In the women's event, China's Zhu Jiner beat England's Bodhana Sivanandan 3-1 for her first world title. Sivanandan, 11, is the youngest finalist in the championship's history.",
+   "sources": [
+    {
+     "name": "FIDE",
+     "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+    },
+    {
+     "name": "The Standard (Reuters)",
+     "url": "https://www.thestandard.com.hk/sports-updates/article/352745/Carlsen-Chinas-Zhu-lift-world-chess-blitz-titles"
+    },
+    {
+     "name": "Open Magazine",
+     "url": "https://openthemagazine.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-zhu-jiner-takes-womens-crown"
     }
    ]
   },
@@ -151,23 +255,24 @@
    "serious": true,
    "developing": true,
    "published": "2026-12-30T20:00:00Z",
-   "title": "Iran says seven tankers caught fire after hitting mines near Hormuz",
-   "why": "Iran's navy says seven tankers caught fire after hitting mines in the eastern Strait of Hormuz overnight into 31 December, accusing them of breaking its rules. It gave no names or casualty figures. Reuters could not verify the claim; the US says main routes were cleared of mines.",
-   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide; US officials are reportedly weighing further strikes on Iran.",
+   "title": "Oil prices jump as Trump weighs new strikes on Iran, reports say",
+   "why": "The New York Times and Axios report that President Trump met advisers on 30 December about new strikes on Iran, with no decision yet. Brent crude rose over 4.5% to above $88. Iran says its forces are ready to respond, and claims 13 ships hit mines in two days.",
+   "matters": "Attacks on Gulf shipping and renewed fighting could push up fuel prices worldwide.",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-trump-mulling-new-attacks-on-iran-axios-and-nyt"
+    },
     {
      "name": "Reuters (via Yahoo)",
      "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
-    },
-    {
-     "name": "Press TV",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/31/784506/seven-tankers-hit-sea-mines-in-hormuz-strait-irans-navy-warns-of-further-explosions"
     }
-   ]
+   ],
+   "changed": "Updated: US media report Trump is weighing new strikes on Iran; oil prices jumped"
   },
   {
    "section": "money",
@@ -283,21 +388,48 @@
    "section": "climate",
    "serious": true,
    "published": "2026-12-30T10:00:00Z",
-   "title": "Heaviest snowfall in decades kills at least 25 in Indian-administered Kashmir",
-   "why": "A week of heavy snow has killed at least 25 people in Indian-administered Kashmir, 21 of them in avalanches, local authorities say. More than 1,000 people were rescued from the resort of Sonamarg. In neighbouring Ladakh, officials say an avalanche near Drass has killed seven.",
-   "matters": "Forecasters expect temperatures below minus 15C in hill areas to last about four more days.",
+   "title": "Avalanche buries village in Indian-administered Kashmir, killing at least 28",
+   "why": "An avalanche hit a village in the Gurez valley, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Deputy Chief Minister Surinder Choudhary says 28 bodies have been found and more than 60 people are missing. Broken communications delayed news of the disaster.",
+   "matters": "Officials say bad weather is slowing rescue teams, and Prime Minister Narendra Modi has announced compensation for families.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-more-than-60-feared-killed-by-avalanche-in-indian-kashmir"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia"
+    },
+    {
+     "name": "Open Magazine",
+     "url": "https://openthemagazine.com/india/gurez-avalanche-28-dead-dozens-missing-as-rescue-operations-battle-extreme-weather-in-kashmir"
+    },
     {
      "name": "Reuters (via WHBL)",
      "url": "https://whbl.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
+    }
+   ],
+   "developing": true,
+   "changed": "Updated: an avalanche in the Gurez valley killed at least 28, with dozens missing"
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-30T10:00:00Z",
+   "title": "New Caledonia crew wins the Sydney to Hobart yacht race overall",
+   "why": "BCI Origami, a small yacht from the French Pacific territory of New Caledonia, won the Tattersall Cup for the best corrected time in the Sydney to Hobart race on 30 December. It beat Min River by about 10 minutes. Tribeca Loyal was first across the line.",
+   "matters": "It is the first win by a New Caledonian or French-flagged boat in the race's 81-year history.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-bci-origami-overall-winner-in-sydney-hobart-yacht-race"
     },
     {
-     "name": "Aaj English",
-     "url": "https://english.aaj.tv/news/330487082/at-least-25-killed-as-heavy-snowfall-triggers-avalanches-across-kashmir"
+     "name": "Mysailing",
+     "url": "https://www.mysailing.com.au/bci-origami-finishes-in-time-to-claim-the-tattersall-cup/"
     },
     {
-     "name": "Siasat (PTI)",
-     "url": "https://www.siasat.com/iaf-choppers-rescue-195-in-kashmir-ladakh-avalanches-3610957/"
+     "name": "Sail-World",
+     "url": "https://www.sail-world.com/news/302544/BCI-Origami-wins-Tattersall-Cup"
     }
    ]
   },
@@ -448,6 +580,27 @@
    ]
   },
   {
+   "section": "culture",
+   "published": "2026-12-29T18:00:00Z",
+   "title": "Philomena Lee, whose story inspired the film Philomena, dies aged 93",
+   "why": "Irish adoption rights campaigner Philomena Lee has died aged 93 after a short illness, her family said. Forced to give up her son for adoption at an Irish mother and baby home in the 1950s, she inspired the 2013 film starring Judi Dench, who called her \"a remarkable person\".",
+   "matters": "Her campaign pushed for the release of tens of thousands of sealed Irish adoption records.",
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/ireland/2026/1230/1604290-adoption-rights-campaigner-philomena-lee-dies-aged-93/"
+    },
+    {
+     "name": "IrishCentral",
+     "url": "https://www.irishcentral.com/news/philomena-lee"
+    },
+    {
+     "name": "Türkiye Today (Anadolu)",
+     "url": "https://www.turkiyetoday.com/lifestyle/philomena-lee-irish-adoption-rights-campaigner-who-inspired-oscar-nominated-film-dies-3235571"
+    }
+   ]
+  },
+  {
    "section": "world",
    "published": "2026-12-29T17:00:00Z",
    "title": "Republic of Congo frees two jailed opposition leaders under presidential pardon",
@@ -529,88 +682,6 @@
    ]
   },
   {
-   "section": "sport",
-   "published": "2026-12-29T13:00:00Z",
-   "title": "South Africa beat England by 191 runs to level the Test series",
-   "why": "Kagiso Rabada and Anrich Nortje took four wickets each as England, chasing 409, were bowled out for 217 on day four in Centurion, South Africa, on 29 December. David Bedingham's 182 set up the win. The series is 1-1, with the decider in Cape Town from 3 January.",
-   "sources": [
-    {
-     "name": "News24",
-     "url": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/"
-    },
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/Sports/wireStory/paceman-rabada-wrecks-england-top-order-after-south-139230464"
-    },
-    {
-     "name": "cricket.com.au",
-     "url": "https://www.cricket.com.au/news/4629200/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-root-rabada-nortje"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-29T12:00:00Z",
-   "title": "Dutch and Belgian banks take online services offline over cyber threats",
-   "why": "Several smaller banks in the Netherlands and Belgium, including NIBC, Ayvens, BNG, Nagelmackers and Degroof Petercam, shut websites, apps or savings platforms on 29 December as a precaution. The Dutch cyber security centre says it is unclear whether the cases are linked. Nagelmackers says no customer data leaked.",
-   "matters": "Regulators say AI tools are making it easier for attackers to find weaknesses in banks' software.",
-   "sources": [
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168"
-    },
-    {
-     "name": "The Brussels Times",
-     "url": "https://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat"
-    },
-    {
-     "name": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/business/cyberthreat-fears-disrupt-banks-in-netherlands-belgium-germany-3235515"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-29T10:29:00Z",
-   "title": "Vatican confirms Pope Leo's household has a chow chow puppy named Max",
-   "why": "The Vatican says Max, a six-month-old chow chow, was an anonymous gift and is looked after by the papal household. Popes rarely keep pets: Paul VI banned them from official Vatican buildings. The Vatican says its rules on pets have not changed.",
-   "sources": [
-    {
-     "name": "Vatican News",
-     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
-    },
-    {
-     "name": "La República",
-     "url": "https://larepublica.pe/mundo/2026/12/27/leon-xiv-recibe-un-perro-de-aspecto-leonino-tras-su-regreso-de-peru-ahora-vive-en-el-apartamento-del-papa-1062126"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-29T08:00:00Z",
-   "title": "Ivory Coast to send 750 troops to help fight gangs in Haiti",
-   "why": "Ivory Coast's first soldiers were due to leave on 29 December for Haiti, where they will join the UN-authorised Gang Suppression Force supporting Haiti's police, the Ivorian press agency AIP says. It is the Ivorian army's first deployment outside Africa, after nine months of training.",
-   "matters": "The UN says more than 30,000 people have fled Carrefour, near Haiti's capital, since 30 November.",
-   "sources": [
-    {
-     "name": "AIP",
-     "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
-    },
-    {
-     "name": "Diario Libre (EFE)",
-     "url": "https://diariolibre.com/mundo/america-latina/2026/12/27/intervencion-militar-en-haiti-contra-pandillas/3759310"
-    },
-    {
-     "name": "Le360 Afrique",
-     "url": "https://afrique.le360.ma/politique/750-soldats-9-mois-de-preparation-et-un-mandat-sous-tension-en-haiti-premier-deploiement-hors-du_GZD5JWFLWFG7TNEBMGR75GE4GE/"
-    }
-   ]
-  },
-  {
    "section": "world",
    "lead": true,
    "serious": true,
@@ -651,27 +722,27 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the 48-hour New Year truce began at 21:01 GMT on 30 December",
+   "changed": "Updated: the truce appears largely to hold and a second 350-for-350 prisoner swap took place",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Russia-Ukraine New Year truce begins after prisoner swap and deadly strikes",
-   "why": "A US-brokered 48-hour truce began at 21:01 GMT on 30 December, after each side freed 350 prisoners, with 350 more each due on 31 December. Hours earlier, Kursk's governor said a Ukrainian strike killed at least 10 in Lgov, Russia; Zelensky said Russia fired over 50 missiles and 350 drones.",
-   "matters": "The Kremlin says new US-mediated peace talks could take place in Abu Dhabi as early as January.",
+   "title": "Russia-Ukraine New Year truce largely holds as prisoner swap completed",
+   "why": "A US-brokered 48-hour truce that began at 21:01 GMT on 30 December appeared largely to hold on 31 December, with no air raid alerts in Kyiv, AFP reports. Russia says it recorded 420 Ukrainian violations. Each side freed 350 more prisoners, bringing the two-day exchange to 1,400.",
+   "matters": "Ukraine's negotiator says another swap of 500 each is planned around 7 January; new peace talks may follow.",
    "sources": [
     {
-     "name": "AP (via CBS News)",
-     "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
     },
     {
-     "name": "Korea Times (AFP)",
-     "url": "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    },
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/world/europe/russia-ukraine-swap-pows-after-2-day-new-year-truce-begins"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
-    },
-    {
-     "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
     }
    ]
   },
