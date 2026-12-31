@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-31T01:44:05Z",
+ "updated": "2026-12-31T07:46:43Z",
  "items": [
+  {
+   "section": "money",
+   "published": "2026-12-31T02:00:00Z",
+   "title": "Trump signs law banning Chinese cars from the US until 2042",
+   "why": "President Donald Trump signed the Connected Vehicle Security Act on 30 December, barring the import, manufacture and sale of Chinese cars in the US until at least 2042. It also covers Russian, Iranian and North Korean vehicles. China's foreign ministry says it \"firmly opposes\" the measures.",
+   "matters": "Brands such as BYD, Geely and Xiaomi stay shut out of the world's second-biggest car market.",
+   "sources": [
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
+    },
+    {
+     "name": "ABC Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-30T23:24:00Z",
+   "title": "Tour bus plunges off icy road in eastern Turkey, killing 23",
+   "why": "A coach taking holidaymakers from Diyarbakır to Tbilisi, Georgia, skidded on ice and fell about 50 metres near Erzurum early on 31 December. Interior Minister Mustafa Çiftçi says 23 people died and 25 were injured. The governor says it was not driven to suit the conditions.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkey"
+    },
+    {
+     "name": "Daily Sabah (Anadolu)",
+     "url": "https://www.dailysabah.com/turkiye/bus-crash-in-eastern-turkiye-kills-23-injures-25/news"
+    },
+    {
+     "name": "Euronews (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/least-23-killed-tour-bus-070215922.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-30T22:30:00Z",
+   "title": "Copper prices jump as US sets 15% tariff on refined copper",
+   "why": "President Trump signed a proclamation on 30 December putting a 15% tariff on refined copper imports from 1 January, rising to 30% in 2028. Copper in Shanghai hit its 9% daily limit, and London prices rose by up to 9%, Reuters reports. Chile supplies 46% of US refined copper imports.",
+   "matters": "Analysts say it could raise costs for makers of cars, wiring and electrical equipment.",
+   "sources": [
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    },
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "published": "2026-12-30T22:30:00Z",
+   "title": "Wallace and Gromit creator Nick Park knighted in UK New Year Honours",
+   "why": "Animator Nick Park, who made Wallace and Gromit, has been knighted in King Charles's New Year Honours, published on 30 December. The four-time Oscar winner, 68, called it \"totally unexpected\". He is one of 1,171 people recognised in the UK list.",
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://assets.publishing.service.gov.uk/media/6b3559ecbacb43d6dfd3dd22/New_Year_Honours_List_2027.pdf"
+    },
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/31/cracking-honour-gromit-wallace-gromit-creator-knighted"
+    },
+    {
+     "name": "Yahoo (Cover Media)",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/wallace-gromit-creator-nick-park-005539246.html"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-30T22:00:00Z",
+   "title": "US removes South Africa and Rwanda from African duty-free trade scheme",
+   "why": "President Trump signed a proclamation on 30 December ending South Africa's and Rwanda's duty-free access to the US under the African Growth and Opportunity Act (AGOA) from 1 January. Washington cites trade barriers, corruption and human rights. South Africa exported about $1.7 billion under the scheme in 2025.",
+   "matters": "Exports such as South African car parts and wine, and Rwandan coffee, will now face normal US tariffs.",
+   "sources": [
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/economic-indicators/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1-5108454"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/news/2026-12-31-trump-proclamation-ends-sa-and-rwanda-agoa-benefits/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/11/2/us-to-suspend-south-africa-and-rwanda-from-duty-free-trade-access"
+    }
+   ]
+  },
   {
    "section": "sport",
    "published": "2026-12-30T21:30:00Z",
@@ -18,6 +122,50 @@
     {
      "name": "The Analyst (Opta)",
      "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-30T20:10:00Z",
+   "title": "Military plane crashes into buildings at Ecuador's Cuenca airport, killing two",
+   "why": "An Ecuadorian air force plane carrying five people overran the runway in Cuenca, southern Ecuador, on 30 December after reporting a total loss of flight controls, city officials say. It hit the airport wall and nearby buildings, starting a large fire. The defence ministry says two air force personnel died.",
+   "sources": [
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/2026/1231/1604378-ecuador-crash/"
+    },
+    {
+     "name": "Newsweek (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/military-plane-slams-ecuador-building-224600610.html"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-30T20:00:00Z",
+   "title": "Iran says seven tankers caught fire after hitting mines near Hormuz",
+   "why": "Iran's navy says seven tankers caught fire after hitting mines in the eastern Strait of Hormuz overnight into 31 December, accusing them of breaking its rules. It gave no names or casualty figures. Reuters could not verify the claim; the US says main routes were cleared of mines.",
+   "matters": "Attacks on Gulf shipping can push up fuel prices worldwide; US officials are reportedly weighing further strikes on Iran.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+     "name": "Press TV",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/31/784506/seven-tankers-hit-sea-mines-in-hormuz-strait-irans-navy-warns-of-further-explosions"
     }
    ]
   },
@@ -43,26 +191,72 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-30T19:00:00Z",
+   "title": "Snap agrees $350m settlement with US states over teen safety",
+   "why": "Snapchat owner Snap agreed on 30 December to pay $350 million to settle claims by 38 US states and Washington DC that its app was designed to hook young users. It admits no wrongdoing. The deal, needing court approval, adds time limits, nudity blurring and parental controls for teens.",
+   "matters": "It is the second big settlement between US states and a social media firm over young users, after Meta.",
+   "sources": [
+    {
+     "name": "AP (via PBS)",
+     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+    },
+    {
+     "name": "ABC Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-30T15:00:00Z",
+   "title": "Liberia's former vice-president ordered back to prison in cocaine case",
+   "why": "A court in Liberia's capital, Monrovia, ordered former vice-president Jewel Howard-Taylor back to prison after prosecutors said her health had improved. She had been under home detention since September. She denies charges linked to a $317 million cocaine seizure; her lawyers say the case is politically motivated.",
+   "sources": [
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/former-liberia-vice-president-ordered-064857708.html"
+    },
+    {
+     "name": "FrontPage Africa",
+     "url": "https://frontpageafricaonline.com/liberia-former-vp-jewel-howard-taylor-returned-to-monrovia-central-prison-following-court-order/"
+    },
+    {
+     "name": "GNN Liberia",
+     "url": "https://gnnliberia.com/former-vice-president-jewel-howard-taylor-ordered-back-to-monrovia-central-prison/"
+    }
+   ]
+  },
+  {
    "section": "climate",
    "developing": true,
    "published": "2026-12-30T12:00:00Z",
-   "title": "Powerful storm hits California, forcing evacuations and cancelling LA's New Year party",
-   "why": "A multi-day storm brought flash floods to Marin County, north of San Francisco, on 29–30 December, prompting evacuations near San Anselmo Creek. Los Angeles cancelled its downtown New Year's Eve celebration and warned homes near wildfire burn scars. Up to 11 feet of snow could fall in the Sierra Nevada.",
-   "matters": "Forecasters warn of life-threatening flash flooding around Los Angeles on New Year's Day.",
+   "title": "California storm forces first weather postponement of the Rose Parade",
+   "why": "Organisers postponed Pasadena's New Year's Day Rose Parade on 30 December, the first weather-related move in its history, aiming for 2 January instead. The storm has already caused floods and evacuations north of San Francisco, and Los Angeles cancelled its New Year's Eve celebration.",
+   "matters": "Forecasters warn of a rare top-level flood risk around Los Angeles on New Year's Day, especially near wildfire burn scars.",
    "sources": [
     {
-     "name": "AP (via OPB)",
-     "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
+     "name": "AP (via ABC News)",
+     "url": "https://abcnews.com/US/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271361"
     },
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
+     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
     },
     {
      "name": "The Weather Channel",
-     "url": "https://weather.com/2026/12/30/storms/severe/liveblogs/live-updates-monster-storms-slam-california-with-floods-snow-winds"
+     "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
+    },
+    {
+     "name": "AP (via OPB)",
+     "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
     }
-   ]
+   ],
+   "changed": "Updated: the Rose Parade in Pasadena has been postponed"
   },
   {
    "section": "world",
@@ -82,6 +276,28 @@
     {
      "name": "The New Arab",
      "url": "https://www.newarab.com/news/turkey-says-its-russian-s-400-defence-systems-have-left"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "serious": true,
+   "published": "2026-12-30T10:00:00Z",
+   "title": "Heaviest snowfall in decades kills at least 25 in Indian-administered Kashmir",
+   "why": "A week of heavy snow has killed at least 25 people in Indian-administered Kashmir, 21 of them in avalanches, local authorities say. More than 1,000 people were rescued from the resort of Sonamarg. In neighbouring Ladakh, officials say an avalanche near Drass has killed seven.",
+   "matters": "Forecasters expect temperatures below minus 15C in hill areas to last about four more days.",
+   "sources": [
+    {
+     "name": "Reuters (via WHBL)",
+     "url": "https://whbl.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
+    },
+    {
+     "name": "Aaj English",
+     "url": "https://english.aaj.tv/news/330487082/at-least-25-killed-as-heavy-snowfall-triggers-avalanches-across-kashmir"
+    },
+    {
+     "name": "Siasat (PTI)",
+     "url": "https://www.siasat.com/iaf-choppers-rescue-195-in-kashmir-ladakh-avalanches-3610957/"
     }
    ]
   },
@@ -395,58 +611,28 @@
    ]
   },
   {
-   "section": "climate",
-   "published": "2026-12-29T06:00:00Z",
-   "title": "Climate change worsened 19 of 24 extreme weather events studied, scientists say",
-   "why": "World Weather Attribution's year-end review found climate change played a role in 19 of the 24 disasters it studied in depth in 2026, from heatwaves to wildfires. Heat showed the clearest signal. Two cases were inconclusive and three showed no evidence of change.",
-   "matters": "It suggests warming, not only this year's strong El Niño, drove many of 2026's worst disasters.",
-   "sources": [
-    {
-     "name": "World Weather Attribution",
-     "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
-    },
-    {
-     "name": "The Independent (via Yahoo)",
-     "url": "https://www.yahoo.com/news/science/articles/four-five-extreme-weather-events-120328470.html"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-29T04:00:00Z",
-   "title": "Mongolia enthrones 11-year-old boy as its top Buddhist leader",
-   "why": "An 11-year-old boy was enthroned on 29 December in Mongolia's capital, Ulaanbaatar, as the 10th Jebtsundamba Khutuktu, the country's leading Tibetan Buddhist figure. The Dalai Lama backed his selection. China, which claims authority over such successions, urged Mongolia to resist \"external forces\".",
-   "matters": "The ceremony tests Mongolia's balance between its religious traditions and its giant neighbour, China.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261229-mongolia-enthrones-boy-as-buddhist-leader-risking-china-ire"
-    },
-    {
-     "name": "ABC Australia (AP)",
-     "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
-    }
-   ]
-  },
-  {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Cuba's president called US drone claims 'ridiculous'; Trump says talks are 'extremely good'",
+   "changed": "Updated: the White House formally notified Congress; Cuba says there is communication but 'no negotiation'",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck a naval shipyard in Havana on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. On 30 December President Miguel Díaz-Canel called the drone claims \"completely ridiculous\", saying the site assembled household goods. Donald Trump called talks with Cuban officials \"extremely good\".",
-   "matters": "France, Germany and Britain say they cannot support the strike; rights groups say at least seven Cuban activists have been detained.",
+   "why": "US jets struck Havana's naval shipyard on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. The White House formally notified Congress on 30 December. Trump says talks are going well, but Cuba's deputy foreign minister says there is communication, not negotiation.",
+   "matters": "UN Secretary-General António Guterres called the strike a violation of international law; Washington says it removed a threat.",
    "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "ABC News (US)",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    },
+    {
+     "name": "Radio Habana Cuba",
+     "url": "https://www.radiohc.cu/en/deputy-foreign-minister-fernandez-de-cossio-no-negotiation-or-structured-dialogue-between-cuba-and-the-u-s/"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
@@ -456,20 +642,8 @@
      "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
     },
     {
-     "name": "CTV News (AFP)",
-     "url": "https://www.ctvnews.ca/world/article/cuban-president-says-drones-never-posed-threat-to-us/"
-    },
-    {
      "name": "AP (via PBS)",
      "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    },
-    {
-     "name": "MercoPress",
-     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
     }
    ]
   },
@@ -505,12 +679,20 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Bangladesh accuses India of a role in a 'staged' return bid",
+   "changed": "Updated: Bangladesh launched a nationwide security operation; India says Hasina chose to return",
    "published": "2026-12-28T06:00:00Z",
    "title": "Bangladesh summons India's envoy over Hasina's failed return",
-   "why": "Bangladesh summoned India's High Commissioner on 29 December after ousted prime minister Sheikh Hasina was turned back at the Benapole border the day before. Its foreign ministry called it a \"carefully staged event\" and questioned India's role. India says Dhaka's extradition request is under legal review.",
+   "why": "Ousted prime minister Sheikh Hasina was turned back at the border on 28 December; Bangladesh accused India of helping a \"staged\" return bid. India says she chose to return of her own free will. Bangladesh has launched an army and police operation after clashes that killed at least 17.",
    "matters": "Hasina's return bid set off deadly unrest and is straining ties between the two neighbours.",
    "sources": [
+    {
+     "name": "Daily Sabah (Reuters)",
+     "url": "https://dailysabah.com/world/asia-pacific/bangladesh-starts-major-ops-as-hasinas-failed-return-sparks-unrest"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+    },
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
@@ -522,22 +704,6 @@
     {
      "name": "Siasat (PTI)",
      "url": "https://siasat.com/bangladesh-summons-indian-envoy-over-hasinas-bid-to-return-home-3610094"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
-    },
-    {
-     "name": "The Business Standard",
-     "url": "https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
-    },
-    {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
     }
    ]
   },
@@ -573,67 +739,31 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the Arab League condemned Ethiopia and Ethiopia rejected the resolution",
+   "changed": "Updated: a drone strike on a hotel in Gedaref killed an Al Jazeera cameraman",
    "published": "2026-12-27T15:00:00Z",
-   "title": "Arab League condemns Ethiopia over Sudan attacks; Ethiopia says none happened",
-   "why": "Arab League ministers on 29 December condemned what they called Ethiopian attacks on Sudan. Sudan, which recalled its ambassador on 27 December, says RSF paramilitaries attacked from Ethiopian soil. Ethiopia says \"no such attacks have occurred\" and accuses Sudan's army of arming Ethiopian rebels.",
-   "matters": "A border war would widen Sudan's conflict; more than 6,000 people have already fled the area, the UN says.",
+   "title": "Drone strike in Sudan near Ethiopian border kills Al Jazeera cameraman",
+   "why": "Drones struck a hotel in Gedaref, eastern Sudan, near the Ethiopian border, killing one of Al Jazeera's cameramen, the network says. Sudanese military sources blame the RSF paramilitaries, who have not commented. Sudan accuses Ethiopia of letting the RSF attack from its soil; Ethiopia denies this.",
+   "matters": "The UN warns of a wider regional conflict; Arab League ministers have condemned Ethiopia, which rejects the accusations.",
    "sources": [
+    {
+     "name": "BBC (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
+    },
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/media/al-jazeera-says-cameraman-al-tayeb-hassan-killed-in-sudan-hotel-strike-3018362"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/"
+    },
     {
      "name": "Dabanga",
      "url": "https://www.dabangasudan.org/en/all-news/article/arab-league-condemns-ethiopian-attacks-on-sudan-as-addis-ababa-rejects-resolution"
     },
     {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/30/arab-league-sudan-ethiopia/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762"
-    },
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975"
-    },
-    {
-     "name": "Radio Tamazuj",
-     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
-    },
-    {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Iran's Revolutionary Guards say two more tankers exploded and caught fire",
-   "published": "2026-12-27T07:40:00Z",
-   "title": "Iran says two more tankers caught fire in the Strait of Hormuz",
-   "why": "Iran's Revolutionary Guards said two tankers exploded and caught fire in the Strait of Hormuz on 30 December, accusing them of smuggling oil, without naming the ships or giving a cause. India says one of its sailors died in a drone attack on a ship there on 28 December.",
-   "matters": "Repeated attacks on Gulf shipping can push up fuel prices worldwide.",
-   "sources": [
-    {
-     "name": "Express Tribune",
-     "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-    },
-    {
-     "name": "Tasnim",
-     "url": "https://www.tasnimnews.ir/en/news/2026/12/30/3784614/irgc-reports-explosion-of-two-tankers-smuggling-oil-through-hormuz-strait"
-    },
-    {
-     "name": "Kuwait Times",
-     "url": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"
-    },
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
     }
    ]
   }
