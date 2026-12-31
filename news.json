@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-30T13:43:03Z",
+ "updated": "2026-12-31T01:44:05Z",
  "items": [
+  {
+   "section": "sport",
+   "published": "2026-12-30T21:30:00Z",
+   "title": "Arsenal beat Fulham 2-1 to end 2026 six points clear",
+   "why": "Arsenal came from behind to win 2-1 at Fulham's Craven Cottage in London on 30 December. Calvin Bassey put Fulham ahead before Piero Hincapié equalised and Christos Tzolis scored the winner in the 41st minute. Arsenal have 41 points, six more than Manchester City.",
+   "sources": [
+    {
+     "name": "TNT Sports",
+     "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/fulham-arsenal_mtc21882993/live-commentary.shtml"
+    },
+    {
+     "name": "Goal",
+     "url": "https://www.goal.com/en/news/video-arsenal-return-to-winning-ways-by-beating-fulham-and-stretch-the-gap-to-manchester-city/bltda7e3502000e7f07"
+    },
+    {
+     "name": "The Analyst (Opta)",
+     "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-30T19:00:00Z",
+   "title": "US Federal Reserve minutes point to more interest rate rises in 2027",
+   "why": "Minutes of the Fed's 8–9 December meeting, released on 30 December, show \"almost all\" officials expect further rate rises to be needed. The Fed raised its key rate to 4–4.25% at that meeting. Most officials judged that progress on lowering inflation had stalled.",
+   "matters": "Higher US rates tend to raise borrowing costs worldwide and strengthen the dollar.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Korea Times (Reuters)",
+     "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns"
+    },
+    {
+     "name": "Swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "developing": true,
+   "published": "2026-12-30T12:00:00Z",
+   "title": "Powerful storm hits California, forcing evacuations and cancelling LA's New Year party",
+   "why": "A multi-day storm brought flash floods to Marin County, north of San Francisco, on 29–30 December, prompting evacuations near San Anselmo Creek. Los Angeles cancelled its downtown New Year's Eve celebration and warned homes near wildfire burn scars. Up to 11 feet of snow could fall in the Sierra Nevada.",
+   "matters": "Forecasters warn of life-threatening flash flooding around Los Angeles on New Year's Day.",
+   "sources": [
+    {
+     "name": "AP (via OPB)",
+     "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
+    },
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/30/storms/severe/liveblogs/live-updates-monster-storms-slam-california-with-floods-snow-winds"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-30T10:00:00Z",
@@ -43,6 +106,48 @@
    ]
   },
   {
+   "section": "tech",
+   "published": "2026-12-30T07:00:00Z",
+   "title": "Hackers deface French parliament website as France reports wave of cyberattacks",
+   "why": "The websites of France's National Assembly and its election-information service were defaced shortly before midnight on 29 December and taken offline, the national cyber agency ANSSI says. A hacker calling themselves \"0xRuby\" claimed to have stolen data. Paris prosecutors have opened an investigation.",
+   "matters": "Prime Minister Sébastien Lecornu says AI now lets attackers work \"on an industrial scale\" and promised faster security upgrades.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+    },
+    {
+     "name": "Franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html"
+    },
+    {
+     "name": "ICI (Radio France)",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_locale=56"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-30T06:30:00Z",
+   "title": "Japan's SMBC agrees deal to take control of India's Yes Bank",
+   "why": "Yes Bank's board approved a plan on 30 December for Japan's Sumitomo Mitsui Banking Corporation to raise its stake from about 25% to around 62%, investing up to 531.8 billion rupees. The deal is worth up to about $7.5 billion and needs shareholder and regulatory approval.",
+   "matters": "It would be one of the biggest foreign takeovers in India's banking sector.",
+   "sources": [
+    {
+     "name": "The Pioneer (PTI)",
+     "url": "https://dailypioneer.com/business/smbc-to-raise-yes-bank-stake-to-62-with-up-to-rs-53180-crore-investment"
+    },
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/business-deals/smfg-s-acquisition-of-india-s-yes-bank-adds-final-piece-of-asia-strategy"
+    },
+    {
+     "name": "Swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
+    }
+   ]
+  },
+  {
    "section": "sport",
    "changed": "Updated: rain forced a draw on the final day",
    "published": "2026-12-30T06:00:00Z",
@@ -61,6 +166,27 @@
     {
      "name": "ANI (via The Tribune)",
      "url": "https://www.tribuneindia.com/news/sports/rain-denies-new-zealand-victory-as-boxing-day-test-against-australia-ends-in-draw"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-29T23:00:00Z",
+   "title": "Iran warns South Korea over expanding its navy mission towards Hormuz",
+   "why": "South Korea's parliament voted 215 to 14 on 29 December to extend its Cheonghae naval unit to 2027 and move it to waters south of Oman. Iran said Seoul \"will be held responsible\". South Korean officials say the mission protects shipping and is not joining the war.",
+   "matters": "South Korea gets 60 to 70% of its crude oil through the Strait of Hormuz.",
+   "sources": [
+    {
+     "name": "Al Jazeera and Reuters (via Yahoo)",
+     "url": "https://ca.news.yahoo.com/iran-warns-seoul-over-expanding-234203326.html"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/iran-warns-south-korea-over-expanded-naval-mission-near-strait-of-hormuz/"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz"
     }
    ]
   },
@@ -102,6 +228,26 @@
     {
      "name": "UPI",
      "url": "https://www.upi.com/Sports_News/Soccer/2026/12/30/latam-Santos-Diogenes-missing-boat/9741798633395"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-29T17:00:00Z",
+   "title": "Republic of Congo frees two jailed opposition leaders under presidential pardon",
+   "why": "General Jean-Marie Michel Mokoko, 79, and former minister André Okombi Salissa, 65, left prison in Brazzaville on 29 December after a pardon from President Denis Sassou Nguesso. Both ran against him in 2016 and were serving 20-year sentences for undermining state security. The government called it a reconciliation gesture.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence"
+    },
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/"
+    },
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/congo-brazzaville-mokoko-okombi-salissa-freed-pardon"
     }
    ]
   },
@@ -291,225 +437,35 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-29T01:00:00Z",
-   "title": "Asian shares rise as Cuba holds back from retaliating",
-   "why": "Japan's Nikkei rose 0.8% and South Korean shares 1.1% early on 29 December, Reuters reported, as traders took comfort that Cuba had not hit back after the US strike. Wall Street dipped on 28 December. Gold was near $3,600 an ounce and Brent oil about $90.",
-   "sources": [
-    {
-     "name": "FMT (Reuters)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief"
-    },
-    {
-     "name": "Swissinfo (Bloomberg)",
-     "url": "https://swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
-    }
-   ]
-  },
-  {
-   "section": "climate",
-   "changed": "Updated: fires broke out but warnings were downgraded as a cool change arrived",
-   "published": "2026-12-29T00:00:00Z",
-   "title": "No homes lost as south-eastern Australia endures 'catastrophic' fire day",
-   "why": "Parts of Victoria and South Australia were rated \"catastrophic\" on 29 December as temperatures passed 44C. Several fires prompted emergency warnings, including one of about 1,000 hectares at Swan Reach, South Australia, but no homes were reported lost, ABC Australia said. About 31,000 Victorian customers lost power.",
-   "matters": "A cool change brought gusts over 100km/h and lowered temperatures; officials warned of dry lightning overnight.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
-    },
-    {
-     "name": "SBS News",
-     "url": "https://www.sbs.com.au/news/article/leaving-early-will-save-your-life-victoria-and-sa-brace-for-catastrophic-fire-danger/3vkud5383"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
-    },
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/world/3381510/swathes-of-south-australia-under-catastrophic-bushfire-warnings"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-28T22:00:00Z",
-   "title": "Gaza health ministry says war death toll has reached 75,000",
-   "why": "Gaza's health ministry said on 28 December that 75,000 Palestinians have been killed since the war began in October 2023. It says at least 1,849 have died since the October 2025 ceasefire. Its count leaves out deaths from cold, hunger and disease; the UN considers its figures reliable.",
-   "matters": "Thousands more are missing under rubble, and hospitals report fuel shortages as winter storms hit tents.",
-   "sources": [
-    {
-     "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-28T22:00:00Z",
-   "title": "Four crew die as a plane crashes near Owerri airport in Nigeria",
-   "why": "An XEJet Embraer ERJ-145 crashed on approach to Owerri, in south-eastern Nigeria's Imo state, on the night of 28 December, killing four of the five crew, airport authorities say. It was flying without passengers from Abuja. One crew member survived. Investigators are examining the cause.",
-   "sources": [
-    {
-     "name": "This Day (via allAfrica)",
-     "url": "https://allafrica.com/stories/202612290166.html"
-    },
-    {
-     "name": "Voice of Nigeria",
-     "url": "https://von.gov.ng/nsib-begins-investigation-into-xejet-aircraft-crash-in-owerri/"
-    },
-    {
-     "name": "Simple Flying",
-     "url": "https://simpleflying.com/embraer-erj-145-crash-4-dead-first-officer-survivor/"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-28T20:00:00Z",
-   "title": "HBO's Harry Potter series draws a record 46.8 million viewers",
-   "why": "The first episode of HBO's new Harry Potter series, released on 25 December, drew 46.8 million viewers worldwide in its first three days, HBO says, a record for the network. The previous record was 28.8 million for House of the Dragon in 2022. The second episode drew 43.1 million.",
-   "sources": [
-    {
-     "name": "Reuters (via Devdiscourse)",
-     "url": "https://www.devdiscourse.com/article/international/4026413-harry-potter-tv-series-brings-record-audience-to-hbo"
-    },
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-28T19:00:00Z",
-   "title": "Mbappé named best men's player at the Globe Soccer Awards in Dubai",
-   "why": "Real Madrid's Kylian Mbappé won best men's player and best forward at the Globe Soccer Awards in Dubai on 28 December, receiving his trophy from Cristiano Ronaldo. Paris Saint-Germain won best men's club; Alexia Putellas was named best women's player.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo"
-    },
-    {
-     "name": "beIN Sports",
-     "url": "https://www.beinsports.com/en-mena/football/articles-video/mbapp%C3%A9-named-best-player-at-globe-soccer-awards-2026-12-29"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.goal.com/en/news/globe-soccer-awards-2026-mbappe-steals-the-show-as-hakimi-yamal-and-al-nassr-star-also-shine/bltdf7abf1b8b292e1e"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-28T17:00:00Z",
-   "title": "India's Pranav Venkatesh, 20, wins the World Rapid Chess Championship",
-   "why": "Pranav Venkatesh won the open title in Istanbul on 28 December with 10 points from 13 rounds, unbeaten and half a point clear. Magnus Carlsen finished second on tiebreak. He is the second Indian champion after Viswanathan Anand. China's Lei Tingjie won the women's title.",
-   "sources": [
-    {
-     "name": "IANS",
-     "url": "https://ianslive.in/pranav-makes-history-becomes-second-indian-to-win-world-rapid-chess-championship-ld--20261229001954"
-    },
-    {
-     "name": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/sports/indias-pranav-venkatesh-wins-world-rapid-chess-championship-in-istanbul-3235460"
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-28T16:00:00Z",
-   "title": "Putin tells Finland a Russian missile strayed into its airspace",
-   "why": "Russian President Vladimir Putin told Finland's President Alexander Stubb in a 28 December phone call that a Russian cruise missile entered Finland because of a \"technical malfunction\", Stubb's office said. Finnish jets shot down the Kh-101 missile on 23 December. Putin said Russia would investigate.",
-   "matters": "Finland says it is likely the first time since World War Two it has fired on a hostile target at home.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
-    },
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
-    }
-   ]
-  },
-  {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Trump says some of Cuba's weapons technology may have come from Iran",
+   "changed": "Updated: Cuba's president called US drone claims 'ridiculous'; Trump says talks are 'extremely good'",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck a naval shipyard in Havana on 28 December, saying Cuba was building attack drones, which Cuba denies; Cuba then cut diplomatic ties. On 29 December Donald Trump said some Cuban weapons technology \"could have been\" Iranian, and that the US is passing its terms to Cuban officials.",
-   "matters": "UN chief António Guterres urged all sides to step back, and Russia's Vladimir Putin phoned Cuba's president to express solidarity.",
+   "why": "US jets struck a naval shipyard in Havana on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. On 30 December President Miguel Díaz-Canel called the drone claims \"completely ridiculous\", saying the site assembled household goods. Donald Trump called talks with Cuban officials \"extremely good\".",
+   "matters": "France, Germany and Britain say they cannot support the strike; rights groups say at least seven Cuban activists have been detained.",
    "sources": [
     {
-     "name": "Jerusalem Post",
-     "url": "https://www.jpost.com/international/article-919760"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
     },
     {
-     "name": "NBC Miami",
-     "url": "https://www.nbcmiami.com/news/local/trump-says-cuba-could-have-obtained-weapons-from-iran-during-shield-of-the-americas-meeting/3905491/"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
     },
     {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    },
-    {
-     "name": "AP (via Washington Times)",
-     "url": "https://www.washingtontimes.com/news/2026/dec/28/un-secretary-general-guterres-condemns-us-strikes-cuba/"
-    },
-    {
-     "name": "The Standard (Hong Kong)",
-     "url": "https://www.thestandard.com.hk/world/article/352546/UN-chief-Guterres-condemns-US-strikes-on-Cuba-calls-for-de-escalation"
+     "name": "CTV News (AFP)",
+     "url": "https://www.ctvnews.ca/world/article/cuban-president-says-drones-never-posed-threat-to-us/"
     },
     {
      "name": "AP (via PBS)",
      "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
     },
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     },
     {
      "name": "MercoPress",
@@ -521,31 +477,27 @@
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: the first 350-for-350 swap took place and a strike killed 10 in Russia's Kursk region",
+   "changed": "Updated: the 48-hour New Year truce began at 21:01 GMT on 30 December",
    "published": "2026-12-28T06:00:00Z",
-   "title": "Russia and Ukraine swap prisoners as attacks continue before New Year truce",
-   "why": "Russia and Ukraine swapped 350 prisoners each on 30 December, with more due on 31 December, Russia's defence ministry says. Russian strikes overnight killed four people in Ukraine, officials say, and Kursk's governor says a Ukrainian strike killed 10 in the Russian town of Lgov. A 48-hour truce begins tonight.",
-   "matters": "The pause is due to start at 21:01 GMT on 30 December, the second of three US-brokered holiday ceasefires.",
+   "title": "Russia-Ukraine New Year truce begins after prisoner swap and deadly strikes",
+   "why": "A US-brokered 48-hour truce began at 21:01 GMT on 30 December, after each side freed 350 prisoners, with 350 more each due on 31 December. Hours earlier, Kursk's governor said a Ukrainian strike killed at least 10 in Lgov, Russia; Zelensky said Russia fired over 50 missiles and 350 drones.",
+   "matters": "The Kremlin says new US-mediated peace talks could take place in Abu Dhabi as early as January.",
    "sources": [
     {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/ukraine/2026/1230/1604305-ukraine-russia/"
+     "name": "AP (via CBS News)",
+     "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce"
+    },
+    {
+     "name": "Korea Times (AFP)",
+     "url": "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
     },
     {
      "name": "Meduza",
-     "url": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
-    },
-    {
-     "name": "The Moscow Times",
-     "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
-    },
-    {
-     "name": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/94190"
+     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
     }
    ]
   },
@@ -590,35 +542,18 @@
    ]
   },
   {
-   "section": "world",
-   "developing": true,
-   "published": "2026-12-28T06:00:00Z",
-   "title": "Taiwan rejects Trump's remark that its chips are made 'in China'",
-   "why": "In a 27 December post, Donald Trump wrote that \"almost all Chips are made in China (Taiwan!)\". Taiwan's foreign ministry called the remarks erroneous, saying \"made in Taiwan means made in Taiwan\". China says Taiwan is its internal affair. The US State Department says its Taiwan policy is unchanged.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
-    }
-   ]
-  },
-  {
    "section": "health",
    "serious": true,
    "developing": true,
    "published": "2026-12-27T19:08:00Z",
-   "title": "Confirmed Ebola cases in DR Congo pass 14,000, with over 7,000 deaths",
-   "why": "Congo's health ministry says the Bundibugyo Ebola outbreak declared in May has reached 14,001 confirmed cases and 7,066 deaths, with Ituri province worst hit. There is no approved vaccine. Officials in rebel-held areas have recorded far more cases than the government, Reuters reports.",
-   "matters": "The US CDC calls it the second-largest Ebola outbreak on record; cases have also been confirmed in Uganda and Kenya.",
+   "title": "Confirmed Ebola cases in DR Congo pass 14,000, with over 7,100 deaths",
+   "why": "The Bundibugyo Ebola outbreak in DR Congo has passed 14,000 confirmed cases and 7,184 deaths across eight provinces, UN News reported on 30 December, citing official figures. Ituri and North Kivu account for 94% of cases. Four provinces have gone 42 days without new cases.",
+   "matters": "There is no approved vaccine for this strain; the WHO says ending violence in the east is key to stopping it.",
    "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169090"
+    },
     {
      "name": "PBS (AP)",
      "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
@@ -631,18 +566,27 @@
      "name": "Contagion Live",
      "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
     }
-   ]
+   ],
+   "changed": "Updated: the death toll rose to 7,184, UN News reports"
   },
   {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Sudan recalled its ambassador to Ethiopia",
+   "changed": "Updated: the Arab League condemned Ethiopia and Ethiopia rejected the resolution",
    "published": "2026-12-27T15:00:00Z",
-   "title": "Sudan recalls its ambassador to Ethiopia, calling it an 'aggressor state'",
-   "why": "Sudan recalled its ambassador from Addis Ababa on 27 December, Foreign Minister Mohieldin Salem said, a day after declaring Ethiopia an \"aggressor state\". Sudan says Rapid Support Forces paramilitaries attacked from Ethiopian soil with aircraft and drones. Ethiopia denies supporting the RSF and calls for a ceasefire.",
-   "matters": "Sudan has closed the Gallabat-Metema crossing and complained to the UN Security Council; more than 6,000 people have fled, the UN says.",
+   "title": "Arab League condemns Ethiopia over Sudan attacks; Ethiopia says none happened",
+   "why": "Arab League ministers on 29 December condemned what they called Ethiopian attacks on Sudan. Sudan, which recalled its ambassador on 27 December, says RSF paramilitaries attacked from Ethiopian soil. Ethiopia says \"no such attacks have occurred\" and accuses Sudan's army of arming Ethiopian rebels.",
+   "matters": "A border war would widen Sudan's conflict; more than 6,000 people have already fled the area, the UN says.",
    "sources": [
+    {
+     "name": "Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/arab-league-condemns-ethiopian-attacks-on-sudan-as-addis-ababa-rejects-resolution"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/arab-league-sudan-ethiopia/"
+    },
     {
      "name": "Anadolu Agency",
      "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762"
