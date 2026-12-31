@@ -13580,5 +13580,175 @@
         ]
       }
     ]
+  },
+  {
+    "id": "102",
+    "published": "2027-01-02",
+    "title": "A boy lama in Mongolia, Wallace and Gromit’s creator knighted and a Rose Parade rained off",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On Wednesday 30 December, Liverpool were 2-0 down away at Aston Villa but came back to win the Premier League match 5-2.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. Villa went 2-0 up inside 26 minutes at their home ground, Villa Park in Birmingham, through Pau Torres and a John McGinn penalty. The game turned in the 40th minute when Villa defender Tyrone Mings was sent off for a studs-up foul, leaving his team with 10 players. Liverpool then scored five times – through Trey Nyoni, Alexis Mac Allister, substitute Federico Chiesa with his first touch, Lewis Koumas and Florian Wirtz – ending Villa’s long unbeaten run in the league and lifting Liverpool to fourth place.",
+        "sources": [
+          [
+            "Al Jazeera · Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+            "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller"
+          ],
+          [
+            "Liverpool FC · ‘Great mentality’ – Nyoni and Koumas react to Liverpool’s comeback at Aston Villa",
+            "https://www.liverpoolfc.com/news/trey-nyoni-and-lewis-koumas-react-to-liverpool-comeback-at-aston-villa"
+          ],
+          [
+            "Yahoo Sports (Anfield Index) · Liverpool produce stunning comeback to thrash Aston Villa 5-2",
+            "https://sports.yahoo.com/soccer/articles/liverpool-produce-stunning-comeback-thrash-222600483.html"
+          ],
+          [
+            "Within Nigeria · Premier League table 2026: Arsenal end year on top",
+            "https://www.withinnigeria.com/2026/12/31/premier-league-table-2026-arsenal-end-year-on-top-as-man-utd-spurs-struggle/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On Wednesday 30 December King Charles’s New Year Honours list named 1,171 people, from celebrities to community volunteers. Find the partners.",
+        "pairs": [
+          [
+            "Nick Park",
+            "The creator of Wallace and Gromit, knighted – so now “Sir Nick”"
+          ],
+          [
+            "Lando Norris",
+            "The 2025 Formula 1 world champion, made an MBE"
+          ],
+          [
+            "Sarah Storey",
+            "The Paralympic cycling great, already a dame, promoted to Dame Grand Cross"
+          ],
+          [
+            "Fara Williams",
+            "The former England football midfielder, made an OBE"
+          ]
+        ],
+        "why": "The pairs are: Nick Park – the Wallace and Gromit animator, knighted for services to animation, the creative industries and charity; Lando Norris – the McLaren driver and 2025 F1 champion, made an MBE; Sarah Storey – promoted to Dame Grand Cross, a step above the damehood she already had; Fara Williams – the ex-England midfielder, made an OBE. The New Year Honours are awards given by the King every January to people chosen for their achievements or service. A knighthood (for women, a damehood) brings the title “Sir” or “Dame”; below it come CBE, OBE and MBE, which are ranks of the Order of the British Empire. Park said he and his wife “just looked at each other gobsmacked, thinking ‘Is this a joke?’”",
+        "sources": [
+          [
+            "BBC (via Yahoo News) · Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+            "https://www.yahoo.com/news/world/articles/nick-park-shirley-ballas-lando-225758912.html"
+          ],
+          [
+            "Al Jazeera · Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+            "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list"
+          ],
+          [
+            "PinkNews · New Year Honours 2027: every celebrity on the list",
+            "https://www.thepinknews.com/2026/12/30/new-year-honours-2027-celebrities/"
+          ],
+          [
+            "The Mirror (via AOL) · New Year Honours List 2027 in full",
+            "https://www.aol.com/articles/honours-list-2027-full-shirley-223449000.html"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "Which country is this? A new rule started there on New Year’s Day.",
+        "clues": [
+          "From 1 January 2027, social media companies must find and close the accounts of children under 15 on apps such as Instagram, TikTok and Facebook",
+          "Ages can be checked with a government app called Kids Wallet, which uses a QR code instead of sharing personal details",
+          "Prime Minister Kyriakos Mitsotakis announced that the ban would be enforced, with the agreement of the European Commission"
+        ],
+        "options": [
+          "Australia",
+          "Greece",
+          "Japan",
+          "Canada"
+        ],
+        "correct": 1,
+        "why": "It is Greece. Its parliament passed the law in the autumn, and from 1 January 2027 children under 15 are not allowed to have accounts on major social media platforms. The companies – not parents – must find and switch off those accounts; Meta and TikTok said they would comply, and the government will check progress every two weeks. The clue that gives it away is Kyriakos Mitsotakis, Greece’s prime minister. Australia was the first country to ban social media for children, in December 2025, but its limit is under 16, not under 15.",
+        "sources": [
+          [
+            "Al Jazeera (AP) · Greece to enforce social media ban for under-15s from January 1",
+            "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+          ],
+          [
+            "Euronews · Greece to enforce social media ban for under-15s from January 2027",
+            "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+          ],
+          [
+            "Engadget · Greece enacts social media ban for kids under 15",
+            "https://www.engadget.com/2295143/greece-enacts-social-media-ban-for-kids-under-15/"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Tuesday 29 December an 11-year-old boy was enthroned in Mongolia as the Bogd Gegeen, the country’s highest Buddhist spiritual leader. Put these steps in his story in order, earliest first.",
+        "items": [
+          "He is enthroned at Gandan monastery in Ulaanbaatar, Mongolia’s capital",
+          "The Dalai Lama introduces the boy to the world at a ceremony in Dharamsala, India",
+          "The boy is born in the United States, one of twins",
+          "On a visit to Mongolia, the Dalai Lama announces that the next Bogd Gegeen has been chosen"
+        ],
+        "correctOrder": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "why": "The right order is: he is born in the US (about 2015 – he is 11 now); the Dalai Lama announces the choice on a visit to Mongolia (2016); the Dalai Lama introduces him in Dharamsala (March 2023); he is enthroned in Ulaanbaatar (29 December 2026). The boy, named publicly only as A. Altannar, is the 10th Jebtsundamba Khutuktu, also called the Bogd Gegeen – in Tibetan Buddhism, a leader believed to be reborn in a new body. China said it had “noted” the enthronement and urged Mongolians to oppose “interference from external forces”.",
+        "sources": [
+          [
+            "PBS NewsHour (AP) · Mongolia enthrones an 11-year-old boy as the country’s spiritual leader, drawing China’s criticism",
+            "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+          ],
+          [
+            "ABC News (Australia) · 11yo boy appointed Mongolian leader of Tibetan Buddhism",
+            "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
+          ],
+          [
+            "Euronews · An 11-year-old boy is Mongolia’s new spiritual leader",
+            "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "California’s famous Rose Parade, with its flower-covered floats, has been held in Pasadena on New Year’s Day for well over a century. What happened to it for the first time ever this year?",
+        "options": [
+          "It was held at night, with floats lit up by fairy lights",
+          "It was postponed from New Year’s Day because of a powerful storm",
+          "It used artificial flowers because of a shortage of roses",
+          "It was moved to a different city"
+        ],
+        "correct": 1,
+        "why": "It was postponed from New Year’s Day because of a powerful storm. On Wednesday 30 December the organisers, the Tournament of Roses, said that after talking to Pasadena’s city, fire and police officials, holding the parade on 1 January was “not a safe or viable option”, as forecasters warned of heavy rain, a rare top-level flood threat and gusts of up to 45 mph (72 km/h). They aimed to hold it on Saturday 2 January instead. It was the first time the parade has been moved because of weather; it has only ever been cancelled four times – three times during World War II and once in 2021 because of COVID-19.",
+        "sources": [
+          [
+            "CBS Los Angeles · Rose Parade postponed amid powerful Southern California storm, new date to be confirmed",
+            "https://www.cbsnews.com/losangeles/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
+          ],
+          [
+            "Boston.com (AP) · Powerful storm forces unprecedented postponement of California’s Rose Parade",
+            "https://www.boston.com/weather/national-news/2026/12/30/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/"
+          ],
+          [
+            "The Weather Channel · Rose Parade postponed because of storms",
+            "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
+          ]
+        ]
+      }
+    ]
   }
 ]
