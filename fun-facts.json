@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2588,6 +2588,32 @@
         {
           "name": "Natural History Museum of Utah",
           "url": "https://nhmu.utah.edu/articles/what-oldest-tree-world"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "folklore",
+      "emoji": "⚔️",
+      "title": "Vikings in horned helmets",
+      "myth": "Viking warriors charged into battle wearing helmets with big horns on them.",
+      "truth": "No horned helmet from the Viking Age has ever been found; the only complete one, from Gjermundbu in Norway, is a plain iron cap with an eye guard. The horns mostly come from stage costumes for Wagner’s Ring operas in the 1870s.",
+      "sources": [
+        {
+          "name": "National Museum of Denmark",
+          "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/"
+        },
+        {
+          "name": "History.com",
+          "url": "https://www.history.com/articles/did-vikings-really-wear-horned-helmets"
+        },
+        {
+          "name": "Popular Science",
+          "url": "https://www.popsci.com/science/viking-horns-truth/"
+        },
+        {
+          "name": "IFLScience",
+          "url": "https://www.iflscience.com/only-two-full-viking-age-helmets-have-ever-been-discovered-so-where-are-the-rest-and-where-are-their-horns-84466"
         }
       ]
     }
