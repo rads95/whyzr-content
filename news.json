@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-31T13:42:48Z",
+ "updated": "2027-01-01T01:44:15Z",
  "items": [
+  {
+   "section": "health",
+   "published": "2027-01-01T00:00:00Z",
+   "title": "UK ban on selling tobacco to anyone born from 2009 takes effect",
+   "why": "From 1 January, shops across the UK may never sell tobacco, cigarette papers or herbal smoking products to anyone born on or after 1 January 2009, even once they turn 18. Adults who buy for them also break the law. Vapes are not covered by the birth-date rule.",
+   "matters": "Smoking causes around 80,000 UK deaths a year; the government says this creates the first smoke-free generation.",
+   "sources": [
+    {
+     "name": "The Independent (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/landmark-tobacco-law-now-force-223037245.html"
+    },
+    {
+     "name": "NHS",
+     "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/"
+    },
+    {
+     "name": "UK government",
+     "url": "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law"
+    }
+   ]
+  },
+  {
+   "section": "money",
+   "published": "2026-12-31T22:00:00Z",
+   "title": "US raises tariffs on Canadian cars and car parts to 35%",
+   "why": "President Trump signed an order on 31 December raising tariffs on Canadian vehicles and core car parts from 25% to 35%, effective within a week of official notice. Cars covered by the North American trade deal pay only on non-US parts. Canadian Prime Minister Mark Carney called it \"unjustified\".",
+   "matters": "Canada sends most of its exports to the US, and carmakers' supply chains cross the border many times.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35"
+    },
+    {
+     "name": "ABC News (US)",
+     "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-31T16:00:00Z",
+   "title": "Pakistan says 23 soldiers and 45 fighters killed in two provinces",
+   "why": "The military says 18 soldiers died when fighters using armed drones attacked a border post near Noshki, Balochistan, and five died in South Waziristan. It says 45 fighters were killed in Balochistan and Khyber Pakhtunkhwa. The Baloch Liberation Army said it attacked two army posts, AFP reports.",
+   "matters": "Researchers say 2026 was Pakistan's deadliest year for militant violence in over a decade.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/pakistan-says-45-militants-23-163147647.html"
+    },
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+    }
+   ]
+  },
+  {
+   "section": "sport",
+   "published": "2026-12-31T14:00:00Z",
+   "title": "India, Australia, South Africa, Britain and US qualify for Olympic cricket",
+   "why": "Cricket's governing body and the IOC named five direct qualifiers for the men's event at the 2028 Los Angeles Olympics on 31 December, based on rankings. A sixth team will come from a qualifier in Bangladesh. India, Britain, Australia and South Africa are also in the women's event.",
+   "matters": "Cricket will be played at the 2028 Games in Pomona, southern California, in six-team men's and women's events.",
+   "sources": [
+    {
+     "name": "ICC",
+     "url": "https://www.icc-cricket.com/news/five-men-s-teams-confirm-qualification-for-la28"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-india-great-britain-among-direct-qualifiers-for-2028-olympic-cricket"
+    },
+    {
+     "name": "Express Tribune",
+     "url": "https://tribune.com.pk/story/2648315/us-womens-team-miss-out-on-la28"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2026-12-31T11:00:00Z",
+   "title": "Xi urges Taiwan to back 'reunification' in softer New Year speech",
+   "why": "In his televised New Year's Eve address, Chinese President Xi Jinping said he hoped more people in Taiwan would join the cause of \"reunification\", giving no timeline. Analysts say the tone was softer than last year, when he called it \"unstoppable\". Taiwan's President Lai Ching-te says \"Taiwan is Taiwan\".",
+   "matters": "The speech follows remarks by President Trump suggesting Taiwan is part of China, which Taiwan's government rejected.",
+   "sources": [
+    {
+     "name": "AP (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+    },
+    {
+     "name": "Taipei Times (Reuters)",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870437"
+    }
+   ]
+  },
   {
    "section": "world",
    "published": "2026-12-31T10:17:00Z",
@@ -19,6 +125,26 @@
     {
      "name": "The Defense Post",
      "url": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/"
+    }
+   ]
+  },
+  {
+   "section": "curious",
+   "published": "2026-12-31T10:00:00Z",
+   "title": "The world welcomes 2027, starting with Kiribati's Christmas Island",
+   "why": "Kiritimati in Kiribati was the first inhabited place to reach 2027, followed by Auckland and Sydney, where rain did not stop a 12-minute harbour display. Seoul rang its Bosingak bell, Japanese temples rang bells 108 times; Dubai, Paris and London followed, with Rio and New York still to come.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207"
+    },
+    {
+     "name": "All India Radio",
+     "url": "https://newsonair.gov.in/world-welcomes-2027-with-dazzling-fireworks-and-grand-celebrations-across-the-globe/"
     }
    ]
   },
@@ -341,9 +467,17 @@
    "developing": true,
    "published": "2026-12-30T12:00:00Z",
    "title": "California storm forces first weather postponement of the Rose Parade",
-   "why": "Organisers postponed Pasadena's New Year's Day Rose Parade on 30 December, the first weather-related move in its history, aiming for 2 January instead. The storm has already caused floods and evacuations north of San Francisco, and Los Angeles cancelled its New Year's Eve celebration.",
-   "matters": "Forecasters warn of a rare top-level flood risk around Los Angeles on New Year's Day, especially near wildfire burn scars.",
+   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years. Forecasters put Los Angeles and San Diego under the top level-4 flood risk for New Year's Day, with about 40 million people under a flood watch. Flooding, mudslides and a partial pier collapse are reported.",
+   "matters": "Areas scarred by recent wildfires face the greatest risk of mudslides, officials warn.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20261231-crashes-floods-mudslides-new-year-s-storms-cause-chaos-across-california"
+    },
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/31/forecast/regional/california-storm-new-years-flood-danger"
+    },
     {
      "name": "AP (via ABC News)",
      "url": "https://abcnews.com/US/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271361"
@@ -353,15 +487,11 @@
      "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
     },
     {
-     "name": "The Weather Channel",
-     "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
-    },
-    {
      "name": "AP (via OPB)",
      "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
     }
    ],
-   "changed": "Updated: the Rose Parade in Pasadena has been postponed"
+   "changed": "Updated: top-level flood warnings for Los Angeles on New Year's Day; mudslides reported"
   },
   {
    "section": "world",
@@ -388,13 +518,21 @@
    "section": "climate",
    "serious": true,
    "published": "2026-12-30T10:00:00Z",
-   "title": "Avalanche buries village in Indian-administered Kashmir, killing at least 28",
-   "why": "An avalanche hit a village in the Gurez valley, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Deputy Chief Minister Surinder Choudhary says 28 bodies have been found and more than 60 people are missing. Broken communications delayed news of the disaster.",
-   "matters": "Officials say bad weather is slowing rescue teams, and Prime Minister Narendra Modi has announced compensation for families.",
+   "title": "Avalanche in Indian-administered Kashmir kills at least 65, officials say",
+   "why": "An avalanche buried GG Sheikh village in the Gurez valley, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Federal minister Jitendra Singh says more than 65 people died. Officials believe it struck two or three days before survivors reached a phone signal.",
+   "matters": "Bad weather is slowing recovery, and residents protested in Srinagar calling for faster rescue and evacuation.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-more-than-60-feared-killed-by-avalanche-in-indian-kashmir"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     },
     {
      "name": "Free Press Journal",
@@ -410,7 +548,7 @@
     }
    ],
    "developing": true,
-   "changed": "Updated: an avalanche in the Gurez valley killed at least 28, with dozens missing"
+   "changed": "Updated: officials now say at least 65 people died"
   },
   {
    "section": "sport",
@@ -519,179 +657,23 @@
   },
   {
    "section": "world",
-   "published": "2026-12-29T23:00:00Z",
-   "title": "Iran warns South Korea over expanding its navy mission towards Hormuz",
-   "why": "South Korea's parliament voted 215 to 14 on 29 December to extend its Cheonghae naval unit to 2027 and move it to waters south of Oman. Iran said Seoul \"will be held responsible\". South Korean officials say the mission protects shipping and is not joining the war.",
-   "matters": "South Korea gets 60 to 70% of its crude oil through the Strait of Hormuz.",
-   "sources": [
-    {
-     "name": "Al Jazeera and Reuters (via Yahoo)",
-     "url": "https://ca.news.yahoo.com/iran-warns-seoul-over-expanding-234203326.html"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/30/iran-warns-south-korea-over-expanded-naval-mission-near-strait-of-hormuz/"
-    },
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-29T22:10:00Z",
-   "title": "Manchester City held 0-0 at Everton, staying three points behind Arsenal",
-   "why": "Everton held Manchester City to a goalless draw at Hill Dickinson Stadium in Liverpool on 29 December, with City goalkeeper Geronimo Rulli making key saves on his Premier League debut. City stay second, three points behind leaders Arsenal, who play Fulham on 30 December with a game in hand.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261229-man-city-stumble-in-everton-stalemate-brighton-held-by-spurs"
-    },
-    {
-     "name": "Sky Sports",
-     "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
-    },
-    {
-     "name": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4803554/report"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "serious": true,
-   "published": "2026-12-29T22:00:00Z",
-   "title": "Santos goalkeeper Diógenes dies in speedboat crash off Brazil",
-   "why": "The body of Santos goalkeeper Diógenes Vinicius, 25, was found on 30 December off Búzios, in Brazil's Rio de Janeiro state, a day after two speedboats collided. His baby son, his mother and the family's nanny also died, officials and his agent say. Police are investigating.",
-   "sources": [
-    {
-     "name": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios"
-    },
-    {
-     "name": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/"
-    },
-    {
-     "name": "UPI",
-     "url": "https://www.upi.com/Sports_News/Soccer/2026/12/30/latam-Santos-Diogenes-missing-boat/9741798633395"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-29T18:00:00Z",
-   "title": "Philomena Lee, whose story inspired the film Philomena, dies aged 93",
-   "why": "Irish adoption rights campaigner Philomena Lee has died aged 93 after a short illness, her family said. Forced to give up her son for adoption at an Irish mother and baby home in the 1950s, she inspired the 2013 film starring Judi Dench, who called her \"a remarkable person\".",
-   "matters": "Her campaign pushed for the release of tens of thousands of sealed Irish adoption records.",
-   "sources": [
-    {
-     "name": "RTÉ",
-     "url": "https://www.rte.ie/news/ireland/2026/1230/1604290-adoption-rights-campaigner-philomena-lee-dies-aged-93/"
-    },
-    {
-     "name": "IrishCentral",
-     "url": "https://www.irishcentral.com/news/philomena-lee"
-    },
-    {
-     "name": "Türkiye Today (Anadolu)",
-     "url": "https://www.turkiyetoday.com/lifestyle/philomena-lee-irish-adoption-rights-campaigner-who-inspired-oscar-nominated-film-dies-3235571"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-29T17:00:00Z",
-   "title": "Republic of Congo frees two jailed opposition leaders under presidential pardon",
-   "why": "General Jean-Marie Michel Mokoko, 79, and former minister André Okombi Salissa, 65, left prison in Brazzaville on 29 December after a pardon from President Denis Sassou Nguesso. Both ran against him in 2016 and were serving 20-year sentences for undermining state security. The government called it a reconciliation gesture.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence"
-    },
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/"
-    },
-    {
-     "name": "3News",
-     "url": "https://3news.com/news/world/congo-brazzaville-mokoko-okombi-salissa-freed-pardon"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-29T16:11:00Z",
-   "title": "Google says a hacker stole code from two Gemini AI models",
-   "why": "Alphabet told US regulators on 29 December that an attacker used a weakness involving an employee's login to reach a cloud testing system and copy code from its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24–25 December. Google says user data was not accessed.",
-   "matters": "Experts say it may be the first publicly known theft of code from a leading AI company.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
-    },
-    {
-     "name": "Arab News (Reuters)",
-     "url": "https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-29T15:00:00Z",
-   "title": "Meta's AI chief apologises for leaked remarks calling humans 'stupid'",
-   "why": "Alexandr Wang, Meta's chief AI officer, apologised on 29 December after The New York Times published audio of a private talk in which he called humans \"so stupid\" and used an ableist slur. He called his language \"totally dumb and wrong\" but says it was taken out of context.",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
-    },
-    {
-     "name": "Fox Business",
-     "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
-    },
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-29T14:42:00Z",
-   "title": "Spain's king asks conservative leader Feijóo to form a government",
-   "why": "King Felipe VI on 29 December nominated Alberto Núñez Feijóo, whose People's Party won 132 of 350 seats in November's election, to seek parliament's backing as prime minister. The far-right Vox party, with 52 seats, says it will vote for him. The debate is set for 12–13 January.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261229-spanish-king-asks-conservative-leader-to-form-government"
-    },
-    {
-     "name": "Catalan News",
-     "url": "https://www.catalannews.com/politics/item/king-felipe-vi-proposes-pp-leader-feijoo-as-candidate-for-the-spanish-premiership"
-    }
-   ]
-  },
-  {
-   "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: the White House formally notified Congress; Cuba says there is communication but 'no negotiation'",
+   "changed": "Updated: Cuba deployed anti-aircraft guns in Havana and called for dialogue without preconditions",
    "published": "2026-12-28T07:00:00Z",
    "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck Havana's naval shipyard on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. The White House formally notified Congress on 30 December. Trump says talks are going well, but Cuba's deputy foreign minister says there is communication, not negotiation.",
+   "why": "US jets struck Havana's naval shipyard on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. On 31 December Cuba placed anti-aircraft guns in central Havana, and President Díaz-Canel called for \"respectful\" dialogue without preconditions. The US embassy told Americans to consider leaving.",
    "matters": "UN Secretary-General António Guterres called the strike a violation of international law; Washington says it removed a threat.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+    },
+    {
+     "name": "SBS News (Korea)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919280"
+    },
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
@@ -707,10 +689,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
     },
     {
      "name": "AP (via PBS)",
@@ -775,66 +753,6 @@
     {
      "name": "Siasat (PTI)",
      "url": "https://siasat.com/bangladesh-summons-indian-envoy-over-hasinas-bid-to-return-home-3610094"
-    }
-   ]
-  },
-  {
-   "section": "health",
-   "serious": true,
-   "developing": true,
-   "published": "2026-12-27T19:08:00Z",
-   "title": "Confirmed Ebola cases in DR Congo pass 14,000, with over 7,100 deaths",
-   "why": "The Bundibugyo Ebola outbreak in DR Congo has passed 14,000 confirmed cases and 7,184 deaths across eight provinces, UN News reported on 30 December, citing official figures. Ituri and North Kivu account for 94% of cases. Four provinces have gone 42 days without new cases.",
-   "matters": "There is no approved vaccine for this strain; the WHO says ending violence in the east is key to stopping it.",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169090"
-    },
-    {
-     "name": "PBS (AP)",
-     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
-    },
-    {
-     "name": "CIDRAP",
-     "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-near-7100-dr-congo-healthcare-professionals-work-stem-flood-related-cholera"
-    },
-    {
-     "name": "Contagion Live",
-     "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"
-    }
-   ],
-   "changed": "Updated: the death toll rose to 7,184, UN News reports"
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: a drone strike on a hotel in Gedaref killed an Al Jazeera cameraman",
-   "published": "2026-12-27T15:00:00Z",
-   "title": "Drone strike in Sudan near Ethiopian border kills Al Jazeera cameraman",
-   "why": "Drones struck a hotel in Gedaref, eastern Sudan, near the Ethiopian border, killing one of Al Jazeera's cameramen, the network says. Sudanese military sources blame the RSF paramilitaries, who have not commented. Sudan accuses Ethiopia of letting the RSF attack from its soil; Ethiopia denies this.",
-   "matters": "The UN warns of a wider regional conflict; Arab League ministers have condemned Ethiopia, which rejects the accusations.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
-    },
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/media/al-jazeera-says-cameraman-al-tayeb-hassan-killed-in-sudan-hotel-strike-3018362"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/"
-    },
-    {
-     "name": "Dabanga",
-     "url": "https://www.dabangasudan.org/en/all-news/article/arab-league-condemns-ethiopian-attacks-on-sudan-as-addis-ababa-rejects-resolution"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
     }
    ]
   }
