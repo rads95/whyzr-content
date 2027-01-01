@@ -13750,5 +13750,179 @@
         ]
       }
     ]
+  },
+  {
+    "id": "103",
+    "published": "2027-01-03",
+    "title": "A street for Salah, Dracula set free and computer centres in orbit",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "On New Year’s Eve, US President Donald Trump raised the US tariff – a tax on imports – on cars and car parts from Canada, from 25% to 35%.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. A tariff is a tax charged on goods brought in from another country. On Thursday 31 December the White House published an official order, called a proclamation, raising the tariff on Canadian cars and key car parts from 25% to 35%; it starts once a formal notice appears in the US government’s official journal. Canada’s Prime Minister Mark Carney called the move “entirely unjustified” and said Canada “will not hesitate to take appropriate actions” if it goes ahead. Trump had threatened an even higher rate of 50% in August, after trade talks between the two countries broke down.",
+        "sources": [
+          [
+            "Al Jazeera · US raises tariffs on Canadian autos from 25 to 35 percent",
+            "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+          ],
+          [
+            "Fox Business · Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+            "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+          ],
+          [
+            "RTÉ (AFP) · US to further raise tariffs on Canadian vehicles",
+            "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On New Year’s Day, works first published in 1931 entered the US “public domain” – anyone there can now copy, share and adapt them for free. Find the partners.",
+        "pairs": [
+          [
+            "Dracula",
+            "The film in which Béla Lugosi played the vampire count"
+          ],
+          [
+            "Frankenstein",
+            "The film in which Boris Karloff played the monster"
+          ],
+          [
+            "City Lights",
+            "Charlie Chaplin’s silent film about the Tramp and a blind flower seller"
+          ],
+          [
+            "The Persistence of Memory",
+            "Salvador Dalí’s painting of melting clocks"
+          ]
+        ],
+        "why": "The pairs are: Dracula – Béla Lugosi’s vampire film; Frankenstein – Boris Karloff’s monster film; City Lights – Charlie Chaplin’s silent comedy; The Persistence of Memory – Dalí’s melting clocks. In the US, copyright on works published in 1931 lasted 95 years, so it ran out at the end of 2026 – “public domain” means nobody owns the copyright any more. Only the original 1931 versions became free: the novels by Bram Stoker and Mary Shelley were already free, and later remakes can still be protected. Other 1931 works freed include the song “As Time Goes By”. The rule is for the US only; many other countries use different rules.",
+        "sources": [
+          [
+            "Duke University Center for the Study of the Public Domain · Public Domain Day 2027",
+            "https://cspd.law.duke.edu/publicdomainday/2027"
+          ],
+          [
+            "Smithsonian Magazine · Happy Public Domain Day! Starting in 2027, you will be free to summon Boris Karloff’s ‘Frankenstein’ and Béla Lugosi’s ‘Dracula’",
+            "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+          ],
+          [
+            "CTV News (AP) · Out of the shadows: ‘Dracula’ and ‘Frankenstein’ movies will enter the public domain in 2027",
+            "https://www.ctvnews.ca/entertainment/article/out-of-the-shadows-dracula-and-frankenstein-movies-will-enter-the-public-domain-in-2027/"
+          ],
+          [
+            "KSL · These notable works are entering the public domain in 2027",
+            "https://www.ksl.com/article/51655253/these-notable-works-are-entering-the-public-domain-in-2027"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "Which footballer now has a street named after him?",
+        "clues": [
+          "On Tuesday 29 December a town council near the Black Sea city of Trabzon in Türkiye renamed the street where he lives in his honour",
+          "Signs at both ends show him in his club’s No. 10 shirt, holding a golden ball",
+          "He is a 34-year-old Egyptian forward who joined the Turkish club Trabzonspor in August, after nine years at Liverpool"
+        ],
+        "options": [
+          "Cristiano Ronaldo",
+          "Neymar",
+          "Mohamed Salah",
+          "Sadio Mané"
+        ],
+        "correct": 2,
+        "why": "It is Mohamed Salah. The council of Yomra, a district of Trabzon, renamed Selvi Street – where Salah lives – as “Mohamed Salah Avenue”, and decorated it with his portrait in Trabzonspor’s burgundy and blue. The mayor, Mustafa Bıyık, called Salah the biggest transfer in Turkish football history and said the honour would also promote the area. The clue that gives it away is “Egyptian” and “nine years at Liverpool”: Salah was a star at Liverpool before moving to Türkiye as a free agent in 2026.",
+        "sources": [
+          [
+            "Al Jazeera · Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+            "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig"
+          ],
+          [
+            "Hürriyet Daily News · Trabzon names street after Egyptian football star Mohamed Salah",
+            "https://www.hurriyetdailynews.com/trabzon-names-street-after-egyptian-football-star-mohamed-salah-231158"
+          ],
+          [
+            "A News (Anadolu Agency) · Street named after Trabzonspor star Mohamed Salah in Türkiye",
+            "https://www.anews.com.tr/sport/2026/12/29/street-named-after-trabzonspor-star-mohamed-salah-in-turkiye/amp"
+          ],
+          [
+            "Türkiye Today · Trabzon names street after Egyptian football star Mohamed Salah",
+            "https://www.turkiyetoday.com/sports/trabzon-names-street-after-egyptian-football-star-mohamed-salah-3235508"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Tuesday 5 January, Luiz Inácio Lula da Silva is due to be sworn in for a record fourth term as Brazil’s president. Put these moments in his story in order, earliest first.",
+        "items": [
+          "He is sworn in on 5 January – not 1 January as before, because Brazil has changed the day a president’s term begins",
+          "He wins Brazil’s presidency for the first time, in the 2002 election",
+          "He narrowly beats Senator Flávio Bolsonaro in the October 2026 run-off vote",
+          "He wins the 2022 election and returns for a third term, 12 years after leaving office"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "why": "The right order is: first win (2002); third term won in 2022; run-off win over Flávio Bolsonaro (October 2026); swearing-in on 5 January 2027. Lula, now 81, first served two terms in a row, from 2003 to 2010, and came back in 2023. In the October 2026 run-off – a second-round vote between the top two candidates – he won about 52% to Bolsonaro’s 48%, after trailing in the first round. A change to Brazil’s constitution passed in 2021 moved the start of a president’s term from 1 January to 5 January, and this is the first time it applies. Lula has said this term will be his last.",
+        "sources": [
+          [
+            "Al Jazeera · Lula holds off far right with victory in Brazil presidential election",
+            "https://www.aljazeera.com/news/2026/10/26/lula-holds-off-far-right-with-victory-in-brazil-presidential-election"
+          ],
+          [
+            "Free Malaysia Today (AFP) · Trump tensions, sluggish economy await Lula’s fourth term",
+            "https://www.freemalaysiatoday.com/category/world/2026/12/29/trump-tensions-loom-large-as-brazil-s-lula-begins-fourth-term"
+          ],
+          [
+            "Fox News · Conservative wave hits roadblock in Brazil as Lula holds off Bolsonaro challenge",
+            "https://www.foxnews.com/world/conservative-wave-hits-roadblock-brazil-lula-holds-off-bolsonaro-challenge"
+          ],
+          [
+            "The Rio Times · Lula inauguration 5 January: security, hotels, travel",
+            "https://www.riotimesonline.com/lula-inauguration-brasilia/"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On New Year’s Eve, the US regulator for satellites and airwaves, the FCC, allowed a young company called Starcloud to launch up to 88,000 satellites. What are they meant to do?",
+        "options": [
+          "Beam free internet to schools around the world",
+          "Work as data centres – huge banks of computers – in orbit, mainly for AI",
+          "Collect old space junk and bring it back to Earth",
+          "Reflect sunlight onto cold cities to warm them up"
+        ],
+        "correct": 1,
+        "why": "They are meant to work as data centres in space. A data centre is a building full of computers that stores information and runs online services – and AI needs enormous amounts of them, using lots of electricity and water for cooling. Starcloud, backed by the chip maker Nvidia, says satellites running on solar power could supply that computing without straining power grids on Earth. It is the second approval of this kind, after the FCC cleared a much bigger SpaceX plan in late November. Critics and astronomers worry about crowded orbits, space debris and light pollution in the night sky.",
+        "sources": [
+          [
+            "Al Jazeera · FCC approves second US data centre project in space",
+            "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+          ],
+          [
+            "Engadget · FCC grants second approval for an orbital AI data center",
+            "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+          ],
+          [
+            "Via Satellite · FCC approves Starcloud’s data center in space constellation of 88,000 satellites",
+            "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+          ]
+        ]
+      }
+    ]
   }
 ]
