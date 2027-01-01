@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:42:21Z",
+ "updated": "2027-01-01T13:41:00Z",
  "items": [
   {
    "section": "health",
@@ -125,6 +125,28 @@
     {
      "name": "Express Tribune",
      "url": "https://tribune.com.pk/story/2648315/us-womens-team-miss-out-on-la28"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2026-12-31T12:00:00Z",
+   "title": "Drone attack on hotel in eastern Sudan kills Al Jazeera cameraman",
+   "why": "Al Jazeera says cameraman Eltayib Hassan was killed when drones hit a hotel in Gadarif, near Ethiopia, on 31 December. The Sudan Doctors Network says two other civilians died and 18 were hurt. Army sources blame the paramilitary RSF, which has not commented; Sudan says the drones came from Ethiopia.",
+   "matters": "The UN says more than 7,000 people have fled Sudanese villages near the tense border with Ethiopia.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+    },
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/al-jazeera-says-cameraman-killed-025216933.html"
+    },
+    {
+     "name": "OkayAfrica",
+     "url": "https://okayafrica.com/today-in-africa-drone-strike-kills-al-jazeera-cameraman-in-eastern-sudan/1443381"
     }
    ]
   },
@@ -455,23 +477,27 @@
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Trump says no strike is imminent; Iran says it is ready for war",
+   "changed": "Updated: Iran's forces say four tankers hit mines near Hormuz on 1 January",
    "published": "2026-12-30T20:00:00Z",
-   "title": "Trump says new Iran strikes not imminent as Tehran warns US",
-   "why": "After reports he was weighing new attacks, President Trump said on 31 December there was \"nothing imminent\" but that Iran was \"misbehaving\". Iran's foreign minister said Tehran was \"ready for war\". Oil rose more than 5% on Thursday, AFP reports, and regional ministers plan talks in Tehran on Sunday.",
+   "title": "Iran warns it is ready for war as Trump weighs new strikes",
+   "why": "Trump said on 31 December no strike was \"imminent\" but Iran was \"misbehaving\". Foreign Minister Abbas Araghchi said Iran was \"more ready than any time before\" for war. On 1 January Iranian forces said four tankers hit sea mines near the Strait of Hormuz, which is unverified.",
    "matters": "Renewed fighting could disrupt Gulf shipping and push up fuel prices worldwide.",
    "sources": [
+    {
+     "name": "ABC News Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
     },
     {
-     "name": "Asharq Al-Awsat (AFP)",
-     "url": "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html"
     },
     {
-     "name": "Ynet (Reuters)",
-     "url": "https://www.ynetnews.com/article/h1teo5eg7l"
+     "name": "Asharq Al-Awsat (AFP)",
+     "url": "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"
     },
     {
      "name": "France 24 (AFP)",
@@ -544,12 +570,16 @@
   {
    "section": "climate",
    "developing": true,
-   "changed": "Updated: top-level flood warnings for Los Angeles on New Year's Day; mudslides reported",
+   "changed": "Updated: a weak tornado hit Altadena; level-4 flood risk stays in place on New Year's Day",
    "published": "2026-12-30T12:00:00Z",
    "title": "California storm forces first weather postponement of the Rose Parade",
-   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years. Forecasters put Los Angeles and San Diego under the top level-4 flood risk for New Year's Day, with about 40 million people under a flood watch. Flooding, mudslides and a partial pier collapse are reported.",
+   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years. Forecasters kept Santa Barbara, Los Angeles and San Diego under the top level-4 flood risk on New Year's Day. A weak EF-0 tornado damaged roofs in Altadena, near Los Angeles, on 31 December.",
    "matters": "Areas scarred by recent wildfires face the greatest risk of mudslides, officials warn.",
    "sources": [
+    {
+     "name": "ABC News (US)",
+     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261231-crashes-floods-mudslides-new-year-s-storms-cause-chaos-across-california"
@@ -559,37 +589,12 @@
      "url": "https://weather.com/2026/12/31/forecast/regional/california-storm-new-years-flood-danger"
     },
     {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/US/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271361"
-    },
-    {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
     },
     {
      "name": "AP (via OPB)",
      "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-30T10:00:00Z",
-   "title": "Turkey says its Russian-made S-400 air defence systems have left the country",
-   "why": "Turkey's defence ministry said on 30 December that the S-400 systems it agreed to buy from Russia in 2017 have left the country, without saying where they went. The purchase led to Turkey's removal from the US F-35 fighter jet programme in 2019.",
-   "matters": "The US must still certify that Turkey no longer has the systems before it can sell Turkey F-35 jets.",
-   "sources": [
-    {
-     "name": "Hürriyet Daily News",
-     "url": "https://www.hurriyetdailynews.com/turkiye-confirms-s-400s-have-left-the-country-231187"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/30/turkey-s-400-exit/"
-    },
-    {
-     "name": "The New Arab",
-     "url": "https://www.newarab.com/news/turkey-says-its-russian-s-400-defence-systems-have-left"
     }
    ]
   },
@@ -626,69 +631,6 @@
     {
      "name": "Reuters (via WHBL)",
      "url": "https://whbl.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-30T10:00:00Z",
-   "title": "New Caledonia crew wins the Sydney to Hobart yacht race overall",
-   "why": "BCI Origami, a small yacht from the French Pacific territory of New Caledonia, won the Tattersall Cup for the best corrected time in the Sydney to Hobart race on 30 December. It beat Min River by about 10 minutes. Tribeca Loyal was first across the line.",
-   "matters": "It is the first win by a New Caledonian or French-flagged boat in the race's 81-year history.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-bci-origami-overall-winner-in-sydney-hobart-yacht-race"
-    },
-    {
-     "name": "Mysailing",
-     "url": "https://www.mysailing.com.au/bci-origami-finishes-in-time-to-claim-the-tattersall-cup/"
-    },
-    {
-     "name": "Sail-World",
-     "url": "https://www.sail-world.com/news/302544/BCI-Origami-wins-Tattersall-Cup"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-30T09:00:00Z",
-   "title": "Gucci owner Kering's shares fall after boss's leaked remarks about clients",
-   "why": "Shares in French luxury group Kering fell almost 4% in Paris on 30 December, to their lowest since 2016, after a leaked video showed chief executive Luca de Meo comparing top-spending clients to cows being milked. Kering says the remarks, taken in isolation, do not reflect the discussion.",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
-    },
-    {
-     "name": "Boursorama (Reuters)",
-     "url": "https://www.boursorama.com/bourse/actualites/l-action-kering-chute-apres-les-propos-controverses-du-dg-luca-de-meo-58efd9949ef2b8e90321af96d3a8ba54"
-    },
-    {
-     "name": "BFM Bourse",
-     "url": "https://www.tradingsat.com/kering-FR0000121485/actualites/kering-luca-de-meo-compare-ses-clients-fortunes-a-des-vaches-que-l-on-trait-apres-les-declarations-choc-de-son-dg-kering-se-retrouve-sous-pression-en-bourse-4-1176377.html"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "developing": true,
-   "published": "2026-12-29T16:11:00Z",
-   "title": "Google says a hacker stole code for two Gemini AI models",
-   "why": "Google told US regulators that an attacker used a weakness involving an employee's login to copy code for its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December. It says customer and training data were not accessed and it is working with law enforcement.",
-   "matters": "Experts say how serious it is depends on exactly what was taken, which Google has not said.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-    },
-    {
-     "name": "ABC News Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
-    },
-    {
-     "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
     }
    ]
   }
