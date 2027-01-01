@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:44:15Z",
+ "updated": "2027-01-01T07:42:21Z",
  "items": [
   {
    "section": "health",
@@ -19,6 +19,48 @@
     {
      "name": "UK government",
      "url": "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2027-01-01T00:00:00Z",
+   "title": "Kyrgyzstan joins UN Security Council for first time as five members start",
+   "why": "Austria, Portugal, Kyrgyzstan, Zimbabwe and Trinidad and Tobago began two-year terms on the 15-member UN Security Council on 1 January. They replace Denmark, Greece, Pakistan, Panama and Somalia. Kyrgyzstan, a first-time member, beat the Philippines for the Asia-Pacific seat in June's vote.",
+   "matters": "The council decides on sanctions and peacekeeping missions around the world.",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/06/1167636"
+    },
+    {
+     "name": "PassBlue",
+     "url": "https://passblue.com/2026/06/03/five-new-countries-elected-to-the-un-security-councils-2027-28-term/"
+    },
+    {
+     "name": "All India Radio",
+     "url": "https://newsonair.gov.in/five-countries-elected-non-permanent-members-of-un-security-council/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "published": "2027-01-01T00:00:00Z",
+   "title": "Lithuania takes over the EU's rotating presidency, with Ukraine high on agenda",
+   "why": "Lithuania took over the rotating presidency of the Council of the EU from Ireland on 1 January, for six months. Its priorities include defence and security, the EU membership bids of Ukraine and Moldova, competitiveness and talks on the bloc's next seven-year budget. It last held the role in 2013.",
+   "matters": "The presidency sets the agenda for EU ministers' meetings, shaping which laws move forward.",
+   "sources": [
+    {
+     "name": "LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe"
+    },
+    {
+     "name": "European Pravda",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251867/"
     }
    ]
   },
@@ -358,6 +400,38 @@
   {
    "section": "world",
    "serious": true,
+   "developing": true,
+   "changed": "Updated: Kharkiv's mayor says a drone killed a child; the truce ends this evening",
+   "published": "2026-12-30T21:01:00Z",
+   "title": "Russia-Ukraine truce largely holds; Kharkiv mayor says drone killed a child",
+   "why": "A US-brokered 48-hour truce largely held into New Year's Day, AFP reports, though both sides allege violations. Kharkiv's mayor says a Russian drone hit a car on 31 December, killing a child. The truce ends at 21:01 GMT on 1 January; 1,400 prisoners were swapped this week.",
+   "matters": "Ukraine's negotiator says another swap of 500 each is planned around 7 January; new peace talks may follow.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94297"
+    },
+    {
+     "name": "RBC-Ukraine",
+     "url": "https://newsukraine.rbc.ua/news/russia-breaks-new-year-s-ceasefire-kills-1798722922.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
    "published": "2026-12-30T20:10:00Z",
    "title": "Military plane crashes into buildings at Ecuador's Cuenca airport, killing two",
    "why": "An Ecuadorian air force plane carrying five people overran the runway in Cuenca, southern Ecuador, on 30 December after reporting a total loss of flight controls, city officials say. It hit the airport wall and nearby buildings, starting a large fire. The defence ministry says two air force personnel died.",
@@ -378,27 +452,32 @@
   },
   {
    "section": "world",
+   "lead": true,
    "serious": true,
    "developing": true,
+   "changed": "Updated: Trump says no strike is imminent; Iran says it is ready for war",
    "published": "2026-12-30T20:00:00Z",
-   "title": "Oil prices jump as Trump weighs new strikes on Iran, reports say",
-   "why": "The New York Times and Axios report that President Trump met advisers on 30 December about new strikes on Iran, with no decision yet. Brent crude rose over 4.5% to above $88. Iran says its forces are ready to respond, and claims 13 ships hit mines in two days.",
-   "matters": "Attacks on Gulf shipping and renewed fighting could push up fuel prices worldwide.",
+   "title": "Trump says new Iran strikes not imminent as Tehran warns US",
+   "why": "After reports he was weighing new attacks, President Trump said on 31 December there was \"nothing imminent\" but that Iran was \"misbehaving\". Iran's foreign minister said Tehran was \"ready for war\". Oil rose more than 5% on Thursday, AFP reports, and regional ministers plan talks in Tehran on Sunday.",
+   "matters": "Renewed fighting could disrupt Gulf shipping and push up fuel prices worldwide.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "name": "Asharq Al-Awsat (AFP)",
+     "url": "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"
+    },
+    {
+     "name": "Ynet (Reuters)",
+     "url": "https://www.ynetnews.com/article/h1teo5eg7l"
     },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20261231-trump-mulling-new-attacks-on-iran-axios-and-nyt"
-    },
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html"
     }
-   ],
-   "changed": "Updated: US media report Trump is weighing new strikes on Iran; oil prices jumped"
+   ]
   },
   {
    "section": "money",
@@ -465,6 +544,7 @@
   {
    "section": "climate",
    "developing": true,
+   "changed": "Updated: top-level flood warnings for Los Angeles on New Year's Day; mudslides reported",
    "published": "2026-12-30T12:00:00Z",
    "title": "California storm forces first weather postponement of the Rose Parade",
    "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years. Forecasters put Los Angeles and San Diego under the top level-4 flood risk for New Year's Day, with about 40 million people under a flood watch. Flooding, mudslides and a partial pier collapse are reported.",
@@ -490,8 +570,7 @@
      "name": "AP (via OPB)",
      "url": "https://www.opb.org/article/2026/12/30/monster-storms-take-aim-at-california/"
     }
-   ],
-   "changed": "Updated: top-level flood warnings for Los Angeles on New Year's Day; mudslides reported"
+   ]
   },
   {
    "section": "world",
@@ -517,6 +596,8 @@
   {
    "section": "climate",
    "serious": true,
+   "developing": true,
+   "changed": "Updated: officials now say at least 65 people died",
    "published": "2026-12-30T10:00:00Z",
    "title": "Avalanche in Indian-administered Kashmir kills at least 65, officials say",
    "why": "An avalanche buried GG Sheikh village in the Gurez valley, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Federal minister Jitendra Singh says more than 65 people died. Officials believe it struck two or three days before survivors reached a phone signal.",
@@ -546,9 +627,7 @@
      "name": "Reuters (via WHBL)",
      "url": "https://whbl.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
     }
-   ],
-   "developing": true,
-   "changed": "Updated: officials now say at least 65 people died"
+   ]
   },
   {
    "section": "sport",
@@ -593,166 +672,23 @@
   },
   {
    "section": "tech",
-   "published": "2026-12-30T07:00:00Z",
-   "title": "Hackers deface French parliament website as France reports wave of cyberattacks",
-   "why": "The websites of France's National Assembly and its election-information service were defaced shortly before midnight on 29 December and taken offline, the national cyber agency ANSSI says. A hacker calling themselves \"0xRuby\" claimed to have stolen data. Paris prosecutors have opened an investigation.",
-   "matters": "Prime Minister Sébastien Lecornu says AI now lets attackers work \"on an industrial scale\" and promised faster security upgrades.",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
-    },
-    {
-     "name": "Franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html"
-    },
-    {
-     "name": "ICI (Radio France)",
-     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_locale=56"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-30T06:30:00Z",
-   "title": "Japan's SMBC agrees deal to take control of India's Yes Bank",
-   "why": "Yes Bank's board approved a plan on 30 December for Japan's Sumitomo Mitsui Banking Corporation to raise its stake from about 25% to around 62%, investing up to 531.8 billion rupees. The deal is worth up to about $7.5 billion and needs shareholder and regulatory approval.",
-   "matters": "It would be one of the biggest foreign takeovers in India's banking sector.",
-   "sources": [
-    {
-     "name": "The Pioneer (PTI)",
-     "url": "https://dailypioneer.com/business/smbc-to-raise-yes-bank-stake-to-62-with-up-to-rs-53180-crore-investment"
-    },
-    {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/business-deals/smfg-s-acquisition-of-india-s-yes-bank-adds-final-piece-of-asia-strategy"
-    },
-    {
-     "name": "Swissinfo (Bloomberg)",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "changed": "Updated: rain forced a draw on the final day",
-   "published": "2026-12-30T06:00:00Z",
-   "title": "Rain forces a draw in Melbourne, leaving New Zealand 1-0 up",
-   "why": "Rain washed out the final session of the third Test at the Melbourne Cricket Ground on 30 December, with New Zealand 27 for one chasing 201 to win. Nathan Smith took six wickets as Australia made 346. The series will be decided in Sydney from 4 January.",
-   "matters": "New Zealand are one draw away from their first Test series win in Australia in 41 years.",
-   "sources": [
-    {
-     "name": "RNZ",
-     "url": "https://www.rnz.co.nz/news/sport/3383306/rain-forces-draw-in-black-caps-boxing-day-test-against-australia"
-    },
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468"
-    },
-    {
-     "name": "ANI (via The Tribune)",
-     "url": "https://www.tribuneindia.com/news/sports/rain-denies-new-zealand-victory-as-boxing-day-test-against-australia-ends-in-draw"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "lead": true,
-   "serious": true,
    "developing": true,
-   "changed": "Updated: Cuba deployed anti-aircraft guns in Havana and called for dialogue without preconditions",
-   "published": "2026-12-28T07:00:00Z",
-   "title": "Cuba cuts diplomatic ties with the US after strike on Havana",
-   "why": "US jets struck Havana's naval shipyard on 28 December, saying Cuba was building attack drones; Cuba then cut diplomatic ties. On 31 December Cuba placed anti-aircraft guns in central Havana, and President Díaz-Canel called for \"respectful\" dialogue without preconditions. The US embassy told Americans to consider leaving.",
-   "matters": "UN Secretary-General António Guterres called the strike a violation of international law; Washington says it removed a threat.",
+   "published": "2026-12-29T16:11:00Z",
+   "title": "Google says a hacker stole code for two Gemini AI models",
+   "why": "Google told US regulators that an attacker used a weakness involving an employee's login to copy code for its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December. It says customer and training data were not accessed and it is working with law enforcement.",
+   "matters": "Experts say how serious it is depends on exactly what was taken, which Google has not said.",
    "sources": [
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
     },
     {
-     "name": "SBS News (Korea)",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919280"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    },
-    {
-     "name": "ABC News (US)",
-     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
-    },
-    {
-     "name": "Radio Habana Cuba",
-     "url": "https://www.radiohc.cu/en/deputy-foreign-minister-fernandez-de-cossio-no-negotiation-or-structured-dialogue-between-cuba-and-the-u-s/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
+     "name": "ABC News Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
     },
     {
      "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: the truce appears largely to hold and a second 350-for-350 prisoner swap took place",
-   "published": "2026-12-28T06:00:00Z",
-   "title": "Russia-Ukraine New Year truce largely holds as prisoner swap completed",
-   "why": "A US-brokered 48-hour truce that began at 21:01 GMT on 30 December appeared largely to hold on 31 December, with no air raid alerts in Kyiv, AFP reports. Russia says it recorded 420 Ukrainian violations. Each side freed 350 more prisoners, bringing the two-day exchange to 1,400.",
-   "matters": "Ukraine's negotiator says another swap of 500 each is planned around 7 January; new peace talks may follow.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
-    },
-    {
-     "name": "Daily Sabah",
-     "url": "https://www.dailysabah.com/world/europe/russia-ukraine-swap-pows-after-2-day-new-year-truce-begins"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Bangladesh launched a nationwide security operation; India says Hasina chose to return",
-   "published": "2026-12-28T06:00:00Z",
-   "title": "Bangladesh summons India's envoy over Hasina's failed return",
-   "why": "Ousted prime minister Sheikh Hasina was turned back at the border on 28 December; Bangladesh accused India of helping a \"staged\" return bid. India says she chose to return of her own free will. Bangladesh has launched an army and police operation after clashes that killed at least 17.",
-   "matters": "Hasina's return bid set off deadly unrest and is straining ties between the two neighbours.",
-   "sources": [
-    {
-     "name": "Daily Sabah (Reuters)",
-     "url": "https://dailysabah.com/world/asia-pacific/bangladesh-starts-major-ops-as-hasinas-failed-return-sparks-unrest"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
-    },
-    {
-     "name": "Dawn (Anadolu)",
-     "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid"
-    },
-    {
-     "name": "Siasat (PTI)",
-     "url": "https://siasat.com/bangladesh-summons-indian-envoy-over-hasinas-bid-to-return-home-3610094"
+     "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
     }
    ]
   }
