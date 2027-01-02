@@ -13924,5 +13924,175 @@
         ]
       }
     ]
+  },
+  {
+    "id": "104",
+    "published": "2027-01-04",
+    "title": "A tobacco ban for a generation, cricket’s Olympic five and Earth’s closest brush with the Sun",
+    "games": [
+      {
+        "type": "fact",
+        "label": "REAL OR A REACH?",
+        "title": "Is this true?",
+        "claim": "Since New Year’s Day, shops in the UK are not allowed to sell cigarettes or other tobacco to anyone born on or after 1 January 2009 – even once they turn 18.",
+        "options": [
+          "Yes — that is true",
+          "No — that is made up"
+        ],
+        "correct": 0,
+        "why": "Yes, that is true. A new UK law, the Tobacco and Vapes Act, came into force on Friday 1 January: anyone born on or after 1 January 2009 can never legally be sold tobacco, cigarette papers or herbal smoking products in the UK, however old they get. Because the cut-off is a birth date rather than an age, the group it covers grows a little every year – which is why the government and England’s chief medical officer, Sir Chris Whitty, call it the start of a “smoke-free generation”. Vapes are not covered by the birth-date rule: they can still be sold to adults aged 18 or over.",
+        "sources": [
+          [
+            "The Independent (via Yahoo News) · Landmark tobacco law now in force",
+            "https://uk.news.yahoo.com/landmark-tobacco-law-now-force-223037245.html"
+          ],
+          [
+            "BBC News (via Yahoo News) · Tobacco ban begins for younger generation but vaping concerns remain",
+            "https://www.yahoo.com/news/world/articles/tobacco-ban-begins-younger-generation-000207787.html"
+          ],
+          [
+            "NHS · The Tobacco and Vapes Act",
+            "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/"
+          ]
+        ]
+      },
+      {
+        "type": "match",
+        "label": "MAKE THE CONNECTION",
+        "title": "On 1 January five countries began two-year terms on the UN Security Council, the 15-member body that decides on things like sanctions and peacekeeping. Find the partners.",
+        "pairs": [
+          [
+            "Kyrgyzstan",
+            "Central Asian country on the council for the very first time, after beating the Philippines in the vote"
+          ],
+          [
+            "Trinidad and Tobago",
+            "Caribbean island nation that holds the seat for Latin America and the Caribbean"
+          ],
+          [
+            "Zimbabwe",
+            "African country that was the only candidate for Africa’s seat"
+          ],
+          [
+            "Austria",
+            "European country that, together with Portugal, beat Germany to the two Western European seats"
+          ]
+        ],
+        "why": "The pairs are: Kyrgyzstan – first-time member that beat the Philippines; Trinidad and Tobago – the Latin America and Caribbean seat; Zimbabwe – the only candidate for Africa’s seat; Austria – beat Germany, along with Portugal. The Security Council has five permanent members (the USA, China, Russia, the UK and France) and ten members elected by all UN countries for two years at a time, with seats shared out between world regions. These five were elected in a vote at the UN in New York in June, and they replaced Denmark, Greece, Pakistan, Panama and Somalia. Kyrgyzstan needed four rounds of voting to beat the Philippines, and it is the first time it has sat on the council since it became independent in 1991.",
+        "sources": [
+          [
+            "UN News · Five countries elected to the Security Council",
+            "https://news.un.org/en/story/2026/06/1167636"
+          ],
+          [
+            "Euronews · Kyrgyzstan elected to UN Security Council for first time in its history",
+            "https://www.euronews.com/2026/06/03/kyrgyzstan-elected-to-un-security-council-for-first-time-in-its-history"
+          ],
+          [
+            "PassBlue · Five new countries elected to the UN Security Council’s 2027-28 term",
+            "https://passblue.com/2026/06/03/five-new-countries-elected-to-the-un-security-councils-2027-28-term/"
+          ],
+          [
+            "WTOP (AP) · Portugal and Austria defeat Germany for seats on the UN Security Council",
+            "https://wtop.com/world/2026/06/portugal-and-austria-defeat-germany-for-seats-on-the-un-security-council/"
+          ]
+        ]
+      },
+      {
+        "type": "clues",
+        "label": "THREE CLUES, ONE STORY",
+        "title": "Which yearly sky moment happened on the night of 2–3 January?",
+        "clues": [
+          "It happens every year in early January, about two weeks after the December solstice",
+          "At that moment Earth was about 147 million kilometres from the Sun – roughly 3% nearer than it will be in early July",
+          "It may sound surprising, but it happens in the middle of winter in the northern half of the world"
+        ],
+        "options": [
+          "Earth was at its closest to the Sun all year",
+          "Earth was at its farthest from the Sun all year",
+          "The longest night of the year",
+          "A total eclipse of the Sun"
+        ],
+        "correct": 0,
+        "why": "It was Earth’s closest point to the Sun of the year, called “perihelion”. Earth’s path around the Sun is not a perfect circle but a slightly stretched one, so once a year we are nearest – this time at about 02:33 UTC on Sunday 3 January (still the evening of 2 January in the Americas) – and in early July we are farthest away. It is winter in the north anyway because the seasons are caused by the tilt of Earth’s axis, not by distance: in January the northern half leans away from the Sun, so its sunlight is weaker and its days are shorter. The longest night was the solstice on 21 December, about two weeks earlier.",
+        "sources": [
+          [
+            "EarthSky · Earth comes closest to the sun every year in early January",
+            "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/"
+          ],
+          [
+            "Popular Science · Earth reaches its closest point to the sun on January 2",
+            "https://popsci.com/science/earth-closest-point-to-sun-january-2027/"
+          ],
+          [
+            "timeanddate.com · Perihelion, aphelion and solstice",
+            "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+          ]
+        ]
+      },
+      {
+        "type": "order",
+        "label": "WHAT CHANGED FIRST?",
+        "title": "On Thursday 31 December cricket’s governing body, the ICC, and the International Olympic Committee named the first teams for the men’s cricket event at the 2028 Los Angeles Olympics. Put these moments in cricket’s Olympic story in order, earliest first.",
+        "items": [
+          "A qualifying tournament in Bangladesh decides the sixth and final men’s place",
+          "Great Britain beat France in cricket’s only Olympic match so far, at the Paris Games",
+          "Matches are played at the Fairgrounds in Pomona, near Los Angeles, during the Olympics",
+          "Five direct qualifiers are confirmed: India, Australia, South Africa, Great Britain and the hosts, the USA"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "why": "The right order is: Great Britain v France at the 1900 Paris Games; the five direct qualifiers named on 31 December 2026; the qualifying tournament in Bangladesh in February 2028; the Olympic matches in Pomona in summer 2028. Cricket has not been at the Olympics for 128 years – in 1900 there was just one match, which Great Britain won. India, Australia, South Africa and Great Britain (with England’s players) got in as the best-ranked team from their part of the world in the men’s T20 rankings – T20 is the short, three-hour form of cricket – and the USA qualified as hosts. One more team will join them through the qualifier, held in Bangladesh from 5 to 13 February 2028.",
+        "sources": [
+          [
+            "ICC · Five men’s teams confirm qualification for LA28",
+            "https://www.icc-cricket.com/news/five-men-s-teams-confirm-qualification-for-la28"
+          ],
+          [
+            "France 24 (AFP) · India, Great Britain among direct qualifiers for 2028 Olympic cricket",
+            "https://www.france24.com/en/live-news/20261231-india-great-britain-among-direct-qualifiers-for-2028-olympic-cricket"
+          ],
+          [
+            "The Express Tribune · US women’s team miss out on LA28",
+            "https://tribune.com.pk/story/2648315/us-womens-team-miss-out-on-la28"
+          ],
+          [
+            "Al Jazeera · Which cricket teams can qualify for the LA 2028 Olympics and how?",
+            "https://www.aljazeera.com/sports/2026/11/16/which-cricket-teams-can-qualify-for-the-la-2028-olympics-and-how"
+          ]
+        ]
+      },
+      {
+        "type": "choice",
+        "label": "THE BIGGER PICTURE",
+        "title": "On Wednesday 30 December US President Donald Trump signed a law that bans Chinese car makers – such as BYD and Geely – from selling or making cars in the USA until at least 2042. What reasons did supporters of the law give?",
+        "options": [
+          "Chinese cars had failed American safety tests",
+          "Worries about national security – the cars collect data on American drivers – and about American car jobs",
+          "A plan to cut pollution by having fewer cars on US roads",
+          "China had asked for its cars to be kept out of the US market"
+        ],
+        "correct": 1,
+        "why": "It was national security and jobs. Modern cars are connected to the internet and collect lots of information, and lawmakers from both main US parties said Chinese-made cars could gather data on American drivers and so be a security risk; they also argued that cheap Chinese cars could take a big share of the US market and force American factories to close. The law, called the Connected Vehicle Security Act, also covers cars from Russia, Iran and North Korea, and the US Commerce Department can extend the ban beyond 2042. China’s foreign ministry said it “firmly opposes” what it called protectionist measures – rules that shield a country’s own companies from foreign competition.",
+        "sources": [
+          [
+            "BBC News (via Yahoo News) · Trump signs legislation to ban Chinese cars",
+            "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
+          ],
+          [
+            "ABC News Australia (Reuters) · Trump signs law banning Chinese cars until 2042",
+            "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+          ],
+          [
+            "The National · Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+            "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+          ]
+        ]
+      }
+    ]
   }
 ]
