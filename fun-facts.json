@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "facts": [
     {
       "date": "2026-09-20",
@@ -2614,6 +2614,36 @@
         {
           "name": "IFLScience",
           "url": "https://www.iflscience.com/only-two-full-viking-age-helmets-have-ever-been-discovered-so-where-are-the-rest-and-where-are-their-horns-84466"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "fact",
+      "category": "Food",
+      "emoji": "🥜",
+      "title": "Cashews grow outside their fruit",
+      "text": "Each cashew hangs below a juicy \"cashew apple\", sealed in its own kidney-shaped shell. That shell holds an oil that can blister skin, because cashews are cousins of poison ivy. That is why cashews are never sold in their shells.",
+      "sources": [
+        {
+          "name": "University of Illinois Extension",
+          "url": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2023-09-15-cracking-nut-are-cashews-nuts-fruits-or"
+        },
+        {
+          "name": "EBSCO Research Starters",
+          "url": "https://ebsco.com/research-starters/agriculture-and-agribusiness/cashew-anacardium-occidentale"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/what-do-cashews-mangoes-and-poison-ivy-have-in-common/"
+        },
+        {
+          "name": "US Centers for Disease Control and Prevention (MMWR)",
+          "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00001269.htm"
+        },
+        {
+          "name": "Healthline",
+          "url": "https://healthline.com/nutrition/are-cashews-poisonous"
         }
       ]
     }
