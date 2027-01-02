@@ -1,20 +1,24 @@
 {
- "updated": "2027-01-02T01:42:00Z",
+ "updated": "2027-01-02T07:41:00Z",
  "items": [
   {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: the US and Israel resumed strikes on 1 January, and Iran has fired back",
+   "changed": "Updated: Iran says senior official Saeed Jalili was killed; Iran has fired at Gulf states",
    "published": "2027-01-01T23:00:00Z",
-   "title": "US and Israel launch new strikes on Iran, which fires missiles back",
-   "why": "President Trump said the US and Israel began joint strikes on Iran on 1 January, ending a months-long lull. Israel's military says it hit commanders, missile sites and air defences, and blasts were reported in Tehran and Mashhad. Iran's Revolutionary Guard says it fired missiles and drones in response.",
-   "matters": "US oil prices were expected to jump, and Democrats taking over Congress plan a vote to end the war.",
+   "title": "US-Israeli strikes kill senior Iranian official; Iran fires at Israel and Gulf",
+   "why": "Iranian state media say Saeed Jalili, a senior security official and former nuclear negotiator, was killed in US-Israeli strikes that began on 1 January. Israel targeted Supreme Leader Mojtaba Khamenei, whose fate is unknown. Iran's Revolutionary Guard says it attacked targets in Israel, Kuwait, Saudi Arabia, Qatar and the UAE.",
+   "matters": "President Trump says the strikes are \"not finished by a long shot\", and oil prices were expected to jump.",
    "sources": [
     {
      "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20270102-latest-developments-us-israel-strike-iran"
     },
     {
      "name": "CBS News",
@@ -23,10 +27,6 @@
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
-    },
-    {
-     "name": "ABC News Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
     },
     {
      "name": "Al Jazeera",
@@ -158,6 +158,27 @@
     {
      "name": "European Pravda",
      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251867/"
+    }
+   ]
+  },
+  {
+   "section": "tech",
+   "published": "2027-01-01T00:00:00Z",
+   "title": "Greece bans social media accounts for children under 15",
+   "why": "From 1 January, platforms such as Facebook, Instagram and TikTok must block Greek users born in 2013 or later, including existing accounts, whatever parents say. Underage accounts should be closed by the end of February. Firms that fail to comply face fines of up to 6% of global turnover.",
+   "matters": "Greece is the first EU country with a nationwide ban; the UK, Spain, Denmark and Italy are weighing or adopting limits.",
+   "sources": [
+    {
+     "name": "CP24 (AP)",
+     "url": "https://www.cp24.com/news/world/2026/12/30/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day/"
+    },
+    {
+     "name": "The National Herald (ANA-MPA)",
+     "url": "https://www.thenationalherald.com/greeces-ban-on-social-media-for-children-under-15-kicks-in/"
+    },
+    {
+     "name": "iefimerida",
+     "url": "https://www.iefimerida.gr/english/greeces-social-media-ban-under-15s-takes-effect-jan-1-putting-big-techs-compliance-test"
     }
    ]
   },
@@ -333,27 +354,6 @@
     {
      "name": "All India Radio",
      "url": "https://newsonair.gov.in/world-welcomes-2027-with-dazzling-fireworks-and-grand-celebrations-across-the-globe/"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-31T02:00:00Z",
-   "title": "Trump signs law banning Chinese cars from the US until 2042",
-   "why": "President Donald Trump signed the Connected Vehicle Security Act on 30 December, barring the import, manufacture and sale of Chinese cars in the US until at least 2042. It also covers Russian, Iranian and North Korean vehicles. China's foreign ministry says it \"firmly opposes\" the measures.",
-   "matters": "Brands such as BYD, Geely and Xiaomi stay shut out of the world's second-biggest car market.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
-    },
-    {
-     "name": "ABC Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
     }
    ]
   },
