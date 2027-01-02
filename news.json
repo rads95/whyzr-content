@@ -1,36 +1,58 @@
 {
- "updated": "2027-01-02T07:41:00Z",
+ "updated": "2027-01-02T13:43:00Z",
  "items": [
+  {
+   "section": "money",
+   "developing": true,
+   "published": "2027-01-02T11:00:00Z",
+   "title": "Qatar halts gas export ports after Iran threatens Gulf oil terminals",
+   "why": "QatarEnergy suspended all operations at its Ras Laffan and Mesaieed ports on 2 January and ordered ships, including gas carriers, to leave. Iran's Revolutionary Guard said terminals serving tankers from 13:30 GMT would be \"legitimate targets\". Oman's Sohar port also told ships to leave, Reuters reports.",
+   "matters": "About a fifth of the world's oil and liquefied gas normally passes through the nearby Strait of Hormuz.",
+   "sources": [
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats-3018577"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/business/5359457-qatarenergy-suspends-all-port-operations-until-further-notice"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    }
+   ]
+  },
   {
    "section": "world",
    "lead": true,
    "serious": true,
    "developing": true,
-   "changed": "Updated: Iran says senior official Saeed Jalili was killed; Iran has fired at Gulf states",
+   "changed": "Updated: Iran's health ministry says nearly 100 people were killed",
    "published": "2027-01-01T23:00:00Z",
-   "title": "US-Israeli strikes kill senior Iranian official; Iran fires at Israel and Gulf",
-   "why": "Iranian state media say Saeed Jalili, a senior security official and former nuclear negotiator, was killed in US-Israeli strikes that began on 1 January. Israel targeted Supreme Leader Mojtaba Khamenei, whose fate is unknown. Iran's Revolutionary Guard says it attacked targets in Israel, Kuwait, Saudi Arabia, Qatar and the UAE.",
-   "matters": "President Trump says the strikes are \"not finished by a long shot\", and oil prices were expected to jump.",
+   "title": "US-Israeli strikes kill nearly 100 in Iran; Iran fires across region",
+   "why": "Iran's health ministry says nearly 100 people were killed and 389 wounded in US-Israeli strikes since 1 January, including senior official Saeed Jalili. Supreme Leader Mojtaba Khamenei's fate is unknown. Iran has fired missiles and drones at Israel and Gulf states; Dubai officials say falling debris killed one person.",
+   "matters": "President Trump says the strikes are \"not finished by a long shot\"; Iran has threatened Gulf oil terminals.",
    "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
     {
      "name": "PBS NewsHour (AP)",
      "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20270102-latest-developments-us-israel-strike-iran"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
     },
     {
      "name": "NBC News",
      "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20270102-latest-developments-us-israel-strike-iran"
     }
    ]
   },
@@ -60,9 +82,13 @@
    "section": "climate",
    "published": "2027-01-01T10:00:00Z",
    "title": "Storm Éric cuts power to hundreds of thousands of homes in France",
-   "why": "Storm Éric brought gusts of up to 140 km/h to western and northern France on 1 January. Grid operator Enedis said about 400,000 households had lost power by the afternoon; AFP later put the figure at 550,000. Regional trains were cancelled across Brittany, Normandy and Pays de la Loire.",
+   "why": "Storm Éric brought gusts of up to 140 km/h to western and northern France on 1 January, cutting power to up to 550,000 households. Grid operator Enedis says about 350,000 were still without electricity on 2 January, and five people were hurt. Rivers burst their banks in Gironde.",
    "matters": "The same weather brought snow to parts of Britain, closing roads and cancelling Cheltenham's New Year's Day races.",
    "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
@@ -75,7 +101,8 @@
      "name": "The Connexion",
      "url": "https://www.connexionfrance.com/weather/storm-eric-hits-france-1500-electricity-workers-mobilised-to-deal-with-blackouts-amid-widespread-alerts/838519"
     }
-   ]
+   ],
+   "changed": "Updated: about 350,000 homes were still without power on 2 January, Enedis says"
   },
   {
    "section": "culture",
@@ -95,6 +122,28 @@
     {
      "name": "Guitar Player",
      "url": "https://www.guitarplayer.com/guitarists/louie-perez-los-lobos-co-founder-dies-at-73"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2027-01-01T06:30:00Z",
+   "title": "Colombian air strike kills at least 31 armed group members, president says",
+   "why": "President Abelardo De la Espriella says a military air strike on a camp in La Guajira, northern Colombia, early on 1 January killed at least 31 members of the Conquistadores de la Sierra Nevada, a group accused of drug trafficking. It is the deadliest of his 16 strikes since August.",
+   "matters": "He has ruled out talks with armed groups; a bomb outside an army base in Pamplona killed two civilians the same day.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31"
+    },
+    {
+     "name": "ThePrint (Reuters)",
+     "url": "https://theprint.in/world/at-least-31-members-of-colombian-armed-group-killed-in-bombing-president-says/3142349/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/colombia/2027/01/01/al-menos-29-muertos-confirmo-abelardo-de-la-espriella-tras-bombardeo-que-ordeno-en-la-guajira-contra-las-autodefensas-conquistadoras/"
     }
    ]
   },
@@ -276,90 +325,6 @@
   {
    "section": "world",
    "serious": true,
-   "published": "2026-12-31T12:00:00Z",
-   "title": "Drone attack on hotel in eastern Sudan kills Al Jazeera cameraman",
-   "why": "Al Jazeera says cameraman Eltayib Hassan was killed when drones hit a hotel in Gadarif, near Ethiopia, on 31 December. The Sudan Doctors Network says two other civilians died and 18 were hurt. Army sources blame the paramilitary RSF, which has not commented; Sudan says the drones came from Ethiopia.",
-   "matters": "The UN says more than 7,000 people have fled Sudanese villages near the tense border with Ethiopia.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
-    },
-    {
-     "name": "Reuters (via Yahoo)",
-     "url": "https://www.yahoo.com/news/articles/al-jazeera-says-cameraman-killed-025216933.html"
-    },
-    {
-     "name": "OkayAfrica",
-     "url": "https://okayafrica.com/today-in-africa-drone-strike-kills-al-jazeera-cameraman-in-eastern-sudan/1443381"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-31T11:00:00Z",
-   "title": "Xi urges Taiwan to back 'reunification' in softer New Year speech",
-   "why": "In his televised New Year's Eve address, Chinese President Xi Jinping said he hoped more people in Taiwan would join the cause of \"reunification\", giving no timeline. Analysts say the tone was softer than last year, when he called it \"unstoppable\". Taiwan's President Lai Ching-te says \"Taiwan is Taiwan\".",
-   "matters": "The speech follows remarks by President Trump suggesting Taiwan is part of China, which Taiwan's government rejected.",
-   "sources": [
-    {
-     "name": "AP (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
-    },
-    {
-     "name": "Taipei Times (Reuters)",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870437"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-31T10:17:00Z",
-   "title": "UN peacekeeping mission in Lebanon ends after nearly 50 years",
-   "why": "The UN force in southern Lebanon, UNIFIL, deployed in 1978 as a buffer with Israel, ended its mandate on 31 December. About 7,500 peacekeepers will now withdraw over a year, with some tasks such as mine clearance continuing. Secretary-General António Guterres, also leaving office, praised it for saving \"countless lives\".",
-   "matters": "The Security Council has until 31 March to decide what, if anything, replaces the force on the Israel-Lebanon border.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-guterres-praises-un-force-in-lebanon-as-its-mandate-ends"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-peacekeepers-as-un-ends-lebanon-mission-after-nearly-50-years/"
-    },
-    {
-     "name": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/"
-    }
-   ]
-  },
-  {
-   "section": "curious",
-   "published": "2026-12-31T10:00:00Z",
-   "title": "The world welcomes 2027, starting with Kiribati's Christmas Island",
-   "why": "Kiritimati in Kiribati was the first inhabited place to reach 2027, followed by Auckland and Sydney, where rain did not stop a 12-minute harbour display. Seoul rang its Bosingak bell, Japanese temples rang bells 108 times; Dubai, Paris and London followed, with Rio and New York still to come.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207"
-    },
-    {
-     "name": "All India Radio",
-     "url": "https://newsonair.gov.in/world-welcomes-2027-with-dazzling-fireworks-and-grand-celebrations-across-the-globe/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
    "developing": true,
    "changed": "Updated: the truce ended on 1 January, followed by missile alerts in Kyiv",
    "published": "2026-12-30T21:01:00Z",
@@ -392,12 +357,16 @@
   {
    "section": "climate",
    "developing": true,
-   "changed": "Updated: the Rose Bowl game was also postponed to 2 January, its first delay since 1902",
+   "changed": "Updated: a brief tornado hit Oxnard; the parade and game are set for 2 January",
    "published": "2026-12-30T12:00:00Z",
    "title": "California storm postpones Rose Parade and Rose Bowl for first time",
-   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years, and the Rose Bowl quarter-final between Texas and Wake Forest was postponed for the first time since 1902. Forecasters kept Los Angeles and San Diego under the top level-4 flood risk on New Year's Day.",
+   "why": "Pasadena's Rose Parade and the Rose Bowl quarter-final between Texas and Wake Forest moved to 2 January, the parade's first weather delay in 137 years and the game's first since 1902. A brief tornado touched down in Oxnard, with no injuries reported, and about 18,000 Los Angeles homes lost power.",
    "matters": "Areas scarred by recent wildfires face the greatest risk of mudslides, officials warn.",
    "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/"
+    },
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/live-news/20270101-heavy-rainfall-forces-postponement-of-rose-bowl"
@@ -424,31 +393,31 @@
    "section": "climate",
    "serious": true,
    "developing": true,
-   "changed": "Updated: police now say 72 people died and 10 are missing",
+   "changed": "Updated: police say at least 74 died, and a woman was rescued alive after six days",
    "published": "2026-12-30T10:00:00Z",
-   "title": "Avalanches in Indian-administered Kashmir kill at least 72, police say",
-   "why": "Avalanches buried villages in the Gurez and Tulail areas, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Police say 72 bodies have been recovered, 47 of them in GG Sheikh village, and 10 people are still missing.",
+   "title": "Avalanches in Indian-administered Kashmir kill at least 74, police say",
+   "why": "Avalanches buried villages in the Gurez and Tulail areas, near the Line of Control with Pakistan, after record snowfall. Police say at least 74 people died, 49 in GG Sheikh village; officials quoted by local media put the toll at 76. A woman was pulled out alive six days on.",
    "matters": "Bad weather is slowing recovery, and residents protested in Srinagar calling for faster rescue and evacuation.",
    "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20270102-indian-troops-search-for-survivors-after-deadly-kashmir-avalanches"
+    },
+    {
+     "name": "Daily Excelsior",
+     "url": "https://www.dailyexcelsior.com/woman-rescued-alive-after-six-days-in-gg-sheikh-village-two-more-bodies-recovered-toll-rises-to-76"
+    },
+    {
+     "name": "The Tribune (India)",
+     "url": "https://www.tribuneindia.com/news/j-k/6-days-under-snow-woman-rescued-alive-from-avalanche-hit-gg-sheikh-village-in-gurez"
+    },
     {
      "name": "Greater Kashmir",
      "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-death-toll-reaches-72-10-still-missing-12976719"
     },
     {
-     "name": "Rising Kashmir",
-     "url": "https://risingkashmir.com/top-stories/gurez-avalanche-toll-mounts-to-72-10-missing-12977601"
-    },
-    {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/2026/12/31/dozens-feared-dead-after-avalanche-hits-indian-administered-kashmir/"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     }
    ]
   }
