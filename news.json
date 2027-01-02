@@ -1,6 +1,103 @@
 {
- "updated": "2027-01-01T13:41:00Z",
+ "updated": "2027-01-02T01:42:00Z",
  "items": [
+  {
+   "section": "world",
+   "lead": true,
+   "serious": true,
+   "developing": true,
+   "changed": "Updated: the US and Israel resumed strikes on 1 January, and Iran has fired back",
+   "published": "2027-01-01T23:00:00Z",
+   "title": "US and Israel launch new strikes on Iran, which fires missiles back",
+   "why": "President Trump said the US and Israel began joint strikes on Iran on 1 January, ending a months-long lull. Israel's military says it hit commanders, missile sites and air defences, and blasts were reported in Tehran and Mashhad. Iran's Revolutionary Guard says it fired missiles and drones in response.",
+   "matters": "US oil prices were expected to jump, and Democrats taking over Congress plan a vote to end the war.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+    },
+    {
+     "name": "ABC News Australia (Reuters)",
+     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "published": "2027-01-01T13:30:00Z",
+   "title": "Six killed as Bangladesh security forces clash with Hasina supporters",
+   "why": "Six people were killed and about 20 hurt on 1 January when security forces stopped a procession by the banned Awami League in Gopalganj district, a hospital official says. Members were protesting against arrests of party leaders. Authorities have banned gatherings across the district and arrested 28 people.",
+   "matters": "Tension has risen since former prime minister Sheikh Hasina was turned back at the border from India on 28 December.",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo)",
+     "url": "https://www.yahoo.com/news/articles/least-six-killed-dozens-injured-001642065.html"
+    },
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/six-killed-gopalganj-clash-section-144-imposed-4375346"
+    }
+   ]
+  },
+  {
+   "section": "climate",
+   "published": "2027-01-01T10:00:00Z",
+   "title": "Storm Éric cuts power to hundreds of thousands of homes in France",
+   "why": "Storm Éric brought gusts of up to 140 km/h to western and northern France on 1 January. Grid operator Enedis said about 400,000 households had lost power by the afternoon; AFP later put the figure at 550,000. Regional trains were cancelled across Brittany, Normandy and Pays de la Loire.",
+   "matters": "The same weather brought snow to parts of Britain, closing roads and cancelling Cheltenham's New Year's Day races.",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
+    },
+    {
+     "name": "RNZ (Reuters)",
+     "url": "https://www.rnz.co.nz/news/world/3401776/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport"
+    },
+    {
+     "name": "The Connexion",
+     "url": "https://www.connexionfrance.com/weather/storm-eric-hits-france-1500-electricity-workers-mobilised-to-deal-with-blackouts-amid-widespread-alerts/838519"
+    }
+   ]
+  },
+  {
+   "section": "culture",
+   "serious": true,
+   "published": "2027-01-01T06:36:00Z",
+   "title": "Los Lobos co-founder Louie Pérez dies aged 73",
+   "why": "Louie Pérez, drummer, guitarist and main lyricist of the Los Angeles band Los Lobos, died on 31 December after a stroke, his record label says. The Chicano rock band, formed in 1973, won four Grammys and topped the US charts with its 1987 cover of \"La Bamba\".",
+   "sources": [
+    {
+     "name": "ABC News (AP)",
+     "url": "https://abcnews.com/Entertainment/wireStory/los-lobos-founder-louie-prez-dies-73-after-139300175"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329"
+    },
+    {
+     "name": "Guitar Player",
+     "url": "https://www.guitarplayer.com/guitarists/louie-perez-los-lobos-co-founder-dies-at-73"
+    }
+   ]
+  },
   {
    "section": "health",
    "published": "2027-01-01T00:00:00Z",
@@ -82,6 +179,33 @@
     {
      "name": "ABC News (US)",
      "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "serious": true,
+   "developing": true,
+   "published": "2026-12-31T20:00:00Z",
+   "title": "DR Congo and Kabila-led rebels begin month-long humanitarian truce",
+   "why": "A one-month truce between DR Congo's government and the FRN rebel alliance, led by former president Joseph Kabila and including M23, began on 31 December after talks in Qatar. It aims to let aid reach eastern areas hit by fighting and Ebola, but excludes Ituri province.",
+   "matters": "The health ministry says Ebola has killed 7,066 people since May. The FRN already accuses government forces of new attacks.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
+    },
+    {
+     "name": "RFI (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/dr-congo-kabila-rebels-begin-111912852.html"
+    },
+    {
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202701020001.html"
+    },
+    {
+     "name": "The New Times",
+     "url": "https://newtimes.co.rw/article/41622/news/africa/fresh-attacks-reported-in-south-kivu-hours-after-truce-begins"
     }
    ]
   },
@@ -234,204 +358,26 @@
    ]
   },
   {
-   "section": "money",
-   "published": "2026-12-31T00:45:00Z",
-   "title": "Australia's Woolworths says cyberattack cost it A$1 billion in sales",
-   "why": "Woolworths, Australia's biggest supermarket chain, told the stock exchange on 31 December that hacking had cut sales by about A$1 billion (US$647 million) between 8 and 30 December. The attack disrupted its distribution systems, leaving shelves empty before Christmas. Online shopping should return by the end of January.",
-   "matters": "The government says more than 90 Australian organisations were hit in a December wave of attacks it links to AI tools.",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-australia-s-woolworths-reveals-massive-sales-hit-after-cyberattack"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-30T23:24:00Z",
-   "title": "Tour bus plunges off icy road in eastern Turkey, killing 23",
-   "why": "A coach taking holidaymakers from Diyarbakır to Tbilisi, Georgia, skidded on ice and fell about 50 metres near Erzurum early on 31 December. Interior Minister Mustafa Çiftçi says 23 people died and 25 were injured. The governor says it was not driven to suit the conditions.",
-   "sources": [
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkey"
-    },
-    {
-     "name": "Daily Sabah (Anadolu)",
-     "url": "https://www.dailysabah.com/turkiye/bus-crash-in-eastern-turkiye-kills-23-injures-25/news"
-    },
-    {
-     "name": "Euronews (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/least-23-killed-tour-bus-070215922.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-30T22:30:00Z",
-   "title": "Copper prices jump as US sets 15% tariff on refined copper",
-   "why": "President Trump signed a proclamation on 30 December putting a 15% tariff on refined copper imports from 1 January, rising to 30% in 2028. Copper in Shanghai hit its 9% daily limit, and London prices rose by up to 9%, Reuters reports. Chile supplies 46% of US refined copper imports.",
-   "matters": "Analysts say it could raise costs for makers of cars, wiring and electrical equipment.",
-   "sources": [
-    {
-     "name": "Investing.com (Reuters)",
-     "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
-    },
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
-    },
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
-    }
-   ]
-  },
-  {
-   "section": "culture",
-   "published": "2026-12-30T22:30:00Z",
-   "title": "Wallace and Gromit creator Nick Park knighted in UK New Year Honours",
-   "why": "Animator Nick Park, who made Wallace and Gromit, has been knighted in King Charles's New Year Honours, published on 30 December. The four-time Oscar winner, 68, called it \"totally unexpected\". He is one of 1,171 people recognised in the UK list.",
-   "sources": [
-    {
-     "name": "GOV.UK",
-     "url": "https://assets.publishing.service.gov.uk/media/6b3559ecbacb43d6dfd3dd22/New_Year_Honours_List_2027.pdf"
-    },
-    {
-     "name": "Free Malaysia Today (AFP)",
-     "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/31/cracking-honour-gromit-wallace-gromit-creator-knighted"
-    },
-    {
-     "name": "Yahoo (Cover Media)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/wallace-gromit-creator-nick-park-005539246.html"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-30T22:00:00Z",
-   "title": "US removes South Africa and Rwanda from African duty-free trade scheme",
-   "why": "President Trump signed a proclamation on 30 December ending South Africa's and Rwanda's duty-free access to the US under the African Growth and Opportunity Act (AGOA) from 1 January. Washington cites trade barriers, corruption and human rights. South Africa exported about $1.7 billion under the scheme in 2025.",
-   "matters": "Exports such as South African car parts and wine, and Rwandan coffee, will now face normal US tariffs.",
-   "sources": [
-    {
-     "name": "Investing.com (Reuters)",
-     "url": "https://www.investing.com/news/economic-indicators/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1-5108454"
-    },
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/news/2026-12-31-trump-proclamation-ends-sa-and-rwanda-agoa-benefits/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/11/2/us-to-suspend-south-africa-and-rwanda-from-duty-free-trade-access"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-30T22:00:00Z",
-   "title": "Trump bans money transfers from the US to Somalia",
-   "why": "President Trump signed an order on 30 December banning money transfers to Somalia from or through the US, or by any US person, with exemptions for aid and licensed trade. The White House says the money helps the armed group al-Shabaab. Somalia's government urged Washington to drop the ban.",
-   "matters": "Remittances from abroad were worth $3.13 billion to Somalia in 2025, about a quarter of its economy, its central bank says.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
-    },
-    {
-     "name": "CBS News Minnesota",
-     "url": "https://www.cbsnews.com/minnesota/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
-    },
-    {
-     "name": "Somali Guardian",
-     "url": "https://www.somaliguardian.com/news/somalia-news/trump-executive-order-bans-us-money-transfers-somalia-somali-remittance-lifeline/"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-30T22:00:00Z",
-   "title": "Panama's ex-president Martinelli sentenced to 10 years in Odebrecht case",
-   "why": "A court in Panama sentenced former president Ricardo Martinelli, 74, in his absence to 10 years in prison and an $11.2 million fine for money laundering linked to bribes from Brazilian builder Odebrecht, the judiciary announced on 30 December. He lives under asylum in Colombia and says he is innocent.",
-   "matters": "Odebrecht's bribery scandal has implicated leaders across Latin America, including in Peru, Argentina and Mexico.",
-   "sources": [
-    {
-     "name": "AP (via ABC News)",
-     "url": "https://abcnews.com/Business/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273590"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-ex-panama-president-hit-with-10-year-jail-term-for-money-laundering"
-    },
-    {
-     "name": "El Comercio (EFE)",
-     "url": "https://www.elcomercio.com/actualidad/mundo/ricardo-martinelli-condenado-caso-odebrecht-panama-2026/"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-30T21:30:00Z",
-   "title": "Arsenal beat Fulham 2-1 to end 2026 six points clear",
-   "why": "Arsenal came from behind to win 2-1 at Fulham's Craven Cottage in London on 30 December. Calvin Bassey put Fulham ahead before Piero Hincapié equalised and Christos Tzolis scored the winner in the 41st minute. Arsenal have 41 points, six more than Manchester City.",
-   "sources": [
-    {
-     "name": "TNT Sports",
-     "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/fulham-arsenal_mtc21882993/live-commentary.shtml"
-    },
-    {
-     "name": "Goal",
-     "url": "https://www.goal.com/en/news/video-arsenal-return-to-winning-ways-by-beating-fulham-and-stretch-the-gap-to-manchester-city/bltda7e3502000e7f07"
-    },
-    {
-     "name": "The Analyst (Opta)",
-     "url": "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026"
-    }
-   ]
-  },
-  {
-   "section": "sport",
-   "published": "2026-12-30T21:05:00Z",
-   "title": "Magnus Carlsen wins a record tenth world blitz chess title",
-   "why": "Norway's Magnus Carlsen beat Turkey's Ediz Gurel 2.5-0.5 in the final in Istanbul on 30 December. In the women's event, China's Zhu Jiner beat England's Bodhana Sivanandan 3-1 for her first world title. Sivanandan, 11, is the youngest finalist in the championship's history.",
-   "sources": [
-    {
-     "name": "FIDE",
-     "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-    },
-    {
-     "name": "The Standard (Reuters)",
-     "url": "https://www.thestandard.com.hk/sports-updates/article/352745/Carlsen-Chinas-Zhu-lift-world-chess-blitz-titles"
-    },
-    {
-     "name": "Open Magazine",
-     "url": "https://openthemagazine.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-zhu-jiner-takes-womens-crown"
-    }
-   ]
-  },
-  {
    "section": "world",
    "serious": true,
    "developing": true,
-   "changed": "Updated: Kharkiv's mayor says a drone killed a child; the truce ends this evening",
+   "changed": "Updated: the truce ended on 1 January, followed by missile alerts in Kyiv",
    "published": "2026-12-30T21:01:00Z",
-   "title": "Russia-Ukraine truce largely holds; Kharkiv mayor says drone killed a child",
-   "why": "A US-brokered 48-hour truce largely held into New Year's Day, AFP reports, though both sides allege violations. Kharkiv's mayor says a Russian drone hit a car on 31 December, killing a child. The truce ends at 21:01 GMT on 1 January; 1,400 prisoners were swapped this week.",
-   "matters": "Ukraine's negotiator says another swap of 500 each is planned around 7 January; new peace talks may follow.",
+   "title": "Russia-Ukraine New Year truce ends, with both sides alleging violations",
+   "why": "The US-brokered 48-hour truce ended at 21:01 GMT on 1 January, with missile alerts in Kyiv within minutes, AFP reports. Ukraine says Russian violations killed six civilians and hurt 15; Russia accuses Ukraine of 4,007 breaches. US European Command said there were no long-range strikes.",
+   "matters": "A third holiday truce is planned around Orthodox Christmas on 7 January, with a swap of 500 prisoners each.",
    "sources": [
     {
      "name": "France 24 (AFP)",
      "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
+    },
+    {
+     "name": "RTÉ (AFP)",
+     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
     },
     {
      "name": "Kyiv Post",
@@ -440,149 +386,25 @@
     {
      "name": "RBC-Ukraine",
      "url": "https://newsukraine.rbc.ua/news/russia-breaks-new-year-s-ceasefire-kills-1798722922.html"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "serious": true,
-   "published": "2026-12-30T20:10:00Z",
-   "title": "Military plane crashes into buildings at Ecuador's Cuenca airport, killing two",
-   "why": "An Ecuadorian air force plane carrying five people overran the runway in Cuenca, southern Ecuador, on 30 December after reporting a total loss of flight controls, city officials say. It hit the airport wall and nearby buildings, starting a large fire. The defence ministry says two air force personnel died.",
-   "sources": [
-    {
-     "name": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/2026/1231/1604378-ecuador-crash/"
-    },
-    {
-     "name": "Newsweek (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/military-plane-slams-ecuador-building-224600610.html"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "lead": true,
-   "serious": true,
-   "developing": true,
-   "changed": "Updated: Iran's forces say four tankers hit mines near Hormuz on 1 January",
-   "published": "2026-12-30T20:00:00Z",
-   "title": "Iran warns it is ready for war as Trump weighs new strikes",
-   "why": "Trump said on 31 December no strike was \"imminent\" but Iran was \"misbehaving\". Foreign Minister Abbas Araghchi said Iran was \"more ready than any time before\" for war. On 1 January Iranian forces said four tankers hit sea mines near the Strait of Hormuz, which is unverified.",
-   "matters": "Renewed fighting could disrupt Gulf shipping and push up fuel prices worldwide.",
-   "sources": [
-    {
-     "name": "ABC News Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
-    },
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html"
-    },
-    {
-     "name": "Asharq Al-Awsat (AFP)",
-     "url": "https://english.aawsat.com/world/5359105-trump-says-no-attacks-imminent-iran-%E2%80%98misbehaving%E2%80%99"
-    },
-    {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-trump-mulling-new-attacks-on-iran-axios-and-nyt"
-    }
-   ]
-  },
-  {
-   "section": "money",
-   "published": "2026-12-30T19:00:00Z",
-   "title": "US Federal Reserve minutes point to more interest rate rises in 2027",
-   "why": "Minutes of the Fed's 8–9 December meeting, released on 30 December, show \"almost all\" officials expect further rate rises to be needed. The Fed raised its key rate to 4–4.25% at that meeting. Most officials judged that progress on lowering inflation had stalled.",
-   "matters": "Higher US rates tend to raise borrowing costs worldwide and strengthen the dollar.",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    },
-    {
-     "name": "Korea Times (Reuters)",
-     "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns"
-    },
-    {
-     "name": "Swissinfo (Bloomberg)",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
-    }
-   ]
-  },
-  {
-   "section": "tech",
-   "published": "2026-12-30T19:00:00Z",
-   "title": "Snap agrees $350m settlement with US states over teen safety",
-   "why": "Snapchat owner Snap agreed on 30 December to pay $350 million to settle claims by 38 US states and Washington DC that its app was designed to hook young users. It admits no wrongdoing. The deal, needing court approval, adds time limits, nudity blurring and parental controls for teens.",
-   "matters": "It is the second big settlement between US states and a social media firm over young users, after Meta.",
-   "sources": [
-    {
-     "name": "AP (via PBS)",
-     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
-    },
-    {
-     "name": "ABC Australia (Reuters)",
-     "url": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"
-    }
-   ]
-  },
-  {
-   "section": "world",
-   "published": "2026-12-30T15:00:00Z",
-   "title": "Liberia's former vice-president ordered back to prison in cocaine case",
-   "why": "A court in Liberia's capital, Monrovia, ordered former vice-president Jewel Howard-Taylor back to prison after prosecutors said her health had improved. She had been under home detention since September. She denies charges linked to a $317 million cocaine seizure; her lawyers say the case is politically motivated.",
-   "sources": [
-    {
-     "name": "BBC (via Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/former-liberia-vice-president-ordered-064857708.html"
-    },
-    {
-     "name": "FrontPage Africa",
-     "url": "https://frontpageafricaonline.com/liberia-former-vp-jewel-howard-taylor-returned-to-monrovia-central-prison-following-court-order/"
-    },
-    {
-     "name": "GNN Liberia",
-     "url": "https://gnnliberia.com/former-vice-president-jewel-howard-taylor-ordered-back-to-monrovia-central-prison/"
     }
    ]
   },
   {
    "section": "climate",
    "developing": true,
-   "changed": "Updated: a weak tornado hit Altadena; level-4 flood risk stays in place on New Year's Day",
+   "changed": "Updated: the Rose Bowl game was also postponed to 2 January, its first delay since 1902",
    "published": "2026-12-30T12:00:00Z",
-   "title": "California storm forces first weather postponement of the Rose Parade",
-   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years. Forecasters kept Santa Barbara, Los Angeles and San Diego under the top level-4 flood risk on New Year's Day. A weak EF-0 tornado damaged roofs in Altadena, near Los Angeles, on 31 December.",
+   "title": "California storm postpones Rose Parade and Rose Bowl for first time",
+   "why": "Pasadena's Rose Parade moved to 2 January, its first weather delay in 137 years, and the Rose Bowl quarter-final between Texas and Wake Forest was postponed for the first time since 1902. Forecasters kept Los Angeles and San Diego under the top level-4 flood risk on New Year's Day.",
    "matters": "Areas scarred by recent wildfires face the greatest risk of mudslides, officials warn.",
    "sources": [
     {
-     "name": "ABC News (US)",
-     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/en/live-news/20270101-heavy-rainfall-forces-postponement-of-rose-bowl"
     },
     {
-     "name": "France 24 (AFP)",
-     "url": "https://www.france24.com/en/live-news/20261231-crashes-floods-mudslides-new-year-s-storms-cause-chaos-across-california"
+     "name": "ABC News (US)",
+     "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
     },
     {
      "name": "The Weather Channel",
@@ -602,12 +424,20 @@
    "section": "climate",
    "serious": true,
    "developing": true,
-   "changed": "Updated: officials now say at least 65 people died",
+   "changed": "Updated: police now say 72 people died and 10 are missing",
    "published": "2026-12-30T10:00:00Z",
-   "title": "Avalanche in Indian-administered Kashmir kills at least 65, officials say",
-   "why": "An avalanche buried GG Sheikh village in the Gurez valley, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Federal minister Jitendra Singh says more than 65 people died. Officials believe it struck two or three days before survivors reached a phone signal.",
+   "title": "Avalanches in Indian-administered Kashmir kill at least 72, police say",
+   "why": "Avalanches buried villages in the Gurez and Tulail areas, near the Line of Control with Pakistan, after the region's heaviest snowfall in decades. Police say 72 bodies have been recovered, 47 of them in GG Sheikh village, and 10 people are still missing.",
    "matters": "Bad weather is slowing recovery, and residents protested in Srinagar calling for faster rescue and evacuation.",
    "sources": [
+    {
+     "name": "Greater Kashmir",
+     "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-death-toll-reaches-72-10-still-missing-12976719"
+    },
+    {
+     "name": "Rising Kashmir",
+     "url": "https://risingkashmir.com/top-stories/gurez-avalanche-toll-mounts-to-72-10-missing-12977601"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
@@ -619,18 +449,6 @@
     {
      "name": "France 24",
      "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia"
-    },
-    {
-     "name": "Open Magazine",
-     "url": "https://openthemagazine.com/india/gurez-avalanche-28-dead-dozens-missing-as-rescue-operations-battle-extreme-weather-in-kashmir"
-    },
-    {
-     "name": "Reuters (via WHBL)",
-     "url": "https://whbl.com/2026/12/30/heaviest-snowfall-in-decades-kills-25-in-indian-kashmir-authorities-say/"
     }
    ]
   }
